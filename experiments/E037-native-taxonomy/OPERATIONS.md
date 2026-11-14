@@ -1,6 +1,23 @@
 # E037 operations
 
-## Current authorized scope, November 14
+## Controlled pre-science repair, November 14
+
+The first native attempt passed all nine initial setup gates, then was deliberately
+interrupted before community science for the [production-layout defect](repair.md).
+The failed parent/child exits, later delivery, archive/member/alias proof and
+matching shutdown are [preserved](repair-observed.json). The original source lock
+is unchanged; [repair-lock.json](repair-lock.json) admits only operational source.
+The tested recovery mounts the same 512 GiB disk without formatting, reuses the
+passed runtime/tiny/input restores, preserves the stopped download prefix and
+resumes into a new full-checksum output. No fit is repeated.
+
+The original scientific deadline is **November 17, 16:28:48.532 Copenhagen**;
+provider STOP no later than **16:43:48.532**. A new attempt journal/boot/process
+watcher does not reset that clock. Fresh credit/price/storage gates pass under
+the original $50 and November 21/28 scope. Current state is stopped/recovery ready;
+no community result is yet available.
+
+## Authorized scope, November 14
 
 Execute [the prospective design](design.md) using unchanged E035 dev11 science,
 frozen E031 real views/full GLM ancestry and fixed E032 construction. E036 and all
@@ -58,15 +75,17 @@ does not stop disk/storage charges, and this task renews no date.
 
 Read AGENTS, PROJECT_INTENT, STATE/CLOUD, D013/D015 and E037's design, immutable
 E035 scientific protocol/source/asset locks, E037 candidate/source/runtime locks,
-local/native receipts and operations. Inspect the phase in native-observed.json
+local/native receipts, separate repair lock and repair review, and operations. Inspect the phase in native-observed.json
 without starting another science job. Preserve all accepted E009–E037 evidence,
 source freezes and failure journals; E036 is not stacked and old scores are reused.
 
 Check GCP state, e037-candidate/status, private completion at the receipt's prefix,
-all actual setup/publisher/reference/classifier/cache/fit/construction/collection
+all actual or explicitly verified-reused setup/publisher/reference/classifier/cache/fit/construction/collection
 exits, 31 independent dispatch closures, complete source/runtime/input/reuse-after,
 delivery/readback, actual systemd parent-exit record/terminal delivery and matching
-watchdog. Do not infer success from TERMINATED.
+watchdog. Verify the original failed attempt separately; its global completion
+remains false. Recoveries must retain the original November 17 deadlines and
+identified 512 GiB task disk. Do not infer success from TERMINATED.
 If healthy and running, report real stage/byte/epoch progress and leave verified
 watcher/STOP intact without polling to completion. Missing evidence requires
 assessed collection-only recovery under the original remaining clock/budget;

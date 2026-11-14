@@ -87,6 +87,46 @@ def download(url, output, expected_bytes, md5=None, sha256=None):
     write(receipt, r); return r
 
 
+def resume_download(url, output, expected_bytes, md5, prefix, prefix_receipt, sha256=None):
+    """Resume one explicitly admitted stopped prefix into a new file, once.
+
+    Preserve the failed original prefix. Require exact bound bytes, a genuine
+    HTTP range starting at that byte count and the same final publisher MD5.
+    This is manual verified operational recovery, never an automatic fallback.
+    """
+    prefix, output = Path(prefix), Path(output)
+    proof = json.loads(Path(prefix_receipt).read_text())
+    if proof['kind'] != 'E037 verified stopped-source prefix' or proof['url'] != url or proof['binding'] != binding(prefix):
+        raise ValueError('Verified stopped acquisition prefix differs')
+    count = prefix.stat().st_size
+    if not 0 < count < expected_bytes: raise ValueError('Prefix is not a partial source')
+    receipt = output.with_name(output.name + '.receipt.json')
+    if receipt.exists(): return download(url, output, expected_bytes, md5, sha256)
+    if output.exists(): raise ValueError('Partial recovery exists; investigate without recopy')
+    h, m = hashlib.sha256(), hashlib.md5(); started = time.time(); last = started
+    request = urllib.request.Request(url, headers={'Range': 'bytes=' + str(count) + '-', 'User-Agent': 'dl-binner-E037-verified-resume'})
+    with urllib.request.urlopen(request, timeout=180) as source:
+        if (source.status != 206 or source.headers.get('Content-Range') != 'bytes ' + str(count) + '-' + str(expected_bytes - 1) + '/' + str(expected_bytes)
+                or int(source.headers.get('Content-Length', -1)) != expected_bytes - count):
+            raise ValueError('Exact remaining HTTP source range differs')
+        with output.open('xb') as target:
+            with prefix.open('rb') as old:
+                for block in iter(lambda: old.read(1024 ** 2), b''): target.write(block); h.update(block); m.update(block)
+            for block in iter(lambda: source.read(1024 ** 2), b''):
+                target.write(block); h.update(block); m.update(block); count += len(block)
+                if count > expected_bytes: raise ValueError('Resumed source exceeds declared size')
+                if shutil.disk_usage(output.parent).free < 25 * 1024 ** 3: raise ValueError('Resume reserve failed')
+                if time.time() - last >= 15:
+                    print('E037_RESUMED_ACQUISITION', count, expected_bytes, 'bytes', flush=True); last = time.time()
+            target.flush(); os.fsync(target.fileno())
+    if count != expected_bytes or m.hexdigest() != md5 or (sha256 and h.hexdigest() != sha256) or binding(prefix) != proof['binding']:
+        raise ValueError('Final whole checksum or preserved prefix differs')
+    value = dict(status='PASS', url=url, binding=dict(bytes=count, sha256=h.hexdigest()), md5=m.hexdigest(),
+                 resumed_from=proof['binding'], prefix_receipt=binding(prefix_receipt), original_prefix_preserved=True,
+                 started_epoch=started, finished_epoch=time.time(), fallback=False)
+    write(receipt, value); return value
+
+
 def release(path, expected, receipt, reconstruction):
     """Delete only one explicitly bound regenerable regular file, after proof.
 
@@ -212,12 +252,17 @@ def main():
     g = sub.add_parser('gate'); g.add_argument('--output', type=Path, required=True)
     d = sub.add_parser('download'); d.add_argument('--url', required=True); d.add_argument('--output', type=Path, required=True)
     d.add_argument('--bytes', type=int, required=True); d.add_argument('--md5'); d.add_argument('--sha256')
+    d.add_argument('--verified-prefix', type=Path); d.add_argument('--prefix-receipt', type=Path)
     b = sub.add_parser('build')
     for n in ['binary', 'archive', 'output']: b.add_argument('--' + n, type=Path, required=True)
     b.add_argument('--taxonomy', action='append', type=Path, required=True); b.add_argument('--engineering', action='store_true')
     a = p.parse_args()
     if a.action == 'gate': source_gate(a.output)
-    elif a.action == 'download': download(a.url, a.output, a.bytes, a.md5, a.sha256)
+    elif a.action == 'download':
+        if a.verified_prefix:
+            if not a.prefix_receipt or not a.md5: raise ValueError('Explicit prefix receipt and publisher MD5 required')
+            resume_download(a.url, a.output, a.bytes, a.md5, a.verified_prefix, a.prefix_receipt, a.sha256)
+        else: download(a.url, a.output, a.bytes, a.md5, a.sha256)
     else: build(a.binary, a.archive, a.taxonomy, a.output, a.engineering)
 
 

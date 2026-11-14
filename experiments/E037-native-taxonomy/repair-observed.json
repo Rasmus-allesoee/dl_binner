@@ -1,0 +1,169 @@
+{
+  "status": "CONTROLLED_PRE_SCIENCE_STOP_FULLY_DELIVERED_REPAIR_TESTED_RECOVERY_NOT_YET_STARTED",
+  "original_source": "915a738e80f61c9e733200f7bac89624d93e52b4",
+  "original_phase": "taxonomy-20261114T152801Z-915a738",
+  "root_cause": "Whole-mode zero-annotation fallback assumed E032 retained upstream graph/construction stages; actual E032 cache has only select/audit. The E031 cache owns the intrinsic graph. Original engineering fixture contained extra stages.",
+  "science_completed": false,
+  "science_started": false,
+  "all_original_setup_exit_zero": [
+    "owned-package-install",
+    "complete-native-runtime",
+    "native-library-and-version",
+    "unchanged-taxonomy-loss-contracts",
+    "actual-native-tiny",
+    "original-inputs-before",
+    "restore-bootstrap",
+    "restore-baseline",
+    "current-reference-source-and-reader",
+    "original-inputs-after",
+    "verify-reused-bootstrap",
+    "verify-reused-baseline"
+  ],
+  "controlled_interrupt": {
+    "stage": "full-publisher-acquisition",
+    "resources": {
+      "command": [
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/env/bin/python",
+        "-I",
+        "-B",
+        "/srv/dl_binner/repo/scripts/e037_reference.py",
+        "download",
+        "--url",
+        "https://data.ace.uq.edu.au/public/gtdb/data/releases/release220/220.0/genomic_files_reps/gtdb_proteins_aa_reps_r220.tar.gz",
+        "--bytes",
+        "71733563809",
+        "--md5",
+        "49fffb75d1d142ec669d964690c2ab6b",
+        "--output",
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/sources/proteins.tar.gz"
+      ],
+      "exit_code": -15,
+      "launched_pid": 3279,
+      "peak_sampled_rss_bytes": 55947264,
+      "rss_bytes_ceiling": 52000000000,
+      "sample_includes_coordinator": true,
+      "sampled_average_cpus": 0.10843492414237293,
+      "sampled_cpu_seconds": 93.32000000000001,
+      "scope": "sampled process tree; shared pages may be counted twice; short CPU work may be missed",
+      "seconds_ceiling": 251712.29532170296,
+      "stop_reason": "KeyboardInterrupt: ",
+      "wall_seconds": 860.6083394079999
+    }
+  },
+  "failure_and_bytes": {
+    "control/provider.json": {
+      "path": "artifacts/e037-native-taxonomy/execution/launch-v1/controlled-repair/completion/control/provider.json",
+      "bytes": 33511,
+      "sha256": "21a47b90ac07c2bdd4fcdce897e17508526db758bb6a231ceec3bde24f3ddee9"
+    },
+    "completion.json": {
+      "path": "artifacts/e037-native-taxonomy/execution/launch-v1/controlled-repair/completion/completion.json",
+      "bytes": 15131,
+      "sha256": "ca7aaae128fbfe068980cad156a77869f1de3fbd6093308a181cc2db595c5c2b"
+    },
+    "closed-delivery-tail.json": {
+      "path": "artifacts/e037-native-taxonomy/execution/launch-v1/controlled-repair/completion/closed-delivery-tail.json",
+      "bytes": 344,
+      "sha256": "a7b93e634e6fb314ad03f740d4caa33518ca68a0c3f00b740604a57f12378361"
+    },
+    "parent-exit.json": {
+      "path": "artifacts/e037-native-taxonomy/execution/launch-v1/controlled-repair/completion/parent-exit.json",
+      "bytes": 694,
+      "sha256": "19d05b1e74e066b140e792b8a8e8390ee9401807a7e4603b03e4cb39c5bc5d23"
+    },
+    "parent-exit-delivery.json": {
+      "path": "artifacts/e037-native-taxonomy/execution/launch-v1/controlled-repair/completion/parent-exit-delivery.json",
+      "bytes": 631,
+      "sha256": "c42a71bc3348f9824ecc8264ffa50f19a3bdad0da4ff1d0592553505cd7cc601"
+    },
+    "watchdog-exit.json": {
+      "path": "artifacts/e037-native-taxonomy/execution/launch-v1/controlled-repair/completion/watchdog-exit.json",
+      "bytes": 4033,
+      "sha256": "9e277cbc22937eb5dbfd9d7ec9bb6863ac75b6ba2fc6c24a67ceaf2ec50fa0ee"
+    },
+    "control-bindings.json": {
+      "path": "artifacts/e037-native-taxonomy/execution/launch-v1/controlled-repair/completion/control-bindings.json",
+      "bytes": 6450,
+      "sha256": "a6ac77f4b4ee85838ff10ba35a9ce220edeec15052b8c3f72501c8591db8946c"
+    },
+    "verified-return/complete-proof.json": {
+      "path": "artifacts/e037-native-taxonomy/execution/launch-v1/controlled-repair/completion/verified-return/complete-proof.json",
+      "bytes": 347,
+      "sha256": "ba0d1a4f6ed02955cc66613da777dbe91b17d56c106c651f2342c249ad29fc20"
+    },
+    "verified-return/member-verification.json": {
+      "path": "artifacts/e037-native-taxonomy/execution/launch-v1/controlled-repair/completion/verified-return/member-verification.json",
+      "bytes": 628426,
+      "sha256": "49348ef332fd0000a86b9e9f118276dda9c094eb17f21696204927f6a2bf7b8d"
+    }
+  },
+  "verified_return": {
+    "status": "PASS_ALL_RETAINED_BYTES",
+    "archive": {
+      "bytes": 26505103,
+      "sha256": "9747440fa4e25c688ac722da34e87caa29c70382f83a3b041912a52add87c770"
+    },
+    "gcs_generation": "1794671296033960",
+    "crc32c": "YZ4a+g==",
+    "md5": "q4oiVQAVgA6QPe95Gao3eg==",
+    "every_member_verified": true,
+    "physical_members": 1314,
+    "aliases": 2008
+  },
+  "local_repair_checks": {
+    "resume-tests-r2.log": {
+      "path": "artifacts/e037-native-taxonomy/preparation/resume-tests-r2.log",
+      "bytes": 762,
+      "sha256": "0b88cc04fefdaa9efcce469446371cd085b5e28dd64a6f01ef7821e33e1a1804"
+    },
+    "execution-tests-repair.log": {
+      "path": "artifacts/e037-native-taxonomy/preparation/execution-tests-repair.log",
+      "bytes": 1029,
+      "sha256": "38863703e9f476a0e538ae1c7cd4ad0ccfec3b3e577411016a948952d2d46428"
+    },
+    "acquisition-tests-repair.log": {
+      "path": "artifacts/e037-native-taxonomy/preparation/acquisition-tests-repair.log",
+      "bytes": 276,
+      "sha256": "543a50fdb53f94ddb127cdc11109310af4d897ae4a579aa019cde9c645e157c4"
+    },
+    "production-null-r1/completed.json": {
+      "path": "artifacts/e037-native-taxonomy/preparation/production-null-r1/completed.json",
+      "bytes": 447,
+      "sha256": "e25c87fb2d0de7a7f2caa9df6b49e9b2cc7ede76c24d25c5f8535e6fe72b7512"
+    }
+  },
+  "unchanged_scientific_members": 542,
+  "repair_scope": [
+    "production-shaped null reuse",
+    "fresh attempt journals with retained task paths",
+    "explicit prefix range resume preserving original",
+    "mount-only same-disk recovery and original-clock shutdown"
+  ],
+  "accepted_science_replayed": false,
+  "original_VM_start_epoch": 1794670128.532,
+  "original_deadline_epoch": 1794929328.532,
+  "original_provider_deadline_epoch": 1794930228.532,
+  "task_disk": {
+    "name": "e037-task-1794670128",
+    "id": "8879575107724755095",
+    "GiB": 512,
+    "preserved": true
+  },
+  "original_disks": {
+    "boot": "6401360260466153002",
+    "work": "1715971271799544069"
+  },
+  "actual_first_allocation_seconds": 1388.641000032425,
+  "allocation_CPU_RAM_IP_upper_USD": 0.14140941589749556,
+  "allocation_is_not_sampled_CPU": true,
+  "credit_delta_is_not_invoice": true,
+  "remaining_original_ceiling_USD": 50,
+  "original_cost_case": {
+    "bytes": 1744,
+    "sha256": "089b483a42f054b0cda14fea16386eb0395f0823f53130bbd89d11c1ddf28207"
+  },
+  "original_retention_unchanged": [
+    "2026-11-21T00:00:00+01:00",
+    "2026-11-28T00:00:00+01:00"
+  ]
+}

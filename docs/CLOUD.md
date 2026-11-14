@@ -1,29 +1,38 @@
 # Google Cloud workspace operations
 
-## E037 credit-only native taxonomy scope, November 14
+## E037 existing-resource recovery, November 14
 
-The owner authorizes [E037](../experiments/E037-native-taxonomy/OPERATIONS.md)'s new
-$50 taxonomy admission and conditional three-mode comparison. Current original
-VM is TERMINATED, e2-standard-8, protected 30/300 GiB disks only; E036 scratch
-remains absent. The authorized existing balanced preference is now independently
-**812 GiB / 300 GiB used**, sufficient for proposed 512 GiB scratch. No new VM,
-GPU, snapshot, temporary disk or compute start is implied by the quota change.
+The original new $50 credit-only taxonomy scope remains. The first allocation
+passed all nine setup gates and was deliberately interrupted before community
+science for the [production-layout repair](../experiments/E037-native-taxonomy/repair.md).
+Independent GCP status is TERMINATED; failed parent exit 1, complete failure
+return/member/alias evidence and the exit watcher verify. No accepted science
+will be replayed. The original source and failed journals remain immutable.
 
-Live Welcome DKK 1,565.23 Available / 79%, January 12 expiry, Paid/Net pricing;
-November 1–14 gross/savings/net DKK 149/149/0 can lag beyond 24 hours. Refreshed
-Catalog positive marginal prices and ordinary first-party E2/PD/GCS/network
-eligibility support the scope, with $35 delayed reserve plus separately approved
-original preservation. No real money. All-version private storage is 378 objects /
-84,268,329,084 bytes; no soft-deleted objects, bucket protections unchanged.
+Current existing VM is temporarily e2-highmem-8 / 64 GiB. Original 30 GiB boot
+`6401360260466153002` and 300 GiB work `1715971271799544069` remain intact.
+Retained 512 GiB balanced `e037-task-1794670128`, ID `8879575107724755095`, must
+be mounted without formatting. Effective balanced quota/use is 812/812 GiB;
+recovery creates no resource or quota increase. It retains the old source prefix,
+input restores and exact runtime/tiny gates with no recopy/reinstall/refit fallback.
 
-Conditional existing e2-highmem-8 / 64 GiB, four numerical threads, 52 GB sampled
-RSS, 72 cumulative hours / STOP 72.25 hours and two 25 GiB reserves precede the
-common comparison. Complete incremental upper is about $41 at 512 GiB, $46 only
-if justified up to 750 GiB, including storage through November 21 and return/tail.
-Native full-reference RAM/phase coexistence/throughput must pass. Restore the
-original stopped configuration and release scratch after verified complete delivery.
-**November 21, 00:00 Copenhagen active / November 28 automatic new-return tail
-remain.** Credits or unused budget do not renew those dates.
+Fresh read-only Credits/Overview: DKK 1,564.95 Available / 79%, January 12 expiry,
+Net pricing/Paid account; November 1–14 gross/savings/net DKK 150/150/0 can lag
+beyond 24 hours. Authenticated Catalog prices match original admission; 392
+private versions / 84,300,305,957 bytes and zero soft-deleted objects are inventoried.
+[Financial refresh](../experiments/E037-native-taxonomy/repair-financial-observed.json)
+keeps $35 delayed reserve plus original preservation; about $141 remains beyond
+those and the complete $50 ceiling. No real money. Original approximately $41
+512 GiB upper includes full compute, task duration, collection/export and tail.
+The first 1,388.641-second allocation costs about $0.1414 CPU/RAM/IP upper;
+this is separate from sampled CPU, disk duration and credit delta.
+
+Original common clock ends **November 17, 16:28:48.532 Copenhagen**; remaining
+provider STOP must not exceed **16:43:48.532**. A fresh boot/process exit watcher
+and current runtime/source/production-shaped-null checks precede further release.
+After complete preservation, restore the original stopped e2-standard-8/scheduling
+configuration and release only the 512 GiB scratch. **November 21 at 00:00
+Copenhagen active / November 28 automatic new-return tail remain unchanged.**
 
 ## Current E036 closure, November 14
 

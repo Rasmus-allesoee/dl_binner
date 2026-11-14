@@ -1,35 +1,39 @@
 # Current Research State
 
-## E037 authorized: native taxonomy admission and conditional comparison
+## E037 controlled pre-science repair; verified-reuse recovery ready
 
-The owner authorizes [E037](../experiments/E037-native-taxonomy/README.md), a new
-$50 incremental gross, credit-only execution of unchanged E035 taxonomy around
-strong frozen E031 learning and fixed E032. E036 is preserved and not stacked.
-[Prospective design](../experiments/E037-native-taxonomy/design.md) and
-[operations](../experiments/E037-native-taxonomy/OPERATIONS.md) own the exact gates.
-No new recovery result is established by preparation.
+The authorized [native taxonomy block](../experiments/E037-native-taxonomy/OPERATIONS.md)
+uses unchanged E035 / strong E031 / fixed E032, without E036 stacking. All nine
+initial Linux/setup gates passed, including three actual tiny fits and 31 closures.
+An independent production-inventory review found an operational whole-mode-null
+layout mismatch: E032 owns selection/audit; E031 owns the graph. The richer tiny
+fixture had hidden this. See [root cause and repair](../experiments/E037-native-taxonomy/repair.md).
 
-Fresh November 14 Credits/Overview show DKK 1,565.23 Available / 79%, expiry
-January 12, Paid account, displayed November gross/savings/net DKK 149/149/0,
-possibly more than 24 hours delayed. Keep $35 reserve and remaining original
-preservation in complete headroom. Original VM/disks are stopped/unchanged;
-regional balanced quota is independently 812 GiB after the authorized scoped
-preference update. No VM or scratch start is implied by that capacity.
+The first attempt was deliberately stopped before community science; it remains
+FAILED, with parent exit 1 and complete checked delivery. Every returned byte,
+1,314 physical members and 2,008 aliases verify. No classification or community
+fit was completed or admitted. The original source and failure journals remain.
+The production-shaped null and recovery range/schema/path tests now pass locally.
+The [separate operational repair lock](../experiments/E037-native-taxonomy/repair-lock.json)
+preserves all 542 scientific source members and the original wheel/defaults.
 
-Actual tiny classifier/serial reference cleanup/query reuse, three 20-epoch fits,
-exact reload, all 31 independent dispatches, no-op, null fallback and complete
-archive/member/alias restore pass. Earlier local failures are preserved; verified
-tiny fits were not replayed to fix closure. Native Linux/full GTDB/classifier,
-actual full parent/crop reproduction and complete remaining schedule remain gates.
-Start with conditional 512 GiB scratch / existing e2-highmem-8; 750 GiB remains
-conditional on validated/measured need. Full cost upper is about $41 / $46,
-including scratch through the original active deadline, under new $50.
+The VM is independently TERMINATED, temporarily e2-highmem-8, original 30/300 GiB
+plus the retained 512 GiB task disk `e037-task-1794670128`. Recovery will mount it
+without formatting and verify/reuse the passed runtime, tiny fits, input restores
+and stopped source prefix. It must not reset the original clock: **November 17,
+16:28:48.532 Copenhagen** scientific deadline, provider STOP no later than
+**16:43:48.532**, plus a fresh earlier current-boot/process exit watcher.
 
-**November 21 at 00:00 Copenhagen active / November 28 new-return automatic tail
-remain unchanged.** After full delivery, restore the original stopped VM and
-release only the identified task disk. Original 30/300 GiB evidence is protected.
-Full Oral GLM qualification/ancestry, Q006 and unscored skin/fragmented real-assembly
-confirmation dependencies remain explicit in the E037 design. No extra campaign.
+Fresh Welcome DKK 1,564.95 Available / 79%, January 12 expiry, displayed November
+150/150/0 gross/savings/net, possibly over 24 hours delayed; retain the $35 reserve.
+[Fresh complete financial gates](../experiments/E037-native-taxonomy/repair-financial-observed.json)
+cover the unchanged approximately $41 upper under the original $50 ceiling.
+Balanced quota/use is 812/812 GiB; no new resource is needed. The original start
+and 23.14-minute first allocation are recorded separately from sampled CPU.
+**November 21 at 00:00 Copenhagen active / November 28 automatic new-return tail
+remain.** Release only scratch and restore the original stopped configuration
+once complete preservation verifies. Full Oral GLM qualification, Q006 selection
+optimality and untouched skin/fragmented real-assembly confirmation remain open.
 
 ## E036 completed: small optional-link gains, no promotion; scratch released
 

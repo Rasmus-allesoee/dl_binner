@@ -1,9 +1,9 @@
 {
-  "status": "PLANNED_NATIVE_ADMISSION_NOT_STARTED",
-  "source_commit": null,
-  "phase": null,
-  "VM_start": false,
-  "task_disk_created": false,
+  "status": "CONTROLLED_PRE_SCIENCE_FAILURE_DELIVERED_REPAIR_READY",
+  "source_commit": "915a738e80f61c9e733200f7bac89624d93e52b4",
+  "phase": "taxonomy-20261114T152801Z-915a738",
+  "VM_start": true,
+  "task_disk_created": true,
   "community_science": false,
   "full_reference_acquired": false,
   "quota": 812,
@@ -25,5 +25,19 @@
   "financial": {
     "bytes": 3275,
     "sha256": "ed06cfacacad364e992cddafd46301a76b42564a7add135e40b8db3af103f434"
+  },
+  "VM_status": "TERMINATED",
+  "task_disk": {
+    "name": "e037-task-1794670128",
+    "id": "8879575107724755095",
+    "GiB": 512
+  },
+  "repair_record": {
+    "bytes": 7107,
+    "sha256": "878f52b93b5abbd4bed8bf0b196aeee0e759bbfef52c04411a939a92e6b06759"
+  },
+  "repair_lock": {
+    "bytes": 2782,
+    "sha256": "c7fed204cb1ebd979947eb9f5135fc2f712dba2b924d6d75f42b09e9bfd349a1"
   }
 }

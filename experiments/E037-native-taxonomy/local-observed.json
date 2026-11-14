@@ -145,5 +145,10 @@
     "whitespace": "PASS",
     "original_scientific_source_542_members": "PASS",
     "frozen_operational_members": 24
+  },
+  "subsequent_production_inventory_limitation": "Original tiny fixture contained upstream stages absent from actual E032 return; old PASS retained with this limitation; separate production-shaped repair is tested without replaying fits.",
+  "repair_observed": {
+    "bytes": 7107,
+    "sha256": "878f52b93b5abbd4bed8bf0b196aeee0e759bbfef52c04411a939a92e6b06759"
   }
 }

@@ -1,0 +1,87 @@
+{
+  "kind": "E037 explicit operation-only controlled recovery",
+  "parent_commit": "915a738e80f61c9e733200f7bac89624d93e52b4",
+  "parent_source_lock": {
+    "bytes": 4054,
+    "sha256": "042aea6fc1ea3c9b037d8dbd7f1553a0c6a19b565547d6de9c3ccd80744ba159"
+  },
+  "scientific_source_lock": {
+    "bytes": 80544,
+    "sha256": "e0d90cab12c3860aaadbb2be0777de2d80202109a7a803e77b7587620e0298e3"
+  },
+  "scientific_overrides": {},
+  "overrides": {
+    "scripts/e037_control.py": {
+      "before": {
+        "bytes": 10940,
+        "sha256": "c3dddf75d4643792525a884561c4b5d2257b1e069378e198b2274b7fa308b3fe"
+      },
+      "after": {
+        "bytes": 12562,
+        "sha256": "152f60391c7fd7c7b8f45ef05bf58fafc75b7c5ac626dc0799fd687949323a1d"
+      }
+    },
+    "scripts/e037_source.py": {
+      "before": {
+        "bytes": 1239,
+        "sha256": "82078762bbc27c46e9360effca034b3b7d1844ecea4c5ff123f25a766cc2e992"
+      },
+      "after": {
+        "bytes": 2352,
+        "sha256": "00d2c2eaee830d5154b7f1642b35a3b1a43177187e9dc32c3b4dee370dd9aa85"
+      }
+    },
+    "scripts/e037_phase.py": {
+      "before": {
+        "bytes": 23241,
+        "sha256": "a195d7aa4545420e55f2fc6cd5f377518e2e568d3fcfca44af3a6e6ff30d51ef"
+      },
+      "after": {
+        "bytes": 26062,
+        "sha256": "65fe55f939e180b687b6d7e1ab6a976ad3f10b8f873158e32f95aa5dae4c5799"
+      }
+    },
+    "scripts/e037_native.py": {
+      "before": {
+        "bytes": 12254,
+        "sha256": "690eb60d8c7878309c23570d65c68df702d07e08a38ebe25cd811da9ff65d206"
+      },
+      "after": {
+        "bytes": 12283,
+        "sha256": "a95fb5e824c2b3b8e100d5d819dc01a30e8ed3b060b1a83beb3d1a6162db35a2"
+      }
+    },
+    "scripts/e037_reference.py": {
+      "before": {
+        "bytes": 13991,
+        "sha256": "b5d6f6021926e5342fb2db86b115cfc0da0befc4608d56a8e17479782cf88c37"
+      },
+      "after": {
+        "bytes": 17417,
+        "sha256": "075eed2b67c5c94c7eae9e5ab8ccc266716ac810b1a281e5892c2da556d2e79c"
+      }
+    }
+  },
+  "extra_files": {
+    "scripts/e037_null_fixture.py": {
+      "bytes": 3600,
+      "sha256": "d4fac01627218bfde0aefa2ba9c3823e25b0d5557144d79e94db321e5ed75e7e"
+    },
+    "scripts/e037_resume.py": {
+      "bytes": 17884,
+      "sha256": "0c1b74085e29e58b5ae13efcee7f0cbfc8d3cb8c31406c4e63affdb25d3c670b"
+    },
+    "tests/test_e037_resume.py": {
+      "bytes": 6119,
+      "sha256": "3780ce244e0fe863eeb3fc0b03153943f1471223e2ed434be923b968ec00b85e"
+    },
+    "experiments/E037-native-taxonomy/repair.md": {
+      "bytes": 4338,
+      "sha256": "d6582dfb73f77ce471b95971b84aca73eceeb8fd89d7d257d7b5ed674c3db550"
+    }
+  },
+  "scientific_treatment_unchanged": true,
+  "original_clock_retained": true,
+  "existing_task_disk_id": "8879575107724755095",
+  "passed_tiny_fits_replayed": false
+}

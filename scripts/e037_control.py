@@ -100,17 +100,38 @@ def copy_science(source, destination):
 def fallback(p, unit, name, target):
     """Close a genuine intrinsic null without inference, fit or new construction."""
     e = p['units'][unit]; baseline = Path(p['baseline_cache']) / 'work' / unit
+    intrinsic = Path(e['embeddings']).parent.parent
     if name == 'student-embed':
         for suffix in ['.npz', '.json']:
             os.link(Path(e['embeddings']).with_suffix(suffix), target / ('embeddings' + suffix))
-    elif name in ['student-graph', 'retrieve', 'forest', 'construct', 'e023', 'select']:
-        source = baseline / name
-        if not source.is_dir(): raise ValueError('Complete accepted fallback prerequisite missing')
-        copy_science(source, target)
+    elif name == 'student-graph':
+        # The actual E032 return owns only select/audit, not old E031 graphs or
+        # intermediate constructors. Admit the graph from its true E031 owner.
+        copy_science(intrinsic / 'graph/result', target / 'result')
+    elif name == 'select':
+        from dl_binner.multiview.views import load
+        from dl_binner.information.export import validate_partition
+        data, _ = load(e['features'])
+        meta = json.loads((baseline / 'select/result/completed.json').read_text())
+        audit = json.loads((baseline / 'audit/proof.json').read_text())
+        if meta['status'] != 'SUCCESS' or meta['truth_accessed'] or audit['status'] != 'PASS':
+            raise ValueError('Actual accepted E032 null is not complete')
+        for path in [e['features'], e['embeddings'], intrinsic / 'graph/result/graph.npz']:
+            if binding(path) not in meta['inputs'].values(): raise ValueError('Accepted null input/geometry differs')
+        for n, b in meta['files'].items():
+            if binding(baseline / 'select/result' / n) != b: raise ValueError('Accepted null member differs')
+        for arm in ['pre', 'post']: validate_partition(data, baseline / 'select/result' / (arm + '-partition.json'), e['features'])
+        copy_science(baseline / 'select/result', target / 'result')
     elif name == 'audit':
         proof = json.loads((baseline / 'audit/proof.json').read_text())
         if proof['status'] != 'PASS': raise ValueError('Accepted null DNA audit missing')
         write(target / 'proof.json', proof)
+        old = baseline / 'select/result'; new = target.parent / 'select/result'
+        a = {str(f.relative_to(old)): binding(f) for f in old.rglob('*') if f.is_file()}
+        b = {str(f.relative_to(new)): binding(f) for f in new.rglob('*') if f.is_file()}
+        if a != b: raise ValueError('Exact accepted null export union changed')
+    # view-cache/student/retrieve/forest/construct/e023 are explicitly skipped
+    # in a whole-mode null. Do not fabricate or copy absent intermediate stages.
     write(target / 'exact-null.json', dict(status='PASS_EXACT_ACCEPTED_FALLBACK', stage=name,
           source_vectors=binding(e['embeddings']), baseline=str(baseline),
           annotations=binding(Path(e['annotations']) / 'completed.json'),
@@ -121,7 +142,7 @@ def stage(path, name, unit=None, engineering=False):
     """Delegate positive annotation stages byte-for-byte or close the exact null."""
     product_scope(); p = read_plan(path, engineering); work = Path(p['work'])
     if not engineering and name not in ['barrier', 'view-cache']:
-        gate = json.loads((work.parent.parent / 'gates/science-admission.json').read_text())
+        gate = json.loads((Path(path).parent / 'gates/science-admission.json').read_text())
         if gate['status'] != 'PASS_COMPLETE_NATIVE_SCHEDULE' or gate['plan'] != binding(path):
             raise ValueError('Full reference/classifier/view/schedule admission required before science')
     if name == 'barrier' or (unit in UNITS and available(p, unit)):

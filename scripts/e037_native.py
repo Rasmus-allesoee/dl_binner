@@ -39,13 +39,13 @@ def original_inputs(plan, output):
 
 def preliminary(plan):
     """Require full-DB pilot forecasts plus entire unmeasured downstream reserve."""
-    p = json.loads(Path(plan).read_text()); root = Path(p['work']).parent.parent
-    c = json.loads((root / 'config.json').read_text()); forecasts = {}
+    p = json.loads(Path(plan).read_text()); root = Path(plan).parent
+    c = json.loads((root / 'config.json').read_text()); task = Path(c['task_filesystem']); forecasts = {}
     for community in ['E009', 'oral']:
-        r = json.loads((root / 'task/pilot' / community / 'completed.json').read_text())
+        r = json.loads((task / 'pilot' / community / 'completed.json').read_text())
         if r['status'] != 'PASS_NATIVE_FULL_DATABASE_PILOT': raise ValueError('Full native classifier pilot missing')
         forecasts[community] = r['forecast_full_classification_seconds']
-    tree = json.loads((root / 'task/full-tree-probe/completed.json').read_text())
+    tree = json.loads((task / 'full-tree-probe/completed.json').read_text())
     axes = json.loads((ROOT / 'experiments/E035-confidence-taxonomy/reuse-lock.json').read_text())['axes']
     # Three times native complete full-hierarchy update covers the adapter's
     # remaining view/reconstruction work. All original eligible parent slots
@@ -68,7 +68,8 @@ def probe(plan):
     """Close the actual full cache once, before admitting any adapter update."""
     from e037_control import product_scope, read_plan, stage, available, UNITS
     from dl_binner.taxonomy.cache import read
-    product_scope(); p = read_plan(plan); root = Path(p['work']).parent.parent
+    product_scope(); p = read_plan(plan); root = Path(plan).parent
+    c = json.loads((root / 'config.json').read_text()); task = Path(c['task_filesystem'])
     stage(plan, 'barrier'); values = {}; cache_bytes = 0
     started = time.monotonic()
     for u in UNITS:
@@ -86,11 +87,11 @@ def probe(plan):
                          native_parent_exact=True, actual_crop_inference=True, seconds=time.monotonic() - before,
                          annotation_states={str(s): int((a['states'] == s).sum()) for s in set(a['states'])})
         del d, a, t, ix, base, vectors, m
-    tree = json.loads((root / 'task/full-tree-probe/completed.json').read_text())
+    tree = json.loads((task / 'full-tree-probe/completed.json').read_text())
     fits = sum((q.get('original_parent_slots', 0) + 255) // 256 * 20 for q in values.values()) * tree['mean_update_seconds'] * 3
     backend = 6 * 3600; collection = 2 * 3600
     forecast = fits + backend + collection
-    c = json.loads((root / 'config.json').read_text()); remaining = c['review_deadline_epoch'] - time.time()
+    remaining = c['review_deadline_epoch'] - time.time()
     # Actual staged classifier bytes and full view-cache shape are available now.
     # Add full embeddings/checkpoints/graphs/selection/log envelopes prospectively.
     science = Path(p['work']); unique = {}; logical = 0; oversized = []
@@ -102,7 +103,7 @@ def probe(plan):
     return_upper = logical + 6 * 1024 ** 3
     result = dict(status='PASS_COMPLETE_NATIVE_SCHEDULE' if forecast < remaining and return_upper <= 12 * 1024 ** 3 and not oversized else 'REFUSED',
                   plan=binding(plan), units=values, native_platform=platform.platform(), python=platform.python_version(),
-                  full_tree_probe=binding(root / 'task/full-tree-probe/completed.json'),
+                  full_tree_probe=binding(task / 'full-tree-probe/completed.json'),
                   probe_raw_platform_label_is_historical=True, cache_seconds=time.monotonic() - started,
                   fit_upper_seconds=fits, downstream_reserve_seconds=backend, collection_reserve_seconds=collection,
                   complete_remaining_forecast_seconds=forecast, remaining_seconds=remaining,

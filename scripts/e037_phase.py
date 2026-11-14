@@ -37,13 +37,15 @@ def validate_config(c, now=None):
               'python', 'workflow_python', 'base', 'reference', 'wheel', 'pysam_wheel', 'gcloud', 'samtools',
               'financial', 'initial_filesystem_used_bytes', 'initial_filesystem_device', 'source_filesystem',
               'task_filesystem', 'limits'}
+    if 'recovery' in c: fields.add('recovery')
     if set(c) != fields: raise ValueError('Incomplete/unknown E037 held-parent schema')
     n = time.time() if now is None else now; f = c['financial']; l = c['limits']
     if (c['source_commit'] != c['operations_source'] or len(c['source_commit']) != 40
             or any(x not in '0123456789abcdef' for x in c['source_commit'])
             or c['review_deadline_epoch'] != c['vm_start_epoch'] + l['seconds']
             or not c['vm_start_epoch'] <= n < c['review_deadline_epoch']
-            or c['provider_deadline_epoch'] != c['vm_start_epoch'] + l['provider_STOP_seconds']
+            or (not c.get('recovery') and c['provider_deadline_epoch'] != c['vm_start_epoch'] + l['provider_STOP_seconds'])
+            or c['provider_deadline_epoch'] > c['vm_start_epoch'] + l['provider_STOP_seconds']
             or not c['review_deadline_epoch'] < c['provider_deadline_epoch'] < datetime.datetime.fromisoformat(l['retention_end']).timestamp()
             or l != json.loads((EXP / 'limits.json').read_text())
             or l['threads'] != 4 or l['RSS_bytes'] != 52_000_000_000 or l['reserve_bytes'] != 25 * 1024 ** 3
@@ -57,6 +59,9 @@ def validate_config(c, now=None):
         raise ValueError('E037 exact source/clock/full-credit/retention contract differs')
     if f['Welcome_credit_remaining_DKK'] / f['DKK_per_USD'] - f['reserve_USD'] - f['original_preservation_remaining_USD'] < f['ceiling_USD']:
         raise ValueError('Complete fresh credit headroom insufficient')
+    if c.get('recovery'):
+        from e037_resume import recovery_shape
+        recovery_shape(c)
     return True
 
 
@@ -119,9 +124,10 @@ def evidence(c):
     """Snapshot closed controls and sources, excluding the packer's live logs."""
     from e034_phase import evidence as snapshot
     root = Path(c['root']); out = snapshot(root); source = out / 'source-repository'; source.mkdir()
-    names = {}
+    from e037_source import effective
+    names = effective()
     for lock in [ROOT / 'experiments/E035-confidence-taxonomy/source-lock.json', EXP / 'source-lock.json']:
-        names[str(lock.relative_to(ROOT))] = binding(lock); names.update(json.loads(lock.read_text())['files'])
+        names[str(lock.relative_to(ROOT))] = binding(lock)
     for name, expected in names.items():
         f = ROOT / name
         if binding(f) != expected: raise ValueError('Source drift before collection: ' + name)
@@ -137,6 +143,23 @@ def evidence(c):
         if f.suffix == '.whl': shutil.copyfile(f, out / f.name)
         else:
             destination = out / 'payload' / f.name; destination.parent.mkdir(exist_ok=True); shutil.copyfile(f, destination)
+    if c.get('recovery'):
+        old = Path(c['recovery']['original_root']); prior = out / 'earlier-attempt'; prior.mkdir()
+        for name in ['config.json', 'science-plan.json', 'host.json', 'release.json', 'started.json',
+                     'completion.json', 'closed-delivery-tail.json', 'parent-exit.json', 'parent-exit-delivery.json',
+                     'controlled-repair-request.json', 'parent-terminal-snapshot.log']:
+            if (old / name).is_file(): shutil.copyfile(old / name, prior / name)
+        for directory in ['logs', 'gates']:
+            for f in (old / directory).rglob('*'):
+                if f.is_file():
+                    q = prior / directory / f.relative_to(old / directory); q.parent.mkdir(parents=True, exist_ok=True); shutil.copyfile(f, q)
+        repair = json.loads((EXP / 'repair-lock.json').read_text()); before = out / 'source-before-repair'
+        for name, change in repair['overrides'].items():
+            raw = subprocess.check_output(['git', 'show', repair['parent_commit'] + ':' + name], cwd=ROOT)
+            import hashlib
+            if dict(bytes=len(raw), sha256=hashlib.sha256(raw).hexdigest()) != change['before']:
+                raise ValueError('Original operational source no longer recoverable')
+            q = before / name; q.parent.mkdir(parents=True, exist_ok=True); q.write_bytes(raw)
     return out
 
 
@@ -205,6 +228,12 @@ def run(path):
         remaining = c['review_deadline_epoch'] - time.time() - reserve
         if remaining < 10: raise TimeoutError('Original E037 clock exhausted')
         status(c, dict(status='RUNNING', stage=label))
+        if c.get('recovery') and label in ['owned-package-install', 'actual-native-tiny']:
+            from e037_resume import reuse_stage
+            record = reuse_stage(c, label)
+            result['stages'].append(dict(stage=label, status='REUSED_ACCEPTED_NOT_EXECUTED',
+                  original_receipt=record['original_receipt'], resources=record['original_resources']))
+            write(root / 'logs' / (label + '.reuse.json'), record); return record['original_resources']
         r = sup.supervise(list(map(str, argv)), root / 'logs' / (label + '.log'), remaining,
                           c['limits']['RSS_bytes'], env, sample_root=os.getpid())
         result['stages'].append(dict(stage=label, resources=r)); return r
@@ -216,32 +245,45 @@ def run(path):
         r = json.loads((root / 'release.json').read_text()); watch = json.loads((root / 'logs/watchdog-live-before-release.json').read_text())
         if r['config'] != binding(path) or r['plan'] != binding(c['plan']) or not r['watchdog_verified'] or not r['provider_STOP_verified'] or watch['decision'] != 'workflow alive':
             raise ValueError('Fresh boot/process/provider release differs')
-        for n, b in json.loads((EXP / 'source-lock.json').read_text())['files'].items():
-            if binding(ROOT / n) != b: raise ValueError('Exact E037 source changed: ' + n)
+        from e037_source import freeze
+        freeze()
         if subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip() != c['source_commit'] or subprocess.check_output(['git', 'status', '--porcelain'], cwd=ROOT, text=True).strip():
             raise ValueError('Exact clean native source required')
-        disk = DiskHistory(c); disk.start(); (task / 'tmp').mkdir()
+        if c.get('recovery'):
+            from e037_resume import verify_recovery
+            verify_recovery(c)
+        disk = DiskHistory(c); disk.start(); (task / 'tmp').mkdir(exist_ok=bool(c.get('recovery')))
         command('owned-package-install', [str(Path(c['base']) / 'bin/python'), '-I', '-B', ROOT / 'scripts/e033_install.py',
                 '--base', c['base'], '--destination', Path(c['python']).parent.parent, '--wheel', c['wheel'], '--pysam-wheel',
                 c['pysam_wheel'], '--lock', EXP / 'candidate-lock.json', '--output', root / 'gates/install.json'])
         command('complete-native-runtime', python([ROOT / 'scripts/e035_pool_runtime.py', '--base', c['base'], '--reference',
                 c['reference'], '--candidate-lock', EXP / 'candidate-lock.json', '--pysam-wheel', c['pysam_wheel'], '--output', root / 'gates/runtime.json']))
-        binary, taxonomy = classifier_payload(root)
+        if c.get('recovery'):
+            from e037_resume import reused_classifier
+            binary, taxonomy = reused_classifier(c)
+        else: binary, taxonomy = classifier_payload(root)
         command('native-library-and-version', python([ROOT / 'scripts/e037_binary.py', '--binary', binary,
                 '--output', root / 'gates/classifier-native.json']))
         command('unchanged-taxonomy-loss-contracts', python(['-m', 'unittest', 'discover', '-s',
                 ROOT / 'tests/product', '-p', 'test_taxonomy.py', '-v']))
         command('actual-native-tiny', python([ROOT / 'scripts/e037_tiny.py', '--root', task / 'tiny', '--binary', binary,
                 '--workflow-python', c['workflow_python']]))
+        if c.get('recovery'):
+            command('actual-sparse-production-null', python([ROOT / 'scripts/e037_null_fixture.py', '--original-tiny',
+                    task / 'tiny', '--output', task / 'tiny-production-null-repair']))
         command('original-inputs-before', python([ROOT / 'scripts/e037_native.py', '--plan', c['plan'], '--action', 'inputs', '--output', root / 'gates/inputs-before.json']))
         for kind in ['bootstrap', 'baseline']:
             command('restore-' + kind, python([ROOT / 'scripts/e037_restore.py', '--kind', kind, '--output', task / ('original-' + kind)]))
         ref = json.loads((ROOT / 'experiments/E035-confidence-taxonomy/reference-lock.json').read_text())
         source = task / 'sources/proteins.tar.gz'
+        resume_args = []
+        if c.get('recovery') and not source.with_name(source.name + '.receipt.json').exists():
+            resume_args = ['--verified-prefix', source, '--prefix-receipt', root / 'gates/verified-source-prefix.json']
+            source = task / 'sources/resumed-proteins.tar.gz'
         command('current-reference-source-and-reader', python([ROOT / 'scripts/e037_reference.py', 'gate',
                 '--output', root / 'gates/reference-source-current.json']))
         command('full-publisher-acquisition', python([ROOT / 'scripts/e037_reference.py', 'download', '--url', ref['proteins']['url'],
-                '--bytes', str(ref['proteins']['bytes']), '--md5', ref['proteins']['publisher_MD5'], '--output', source]))
+                '--bytes', str(ref['proteins']['bytes']), '--md5', ref['proteins']['publisher_MD5'], '--output', source, *resume_args]))
         command('full-reference-build', python([ROOT / 'scripts/e037_reference.py', 'build', '--binary', binary, '--archive', source,
                 '--taxonomy', taxonomy[0], '--taxonomy', taxonomy[1], '--output', task / 'database']))
         command('native-full-tree-loss-and-state', python([ROOT / 'scripts/e035_tree_probe.py', '--tree', task / 'database/tree.json', '--output', task / 'full-tree-probe']))
