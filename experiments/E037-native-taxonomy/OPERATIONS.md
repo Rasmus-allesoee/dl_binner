@@ -12,10 +12,13 @@ passed runtime/tiny/input restores, preserves the stopped download prefix and
 resumes into a new full-checksum output. No fit is repeated.
 
 The original scientific deadline is **November 17, 16:28:48.532 Copenhagen**;
-provider STOP no later than **16:43:48.532**. A new attempt journal/boot/process
+current provider STOP **16:42:13.992** (original upper **16:43:48.532**). A new attempt journal/boot/process
 watcher does not reset that clock. Fresh credit/price/storage gates pass under
-the original $50 and November 21/28 scope. Current state is stopped/recovery ready;
-no community result is yet available.
+the original $50 and November 21/28 scope. Current phase is `recover-20261114T162148Z-08e7305`, source `08e7305`, RUNNING under
+verified fresh supervision. Eight fresh setup/native gates pass; package and
+three earlier tiny fits are verified reuse. The preserved prefix is unchanged,
+and the new range download is progressing beyond it. No community result is
+yet available. [Native evidence](native-observed.json) binds both attempts.
 
 ## Authorized scope, November 14
 
@@ -26,7 +29,7 @@ scope; no real money. The original stopped VM's conditional highmem configuratio
 and one conditional scratch disk are admitted only after fresh complete gates.
 No community result is claimed by local preparation or a stopped machine.
 
-The live regional balanced quota was 404 GiB / 300 GiB used. The specific existing
+At initial admission, balanced quota was 404 GiB / 300 GiB used. The specific existing
 preference is updated to **812 GiB**, independently effective, for the protected
 300 GiB work disk plus proposed 512 GiB scratch. No automatic quota adjuster,
 750 GiB allocation, new VM or GPU. A 750 GiB request requires measured/validated
@@ -75,13 +78,15 @@ does not stop disk/storage charges, and this task renews no date.
 
 Read AGENTS, PROJECT_INTENT, STATE/CLOUD, D013/D015 and E037's design, immutable
 E035 scientific protocol/source/asset locks, E037 candidate/source/runtime locks,
-local/native receipts, separate repair lock and repair review, and operations. Inspect the phase in native-observed.json
+local/native receipts, separate repair lock and repair review, and operations.
+Inspect phase `recover-20261114T162148Z-08e7305` in native-observed.json
 without starting another science job. Preserve all accepted E009–E037 evidence,
 source freezes and failure journals; E036 is not stacked and old scores are reused.
 
 Check GCP state, e037-candidate/status, private completion at the receipt's prefix,
-all actual or explicitly verified-reused setup/publisher/reference/classifier/cache/fit/construction/collection
-exits, 31 independent dispatch closures, complete source/runtime/input/reuse-after,
+all actual or explicitly verified-reused setup, publisher, reference, classifier,
+cache, fit, construction and collection exits, 31 independent dispatch closures,
+complete source/runtime/input/reuse-after,
 delivery/readback, actual systemd parent-exit record/terminal delivery and matching
 watchdog. Verify the original failed attempt separately; its global completion
 remains false. Recoveries must retain the original November 17 deadlines and
@@ -120,7 +125,8 @@ review, not another full compressed copy. Test any new annotation diagnostic
 reader on tiny real artifacts; do not fit/infer/regroup or rescore old baselines.
 
 After independently verified complete preservation, restore the original stopped
-machine/scheduling configuration and safely detach/delete only the recorded new
+machine/scheduling configuration saved by the first attempt (standard-8, not the
+recovery highmem snapshot) and safely detach/delete only the recorded new
 task disk, then independently verify absence and original 30/300 GiB IDs. No new
 VM, taxonomy reacquisition, retention extension or new scientific treatment in
 inspection. Keep Oral GLM qualification, Q006 and skin/real-assembly confirmation

@@ -1,0 +1,35 @@
+{
+  "status": "RUNNING_OPEN_ALLOCATION_NOT_INVOICE",
+  "snapshot_epoch": 1794673727.610752,
+  "first_closed_allocation_seconds": 1388.641000032425,
+  "current_open_allocation_seconds": 392.61875200271606,
+  "allocation_total_seconds_so_far": 1781.259752035141,
+  "allocation_CPU_RAM_IP_upper_USD_so_far": 0.1813909434411957,
+  "sampled_CPU_distinct": true,
+  "credit_delta_not_invoice": true,
+  "task_disk_GiB": 512,
+  "task_disk_upper_USD_per_day": 1.7042995839112343,
+  "original_resources_already_separately_approved_USD_per_day": 1.09,
+  "task_disk_charged_while_VM_stopped": true,
+  "complete_incremental_upper_USD": 40.834957082792606,
+  "authorized_ceiling_USD": 50,
+  "original_cost_case": {
+    "bytes": 1744,
+    "sha256": "089b483a42f054b0cda14fea16386eb0395f0823f53130bbd89d11c1ddf28207"
+  },
+  "Welcome_DKK": 1564.95,
+  "delayed_usage_reserve_USD": 35,
+  "headroom_after_ceiling_storage_and_reserve_USD": 141.04834816915067,
+  "real_money": false,
+  "dates": {
+    "scientific": "2026-11-17T16:28:48.532000+01:00",
+    "provider_STOP": "2026-11-17T16:42:13.992000+01:00",
+    "active": "2026-11-21T00:00:00+01:00",
+    "automatic_tail": "2026-11-28T00:00:00+01:00"
+  },
+  "new_export_cap_GiB": 12,
+  "old_failure_export_archive_bytes": 26505103,
+  "network_price_USD_per_GiB": 0.12,
+  "old_failure_export_archive_upper_USD": 0.002962176091969013,
+  "export_still_pending": true
+}

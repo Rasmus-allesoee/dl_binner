@@ -1,43 +1,242 @@
 {
-  "status": "CONTROLLED_PRE_SCIENCE_FAILURE_DELIVERED_REPAIR_READY",
-  "source_commit": "915a738e80f61c9e733200f7bac89624d93e52b4",
-  "phase": "taxonomy-20261114T152801Z-915a738",
+  "status": "RUNNING_REFERENCE_ADMISSION_FRESH_SUPERVISION_VERIFIED",
+  "phase": "recover-20261114T162148Z-08e7305",
+  "source_commit": "08e73053794266577f30212b23b644b4bd71bb9b",
+  "operations_source": "08e73053794266577f30212b23b644b4bd71bb9b",
+  "branch": "native-taxonomy-admission",
+  "archive_prefix": "gs://dl-binner-archive-167650584170/e037/recover-20261114T162148Z-08e7305/",
+  "native_root": "/srv/dl_binner/experiments/e037/recover-20261114T162148Z-08e7305",
+  "science_plan": "/srv/dl_binner/experiments/e037/recover-20261114T162148Z-08e7305/science-plan.json",
+  "retained_task_root": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task",
   "VM_start": true,
+  "VM_status": "RUNNING",
+  "VM_machine": "e2-highmem-8",
   "task_disk_created": true,
+  "task_disk": {
+    "name": "e037-task-1794670128",
+    "id": "8879575107724755095",
+    "GiB": 512,
+    "preserved": true
+  },
+  "original_disk_ids": {
+    "boot": "6401360260466153002",
+    "work": "1715971271799544069"
+  },
+  "quota_balanced_GiB": 812,
+  "usage_balanced_GiB": 812,
   "community_science": false,
+  "community_fit_started": false,
   "full_reference_acquired": false,
-  "quota": 812,
-  "original_VM": "dl-binner-cpu",
-  "original_machine": "e2-standard-8",
-  "proposed_temporary_machine": "e2-highmem-8",
-  "original_disks_GiB": [
-    30,
-    300
+  "latest_guest": {
+    "status": "RUNNING",
+    "stage": "full-publisher-acquisition",
+    "root": "/srv/dl_binner/experiments/e037/recover-20261114T162148Z-08e7305",
+    "source": "08e73053794266577f30212b23b644b4bd71bb9b",
+    "epoch": 1794673553.0391285
+  },
+  "latest_snapshot_epoch": 1794673727.610752,
+  "native_setup_zero_exits": [
+    "complete-native-runtime.exit.json",
+    "original-inputs-before.exit.json",
+    "native-library-and-version.exit.json",
+    "actual-sparse-production-null.exit.json",
+    "restore-bootstrap.exit.json",
+    "restore-baseline.exit.json",
+    "unchanged-taxonomy-loss-contracts.exit.json",
+    "current-reference-source-and-reader.exit.json"
   ],
+  "verified_reused_not_executed": [
+    "actual-native-tiny.reuse.json",
+    "owned-package-install.reuse.json"
+  ],
+  "original_native_tiny": {
+    "actual_fits": 3,
+    "epochs": 20,
+    "dispatches": 31,
+    "exact_reload": true,
+    "no_op": true,
+    "not_replayed": true
+  },
+  "production_shaped_native_null": {
+    "status": "PASS",
+    "actual_E032_stages": [
+      "select",
+      "audit"
+    ],
+    "actual_E031_graph": true,
+    "ten_null_stages": true,
+    "twelve_exports": true
+  },
+  "source_prefix": {
+    "kind": "E037 verified stopped-source prefix",
+    "binding": {
+      "bytes": 5127536640,
+      "sha256": "b3dce1222b6f47e37c9e9fd5b5c57ffd670c1bb618dc1754cb66034260a59df5"
+    },
+    "url": "https://data.ace.uq.edu.au/public/gtdb/data/releases/release220/220.0/genomic_files_reps/gtdb_proteins_aa_reps_r220.tar.gz",
+    "expected_whole_bytes": 71733563809,
+    "publisher_MD5": "49fffb75d1d142ec669d964690c2ab6b",
+    "original_prefix_preserved": true,
+    "original_parent_exited": true,
+    "epoch": 1794673426.7914195
+  },
+  "progress": {
+    "sources/proteins.tar.gz": {
+      "bytes": 5127536640,
+      "mtime": 1794671276.6541083
+    },
+    "sources/resumed-proteins.tar.gz": {
+      "bytes": 5371854848,
+      "mtime": 1794673725.8772016
+    },
+    "tiny-production-null-repair/completed.json": {
+      "bytes": 423,
+      "mtime": 1794673469.915107
+    }
+  },
+  "supervision": {
+    "status": "ARMED_AND_TESTED",
+    "parent_unit": "e037-recover-20261114T162148Z-08e7305.service",
+    "watchdog_timer": "e037-recover-20261114T162148Z-08e7305-exit.timer",
+    "watchdog_service": "e037-recover-20261114T162148Z-08e7305-exit.service",
+    "process": {
+      "pid": 2103,
+      "start_ticks": 8065,
+      "command_sha256": "014e8d4447b2b46e75d81a1e48ce8b9b9cb400dc013546f53d8faa67e2bae982"
+    },
+    "boot_id": "86008b68-cc22-4f9f-9cd5-6a76239222f9",
+    "source_commit": "08e73053794266577f30212b23b644b4bd71bb9b",
+    "detector_bindings": {
+      "e009_exit_watchdog.py": {
+        "bytes": 5959,
+        "sha256": "f5b28369ac746582733559a0d004136f672136c0f0708d60af24f913c7c67b7f"
+      },
+      "e011_exit_watchdog.py": {
+        "bytes": 2426,
+        "sha256": "8f48058b470ff17001f6c5c8a847f152977e46e7a165dbac0b4219ebd1dc5c12"
+      }
+    },
+    "exit_grace_seconds": 60,
+    "timer_seconds": 30,
+    "original_vm_start_epoch": 1794670128.532,
+    "hard_deadline_epoch": 1794929328.532,
+    "provider_stop_epoch": 1794930133.992,
+    "native_normal_exit_and_crash_tests_passed": true,
+    "native_actual_systemd_exit_hook_normal_and_signal_passed": true
+  },
+  "provider_seconds": 256799,
+  "original_common_start_epoch": 1794670128.532,
+  "original_common_scientific_deadline_epoch": 1794929328.532,
+  "current_provider_stop_epoch": 1794930133.992,
+  "deadlines_Copenhagen": {
+    "scientific": "2026-11-17T16:28:48.532000+01:00",
+    "provider_STOP": "2026-11-17T16:42:13.992000+01:00",
+    "active": "2026-11-21T00:00:00+01:00",
+    "automatic_tail": "2026-11-28T00:00:00+01:00"
+  },
+  "source_filesystem": {
+    "total": 316733652992,
+    "used": 288045469696,
+    "free": 28671406080
+  },
+  "task_filesystem": {
+    "total": 539978293248,
+    "used": 12196999168,
+    "free": 527764516864
+  },
+  "separate_free_reserve_bytes": 26843545600,
+  "numerical_threads": 4,
+  "RSS_bytes": 52000000000,
+  "source_transport": {
+    "kind": "private_exact_Git_bundle",
+    "path": "/Users/rasmusallesoeenielsen/Documents/dl_binner/artifacts/e037-native-taxonomy/execution/recover-v1/source.bundle",
+    "bundle": {
+      "bytes": 28142,
+      "sha256": "af468dc8c3d9e92532466f9a1ee4aa632bf7eacd94cffc900c272320d9b85d1e"
+    },
+    "base": "915a738e80f61c9e733200f7bac89624d93e52b4",
+    "source": "08e73053794266577f30212b23b644b4bd71bb9b"
+  },
+  "source_lock": {
+    "bytes": 4054,
+    "sha256": "042aea6fc1ea3c9b037d8dbd7f1553a0c6a19b565547d6de9c3ccd80744ba159"
+  },
+  "repair_lock": {
+    "bytes": 2782,
+    "sha256": "c7fed204cb1ebd979947eb9f5135fc2f712dba2b924d6d75f42b09e9bfd349a1"
+  },
+  "candidate_lock": {
+    "bytes": 14782,
+    "sha256": "ab2597399f314bb3b41a28acd7c21d7347b098d5f3ef53a60ecc9ea4a7a542f5"
+  },
   "limits": {
     "bytes": 645,
     "sha256": "c4b6160344b57d9f6d4355ac776a03d508c9f1d07323a6b2570d64bc1795d1b1"
   },
   "local_evidence": {
-    "bytes": 5275,
-    "sha256": "f103b6e15c95e315f6ae6f116d04c385d09d077f12f522a331ca280961593717"
+    "bytes": 7484,
+    "sha256": "c71530c31dd32cb8efcf7736ee1d63279efb13ef7253c723f597d8a36d72178b"
   },
   "financial": {
-    "bytes": 3275,
-    "sha256": "ed06cfacacad364e992cddafd46301a76b42564a7add135e40b8db3af103f434"
+    "bytes": 3497,
+    "sha256": "a9deab85e1b4b450ad8591fe792f0b0ad08b5bdc110daec5edf3839fa46b7f07"
   },
-  "VM_status": "TERMINATED",
-  "task_disk": {
-    "name": "e037-task-1794670128",
-    "id": "8879575107724755095",
-    "GiB": 512
-  },
-  "repair_record": {
+  "earlier_failed_attempt": {
     "bytes": 7107,
     "sha256": "878f52b93b5abbd4bed8bf0b196aeee0e759bbfef52c04411a939a92e6b06759"
   },
-  "repair_lock": {
-    "bytes": 2782,
-    "sha256": "c7fed204cb1ebd979947eb9f5135fc2f712dba2b924d6d75f42b09e9bfd349a1"
-  }
+  "records": {
+    "native.json": {
+      "path": "artifacts/e037-native-taxonomy/execution/recover-v1/health-3/native.json",
+      "bytes": 163256,
+      "sha256": "65f95481fa047d6e6b90a9a0971fbd6ab4163743b624a3f8a12861cf8726a5eb"
+    },
+    "control/provider.json": {
+      "path": "artifacts/e037-native-taxonomy/execution/recover-v1/health-3/control/provider.json",
+      "bytes": 33540,
+      "sha256": "21d22ee1074b20c980f7456589cb5342b33f3c9d4370508e593d32edadde2674"
+    },
+    "control/guest.json": {
+      "path": "artifacts/e037-native-taxonomy/execution/recover-v1/health-3/control/guest.json",
+      "bytes": 321,
+      "sha256": "9a1245e6e5b4adfc27c81130df556219a65b00f414e4d527dc09fc6469165f5e"
+    },
+    "financial-gate.json": {
+      "path": "artifacts/e037-native-taxonomy/execution/recover-v1/financial-gate.json",
+      "bytes": 4844,
+      "sha256": "2e57583743752956cd935cdc33e35e10f276dac3b97fb741f72b961ab353f249"
+    },
+    "identity.json": {
+      "path": "artifacts/e037-native-taxonomy/execution/recover-v1/identity.json",
+      "bytes": 366,
+      "sha256": "ad04254651508f817973afb62ebd2f5739a9312711b4dc10d769429ee9d22a91"
+    },
+    "original-config.json": {
+      "path": "artifacts/e037-native-taxonomy/execution/recover-v1/original-config.json",
+      "bytes": 6400,
+      "sha256": "8b7abc61ef7c7a108cbf45d625c97eed0804d41ae91e6cfa5e63a32bef0ee455"
+    },
+    "released.json": {
+      "path": "artifacts/e037-native-taxonomy/execution/recover-v1/released.json",
+      "bytes": 33,
+      "sha256": "ebfff638ebe4bb48f83feda387b30d02909927d10ca41f0a65d77b22a82fa501"
+    },
+    "controller.log": {
+      "path": "artifacts/e037-native-taxonomy/execution/recover-v1/controller.log",
+      "bytes": 4830,
+      "sha256": "0de4e49e968e93c769661e8ffde7808e6a4756ca53510bbc585ec988962092a6"
+    }
+  },
+  "completion_inferred_from_shutdown": false,
+  "quality_claimed": false,
+  "failed_journals_preserved": true,
+  "science_or_passed_tiny_replayed": false,
+  "original_clock_reset": false,
+  "retention_extended": false,
+  "original_provider_before_for_restore": {
+    "path": "artifacts/e037-native-taxonomy/execution/launch-v1/control/provider-before.json",
+    "bytes": 33097,
+    "sha256": "f3ec34df862a10a0f6f063bef72de4ae1239f246b4e39f88f4bf23cf8ca5e119"
+  },
+  "restore_instruction": "After complete delivery, restore standard-8 and scheduling from the original first-attempt provider-before record, not recovery highmem; preserve original disk IDs."
 }

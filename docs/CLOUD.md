@@ -1,11 +1,11 @@
 # Google Cloud workspace operations
 
-## E037 existing-resource recovery, November 14
+## E037 active verified-reuse recovery, November 14
 
 The original new $50 credit-only taxonomy scope remains. The first allocation
 passed all nine setup gates and was deliberately interrupted before community
 science for the [production-layout repair](../experiments/E037-native-taxonomy/repair.md).
-Independent GCP status is TERMINATED; failed parent exit 1, complete failure
+The original attempt is independently TERMINATED; failed parent exit 1, complete failure
 return/member/alias evidence and the exit watcher verify. No accepted science
 will be replayed. The original source and failed journals remain immutable.
 
@@ -33,6 +33,18 @@ and current runtime/source/production-shaped-null checks precede further release
 After complete preservation, restore the original stopped e2-standard-8/scheduling
 configuration and release only the 512 GiB scratch. **November 21 at 00:00
 Copenhagen active / November 28 automatic new-return tail remain unchanged.**
+
+Current phase `recover-20261114T162148Z-08e7305` is independently RUNNING at 17:28 Copenhagen,
+source `08e7305`. Eight fresh gates pass; package/tiny fits are verified reuse,
+not new executions. The preserved prefix and new HTTP range download are making
+real progress. Fresh watcher/timer/boot/process, normal/crash and actual systemd
+exit hooks pass; automatic restart is disabled. Current provider STOP is November
+17 at 16:42:13.992 Copenhagen, before the original upper. No community result is
+admitted yet. [Native handoff](../experiments/E037-native-taxonomy/native-observed.json)
+and [open allocation/storage costs](../experiments/E037-native-taxonomy/running-cost-observed.json)
+retain exact proof. Scratch is about $1.70/day even while stopped; release only
+after verified delivery and restore the first attempt's saved original standard-8
+configuration, not the recovery's temporary highmem snapshot.
 
 ## Current E036 closure, November 14
 

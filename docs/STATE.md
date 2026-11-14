@@ -1,39 +1,49 @@
 # Current Research State
 
-## E037 controlled pre-science repair; verified-reuse recovery ready
+## E037 taxonomy admission running under verified recovery supervision
 
-The authorized [native taxonomy block](../experiments/E037-native-taxonomy/OPERATIONS.md)
-uses unchanged E035 / strong E031 / fixed E032, without E036 stacking. All nine
-initial Linux/setup gates passed, including three actual tiny fits and 31 closures.
-An independent production-inventory review found an operational whole-mode-null
-layout mismatch: E032 owns selection/audit; E031 owns the graph. The richer tiny
-fixture had hidden this. See [root cause and repair](../experiments/E037-native-taxonomy/repair.md).
+[Native handoff](../experiments/E037-native-taxonomy/native-observed.json) records
+phase `recover-20261114T162148Z-08e7305`, exact clean native source `08e7305` / separate
+[operational repair lock](../experiments/E037-native-taxonomy/repair-lock.json),
+with unchanged E035 taxonomy, strong E031 learning and fixed E032 construction.
+E036 is not stacked. The accepted first Linux runtime/tiny/restore contracts are
+verified and reused without reinstalling, recopying or repeating the three fits.
+Eight fresh native gate exits pass, including runtime/libraries, loss tests,
+production-shaped null, original input hashes and strict restore verification.
 
-The first attempt was deliberately stopped before community science; it remains
-FAILED, with parent exit 1 and complete checked delivery. Every returned byte,
-1,314 physical members and 2,008 aliases verify. No classification or community
-fit was completed or admitted. The original source and failure journals remain.
-The production-shaped null and recovery range/schema/path tests now pass locally.
-The [separate operational repair lock](../experiments/E037-native-taxonomy/repair-lock.json)
-preserves all 542 scientific source members and the original wheel/defaults.
+The first controlled pre-science attempt remains FAILED with complete verified
+return/member/alias/exit/watchdog evidence. [Root cause and repair](../experiments/E037-native-taxonomy/repair.md)
+records the real E032 selection/audit-only cache and E031 graph ownership mismatch;
+the richer original engineering fixture had hidden it. All 542 scientific source
+members, wheel/defaults and failed journals remain unchanged.
 
-The VM is independently TERMINATED, temporarily e2-highmem-8, original 30/300 GiB
-plus the retained 512 GiB task disk `e037-task-1794670128`. Recovery will mount it
-without formatting and verify/reuse the passed runtime, tiny fits, input restores
-and stopped source prefix. It must not reset the original clock: **November 17,
-16:28:48.532 Copenhagen** scientific deadline, provider STOP no later than
-**16:43:48.532**, plus a fresh earlier current-boot/process exit watcher.
+At 17:28 Copenhagen, GCP and guest independently agree RUNNING in
+`full-publisher-acquisition`: the preserved 5,127,536,640-byte source prefix is
+bound, the new file has passed that prefix and is receiving additional HTTP range
+bytes. The fresh current-boot/process watcher/timer, normal/crash and actual
+systemd exit-hook tests, restart refusal and independent provider STOP verify.
+No full reference, classification, community fit or quality result is yet admitted.
+Native full-reference/member/reference joins, RAM/coexistence, throughput and
+complete remaining schedules still precede conditional science release.
 
-Fresh Welcome DKK 1,564.95 Available / 79%, January 12 expiry, displayed November
-150/150/0 gross/savings/net, possibly over 24 hours delayed; retain the $35 reserve.
-[Fresh complete financial gates](../experiments/E037-native-taxonomy/repair-financial-observed.json)
-cover the unchanged approximately $41 upper under the original $50 ceiling.
-Balanced quota/use is 812/812 GiB; no new resource is needed. The original start
-and 23.14-minute first allocation are recorded separately from sampled CPU.
+Existing temporary e2-highmem-8 / 64 GiB and the same 512 GiB task disk
+`e037-task-1794670128` are used; no recovery resource/quota increase or formatting.
+Original 30/300 GiB disks remain intact. Four numerical threads, 52 GB sampled
+RSS and two 25 GiB reserves remain. The original common clock ends **November 17,
+16:28:48.532 Copenhagen**; current provider STOP **16:42:13.992**, with the exit
+watcher earlier. Recovery did not reset the clock.
+
+Fresh Welcome DKK 1,564.95 Available / 79%, January 12 expiry, delayed November
+150/150/0 gross/savings/net, $35 pending reserve; approximately $41 complete upper
+remains within the new original $50 credit-only scope. [Measured open allocation](../experiments/E037-native-taxonomy/running-cost-observed.json)
+is separate from sampled CPU and disk duration; no invoice/credit-delta claim.
+Scratch adds about $1.70/day until verified release, originals about $1.09/day.
 **November 21 at 00:00 Copenhagen active / November 28 automatic new-return tail
-remain.** Release only scratch and restore the original stopped configuration
-once complete preservation verifies. Full Oral GLM qualification, Q006 selection
-optimality and untouched skin/fragmented real-assembly confirmation remain open.
+remain.** After complete preservation, restore original stopped e2-standard-8/
+scheduling and release only the identified scratch. Full Oral GLM qualification,
+Q006 selection optimality and untouched skin/fragmented real-assembly confirmation
+remain open; follow [inspection operations](../experiments/E037-native-taxonomy/OPERATIONS.md#exact-following-prompt)
+without another science start or assumed success.
 
 ## E036 completed: small optional-link gains, no promotion; scratch released
 
