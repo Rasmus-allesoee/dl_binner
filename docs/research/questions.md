@@ -8,6 +8,13 @@ Question statuses: `open`, `answered`, `deferred`, `superseded`. Hypothesis stat
 
 ## Q001
 
+November 14 E037 authorization: execute the frozen independent-taxonomy hypothesis
+around strong E031/fixed E032 under new credit-only native reference/classifier/
+actual-view/full-schedule admission. No E036 stack, old refit/rescore or guaranteed
+MAG gain. [The prospective execution](../../experiments/E037-native-taxonomy/design.md)
+keeps exact null fallback, all full-reference/annotation populations and November
+21/28 scope; both communities remain development data.
+
 **Which recoverable errors remain in correctly configured contemporary binners, and where are they introduced?**
 
 Status: open. Opened: 2026-09-16.

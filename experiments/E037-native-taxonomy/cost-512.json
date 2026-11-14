@@ -1,0 +1,36 @@
+{
+  "status": "PROSPECTIVE_FINANCIAL_SCOPE_BEFORE_AFFECTED_ACTION",
+  "new_ceiling_USD": 50,
+  "incremental_components_USD": {
+    "VM_72_25h": 26.48675148874351,
+    "desktop_export_12GiB": 1.44,
+    "archive_12GiB_14days": 0.110464704,
+    "operations_and_ingress_source_metadata_allowance": 2,
+    "task_until_active_retention_end": 10.797740890049093
+  },
+  "incremental_upper_USD": 40.834957082792606,
+  "rates_USD": {
+    "E2_CPU_per_vCPU_h": 0.021811589854348182,
+    "E2_RAM_per_GiB_h": 0.0029235299638690013,
+    "IP_h": 0.005,
+    "balanced_GiB_month": 0.1,
+    "GCS_GiB_h": 2.7397e-05,
+    "WAN_GiB": 0.12,
+    "month_hours": 721
+  },
+  "source": "Fresh authenticated November 14 Catalog prices; positive marginal tiers; ordinary first-party E2/PD/GCS/network only",
+  "real_money": false,
+  "delayed_usage_reserve_USD": 35,
+  "Welcome_DKK": 1565.23,
+  "DKK_per_USD": 6.712250000006942,
+  "original_preservation_separately_approved_remaining_USD": 7.1,
+  "credit_headroom_after_ceiling_and_reserves_USD": 141.09006294437503,
+  "storage_end": "2026-11-21T00:00:00+01:00",
+  "automatic_tail_end": "2026-11-28T00:00:00+01:00",
+  "unmeasured_rates_or_peaks": true,
+  "conditions": "Native full schedule, RAM, classifier and phase coexistence must pass before fits; up to 750 GiB only if measured/validated need",
+  "task_storage_hours_upper_to_original_deadline": 152.05412464307415,
+  "96h_release_planning_component_USD": 6.817198335644939,
+  "cost_observed_epoch": 1794668205.152826,
+  "source_and_new_return_backup": "Pinned public reference source and regenerable DB are explicitly inventoried; compact unique annotations/ORF/reference joins/learned science are private archived. No separate 67 GiB GCS source upload is assumed."
+}

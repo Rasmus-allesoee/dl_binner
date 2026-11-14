@@ -1,5 +1,36 @@
 # Current Research State
 
+## E037 authorized: native taxonomy admission and conditional comparison
+
+The owner authorizes [E037](../experiments/E037-native-taxonomy/README.md), a new
+$50 incremental gross, credit-only execution of unchanged E035 taxonomy around
+strong frozen E031 learning and fixed E032. E036 is preserved and not stacked.
+[Prospective design](../experiments/E037-native-taxonomy/design.md) and
+[operations](../experiments/E037-native-taxonomy/OPERATIONS.md) own the exact gates.
+No new recovery result is established by preparation.
+
+Fresh November 14 Credits/Overview show DKK 1,565.23 Available / 79%, expiry
+January 12, Paid account, displayed November gross/savings/net DKK 149/149/0,
+possibly more than 24 hours delayed. Keep $35 reserve and remaining original
+preservation in complete headroom. Original VM/disks are stopped/unchanged;
+regional balanced quota is independently 812 GiB after the authorized scoped
+preference update. No VM or scratch start is implied by that capacity.
+
+Actual tiny classifier/serial reference cleanup/query reuse, three 20-epoch fits,
+exact reload, all 31 independent dispatches, no-op, null fallback and complete
+archive/member/alias restore pass. Earlier local failures are preserved; verified
+tiny fits were not replayed to fix closure. Native Linux/full GTDB/classifier,
+actual full parent/crop reproduction and complete remaining schedule remain gates.
+Start with conditional 512 GiB scratch / existing e2-highmem-8; 750 GiB remains
+conditional on validated/measured need. Full cost upper is about $41 / $46,
+including scratch through the original active deadline, under new $50.
+
+**November 21 at 00:00 Copenhagen active / November 28 new-return automatic tail
+remain unchanged.** After full delivery, restore the original stopped VM and
+release only the identified task disk. Original 30/300 GiB evidence is protected.
+Full Oral GLM qualification/ancestry, Q006 and unscored skin/fragmented real-assembly
+confirmation dependencies remain explicit in the E037 design. No extra campaign.
+
 ## E036 completed: small optional-link gains, no promotion; scratch released
 
 [Independent review](../experiments/E036-optional-pooled-links/completed-review.md)

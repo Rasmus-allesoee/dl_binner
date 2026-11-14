@@ -1,0 +1,29 @@
+{
+  "status": "PLANNED_NATIVE_ADMISSION_NOT_STARTED",
+  "source_commit": null,
+  "phase": null,
+  "VM_start": false,
+  "task_disk_created": false,
+  "community_science": false,
+  "full_reference_acquired": false,
+  "quota": 812,
+  "original_VM": "dl-binner-cpu",
+  "original_machine": "e2-standard-8",
+  "proposed_temporary_machine": "e2-highmem-8",
+  "original_disks_GiB": [
+    30,
+    300
+  ],
+  "limits": {
+    "bytes": 645,
+    "sha256": "c4b6160344b57d9f6d4355ac776a03d508c9f1d07323a6b2570d64bc1795d1b1"
+  },
+  "local_evidence": {
+    "bytes": 5275,
+    "sha256": "f103b6e15c95e315f6ae6f116d04c385d09d077f12f522a331ca280961593717"
+  },
+  "financial": {
+    "bytes": 3275,
+    "sha256": "ed06cfacacad364e992cddafd46301a76b42564a7add135e40b8db3af103f434"
+  }
+}

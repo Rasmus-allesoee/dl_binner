@@ -1,5 +1,30 @@
 # Google Cloud workspace operations
 
+## E037 credit-only native taxonomy scope, November 14
+
+The owner authorizes [E037](../experiments/E037-native-taxonomy/OPERATIONS.md)'s new
+$50 taxonomy admission and conditional three-mode comparison. Current original
+VM is TERMINATED, e2-standard-8, protected 30/300 GiB disks only; E036 scratch
+remains absent. The authorized existing balanced preference is now independently
+**812 GiB / 300 GiB used**, sufficient for proposed 512 GiB scratch. No new VM,
+GPU, snapshot, temporary disk or compute start is implied by the quota change.
+
+Live Welcome DKK 1,565.23 Available / 79%, January 12 expiry, Paid/Net pricing;
+November 1–14 gross/savings/net DKK 149/149/0 can lag beyond 24 hours. Refreshed
+Catalog positive marginal prices and ordinary first-party E2/PD/GCS/network
+eligibility support the scope, with $35 delayed reserve plus separately approved
+original preservation. No real money. All-version private storage is 378 objects /
+84,268,329,084 bytes; no soft-deleted objects, bucket protections unchanged.
+
+Conditional existing e2-highmem-8 / 64 GiB, four numerical threads, 52 GB sampled
+RSS, 72 cumulative hours / STOP 72.25 hours and two 25 GiB reserves precede the
+common comparison. Complete incremental upper is about $41 at 512 GiB, $46 only
+if justified up to 750 GiB, including storage through November 21 and return/tail.
+Native full-reference RAM/phase coexistence/throughput must pass. Restore the
+original stopped configuration and release scratch after verified complete delivery.
+**November 21, 00:00 Copenhagen active / November 28 automatic new-return tail
+remain.** Credits or unused budget do not renew those dates.
+
 ## Current E036 closure, November 14
 
 [Completed evidence](../experiments/E036-optional-pooled-links/completed-observed.json)

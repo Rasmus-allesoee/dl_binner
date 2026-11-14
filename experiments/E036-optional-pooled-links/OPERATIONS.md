@@ -1,5 +1,12 @@
 # E036 operations
 
+## Current next block authorized
+
+The owner authorizes the new $50 credit-only scope below. Fresh execution and
+receipts belong to [E037](../E037-native-taxonomy/OPERATIONS.md), with unchanged
+E035 science, native admission and November 21/28 boundaries. E036 remains the
+completed immutable comparator; no E036 science is repeated or changed.
+
 ## Completed and reviewed, November 14
 
 Phase `recover-20261114T010841Z-2c81c80` is independently **TERMINATED**, all

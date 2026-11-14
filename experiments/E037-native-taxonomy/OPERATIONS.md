@@ -1,0 +1,110 @@
+# E037 operations
+
+## Current authorized scope, November 14
+
+Execute [the prospective design](design.md) using unchanged E035 dev11 science,
+frozen E031 real views/full GLM ancestry and fixed E032 construction. E036 and all
+older science/failures remain immutable. New **$50 incremental gross, credit-only**
+scope; no real money. The original stopped VM's conditional highmem configuration
+and one conditional scratch disk are admitted only after fresh complete gates.
+No community result is claimed by local preparation or a stopped machine.
+
+The live regional balanced quota was 404 GiB / 300 GiB used. The specific existing
+preference is updated to **812 GiB**, independently effective, for the protected
+300 GiB work disk plus proposed 512 GiB scratch. No automatic quota adjuster,
+750 GiB allocation, new VM or GPU. A 750 GiB request requires measured/validated
+need and the separately bound full-cost case; it is not an automatic fallback.
+
+The [512 GiB cost case](cost-512.json) is approximately **$41 upper**, including
+up to 72.25 hours highmem CPU/RAM/IP, task storage all the way to the original
+active deadline, 12 GiB export, return/tail and operations. The conditional
+[750 GiB case](cost-750.json) is approximately **$46**. A prompt 96-hour scratch
+release costs less. Original preservation is already approved separately; count
+its remaining cost once in credit headroom. Keep the $35 delayed-usage reserve.
+
+Existing VM only, e2-highmem-8 / 64 GiB when admitted, four numerical threads,
+52 GB sampled tree RSS, separate 25 GiB reserves, 72 cumulative VM-start hours
+including all setup/repair/collection, provider STOP at 72.25 hours. Fresh held
+current-boot/process watcher, live/normal/crash tests and independent STOP readback
+precede release. No silent science replay, reinstall, recopy or date extension.
+
+Scientific source, actual native library/version, tiny full consumer/DAG/null/
+return, current source transport and complete database/member/reference joins
+must pass. Native full-reference pilots and complete schedule precede full
+classification; actual parent/crop caches and a second complete schedule/return
+gate precede fits. Do not weaken a failed scientific contract to finish the run.
+Operational repairs use preserved journals and verified reuse within the same
+clock, credit and calendar. Missing/corrupt accepted inputs have no fallback.
+
+Both the database and per-protein join expansion are unmeasured. Start with the
+tested serial archive/FASTA lifecycle at 512 GiB, enforce actual headroom before
+native target creation, and reassess a real deficit rather than assuming the old
+750 GiB sum is necessary. Preserve unique annotations, complete learned outputs,
+source/member/reference joins and terminal evidence before releasing scratch.
+
+Use private exact-commit Git transfer: the outgoing preserved history contains
+private financial/account records. This is the scoped privacy fallback; GitHub
+access stays read-only and no public push/history rewrite is implied. Existing
+unrelated owner `node_modules/`, `package.json` and `pnpm-lock.yaml` are excluded
+from the source bundle and left untouched.
+
+Active retention ends **November 21 at 00:00 Copenhagen**; new-return automatic
+soft-delete tail ends November 28. Delete only scratch after independently
+verified complete delivery and restore the original stopped e2-standard-8
+configuration. Original disks and unique evidence are protected. Stopping compute
+does not stop disk/storage charges, and this task renews no date.
+
+## Exact following prompt
+
+Read AGENTS, PROJECT_INTENT, STATE/CLOUD, D013/D015 and E037's design, immutable
+E035 scientific protocol/source/asset locks, E037 candidate/source/runtime locks,
+local/native receipts and operations. Inspect the phase in native-observed.json
+without starting another science job. Preserve all accepted E009–E037 evidence,
+source freezes and failure journals; E036 is not stacked and old scores are reused.
+
+Check GCP state, e037-candidate/status, private completion at the receipt's prefix,
+all actual setup/publisher/reference/classifier/cache/fit/construction/collection
+exits, 31 independent dispatch closures, complete source/runtime/input/reuse-after,
+delivery/readback, actual systemd parent-exit record/terminal delivery and matching
+watchdog. Do not infer success from TERMINATED.
+If healthy and running, report real stage/byte/epoch progress and leave verified
+watcher/STOP intact without polling to completion. Missing evidence requires
+assessed collection-only recovery under the original remaining clock/budget;
+never replay successful science or extend storage implicitly.
+
+After shutdown, refresh live credits/prices, delayed reserve and complete
+allocation/storage/export costs before downloading. Keep the new original $50
+and November 21/28 scope, measured VM allocation separate from sampled CPU.
+Stream-verify every compressed archive byte, physical member, exact alias and
+complete union, including source/member/accession/observed-reference joins, raw
+parent/ORF/coordinate/weight context and all later completion/delivery logs.
+Verify full contig/ordered sample axes, E031 checkpoint/view/full GLM ancestry,
+exact native parent reproduction, actual crop cache, fixed E035 loss/schedule/
+Adam/reload/unit geometry, fixed sparse/128-query neighbors, E032 partitions and
+complete DNA. Preserve the original failed Mac portability tolerance.
+
+Evaluate only new admitted taxonomy outputs with frozen E009 conservative v2,
+full 156 references, N quarantine and separately named Oral provided-origin/
+known-shared/full 799 contracts. Keep every length/origin/annotation/rank/proxy-
+confidence/depth/eligibility/marker/unknown/non-target/excluded/unassigned and
+single-/multi-contig population. Exact zero-annotation whole modes reuse the
+byte-proven E032 result, without a fit or rescore. Keep original E023, stronger
+E031, E032, E036 and native MetaBAT2 summaries unchanged. Apply E035's frozen
+joint KEEP/MODIFY/ABANDON rule; no thresholds, reference subsets, bin choices or
+training inputs may be selected with truth. Secondary completeness/impurity tiers
+are not formal MIMAG HQ. Reference-assisted gains cannot establish reference-free
+or unseen-genome transfer. Both communities are development data.
+
+Use bounded sequential local staging, four threads, 8 GB sampled tree RSS and an
+8 GiB free-space reserve. Budget the actual compact working set and swap before
+review, not another full compressed copy. Test any new annotation diagnostic
+reader on tiny real artifacts; do not fit/infer/regroup or rescore old baselines.
+
+After independently verified complete preservation, restore the original stopped
+machine/scheduling configuration and safely detach/delete only the recorded new
+task disk, then independently verify absence and original 30/300 GiB IDs. No new
+VM, taxonomy reacquisition, retention extension or new scientific treatment in
+inspection. Keep Oral GLM qualification, Q006 and skin/real-assembly confirmation
+dependencies concrete. Recommend at most one strongest recovery-focused next
+decision from the actual result; update/check/structured commit and report actual
+costs, gains/trade-offs/limits, resource release and the exact next prompt.

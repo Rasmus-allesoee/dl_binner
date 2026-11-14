@@ -1,0 +1,111 @@
+{
+  "kind": "E037 unchanged E035 scientific candidate with new native operational admission",
+  "scientific_source_lock": {
+    "bytes": 80544,
+    "sha256": "e0d90cab12c3860aaadbb2be0777de2d80202109a7a803e77b7587620e0298e3"
+  },
+  "scientific_candidate_lock": {
+    "bytes": 14717,
+    "sha256": "b5bd717ffc4bda229e0fcb761007a887c0e685d10501fbf447f1e166306785ec"
+  },
+  "files": {
+    "AGENTS.md": {
+      "bytes": 64525,
+      "sha256": "e78440ef6c73fca3e7e72260eced4b9fbfb46ede06279bd32e6b875528cee166"
+    },
+    "experiments/E037-native-taxonomy/Snakefile": {
+      "bytes": 784,
+      "sha256": "1d991f87088897f2d6db888136b9c544ba7295341fe60ea86c3cdc41b039e482"
+    },
+    "experiments/E037-native-taxonomy/candidate-lock.json": {
+      "bytes": 14782,
+      "sha256": "ab2597399f314bb3b41a28acd7c21d7347b098d5f3ef53a60ecc9ea4a7a542f5"
+    },
+    "experiments/E037-native-taxonomy/cost-512.json": {
+      "bytes": 1744,
+      "sha256": "089b483a42f054b0cda14fea16386eb0395f0823f53130bbd89d11c1ddf28207"
+    },
+    "experiments/E037-native-taxonomy/cost-750.json": {
+      "bytes": 1743,
+      "sha256": "190aa972c5cd1ff7f708db3d0a697ca0b3e1dcc2c6951b84531fb7b605077006"
+    },
+    "experiments/E037-native-taxonomy/design.md": {
+      "bytes": 9600,
+      "sha256": "cda908b7ea30db09a7651d7bf9f37d7c60709ce8afc4ce358d9c1b459391c8dc"
+    },
+    "experiments/E037-native-taxonomy/limits.json": {
+      "bytes": 645,
+      "sha256": "c4b6160344b57d9f6d4355ac776a03d508c9f1d07323a6b2570d64bc1795d1b1"
+    },
+    "experiments/E037-native-taxonomy/runtime-plan.json": {
+      "bytes": 4491,
+      "sha256": "d20c1712f5bb749cdfdd653b3c8684935a276049296c189e804a8a368da8af32"
+    },
+    "scripts/e037_arm.py": {
+      "bytes": 8986,
+      "sha256": "73cc2f2f7fbd39bc7a24340141be8ef4fc016b8215679f2e17bbc74939a4d176"
+    },
+    "scripts/e037_binary.py": {
+      "bytes": 2541,
+      "sha256": "d889ce2a9a439eec9416a6db202d8ab8052d08758f75a3586b39a4e77da1092d"
+    },
+    "scripts/e037_classify.py": {
+      "bytes": 6471,
+      "sha256": "648f319879cc5e3a21f3a96eb66cfeb573cf83fabaebb9d03017d9634b1f9426"
+    },
+    "scripts/e037_collect.py": {
+      "bytes": 7054,
+      "sha256": "f6a3ffc8c867e99492eaead2de45bc6369c45b8913ba17a6ed855a9d2c6fbeb8"
+    },
+    "scripts/e037_control.py": {
+      "bytes": 10940,
+      "sha256": "c3dddf75d4643792525a884561c4b5d2257b1e069378e198b2274b7fa308b3fe"
+    },
+    "scripts/e037_exit.py": {
+      "bytes": 3008,
+      "sha256": "9948ca077ad4b7caaedb5f44d2888d8a6a4cc1ae6c1c1d056e5fe2a7a9878d45"
+    },
+    "scripts/e037_launch.py": {
+      "bytes": 20335,
+      "sha256": "7d0cdf88cbcfc54786ac57412468727f571903c89a1bd5a857d10fa387a96d2a"
+    },
+    "scripts/e037_native.py": {
+      "bytes": 12254,
+      "sha256": "690eb60d8c7878309c23570d65c68df702d07e08a38ebe25cd811da9ff65d206"
+    },
+    "scripts/e037_phase.py": {
+      "bytes": 23241,
+      "sha256": "a195d7aa4545420e55f2fc6cd5f377518e2e568d3fcfca44af3a6e6ff30d51ef"
+    },
+    "scripts/e037_reference.py": {
+      "bytes": 13991,
+      "sha256": "b5d6f6021926e5342fb2db86b115cfc0da0befc4608d56a8e17479782cf88c37"
+    },
+    "scripts/e037_restore.py": {
+      "bytes": 3004,
+      "sha256": "4b3350e41cccae186961c63c1332ec5e28543b3f38206e9ba2101a847131aab1"
+    },
+    "scripts/e037_review.py": {
+      "bytes": 2581,
+      "sha256": "9f26ee3d16a48ba875bd04fdad0c3f3caa0e5fb6a5ee206ac992eac58f978d15"
+    },
+    "scripts/e037_source.py": {
+      "bytes": 1239,
+      "sha256": "82078762bbc27c46e9360effca034b3b7d1844ecea4c5ff123f25a766cc2e992"
+    },
+    "scripts/e037_tiny.py": {
+      "bytes": 14753,
+      "sha256": "75a8e4c3844b8d653c2a51188f32ca71cf254a4b319b50df21a4a2e9ae9df23d"
+    },
+    "tests/test_e037_acquisition.py": {
+      "bytes": 2570,
+      "sha256": "5fc8cb503422f48f856abab9958eddef3511e0616804ed484e558ab5da19563a"
+    },
+    "tests/test_e037_execution.py": {
+      "bytes": 5149,
+      "sha256": "daacb4cc4699a11f1563b406016ebf61fcedf56aadc0454ad5f55ec18ea1de8b"
+    }
+  },
+  "scientific_overrides": {},
+  "new_outcomes_seen": false
+}

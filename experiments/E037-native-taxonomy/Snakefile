@@ -1,0 +1,21 @@
+"""Serial independent milestones; precomputed view caches cannot sever ordering."""
+import json
+from pathlib import Path
+p = json.loads(Path(config['plan']).read_text())
+engineering = ' --engineering' if config.get('engineering') == 'true' else ''
+
+def previous(w):
+    n = int(w.ordinal)
+    return [] if n == 0 else ['dispatch/%03d.json' % (n - 1)]
+
+rule all:
+    input: 'dispatch/030.json'
+
+rule dispatch:
+    input: previous
+    output: 'dispatch/{ordinal}.json'
+    wildcard_constraints: ordinal='[0-9]{3}'
+    threads: 4
+    resources: mem_mb=int(p['limits'].get('RSS_bytes', 8000000000) / 1000000)
+    benchmark: 'benchmarks/dispatch-{ordinal}.tsv'
+    shell: p['python'] + ' -I -B ' + p['worker'] + ' --plan ' + config['plan'] + ' --ordinal {wildcards.ordinal}' + engineering

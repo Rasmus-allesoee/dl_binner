@@ -70,3 +70,5 @@ or stopped job is not a successful experiment; inspect its receipts and outputs.
 - [E034: BAM-supported genome-graph representation](E034-genome-graph/README.md) — completed pilots; insufficient Oral support, conditional comparison NOT_ASSESSED; scratch released
 
 - [E035: confidence-aware hierarchical taxonomy and pooled-support reassessment](E035-confidence-taxonomy/README.md) — local preparation; no community outcome
+
+- [E037: native taxonomy admission and common comparison](E037-native-taxonomy/README.md) — frozen E035 science; separately authorized native gates

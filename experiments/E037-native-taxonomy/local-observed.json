@@ -1,0 +1,149 @@
+{
+  "status": "PASS_LOCAL_ENGINEERING_NATIVE_FULL_REFERENCE_AND_SCIENCE_OUTSTANDING",
+  "prospective_parent": "3f2adf52bf0d536fb7e3d72c1a6a7cca8a7b6a69",
+  "branch": "native-taxonomy-admission",
+  "records": {
+    "tiny-r1.exit.json": {
+      "path": "artifacts/e037-native-taxonomy/preparation/tiny-r1.exit.json",
+      "bytes": 1253,
+      "sha256": "1fcfe7f6cffbd297d0870877c0d00c75d88869f68c38014a33e3993268a3752a"
+    },
+    "tiny-r2.exit.json": {
+      "path": "artifacts/e037-native-taxonomy/preparation/tiny-r2.exit.json",
+      "bytes": 1235,
+      "sha256": "55293b29f3b423913c2b18f34160b0cac44a6bcc615c8683cb5a641238e025b4"
+    },
+    "tiny-r3.exit.json": {
+      "path": "artifacts/e037-native-taxonomy/preparation/tiny-r3.exit.json",
+      "bytes": 1223,
+      "sha256": "a7c45bce5491f6615c86814074c4d8ebd61af4b05958a5fea1e38bb0aa0719ed"
+    },
+    "tiny-r4.exit.json": {
+      "path": "artifacts/e037-native-taxonomy/preparation/tiny-r4.exit.json",
+      "bytes": 1236,
+      "sha256": "a973e2f1500e18b9ee6a6f30c7023cba871a976509b39471bc961b97c2642bb8"
+    },
+    "close-r1.exit.json": {
+      "path": "artifacts/e037-native-taxonomy/preparation/close-r1.exit.json",
+      "bytes": 1090,
+      "sha256": "5b58f1d95fc170c3011dd2942ebb4de447036cc347b9edb79ef6d502c98ba91d"
+    },
+    "taxonomy-tests.exit.json": {
+      "path": "artifacts/e037-native-taxonomy/preparation/taxonomy-tests.exit.json",
+      "bytes": 763,
+      "sha256": "1cd968da803e2daf62d1d7e33c916bef169500a4fc0f2da07a9876b40bebab5e"
+    },
+    "execution-tests.log": {
+      "path": "artifacts/e037-native-taxonomy/preparation/execution-tests.log",
+      "bytes": 838,
+      "sha256": "f858af86e7c5430efe46b2d3b3a156cdfb7e7f633006ad768e0a1d303aa85a64"
+    },
+    "collection-tests.log": {
+      "path": "artifacts/e037-native-taxonomy/preparation/collection-tests.log",
+      "bytes": 967,
+      "sha256": "0741c5bba3619338e0960826e8a2bbed0edecd6fc17ab359e57b79ff6189cdba"
+    },
+    "acquisition-tests.log": {
+      "path": "artifacts/e037-native-taxonomy/preparation/acquisition-tests.log",
+      "bytes": 276,
+      "sha256": "4f9b44535e2d02ad283aaca6ab412b5c379cab2425fd38abaf94454e10ca4498"
+    },
+    "reference-source-current.json": {
+      "path": "artifacts/e037-native-taxonomy/preparation/reference-source-current.json",
+      "bytes": 1551,
+      "sha256": "e2e431750b8c067f8cd23b4b221ee35b7cd541b4d05e0859aa1b8725500fd706"
+    },
+    "tiny-r4/completed.json": {
+      "path": "artifacts/e037-native-taxonomy/preparation/tiny-r4/completed.json",
+      "bytes": 659,
+      "sha256": "391543cbce227c0049913ae022d6708ecc39683e1ee52e4efd89e8641b7508e7"
+    },
+    "tiny-r4/reader-contract.json": {
+      "path": "artifacts/e037-native-taxonomy/preparation/tiny-r4/reader-contract.json",
+      "bytes": 4610,
+      "sha256": "543fd52c2c187f78ec3ba2400e1d1fef991a1b1773b2b87c7e537ad91cac9f9a"
+    },
+    "tiny-r4/query-reuse-contract.json": {
+      "path": "artifacts/e037-native-taxonomy/preparation/tiny-r4/query-reuse-contract.json",
+      "bytes": 387,
+      "sha256": "1cacb84b332ef61186c0bff9a02029d467afc6d060dda1ee7d3cdb3e4a2d74ac"
+    },
+    "close-r1.resources.json": {
+      "path": "artifacts/e037-native-taxonomy/preparation/close-r1.resources.json",
+      "bytes": 1090,
+      "sha256": "f3c58f61b878f2d656b97d5f75d2f56c7930c807e5ac38af160c5e8d2ffe6d1b"
+    },
+    "taxonomy-tests.resources.json": {
+      "path": "artifacts/e037-native-taxonomy/preparation/taxonomy-tests.resources.json",
+      "bytes": 763,
+      "sha256": "2581c4333f15eb209167f4e75a29eeac32f6e9889711c43186a1dcd83320e8a0"
+    },
+    "execution-tests-final.log": {
+      "path": "artifacts/e037-native-taxonomy/preparation/execution-tests-final.log",
+      "bytes": 1029,
+      "sha256": "ecdc1dd8b1d888611ded49aca56443a9f1911b90c187e83e1ea719b010273fa8"
+    },
+    "reader-contract.log": {
+      "path": "artifacts/e037-native-taxonomy/preparation/reader-contract.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "query-reuse.log": {
+      "path": "artifacts/e037-native-taxonomy/preparation/query-reuse.log",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "execution-tests-final-2.log": {
+      "path": "artifacts/e037-native-taxonomy/preparation/execution-tests-final-2.log",
+      "bytes": 1029,
+      "sha256": "0e19ab973cd375b034fb3613f9d8647e92d1be94c0789a816226ac968654f911"
+    },
+    "docs-frozen.log": {
+      "path": "artifacts/e037-native-taxonomy/preparation/docs-frozen.log",
+      "bytes": 729,
+      "sha256": "f0f208e1a1c06ae09a1b0db5098123414230c2caa6f82de54d21e24bd29ef1b8"
+    }
+  },
+  "actual_native_local": "Official MMseqs2 macOS; nested gzip/tar serial cleanup with unchanged database/joins; actual DNA classifier/query reuse; three 20-epoch adapters; exact reload; 31 dispatch closures; preclosed caches; no-op; exact null; strict complete archive/member/alias/consumer",
+  "synthetic": "Engineering DNA/reference organisms, cached marker calls and NumericExtractor GLM; null counters explicitly generated",
+  "tests": {
+    "new_execution": 5,
+    "new_HTTP_acquisition": 1,
+    "unchanged_taxonomy": 7,
+    "unchanged_full_shape_collection": 4
+  },
+  "native_Linux_full_database_RSS_or_throughput_admitted": false,
+  "community_classification_fit_or_score": false,
+  "inherited_source_members": 542,
+  "original_E035_science_unchanged": true,
+  "original_Mac_portability_tolerance_unchanged": true,
+  "failures_preserved": [
+    "tiny-r1: sandbox ps denied before child science",
+    "tiny-r2: operational target-prefixed receipt entered native DB inventory; renamed outside namespace",
+    "tiny-r3: wrapper introspected its temporarily substituted callback; bind original immutable function",
+    "tiny-r4: completed fits/DAG, null fixture wrongly emitted native zero-ORF queries; corrected raw mock and reused every completed fit in close-r1"
+  ],
+  "proof_no_fit_replay_for_closure": true,
+  "local_storage": {
+    "current_free_bytes": 10218426368,
+    "new_artifacts_root": "artifacts/e037-native-taxonomy",
+    "extra_small_engineering_only": true
+  },
+  "no_VM_start_or_disk_or_bulk": true,
+  "quota_change_only": true,
+  "preexisting_untracked_owner_files_preserved": [
+    "node_modules/",
+    "package.json",
+    "pnpm-lock.yaml"
+  ],
+  "actual_parent_exit_hook": "Pure normal/nonzero/signal reader tests pass; real Linux systemd normal/signal hooks are a held-native arming gate, not locally claimed.",
+  "whole_max_shape_collection_sampled_RSS": "Not separately monitored; the existing maximum sparse-file contract ran in a separate stdlib process. Local native fit/closure and tensor tests retain their own sampled resources.",
+  "checks": {
+    "ordinary_and_context_docs": "PASS: 185 documents / 2481 local links / 85 present source fingerprints; 10 missing optional caches not admitted",
+    "Python_compile": "PASS",
+    "JSON_parse": "PASS",
+    "whitespace": "PASS",
+    "original_scientific_source_542_members": "PASS",
+    "frozen_operational_members": 24
+  }
+}

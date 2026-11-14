@@ -522,7 +522,11 @@ generation, byte count and digest before treating a local parsing failure as
 corrupt native evidence. Preserve the failed transport journal.
 
 Keep receiver-generated transport/admission receipts outside the immutable science
-member namespace. Compact staging must include every companion file required by
+member namespace. Keep operational receipts outside native filename-prefix
+namespaces too: a file added beside a database can become an unintended member
+when its writer discovers files by prefix. Test the final producer-to-consumer
+inventory, not only the underlying data values.
+Compact staging must include every companion file required by
 the actual strict consumer, including decision ledgers declared in cache manifests.
 Test the archive-to-stage-to-reader path, not only successful member extraction.
 Recover a missing compact-stage member from its verified generation and checksum;

@@ -1,5 +1,17 @@
 # D013: reusable assembly data and comparisons that inform improvements
 
+## November 14: execute the frozen taxonomy hypothesis with native admission
+
+The owner authorizes [E037](../../experiments/E037-native-taxonomy/README.md)'s new
+$50 credit-only native reference/classifier and conditional common comparison.
+This executes E035 around fixed E031/E032, without stacking E036 or repeating old
+fits/scores. Exact full DNA/views/GLM ancestry, independent reference joins,
+partial/no-hit populations and full denominators stay fixed. Native resource and
+whole-schedule evidence precede fits. A tested serial lifecycle supports a
+conditional 512 GiB proposal; up to 750 GiB requires measured/validated need.
+Local contracts are engineering, not a promised recovery gain. Original strong
+comparators, failure journals and November 21/28 boundaries remain protected.
+
 ## November 14: optional links measured; independent taxonomy next
 
 [E036's completed comparison](../../experiments/E036-optional-pooled-links/completed-review.md)

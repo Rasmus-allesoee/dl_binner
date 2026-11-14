@@ -1,5 +1,18 @@
 # D015: a coherent prototype upgrade with selective ablations
 
+## November 14: native admission of the already frozen taxonomy adapter
+
+[E037](../../experiments/E037-native-taxonomy/design.md) carries out the owner's
+new $50 credit-only authorization for E035's coherent independent-context block.
+Learning ancestry remains strong E031; only the frozen taxonomy adapter learns,
+with fixed E032 construction and no E036 stack. No new loss/backbone/threshold or
+reference subset is chosen. Exact null fallback, actual native parent/crop
+reproduction, full-reference joins and complete schedule/RAM/return contracts
+precede fits. Current quota is 812 GiB; 512 GiB scratch is a phase-lifecycle
+proposal, while 750 GiB needs measured/validated justification. No performance
+claim follows from local engineering. Preserve the joint criteria, all strong
+references and November 21/28 boundaries; Oral GLM/Q006/confirmation stay concrete.
+
 ## November 14 completed E036: qualify biological context, avoid another grid
 
 [E036](../../experiments/E036-optional-pooled-links/completed-review.md) passes

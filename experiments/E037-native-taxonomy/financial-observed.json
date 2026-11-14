@@ -1,0 +1,87 @@
+{
+  "status": "PASS_FOR_DECLARED_ORDINARY_FIRST_PARTY_SCOPE",
+  "checked_epoch": 1794669130.8286772,
+  "browser": {
+    "checked_epoch": 1794665915.520343,
+    "remaining_DKK": 1565.23,
+    "status": "Available",
+    "percent": 79,
+    "original_DKK": 1973.43,
+    "start": "2026-10-13",
+    "expiry": "2027-01-12",
+    "scope": "Certain usage; see the terms for free trial",
+    "application": "Net pricing",
+    "account": "Paid account",
+    "displayed_period": "November 1-14, 2026",
+    "gross_DKK": 149,
+    "savings_DKK": 149,
+    "net_DKK": 0,
+    "delay": "Costs take a few hours to show up, and might take longer than 24 hours. Numbers are rounded.",
+    "pending_ledger_realtime_available": false,
+    "reserve_USD": 35,
+    "source": "Read-only signed-in Chrome Credits and Overview inspected via CUA; agent tab closed"
+  },
+  "live_project_billing": {
+    "bytes": 207,
+    "sha256": "d17b1d996a5c84429db68fff27b4bc76e6e4c6451f38098ff6f5dae7a7d23937"
+  },
+  "live_account": {
+    "bytes": 179,
+    "sha256": "c7bf1056535088a8e2d1772bf0e9bd2d63f00cdf91b1a1dff113dd4de19b88da"
+  },
+  "live_Catalog": {
+    "bytes": 9154,
+    "sha256": "48bbf0d9397d57bc630eabfd7f0180fb34be2109607d7274ef59a211773020e2"
+  },
+  "current_marginal_USD": {
+    "4AF8-7C1F-39C4": 0.0024999999999974144,
+    "6AE1-525F-8B80": 0.09999999999989657,
+    "C054-7F72-A02E": 0.004999999999994829,
+    "CF4E-A0C7-E3BF": 0.021811589854348182,
+    "D973-5D65-BAB2": 0.03999999999995863,
+    "F449-33EC-A5EF": 0.0029235299638690013
+  },
+  "DKK_per_USD": 6.712250000006942,
+  "bucket": {
+    "bytes": 922,
+    "sha256": "2750ac393aa246e2edcd3517f2fd0cd5cd5a01c26279d0cea4a1fedee617bb5e"
+  },
+  "versions": {
+    "bytes": 437709,
+    "sha256": "b7efaf6d1888d88502aaf2f5ae9dfe43f5b5e4496acb5f69fb7afe3471f99922"
+  },
+  "soft_deleted": {
+    "bytes": 57,
+    "sha256": "62475d09508404aa57604da23962c251cdf653bc5d1dee66bf6a8c9bde9cfb24"
+  },
+  "object_versions": 378,
+  "version_bytes": 84268329084,
+  "soft_deleted_objects": 0,
+  "products": "Ordinary first-party Compute Engine E2 CPU/RAM, standard/balanced PD, private Iowa Standard GCS and network; no marketplace/GPU/third-party paid product",
+  "eligibility_source": "https://docs.cloud.google.com/free/docs/free-cloud-features",
+  "paid_account_retains_unused_Welcome": true,
+  "credit_delta_not_invoice": true,
+  "pending_realtime_ledger_available": false,
+  "reserve_USD": 35,
+  "new_incremental_ceiling_USD": 50,
+  "cost_512": {
+    "bytes": 1744,
+    "sha256": "089b483a42f054b0cda14fea16386eb0395f0823f53130bbd89d11c1ddf28207"
+  },
+  "conditional_cost_750": {
+    "bytes": 1743,
+    "sha256": "190aa972c5cd1ff7f708db3d0a697ca0b3e1dcc2c6951b84531fb7b605077006"
+  },
+  "original_preservation_remaining_USD": 7.1,
+  "credit_headroom_after_ceiling_original_storage_and_delayed_reserve_USD": 141.09006294437503,
+  "quota_effective": {
+    "bytes": 11498,
+    "sha256": "864c1246cf917b31f9c84ef73f5fadb8b3d79d7c80230b849fd368f4f9a2646f"
+  },
+  "balanced_quota_GiB": 812,
+  "balanced_usage_GiB": 300,
+  "real_money_authorized": false,
+  "active_retention": "2026-11-21T00:00:00+01:00",
+  "automatic_new_return_tail": "2026-11-28T00:00:00+01:00",
+  "mutations_so_far": "Scoped quota preference only; existing VM stopped, no task disk, no compute"
+}
