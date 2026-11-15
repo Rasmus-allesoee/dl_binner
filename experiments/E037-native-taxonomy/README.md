@@ -1,5 +1,11 @@
 # E037: native taxonomy admission and conditional common comparison
 
+**November 15 inspected outcome:** reference taxonomy mapping OOM; no community
+result. [Verified review](completed-review.md), [receipts](completed-observed.json),
+[cost/storage](completed-cost.json) and [exact compiler continuation](next-block.md).
+The stopped original VM is restored; its detached cache is preserved for reuse
+under the unchanged clock and November 21/28 boundaries.
+
 Execute the already implemented [E035 candidate](../E035-confidence-taxonomy/design.md)
 around frozen E031 learning and fixed E032 construction. E036 is preserved and
 not stacked. The question is whether independent DNA-derived partial taxonomy

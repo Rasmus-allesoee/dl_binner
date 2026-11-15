@@ -1,0 +1,43 @@
+{
+  "status": "FAILED_NATIVE_REFERENCE_JOIN_NO_COMMUNITY_RUNTIME",
+  "scope": "Sampled history ends at the OOM, not a reconstructed unsampled peak",
+  "sampled_peak_tree_RSS_GB": 51.88,
+  "kernel_awk_anon_RSS_bytes": 51272622080,
+  "original_cgroup_limit_bytes": 52000000000,
+  "systemd_reported_CPU_seconds": 22386.899,
+  "numerical_threads": 4,
+  "filesystem": {
+    "samples": 26095,
+    "minimum_task_free_bytes": 285904793600,
+    "minimum_source_free_bytes": 28646199296,
+    "maximum_task_used_bytes": 254056722432,
+    "first_epoch": 1794673435.6789582,
+    "last_epoch": 1794725635.093359
+  },
+  "task_occupied_bytes_after_failure": 143928020992,
+  "collector_VM_allocation_seconds": 264.44599986076355,
+  "collector_memory_limit_bytes": 8000000000,
+  "collector_actual_peak_not_measured": true,
+  "local_streaming_engineering": {
+    "status": "PASS_GENERATED_STREAMING_THROUGHPUT_NOT_NATIVE_FULL_BANK",
+    "rows": 1000000,
+    "elapsed_seconds": 2.578187649982283,
+    "process_max_RSS_bytes": 22937600,
+    "platform": "macOS",
+    "cpu_seconds": 2.4684049999999997,
+    "input_bytes": 39111155,
+    "output": {
+      "bytes": 13111155,
+      "sha256": "ac8b0be7906d37678510f47eb4b68903e58358d8cca1d138a1e62dc860af1195"
+    },
+    "planning_full_333384550_rows_seconds": 1719.055859009802,
+    "projection_is_not_native_gate": true,
+    "native_full_input_order_unverified": true,
+    "generated_payloads_removed_after_proof": true,
+    "no_DNA_or_model": true,
+    "threads": 1
+  },
+  "community_classification_runtime": null,
+  "community_training_runtime": null,
+  "unmeasured_classification_cache_fit_peaks": true
+}

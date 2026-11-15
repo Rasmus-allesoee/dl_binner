@@ -1,0 +1,362 @@
+{
+  "status": "FAILED_REFERENCE_ADMISSION",
+  "guest_pointer_stale": true,
+  "scientific_success": false,
+  "successful_numeric_exit_available": false,
+  "phase": "recover-20261114T162148Z-08e7305",
+  "original_science_completed": false,
+  "scientific_R95": null,
+  "scientific_T90": null,
+  "scientific_criteria": "NOT_APPLIED_MISSING_CONTRACT",
+  "community_classification_started": false,
+  "community_fit_started": false,
+  "original_after_checks_available": false,
+  "source_members_verified": 571,
+  "complete_runtime_verified": true,
+  "actual_setup_zero_exits": {
+    "restore-baseline": 0,
+    "actual-sparse-production-null": 0,
+    "original-inputs-before": 0,
+    "native-library-and-version": 0,
+    "full-publisher-acquisition": 0,
+    "current-reference-source-and-reader": 0,
+    "complete-native-runtime": 0,
+    "restore-bootstrap": 0,
+    "unchanged-taxonomy-loss-contracts": 0
+  },
+  "reused_not_reexecuted": [
+    "owned-package-install.reuse.json",
+    "actual-native-tiny.reuse.json"
+  ],
+  "full_publisher_source": {
+    "bytes": 71733563809,
+    "sha256": "7ce030dde1387d0625b2858ee2b86610cfb52cdf05634b8c045701c3f93949cf"
+  },
+  "full_reference_members": 113104,
+  "full_reference_genomes": 113104,
+  "full_reference_proteins": 333384550,
+  "reference_taxonomy_joins_verified": true,
+  "converted_FASTA": {
+    "bytes": 110163209652,
+    "sha256": "8c2ef21a0d727d10223c1bf1a154ad87c877fb3445859de30dc72cc854240515"
+  },
+  "native_createdb_exit": {
+    "argv": [
+      "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/classifier/mmseqs/bin/mmseqs",
+      "createdb",
+      "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/database/proteins.faa",
+      "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/database/target",
+      "--dbtype",
+      "1",
+      "--shuffle",
+      "0",
+      "--compressed",
+      "1",
+      "--threads",
+      "4"
+    ],
+    "exit_code": 0,
+    "wall_seconds": 3596.566650777
+  },
+  "native_createdb_members_proved_before_failed_taxonomy": {
+    "target": {
+      "bytes": 67705281461,
+      "sha256": "7180e532b82b5e75382a6fbd58a1bc8cf6a7f13e2164413755e563f5c9a05d01"
+    },
+    "target_h": {
+      "bytes": 5667537350,
+      "sha256": "b6c0e37a3236a19c455d1ee559c73758f7191877a4f49315181ea9aa74787102"
+    },
+    "target.dbtype": {
+      "bytes": 4,
+      "sha256": "6d58692645c9d1cfaf13541cbd258f86193ef63c2f1d38f6bbca9617372d7bd6"
+    },
+    "target_h.dbtype": {
+      "bytes": 4,
+      "sha256": "1a1c759509bee274cf02aea46848e86510f1da8d9321e78b61548148d7f3786d"
+    },
+    "target.lookup": {
+      "bytes": 7890118090,
+      "sha256": "459639d217b5384a02d479264a4decc6b1411c228f021602dd173f92580e93c0"
+    },
+    "target.source": {
+      "bytes": 15,
+      "sha256": "0c93d9ae8171a6377a88bf3e48d070baa597ee0c7d2673a61e67de668bbdec8e"
+    },
+    "target_h.index": {
+      "bytes": 7824758609,
+      "sha256": "6a8d7da488942168b0a7bb0d05996d2a7bc21a2de87c14cc0209429a0102cbc4"
+    },
+    "target.index": {
+      "bytes": 8469272513,
+      "sha256": "df9129b9b06f500c8b308b9f5211bcbd06b612fe495f91a70aad08193dd7e6a7"
+    }
+  },
+  "native_createdb_bytes_require_fresh_full_hash_before_future_reuse": true,
+  "taxonomy_mapping_state": "FAILED_ZERO_BYTE_PARTIAL",
+  "taxonomy_native_exit_available": false,
+  "actual_OOM_process": "awk PID 26653",
+  "kernel_anon_RSS_KiB": 50070920,
+  "archive_integrity": {
+    "status": "PASS_ALL_RETURN_ARCHIVE_AND_MEMBERS",
+    "archive": {
+      "bytes": 89071120,
+      "sha256": "7ae5cc67fbc7b27aa40a8f05d5c0c051291c97e5868f306b81a06b1c65b35811"
+    },
+    "generation": "1794773392381298",
+    "MD5": "GcKoPUKx0Hb1Yhjkk7fQug==",
+    "CRC32C": "YqTQFw==",
+    "physical_members": 1485,
+    "aliases": 0,
+    "every_member_verified": true,
+    "scientific_workflow_completed": false,
+    "collection_completed": true,
+    "metadata_staged": true,
+    "filesystem_inventory_scope": "All accessible task paths; reserved ext4 lost+found directory was not readable by the collecting user, explicitly shown in task-space.log; no claim that its contents were inspected",
+    "public_derived_native_cache_NOT_backed_up": true
+  },
+  "original_shutdown_verified": true,
+  "no_original_or_new_biological_scores_computed": true,
+  "reference_cache_retained_for_repair": true,
+  "evidence_archives_do_not_back_up_bulk": true,
+  "inspection_date": "2026-11-15",
+  "native_source": "08e73053794266577f30212b23b644b4bd71bb9b",
+  "collection_helper_source": "d371c5951c57e721a3b2caa41d8b4ebfee75eb20",
+  "original_main_stop_Copenhagen": "2026-11-15T07:57:45.250000+01:00",
+  "collection_VM_stop_Copenhagen": "2026-11-15T21:12:42.366000+01:00",
+  "current_VM_state": "TERMINATED",
+  "current_VM_machine": "e2-standard-8",
+  "original_scheduling_restored": true,
+  "task_cache": {
+    "status": "ORIGINAL_STOPPED_VM_RESTORED_CACHE_DISK_DETACHED_PRESERVED",
+    "epoch": 1794774521.562614,
+    "original_science_failed": true,
+    "evidence_archive_integrity": {
+      "bytes": 722,
+      "sha256": "24346903b67b45901b2485d06a28ae8238e8cc9f39f459e07fdd02800e02a287"
+    },
+    "task_disk_name": "e037-task-1794670128",
+    "task_disk_id": "8879575107724755095",
+    "task_disk_GiB": 512,
+    "cache_physical_occupied_bytes": 143928020992,
+    "cache_full_protein_count": 333384550,
+    "conversion_and_createdb_passed": true,
+    "unique_compact_evidence_preserved": true,
+    "bulk_reference_cache_not_backed_up": true,
+    "reason": "Only copy of passed native protein database and exact source maps needed for imminent verified-reuse repair; deletion would replay about 14 hours of acquisition/conversion/native creation and consume the original remaining clock",
+    "cache_still_required_not_disposable": true,
+    "task_storage_upper_USD_per_day": 1.7042995839112343,
+    "existing_retention_end": "2026-11-21T00:00:00+01:00",
+    "automatic_tail_end": "2026-11-28T00:00:00+01:00",
+    "original_science_deadline_epoch": 1794929328.532,
+    "no_retention_extension": true,
+    "no_VM_start": true,
+    "no_new_resource": true,
+    "no_new_snapshot": true,
+    "no_disk_deleted": true,
+    "original_configuration_source": {
+      "bytes": 33097,
+      "sha256": "f3ec34df862a10a0f6f063bef72de4ae1239f246b4e39f88f4bf23cf8ca5e119"
+    },
+    "verified_epoch": 1794774543.076671,
+    "VM_machine": "e2-standard-8",
+    "VM_status": "TERMINATED",
+    "VM_scheduling_restored": true,
+    "original_disks_preserved": true,
+    "task_disk_detached": true,
+    "task_disk_deleted": false,
+    "remaining_disks": [
+      {
+        "name": "dl-binner-cpu",
+        "id": "6401360260466153002",
+        "sizeGb": "30",
+        "type": "https://www.googleapis.com/compute/v1/projects/project-d17bd588-df31-488f-b16/zones/us-central1-a/diskTypes/pd-standard"
+      },
+      {
+        "name": "dl-binner-work",
+        "id": "1715971271799544069",
+        "sizeGb": "300",
+        "type": "https://www.googleapis.com/compute/v1/projects/project-d17bd588-df31-488f-b16/zones/us-central1-a/diskTypes/pd-balanced"
+      },
+      {
+        "name": "e037-task-1794670128",
+        "id": "8879575107724755095",
+        "sizeGb": "512",
+        "type": "https://www.googleapis.com/compute/v1/projects/project-d17bd588-df31-488f-b16/zones/us-central1-a/diskTypes/pd-balanced"
+      }
+    ]
+  },
+  "financial_gate": {
+    "path": "experiments/E037-native-taxonomy/inspection-financial-observed.json",
+    "bytes": 1825,
+    "sha256": "13f6b6a3fa0f855fd13d5bdd985cf1a1e7889d3bb4a446884e10444bc8b3c4be"
+  },
+  "measured_cost": {
+    "path": "experiments/E037-native-taxonomy/completed-cost.json",
+    "bytes": 3160,
+    "sha256": "88e7d604f40e5c9928143a81b195b1387e32cfc5c11b5605c70dbeea81d29c53"
+  },
+  "resources": {
+    "path": "experiments/E037-native-taxonomy/resources-observed.json",
+    "bytes": 1633,
+    "sha256": "a85b70f1f608366a44b43a4cc4f4ef94997e72e76e6ee4a3979087c2532f39fa"
+  },
+  "receipts": {
+    "control/provider.json": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/control/provider.json",
+      "bytes": 33511,
+      "sha256": "dc40440d41ba3c03bc6c53da5fb167899346321462bb5d984ed2f3a26785bffc"
+    },
+    "control/guest.json": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/control/guest.json",
+      "bytes": 315,
+      "sha256": "09b07c9909c3e6e018d6d4cd81151855e5ceab1524784ca083fed381e6c1d49a"
+    },
+    "parent-exit.json": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/parent-exit.json",
+      "bytes": 698,
+      "sha256": "eac7fcf48999fafcb712afa8a6fe4b70972a220dbf21b3e29aba9be7d0e281b4"
+    },
+    "parent-exit-delivery.json": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/parent-exit-delivery.json",
+      "bytes": 630,
+      "sha256": "4ca7f6f3e03345222fe532ec5dfa56367723361ae54ad02d19a64f51a5ef75b1"
+    },
+    "parent-terminal.log": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/parent-terminal.log",
+      "bytes": 948708,
+      "sha256": "87e82c8aee1d717bb2d29d1e725a8c6c4d8b3086d4b17002c8102106faa7c7de"
+    },
+    "watchdog-exit.json": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/watchdog-exit.json",
+      "bytes": 4835,
+      "sha256": "52cafcdfd543f58123d63034e42f57fc13a09fcfc14a260737d4e797b100805f"
+    },
+    "collection-return/completion.json": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/collection-return/completion.json",
+      "bytes": 2234,
+      "sha256": "05b08acdbf3f0efc7fad4a412e1a48c5a5efafe6dbf0f36eac1a29c31b21217f"
+    },
+    "collection-return/watchdog-exit.json": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/collection-return/watchdog-exit.json",
+      "bytes": 3975,
+      "sha256": "d29ea1a7d48c39990370bdc0582942c5ead36956c932bfdfc5c306ec422fc8a4"
+    },
+    "failed-admission.json": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/failed-admission.json",
+      "bytes": 4375,
+      "sha256": "7ed761932b1c5ce014023470e821e770b3198ae0b77b46176f3bb7afc2a028a9"
+    },
+    "integrity.json": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/integrity.json",
+      "bytes": 722,
+      "sha256": "24346903b67b45901b2485d06a28ae8238e8cc9f39f459e07fdd02800e02a287"
+    },
+    "task-cache-decision.json": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/task-cache-decision.json",
+      "bytes": 2382,
+      "sha256": "ab453b37e8ff6cecf03220e3bf25f8f7ceeaee8ca334445308fbaa9229342e28"
+    },
+    "cleanup-control/provider-final.json": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/cleanup-control/provider-final.json",
+      "bytes": 33010,
+      "sha256": "a628c231b782d1e2e96436cc48b9a9bf631d9eb03046b2a5579255d3b3970f05"
+    },
+    "cleanup-control/disks-final.json": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/cleanup-control/disks-final.json",
+      "bytes": 3802,
+      "sha256": "81d9bca5dba77da37458d33e4bcd61d707c06b4a67c551743404168d7c13c6db"
+    }
+  },
+  "local_checks": {
+    "collection-tests-final.log": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/collection-tests-final.log",
+      "bytes": 608,
+      "sha256": "2c8cb0b11480097ce723f11e607a8aafc7de0d7e71968de1dce2b603a150f61d"
+    },
+    "inspection-tests.log": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/inspection-tests.log",
+      "bytes": 480,
+      "sha256": "5ead79041ff9ab6e25f1b66a921faa731b103ea70ab97163fa0fe94d8a72a246"
+    },
+    "mapping-tests-final-r2.log": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/mapping-tests-final-r2.log",
+      "bytes": 824,
+      "sha256": "f4897f0d1d3e8515915cc0dd77076ef0ab6cf4e152b0c2b7431662afa24ff36e"
+    },
+    "ordered-join-scale.json": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/ordered-join-scale.json",
+      "bytes": 622,
+      "sha256": "fe1b8b7c64e3473399082e8d56c9d42f0688cf3a64217e0e7589a6eae2010e11"
+    },
+    "mapping-tests-final-r3.log": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/mapping-tests-final-r3.log",
+      "bytes": 824,
+      "sha256": "18176a9c0af84564c6766defb9b0eec74f0408781048490b00d80c68f0e3a7cc"
+    }
+  },
+  "source_audit": {
+    "path": "artifacts/e037-native-taxonomy/inspection-20261115/mmseqs-source/source-provenance.json",
+    "bytes": 1297,
+    "sha256": "a515cea2e18c36012f101299118e5d36721321898f30ba67191183ce823b9437"
+  },
+  "planned_compiler": {
+    "path": "scripts/e037_ordered_taxonomy_mapping.py",
+    "bytes": 5783,
+    "sha256": "b874ac1f1a17b66e3f6c12148c30bb8f1a0ea081ea2608ade71f39aa69618555"
+  },
+  "Linux_compiler_repair_executed": false,
+  "scientific_fit_or_score_replayed": false,
+  "original_Mac_portability_tolerance_unchanged": true,
+  "inspection_source": {
+    "scripts/e037_failure_inspection.py": {
+      "bytes": 11010,
+      "sha256": "80833e815a2f54812738ae7b0d234dc4ba5b661cbaab7ed8869f5bc2cfd1e9e7"
+    },
+    "scripts/e037_ordered_taxonomy_mapping.py": {
+      "bytes": 5783,
+      "sha256": "b874ac1f1a17b66e3f6c12148c30bb8f1a0ea081ea2608ade71f39aa69618555"
+    }
+  },
+  "current_agent_guidance_changed_after_run": true,
+  "native_frozen_agent_guidance_preserved": true,
+  "local_storage_cleanup": {
+    "bytes": 2923,
+    "sha256": "2165fab7aeab6aa10b0809d430f86d764068e1479cf5fbae6ab0f04812cba38f"
+  },
+  "final_independent_control": {
+    "provider.json": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/final-control/provider.json",
+      "bytes": 33010,
+      "sha256": "a628c231b782d1e2e96436cc48b9a9bf631d9eb03046b2a5579255d3b3970f05"
+    },
+    "instances.json": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/final-control/instances.json",
+      "bytes": 33356,
+      "sha256": "323bbb58bd1888c91f6c29d88cdbf0852e71950878f5d8c85927b537f6904979"
+    },
+    "disks.json": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/final-control/disks.json",
+      "bytes": 3802,
+      "sha256": "81d9bca5dba77da37458d33e4bcd61d707c06b4a67c551743404168d7c13c6db"
+    }
+  },
+  "final_checks": {
+    "focused-final-tests.log": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/focused-final-tests.log",
+      "bytes": 990,
+      "sha256": "06db0f7ee5d11f82e0fec37f2520db0fff57b749d0973fef0cdeb542506a977d"
+    },
+    "ordered-final-tests.log": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/ordered-final-tests.log",
+      "bytes": 824,
+      "sha256": "772b04bb5751e3b3a60dd33abd36d584699e3cf45d87706b24c28e595b80c938"
+    },
+    "docs-final-confirmed.log": {
+      "path": "artifacts/e037-native-taxonomy/inspection-20261115/docs-final-confirmed.log",
+      "bytes": 689,
+      "sha256": "8385f6fcfdff94eab13f4f89ec5a110345a9390a19d5d37011f34f0b0e854ebb"
+    }
+  },
+  "final_local_free_bytes": 9667969024
+}

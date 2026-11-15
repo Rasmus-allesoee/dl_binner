@@ -8,6 +8,11 @@ Do not use `AGENTS.md` as a running research log or fill it with temporary imple
 
 When modifying `AGENTS.md`, preserve still-valid guidance, remove or revise rules that have become obsolete, and avoid allowing contradictory instructions to accumulate. Significant changes to agent behavior or project governance should be visible in Git history and, when scientifically or operationally important, documented in the appropriate decision history.
 
+An experiment's frozen copy of agent guidance is historical provenance. Preserve
+those exact bytes in its source snapshot while updating this current document.
+Affected later executions need a prospective operational source lock; do not
+rewrite an old freeze or treat it as a permanent ban on maintaining guidance.
+
 ## Project-document hierarchy
 
 ### Current high-level guidance
@@ -500,6 +505,13 @@ chat/SSH connection and bind it to the intended run's process identity. Test liv
 normal-exit and crash detection without stopping active science, and retain the
 provider's maximum-runtime fallback. A shutdown watcher is not a scientific
 progress monitor or permission to retry, extend or start another stage.
+
+Audit large native joins and index builders at the actual reference scale. A
+streaming outer reader does not bound an inner program's full-table hash or sort
+memory. Keep the supervisor and evidence collector able to survive a child OOM;
+test the actual service OOM policy and retain the failed command and kernel logs
+outside the dying process group. Before native resume, reject unsealed empty or
+partial files even when the native tool treats their existence as completion.
 
 Publish shared control files atomically: finish serialization and validation in a
 private sibling, flush it, then expose the complete ready name without overwriting

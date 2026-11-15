@@ -1,5 +1,5 @@
 {
-  "status": "RUNNING_REFERENCE_ADMISSION_FRESH_SUPERVISION_VERIFIED",
+  "status": "FAILED_REFERENCE_ADMISSION_INSPECTED_COLLECTION_VERIFIED_VM_RESTORED",
   "phase": "recover-20261114T162148Z-08e7305",
   "source_commit": "08e73053794266577f30212b23b644b4bd71bb9b",
   "operations_source": "08e73053794266577f30212b23b644b4bd71bb9b",
@@ -9,8 +9,8 @@
   "science_plan": "/srv/dl_binner/experiments/e037/recover-20261114T162148Z-08e7305/science-plan.json",
   "retained_task_root": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task",
   "VM_start": true,
-  "VM_status": "RUNNING",
-  "VM_machine": "e2-highmem-8",
+  "VM_status": "TERMINATED",
+  "VM_machine": "e2-standard-8",
   "task_disk_created": true,
   "task_disk": {
     "name": "e037-task-1794670128",
@@ -26,7 +26,7 @@
   "usage_balanced_GiB": 812,
   "community_science": false,
   "community_fit_started": false,
-  "full_reference_acquired": false,
+  "full_reference_acquired": true,
   "latest_guest": {
     "status": "RUNNING",
     "stage": "full-publisher-acquisition",
@@ -238,5 +238,30 @@
     "bytes": 33097,
     "sha256": "f3ec34df862a10a0f6f063bef72de4ae1239f246b4e39f88f4bf23cf8ca5e119"
   },
-  "restore_instruction": "After complete delivery, restore standard-8 and scheduling from the original first-attempt provider-before record, not recovery highmem; preserve original disk IDs."
+  "restore_instruction": "After complete delivery, restore standard-8 and scheduling from the original first-attempt provider-before record, not recovery highmem; preserve original disk IDs.",
+  "reference_conversion_passed": true,
+  "native_protein_createdb_passed": true,
+  "full_taxonomy_database_admitted": false,
+  "scientific_success": false,
+  "latest_guest_pointer_stale": true,
+  "task_disk_detached": true,
+  "task_disk_deleted": false,
+  "task_cache_preserved_for_verified_reuse": true,
+  "completed_observed": {
+    "bytes": 14879,
+    "sha256": "51923a4630a44e589cf3dc537ea5228e3371e06a9c4fdc85aba460c40fb3b53e"
+  },
+  "completed_review": "completed-review.md",
+  "cost_observed": {
+    "bytes": 3160,
+    "sha256": "88e7d604f40e5c9928143a81b195b1387e32cfc5c11b5605c70dbeea81d29c53"
+  },
+  "previous_running_handoff": {
+    "commit": "b858acd",
+    "path": "experiments/E037-native-taxonomy/native-observed.json",
+    "bytes": 9001,
+    "sha256": "6daa64da5b7891c9d3e0aee2de56def7a0c6918a865ab3b8311121a8495f6d2c"
+  },
+  "inspection_Git_source": "Current record commit; original native source remains 08e7305",
+  "next_block": "next-block.md"
 }

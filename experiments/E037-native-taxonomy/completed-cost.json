@@ -1,0 +1,84 @@
+{
+  "status": "MEASURED_ALLOCATION_AND_DURATION_UPPER_NOT_INVOICE",
+  "checked_epoch": 1794775279.111182,
+  "attempts": [
+    {
+      "attempt": "controlled-v1",
+      "seconds": 1388.641000032425,
+      "CPU_RAM_IP_upper_USD": 0.14140941589749556
+    },
+    {
+      "attempt": "recover-20261114T162148Z-08e7305",
+      "start": "2026-11-14T08:22:14.992-08:00",
+      "stop": "2026-11-14T22:57:45.250-08:00",
+      "seconds": 52530.257999897,
+      "CPU_RAM_IP_upper_USD": 5.349311377481096
+    },
+    {
+      "attempt": "collection-20261115T200754Z",
+      "start": "2026-11-15T12:08:17.920-08:00",
+      "stop": "2026-11-15T12:12:42.366-08:00",
+      "seconds": 264.44599986076355,
+      "CPU_RAM_IP_upper_USD": 0.026929317495210485
+    }
+  ],
+  "allocation_total_seconds": 54183.34499979019,
+  "allocation_CPU_RAM_IP_upper_USD": 5.517650110873802,
+  "temporary_machine_all_attempts": "e2-highmem-8; 8 allocated vCPUs / 64 GiB",
+  "prices_USD": {
+    "4AF8-7C1F-39C4": 0.0024999999999974144,
+    "6AE1-525F-8B80": 0.09999999999989657,
+    "C054-7F72-A02E": 0.004999999999994829,
+    "CF4E-A0C7-E3BF": 0.021811589854348182,
+    "D973-5D65-BAB2": 0.03999999999995863,
+    "F449-33EC-A5EF": 0.0029235299638690013
+  },
+  "price_source": {
+    "path": "artifacts/e037-native-taxonomy/inspection-20261115/finance/current-prices.json",
+    "bytes": 9154,
+    "sha256": "d72d28ff332ffd4339679bd451f54c6005303514916237e61cef2ea656855c0b"
+  },
+  "PD_catalog_base_conversion_hours": 721.0,
+  "sampled_CPU_not_price_basis": true,
+  "credit_delta_not_invoice": true,
+  "task_disk": {
+    "name": "e037-task-1794670128",
+    "id": "8879575107724755095",
+    "GiB": 512,
+    "created": "2026-11-14T07:30:00.759-08:00",
+    "still_charged_detached": true,
+    "USD_per_day": 1.7042995839112343,
+    "USD_creation_to_snapshot": 2.072742961823202,
+    "USD_creation_to_original_active_deadline": 10.758376151628871,
+    "active_end": "2026-11-21T00:00:00+01:00"
+  },
+  "archive_exports": {
+    "bytes_both_failure_archives": 115576223,
+    "USD_both_archive_exports": 0.012916649468243122,
+    "metadata_and_operations_upper_USD": 0.1,
+    "full_science_return_available": false
+  },
+  "new_return_storage_upper_through_tail_USD": 0.01,
+  "current_incremental_upper_USD": 7.713309722165247,
+  "stopped_scope_complete_upper_through_existing_retention_USD": 16.39894291197092,
+  "original_authorized_ceiling_USD": 50,
+  "original_complete_planning_upper_USD": 41.84,
+  "remaining_original_science_clock_hours": 42.7915057828029,
+  "original_science_deadline_Copenhagen": "2026-11-17T16:28:48.532000+01:00",
+  "original_provider_upper_Copenhagen": "2026-11-17T16:43:48.532000+01:00",
+  "original_work_boot_archives_storage_separate_USD_per_day": 1.09,
+  "Welcome_DKK": 1509.01,
+  "Welcome_status": "Available",
+  "Welcome_expiry": "2027-01-12",
+  "displayed_November_DKK": {
+    "gross": 205,
+    "savings": 205,
+    "net": 0
+  },
+  "delayed_reserve_USD": 35,
+  "pending_usage_realtime_ledger_available": false,
+  "real_money": false,
+  "retention_extended": false,
+  "free_Cloud_Billing_API_enabled_USD": 0,
+  "GCS_pricing_primary": "https://cloud.google.com/storage/pricing"
+}

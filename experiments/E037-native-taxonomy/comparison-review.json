@@ -1,0 +1,86 @@
+{
+  "status": "NOT_ASSESSED_REFERENCE_ADMISSION_FAILED",
+  "phase": "recover-20261114T162148Z-08e7305",
+  "new_outputs_scored": false,
+  "old_baselines_rescored": false,
+  "new_fits": false,
+  "units": {
+    "E009-noGLM": {
+      "status": "NOT_ASSESSED",
+      "R95": null,
+      "T90": null,
+      "reason": "No completed taxonomy/classifier/cache/adapter/constructor outputs"
+    },
+    "E009-GLM": {
+      "status": "NOT_ASSESSED",
+      "R95": null,
+      "T90": null,
+      "reason": "No completed taxonomy/classifier/cache/adapter/constructor outputs"
+    },
+    "oral-noGLM": {
+      "status": "NOT_ASSESSED",
+      "R95": null,
+      "T90": null,
+      "reason": "No completed taxonomy/classifier/cache/adapter/constructor outputs"
+    }
+  },
+  "primary_rule_unchanged": true,
+  "full_reference_targets": {
+    "E009": 156,
+    "oral": 799
+  },
+  "E009_N_quarantine_fraction": 0.033034,
+  "oral_known_shared_sensitivity_retained": true,
+  "all_length_origin_annotation_eligibility_marker_unknown_unassigned_populations_preserved": true,
+  "secondary_per_bin_quality": null,
+  "scientific_keep_modify_abandon": "NOT_APPLIED_MISSING_CONTRACT",
+  "retained_E032_baselines": {
+    "E009-noGLM": {
+      "targets": 156,
+      "reference_bp": 554661890,
+      "bp_weighted_R95": 0.10284660444221254,
+      "macro_R95": 0.11241530733811551,
+      "at_least_50_percent": 19,
+      "at_least_90_percent": 7
+    },
+    "E009-GLM": {
+      "targets": 156,
+      "reference_bp": 554661890,
+      "bp_weighted_R95": 0.10175990097318567,
+      "macro_R95": 0.11148414369635522,
+      "at_least_50_percent": 19,
+      "at_least_90_percent": 6
+    },
+    "oral-noGLM": {
+      "targets": 799,
+      "reference_bp": 2083072211,
+      "bp_weighted_R95": 0.3437864497535655,
+      "macro_R95": 0.35342722362177414,
+      "at_least_50_percent": 291,
+      "at_least_90_percent": 219
+    }
+  },
+  "retained_stronger_E009_anchors": {
+    "E009-noGLM": {
+      "targets": 156,
+      "reference_bp": 554661890,
+      "bp_weighted_R95": 0.10611002136815277,
+      "macro_R95": 0.11653750293132198,
+      "at_least_50_percent": 19,
+      "at_least_90_percent": 10
+    },
+    "E009-GLM": {
+      "targets": 156,
+      "reference_bp": 554661890,
+      "bp_weighted_R95": 0.10568366072527535,
+      "macro_R95": 0.11653573632537705,
+      "at_least_50_percent": 19,
+      "at_least_90_percent": 9
+    }
+  },
+  "original_E023_E009_R95_percent": 10.4163,
+  "retained_MetaBAT2_unchanged": true,
+  "decision": "Recover the unchanged taxonomy candidate with an exact bounded-memory compiler; do not infer biological failure or choose a new architecture from this crash",
+  "independent_confirmation": false,
+  "skin_unscored": true
+}

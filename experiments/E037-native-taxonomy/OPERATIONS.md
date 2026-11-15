@@ -1,5 +1,22 @@
 # E037 operations
 
+## Current inspected outcome, November 15
+
+The original phase failed in the taxonomy join after full source/conversion/protein
+creation passed. No community result exists. [Completed review](completed-review.md)
+and [byte-bound evidence](completed-observed.json) supersede the historical RUNNING
+text below. A collection-only wake delivered/verified all closed evidence and
+stopped. VM is restored to original stopped standard-8/scheduling; original disks
+remain. The detached 512 GiB cache is preserved for imminent verified reuse at
+about $1.70/day, within the original November 21 approval. It is not disposable
+yet. [Cost](completed-cost.json) remains within original $50, without renewal.
+
+The [next block](next-block.md) prepares the native exact ordered compiler around
+unchanged E035 science. Local real tiny/byte/refusal tests pass; full Linux
+compiler/order/hash/failure-containment and whole-schedule gates remain pending.
+Current guidance was updated after the failed run; preserve the old executed
+AGENTS bytes and freeze an explicit new operational overlay before execution.
+
 ## Controlled pre-science repair, November 14
 
 The first native attempt passed all nine initial setup gates, then was deliberately
@@ -75,6 +92,72 @@ configuration. Original disks and unique evidence are protected. Stopping comput
 does not stop disk/storage charges, and this task renews no date.
 
 ## Exact following prompt
+
+Read AGENTS, PROJECT_INTENT, STATE/CLOUD, D013/D015 and E037's completed review,
+failed admission/archive/resource/cost/cache-preservation receipts, source/repair/
+candidate/reuse locks, original E035 protocol and next-block.md. Preserve all
+accepted E009–E037 inputs/truth/results/source freezes and every failed journal.
+E037 supplied no community quality result; do not apply biological criteria to
+its compiler OOM or rewrite it as successful.
+
+Finish the exact bounded-memory taxonomy compiler and verified-reuse continuation
+under the original remaining $50 credit-only authorization and original common
+clock. Use the locally tested ordered mapping helper; keep all references,
+classifier flags, E035 science, E031 learning/real views/full E009 GLM ancestry,
+E032 construction, seed11/20epochs/batch256 and three modes fixed. Do not stack
+E036, tune a threshold, refit accepted baselines or add another scientific treatment.
+
+First refresh live Welcome balance/scope/expiry, pending reserve, applicable prices,
+complete allocation/storage/export, original retention and native headroom. Use
+only the existing VM, temporary already-approved e2-highmem-8 / 64 GiB and the same
+512 GiB disk e037-task-1794670128, ID 8879575107724755095. It is detached and is the
+only copy of the passed reference cache: reattach/mount without formatting. No new
+resource, reference download, source conversion or repeated createdb. Rehash every
+passed native/source/runtime prerequisite before reuse; preserve original directories.
+
+Prepare/test a complete Linux recovery producer/consumer and separate prospective
+operational source lock, including current AGENTS changes; preserve old locks.
+Clone only the eight byte-verified createdb members into a fresh native namespace,
+excluding the old empty target_mapping and unsealed taxonomy output. Verify every
+one of 333,384,550 canonical opaque IDs/native keys/source fields, both complete
+input hashes and all rows in the ordered join before atomic ready publication.
+Keep its receipt outside native filename-prefix discovery. An order/count/byte
+failure must refuse; do not weaken checks or silently reuse partial native files.
+
+Require actual native tiny mapping/database equivalence, strict malformed/partial
+refusal and a tested child-OOM path in which the coordinator survives to collect
+failure evidence. Keep the 52 GB envelope; do not assume more RAM fixes the join.
+Run the unchanged native taxonomy command only against the complete verified
+mapping; verify actual exit, full mapping/hierarchy/source/member closure. Do not
+infer completion from file existence. Verify/reuse passed setup and tiny fits.
+
+After fresh boot/process held-parent watcher, normal/crash/OOM/collection tests and
+independent remaining-duration provider STOP pass, continue the original native
+full-reference pilots, whole remaining schedule, classification, actual parent/
+crop and return gates, then conditional three-mode comparison if all pass. Keep
+four numerical threads, 52 GB sampled tree RSS, two 25 GiB reserves, 12 GiB
+compressed return and 2 GiB slices. All setup/repair/collection remains inside the
+original scientific deadline November 17 at 16:28:48.532 Copenhagen, provider upper
+16:43:48.532. Do not reset either clock or release a schedule that cannot fit.
+Active retention ends November 21 at 00:00 Copenhagen; new-return tail November 28.
+
+Debug operational failures with fresh preserved attempts and verified reuse; no
+accepted science replay or automatic extension. Follow a short job through delivery;
+for a healthy longer job verify supervision/progress, wait a few minutes and hand
+off. After successful shutdown, verify all archives/members/aliases and late exits
+before frozen E009-v2 / Oral-origin diagnostics, full 156/799 denominators,
+3.3034% N-quarantine/known-shared and all populations. Preserve the original failed
+Mac portability tolerance. Reuse old summaries without scores
+or fits. Apply original E035 joint criteria only to valid completed outputs.
+
+Preserve the useful reference cache until complete delivery and its reuse/release
+decision, then restore original stopped VM configuration and release only verified
+disposable scratch. Keep Oral GLM/Q006 and unscored skin/real-assembly confirmation
+dependencies concrete without acquiring/scoring confirmation. Update/check/structured
+commit; report verified status, gains or missing contracts, actual costs/storage,
+at most one next recovery decision and the exact following prompt.
+
+## Historical inspection prompt — carried out November 15
 
 Read AGENTS, PROJECT_INTENT, STATE/CLOUD, D013/D015 and E037's design, immutable
 E035 scientific protocol/source/asset locks, E037 candidate/source/runtime locks,

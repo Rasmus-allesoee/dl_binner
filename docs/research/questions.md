@@ -1,5 +1,13 @@
 # Questions and Hypotheses
 
+November 15 E037 inspection: the taxonomy information hypothesis remains unassessed.
+[Actual failure evidence](../../experiments/E037-native-taxonomy/completed-review.md)
+identifies an all-protein native hash join OOM, not a biological negative. The
+locally tested exact streaming compiler and full verified-reuse/native gates are
+the next block; retain all comparators, reference population and original criteria.
+No community fit/score or confirmation ran; November 17 clock and November 21/28
+storage remain. The passed reference cache is detached/preserved, not disposable.
+
 Updated: 2026-11-14
 
 This register owns the status and resolution history of questions and hypotheses. [STATE](../STATE.md) owns immediate priority. Evidence remains in linked notes and experiments. H001 remains inconclusive at E001 seed-11 scope; its avoidability claim is not established. D010 defers replication; E001 retained-output diagnostics are complete. D011 chooses a bounded prototype after the current review.

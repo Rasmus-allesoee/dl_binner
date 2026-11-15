@@ -1,15 +1,57 @@
 # Google Cloud workspace operations
 
-## E037 stopped OOM; bounded evidence-only recovery, November 15
+## E037 failed admission inspected; original stopped VM restored, cache retained
 
-The VM is independently TERMINATED. Delivered main-process status is `oom-kill`;
-no successful science or collection is inferred from shutdown or the stale guest
-pointer. [Assessed recovery](../experiments/E037-native-taxonomy/inspection-recovery.md)
-permits only a short existing-resource collection wake under remaining original
-credit/clock, 30-minute sublimit and 45-minute STOP. Same highmem VM and 512 GiB
-scratch mounted read-only; no resize/provision, acquisition or science. Preserve
-all failed evidence, then decide safe scratch release after verified delivery.
-Active November 21 / automatic tail November 28 dates are unchanged.
+[Independent completion review](../experiments/E037-native-taxonomy/completed-review.md)
+proves original reference-build OOM, not success. The stale guest pointer is
+superseded by actual systemd/kernel/terminal/watchdog evidence. Full publisher,
+113,104-genome conversion and native protein creation passed; taxonomy join and
+all community outcomes did not. The default native hash table held 333 million
+protein IDs. No scientific replay or new benchmark score occurred in inspection.
+
+The assessed collection-only wake used the same highmem VM and read-only task
+disk, with tested current-boot/process exit watcher / 45-minute provider STOP.
+It collected successfully and independently stopped **November 15 at
+21:12:42.366 Copenhagen** after 264.446 allocation seconds. All 89,071,120 return
+bytes, exact generation/SHA/MD5/CRC and 1,485 physical members verify.
+
+VM is now independently **TERMINATED**, original **e2-standard-8 / 32 GiB**,
+original scheduling restored (including 41,923-second max duration). Protected
+boot `6401360260466153002` / 30 GiB and work `1715971271799544069` / 300 GiB
+remain attached. No start, snapshot, disk/VM provisioning, capacity or retention
+increase occurred during restoration.
+
+**512 GiB `e037-task-1794670128`, ID `8879575107724755095`, is detached and
+preserved, not deleted.** It is still needed for the [prepared exact compiler
+repair](../experiments/E037-native-taxonomy/next-block.md): the only passed native
+protein database and original source maps are there, not in the compact archive.
+Rehash before reuse; exclude the failed empty mapping. Deletion now would replay
+roughly 14 hours of setup and consume original headroom. Cost remains about
+$1.70/day even detached; current occupied cache is about 134 GiB. Existing balanced
+quota/use remains 812/812 GiB; reattaching that disk needs no new quota or resource.
+
+[Measured costs](../experiments/E037-native-taxonomy/completed-cost.json): all three
+allocations total 54,183.345 seconds, $5.5177 CPU/RAM/IP upper. About $7.71 current
+incremental upper includes task duration and return/export/operation allowances;
+$16.40 no-more-compute upper through existing storage/tail, under original $50.
+This is separate from sampled CPU and from original preservation (~$1.09/day),
+not an invoice or Welcome-credit delta.
+
+Live November 15 Welcome: **DKK 1,509.01 Available / 76%**, January 12 expiry,
+Paid/Net pricing. Displayed gross/savings/net DKK 205/205/0 may lag >24 hours;
+retain $35 pending reserve. Authenticated current Catalog rates match admission.
+A shared SDK quota failure was diagnosed; only the existing project's **free
+Cloud Billing API** was enabled to obtain read-only current prices with its own
+quota. No paid API or billing-account/bucket-protection change.
+Use `X-Goog-User-Project: project-d17bd588-df31-488f-b16` on authenticated Catalog
+reads; otherwise the SDK client's shared quota can still be exhausted.
+
+Original science deadline **November 17, 16:28:48.532 Copenhagen**, provider
+upper **16:43:48.532**; no new clock. **November 21 at 00:00 Copenhagen active /
+November 28 automatic new-return tail remain unchanged.** Current guidance adds
+large-join/OOM/failure-partial lessons; the historical executed guidance is still
+byte-preserved in source freezes. Further native execution needs a prospective
+operational repair lock and fresh complete financial/resource/schedule gates.
 
 ## Historical E037 running handoff, November 14
 

@@ -1,0 +1,54 @@
+{
+  "status": "VERIFIED_REGENERABLE_COPIES_REMOVED_AND_EXACT_COW_CACHES_PRESERVED",
+  "epoch": 1794776733.9778519,
+  "receipts": {
+    "local-archive-copy-release.json": {
+      "path": "/Users/rasmusallesoeenielsen/Documents/dl_binner/artifacts/e037-native-taxonomy/inspection-20261115/local-archive-copy-release.json",
+      "bytes": 1042,
+      "sha256": "ee7e91a26b356f6296372e9719e2abc8fdb1478df0bbb70c61294732e21e4b30"
+    },
+    "old-transfer-copy-release.json": {
+      "path": "/Users/rasmusallesoeenielsen/Documents/dl_binner/artifacts/e037-native-taxonomy/inspection-20261115/old-transfer-copy-release.json",
+      "bytes": 1579,
+      "sha256": "4a445191d5d23b8d9d2d41d0dc5a0d513d9e2d0b1eedd8cdecd989db8c6fea21"
+    },
+    "local-clone-cleanup.json": {
+      "path": "/Users/rasmusallesoeenielsen/Documents/dl_binner/artifacts/e037-native-taxonomy/inspection-20261115/local-clone-cleanup.json",
+      "bytes": 1671,
+      "sha256": "31d0022e5767c8a410021431b26c3f2f71d3a40db0d542c0439b0bd38d7afac5"
+    }
+  },
+  "compressed_transfer_and_download_copies_removed_bytes": 717146228,
+  "logical_cache_contents_preserved": true,
+  "APFS_COW_cloned_files": [
+    {
+      "path": "artifacts/e004-first-binner/env-v1/lib/python3.10/site-packages/torch/lib/libtorch_cpu.dylib",
+      "canonical": "artifacts/d011-dnabert-s-spike/env/lib/python3.10/site-packages/torch/lib/libtorch_cpu.dylib",
+      "bytes": 449498880,
+      "sha256": "747430e07c30e930722f3cf5ab4c9be35d57c95242530254c6a8fc60ad2c11e0",
+      "copy_on_write_independent_inode": true
+    },
+    {
+      "path": "artifacts/e022-marker-learning/product-owned-v3/lib/python3.10/site-packages/torch/lib/libtorch_cpu.dylib",
+      "canonical": "artifacts/d011-dnabert-s-spike/env/lib/python3.10/site-packages/torch/lib/libtorch_cpu.dylib",
+      "bytes": 449498880,
+      "sha256": "747430e07c30e930722f3cf5ab4c9be35d57c95242530254c6a8fc60ad2c11e0",
+      "copy_on_write_independent_inode": true
+    },
+    {
+      "path": "artifacts/e033-multiscale-bam/preparation/standalone/lib/python3.10/site-packages/torch/lib/libtorch_cpu.dylib",
+      "canonical": "artifacts/d011-dnabert-s-spike/env/lib/python3.10/site-packages/torch/lib/libtorch_cpu.dylib",
+      "bytes": 449498880,
+      "sha256": "747430e07c30e930722f3cf5ab4c9be35d57c95242530254c6a8fc60ad2c11e0",
+      "copy_on_write_independent_inode": true
+    }
+  ],
+  "COW_actual_free_delta_bytes": 1344864256,
+  "all_DNA_truth_source_and_unique_evidence_preserved": true,
+  "local_free_after_bytes": 9668939776,
+  "reserve_bytes": 8589934592,
+  "transient_free_space_excursion_observed": true,
+  "lowest_observed_free_GiB": 7.769,
+  "excursion_response": "Paused other local review work; verified GCS/staged evidence and lossless source identity, then removed recoverable packaging and exact COW duplicate blocks; no fit/score was running",
+  "new_GCS_archive_can_be_retrieved_by_exact_generation": true
+}

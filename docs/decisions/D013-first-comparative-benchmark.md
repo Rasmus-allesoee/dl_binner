@@ -1,5 +1,26 @@
 # D013: reusable assembly data and comparisons that inform improvements
 
+## November 15: finish taxonomy admission with an exact compiler repair
+
+[E037 inspection](../../experiments/E037-native-taxonomy/completed-review.md) proves
+a native `awk` OOM during the 333-million-protein taxonomy join, after complete
+reference conversion and protein creation passed. No community quality result or
+biological criterion is available. Preserve the failed admission, all strong
+comparators and actual byte/exit evidence; do not replace the architecture based
+on this operational failure. The prepared constant-row-memory join is byte-exact
+on real native tiny fixtures, with strict full-population/hash/partial-file gates;
+Linux/full-scale admission and OOM-surviving collection remain required.
+
+[The next block](../../experiments/E037-native-taxonomy/next-block.md) completes the
+same coherent independent-information candidate under original remaining $50 /
+November 17 common clock, not another loss/selector grid. No reference filtering,
+source-mode shortcut on flattened metadata or RAM increase is justified first.
+The stopped original standard-8 configuration is restored; the detached cache is
+preserved within original November 21 approval to avoid repeating accepted setup.
+New-return tail November 28 is unchanged. Current agent guidance adds native
+large-join/child-OOM/empty-partial lessons while preserving historical executed
+AGENTS bytes. Oral GLM, Q006 and untouched confirmation dependencies remain open.
+
 ## November 14: execute the frozen taxonomy hypothesis with native admission
 
 The owner authorizes [E037](../../experiments/E037-native-taxonomy/README.md)'s new

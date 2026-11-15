@@ -1,15 +1,53 @@
 # Current Research State
 
-## E037 stopped during reference build; evidence recovery admitted
+## E037 inspected: taxonomy join OOM; exact repair prepared, no new MAG score
 
-Independent provider and delivered systemd evidence establish a pre-science OOM
-failure of `recover-20261114T162148Z-08e7305`. The guest RUNNING pointer is stale;
-no completion archive or community result exists. The watcher stopped the VM.
-[Inspection recovery](../experiments/E037-native-taxonomy/inspection-recovery.md)
-assesses a short collection-only wake under the original remaining $50/clock,
-with fresh financial gates and no scientific replay, resize or reacquisition.
-The exact native command and preservation/release decision require retained logs.
-Original November 17 common deadline and November 21/28 retention remain.
+[Verified review](../experiments/E037-native-taxonomy/completed-review.md) establishes
+that `recover-20261114T162148Z-08e7305` failed during MMseqs2 taxonomy mapping.
+Nine setup/acquisition exits and native protein `createdb` passed: all 113,104
+reference genomes / 333,384,550 proteins are accounted for. Kernel logs identify
+the default mode-0 `awk` hash table as the OOM victim under the 52 GB cgroup.
+Its zero-byte `target_mapping` must never be trusted by an existence-only resume.
+The matching watcher stopped the VM. No community classifier, adapter, geometry,
+partition, score or biological KEEP/MODIFY/ABANDON outcome is available.
+
+A bounded collection-only wake delivered all closed evidence, then stopped after
+264.446 allocation seconds. Exact generation/SHA/MD5/CRC and all 1,485 physical
+archive members verify. [Independent receipt](../experiments/E037-native-taxonomy/completed-observed.json)
+checks 571 historical source members, complete runtime, source population and
+reference/taxonomy joins. Original after-checks and downstream contracts remain
+unavailable; no old science or metric was replayed. Frozen E023 10.4163%, stronger
+E031/E023 10.6110% / 10.5684%, E032/E036/MetaBAT and truth remain unchanged.
+
+**Next:** [exact bounded-memory compiler recovery](../experiments/E037-native-taxonomy/next-block.md),
+then the unchanged conditional three-mode taxonomy test under remaining original
+$50/clock. The local helper reproduces the real tiny native mapping/database bytes,
+refuses malformed/partial inputs and has a 1,000,000-row / 22.94 MB process-RSS
+engineering proof. Linux/full-reference order, hashes, count, native compiler,
+child-OOM-surviving collection and complete schedule are still required. Do not
+replace the architecture or lower a biological gate in response to this crash.
+
+GCP is independently TERMINATED, restored **e2-standard-8**, original scheduling
+and original attached 30/300 GiB IDs. Same 512 GiB cache disk is **detached and
+preserved**, not deleted: it contains the only passed protein database/source maps
+needed to avoid roughly 14 hours of repeated setup. It costs about $1.70/day;
+[the explicit decision](../experiments/E037-native-taxonomy/completed-observed.json)
+renews no retention. Sampled earlier peak was 236.61 GiB, so no 750 GiB is justified.
+
+[All-attempt cost](../experiments/E037-native-taxonomy/completed-cost.json): 15.0509
+allocation hours / $5.5177 CPU/RAM/IP upper; about $7.71 current incremental upper,
+$16.40 if only cache/returns are held to the existing deadline, not an invoice or
+credit delta. Originals/older archives are separately about $1.09/day. Fresh
+Welcome DKK 1,509.01 Available / 76%, expiry January 12; delayed displayed November
+205/205/0 gross/savings/net, with $35 reserve. Free Billing API now uses own-project
+quota; no paid API was enabled.
+
+Original scientific deadline **November 17, 16:28:48.532 Copenhagen**, provider
+upper **16:43:48.532**, active storage **November 21 at 00:00 Copenhagen** and
+new-return automatic tail November 28 remain. [Exact next prompt](../experiments/E037-native-taxonomy/OPERATIONS.md#exact-following-prompt)
+is a verified-reuse continuation, not a new clock/budget or treatment. Full Oral
+GLM ancestry/throughput, Q006 and unscored skin/real-assembly confirmation retain
+their separate source/truth/overlap/protocol/cost/retention dependencies.
 
 ## Historical E037 supervised handoff, before failure
 
