@@ -1,6 +1,18 @@
 # Google Cloud workspace operations
 
-## E037 active verified-reuse recovery, November 14
+## E037 stopped OOM; bounded evidence-only recovery, November 15
+
+The VM is independently TERMINATED. Delivered main-process status is `oom-kill`;
+no successful science or collection is inferred from shutdown or the stale guest
+pointer. [Assessed recovery](../experiments/E037-native-taxonomy/inspection-recovery.md)
+permits only a short existing-resource collection wake under remaining original
+credit/clock, 30-minute sublimit and 45-minute STOP. Same highmem VM and 512 GiB
+scratch mounted read-only; no resize/provision, acquisition or science. Preserve
+all failed evidence, then decide safe scratch release after verified delivery.
+Active November 21 / automatic tail November 28 dates are unchanged.
+
+## Historical E037 running handoff, November 14
+
 
 The original new $50 credit-only taxonomy scope remains. The first allocation
 passed all nine setup gates and was deliberately interrupted before community

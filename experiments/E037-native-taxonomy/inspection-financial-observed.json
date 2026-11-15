@@ -1,0 +1,46 @@
+{
+  "status": "PASS_CREDIT_ONLY_COLLECTION_WITHIN_ORIGINAL_SCOPE",
+  "checked_epoch": 1794773013.761518,
+  "credit_checked_epoch": 1794772361.897475,
+  "remaining_DKK": 1509.01,
+  "DKK_per_USD": 6.712250000006942,
+  "reserve_USD": 35,
+  "original_preservation_remaining_USD": 7.1,
+  "collection_upper_USD": 1,
+  "complete_scoped_upper_USD": 41.84,
+  "real_money": false,
+  "retention_extended": false,
+  "all_attempt_compute_upper_USD_before_wake": 5.490720793378592,
+  "remaining_original_clock_hours": 43.42076957888074,
+  "products": "Existing ordinary first-party E2 CPU/RAM/IP, retained disks, Iowa GCS/network only",
+  "browser": {
+    "bytes": 701,
+    "sha256": "579be88207c19a2ab2f953542f38583c2a8fd060c42be94b8d81832866d0a051"
+  },
+  "prices": {
+    "bytes": 9154,
+    "sha256": "d72d28ff332ffd4339679bd451f54c6005303514916237e61cef2ea656855c0b"
+  },
+  "project_billing": {
+    "bytes": 207,
+    "sha256": "d17b1d996a5c84429db68fff27b4bc76e6e4c6451f38098ff6f5dae7a7d23937"
+  },
+  "account": {
+    "bytes": 179,
+    "sha256": "c7bf1056535088a8e2d1772bf0e9bd2d63f00cdf91b1a1dff113dd4de19b88da"
+  },
+  "versions": {
+    "bytes": 458014,
+    "sha256": "f552b9d59ad0de2a175292c6bc15f13f38144787bad06b431364f47977c661ba"
+  },
+  "soft_deleted": {
+    "bytes": 57,
+    "sha256": "744372de3bbaa93e5f3d97d0c1676cb232b2b260534b90f3d1d05fad300ff7bd"
+  },
+  "free_trial_primary": "https://docs.cloud.google.com/free/docs/free-cloud-features",
+  "free_billing_API_primary": "https://cloud.google.com/billing/v1/pricing",
+  "scope": "30 minute collection-only sublimit inside original November 17 common deadline, 45 minute STOP; no science, resizes, reacquisition or retention renewal",
+  "export_cap_bytes": 536870912,
+  "active_retention_end": "2026-11-21T00:00:00+01:00",
+  "automatic_tail_end": "2026-11-28T00:00:00+01:00"
+}

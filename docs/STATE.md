@@ -1,6 +1,18 @@
 # Current Research State
 
-## E037 taxonomy admission running under verified recovery supervision
+## E037 stopped during reference build; evidence recovery admitted
+
+Independent provider and delivered systemd evidence establish a pre-science OOM
+failure of `recover-20261114T162148Z-08e7305`. The guest RUNNING pointer is stale;
+no completion archive or community result exists. The watcher stopped the VM.
+[Inspection recovery](../experiments/E037-native-taxonomy/inspection-recovery.md)
+assesses a short collection-only wake under the original remaining $50/clock,
+with fresh financial gates and no scientific replay, resize or reacquisition.
+The exact native command and preservation/release decision require retained logs.
+Original November 17 common deadline and November 21/28 retention remain.
+
+## Historical E037 supervised handoff, before failure
+
 
 [Native handoff](../experiments/E037-native-taxonomy/native-observed.json) records
 phase `recover-20261114T162148Z-08e7305`, exact clean native source `08e7305` / separate
