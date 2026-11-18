@@ -1,6 +1,31 @@
 # E037 operations
 
-## Compiler inspected: passed database; classifier resource repair
+## Current repaired native pilot is progressing under supervision
+
+[Actual handoff](pilot-observed.json) binds `pilot-20261118T170206Z-8f05d0f`, exact
+source `8f05d0f`, nine fresh zero exits and verified earlier setup/reference/probe/
+query reuse. The retained E009 queryDB passes native full DNA readback for all
+16,384 pilot parents and eight exact members. Native MMseqs2 accepts the **40 GiB**
+planner allowance inside unchanged **52 GB** guard: 200 target splits, first
+index initialization 105.258 seconds / scoring 25.685 seconds, then live progress
+into split 5. The former 8G refusal is past; no new OOM event is observed.
+The full pilot exit, Oral pilot, complete-classification schedule, actual crop
+cache and all community fits/quality remain pending. A healthy search is not a
+completed comparison. This many target splits makes it an hours-long qualification;
+the unchanged complete-schedule gate can still refuse later science.
+
+Fresh current-boot/PID/start/command watcher, actual OOM/normal/crash tests and
+remaining-duration provider STOP pass. Actual STOP is **November 21 at
+15:51:52.030 Copenhagen**, science deadline **15:38:23.720**; the November 18
+common clock is unchanged. Same existing VM and 30/300/512 GiB disks; no rebuild,
+new resource, accepted fit replay or retention change. Required cache remains.
+[Running allocation estimate](pilot-running-cost.json) and [closed costs](pilot-cost.json)
+keep the same $60 / approximately $53.45 complete upper, separate $35 pending /
+$10 original-preservation reserves and November 26 / December 3 dates. No invoice
+or credit-delta claim. Private exact-source transport preserves the financial
+history and read-only GitHub; unrelated owner edits remain local and untouched.
+
+## Inspected compiler phase: passed database; failed classifier memory plan
 
 [Closed inspection](pilot-failed-observed.json) verifies TERMINATED, parent exit
 1 and matching watchdog, complete archive/delivery and all 692 member bytes.
@@ -154,20 +179,19 @@ does not stop disk/storage charges, and this task renews no date.
 
 ## Exact following prompt
 
-Read AGENTS, PROJECT_INTENT, STATE/CLOUD, D013/D015 and E037's compiler recovery,
-compiler-observed.json, compiler-resources-observed.json, compiler/source/repair/
-fix/layout/cache/prerequisite locks, compiler-clock/schedule/limits and original
-E035 scientific protocol/criteria. Inspect phase `compiler-20261118T145929Z-35439f0` using executed source
-`35439f0`, preserving every E009–E037 input/truth/result/source freeze and failed
-journal. Original taxonomy OOM and November 18 probe/layout failures remain FAILED;
+Read AGENTS, PROJECT_INTENT, STATE/CLOUD, D013/D015 and E037's closed pilot inspection/repair, pilot-observed.json, pilot-cost.json, pilot-repair/
+reuse locks, compiler/source/repair/fix/layout/cache/prerequisite locks, compiler-clock/schedule/limits and original
+E035 scientific protocol/criteria. Inspect phase `pilot-20261118T170206Z-8f05d0f` using executed source
+`8f05d0f`, preserving every E009–E037 input/truth/result/source freeze and failed
+journal. Original taxonomy OOM and November 18 probe/layout and 16G native-planner failures remain FAILED;
 none supplies a MAG result. E035/E031/E032 science stays fixed; E036 is not stacked.
 
 Check current GCP control plane, `e037-candidate/status`, parent/timer/process/boot
-and private completion under `gs://dl-binner-archive-167650584170/e037/compiler-20261118T145929Z-35439f0/`. Do not infer success from shutdown or a
+and private completion under `gs://dl-binner-archive-167650584170/e037/pilot-20261118T170206Z-8f05d0f/`. Do not infer success from shutdown or a
 stale pointer. If healthy and running, report real progress and leave verified
 supervision/STOP intact without polling to completion. The current clock began
 November 18 at 15:38:23.720 Copenhagen; science deadline November 21 at 15:38:23.720,
-actual provider STOP November 21 at 15:51:48.455 (original renewed upper 15:53:23.720).
+actual provider STOP November 21 at 15:51:52.030 (original renewed upper 15:53:23.720).
 All repairs share that clock. The owner permits justified credit-covered revisions;
 record any affected schedule/cost/shutdown change prospectively, without changing
 scientific criteria or treating old internal dates as an external prohibition.
@@ -177,10 +201,19 @@ real canonical hard-link/OOM/normal/crash/watchdog gate, original config/source/
 wheel/runtime/input identities, complete 333,384,550-row order/hash/count admission,
 actual native taxonomy exit and full mapping/hierarchy/source/member closure. The
 old 0-byte mapping and unsealed tree are untouched and cannot be consumed. The
-current canonical work path is original task/continuations/compiler-20261118T145929Z-35439f0; old failed bind
+current canonical work path is original task/continuations/pilot-20261118T170206Z-8f05d0f; old failed bind
 mount aliases may be empty after shutdown while their physical continuation
 subdirectories and private returns remain. Never confuse those locators or replay
 passed acquisition/conversion/createdb/compiler/classification/fit science.
+
+The sole prospective native resource correction is 40G within unchanged 52 GB
+MemoryMax/RSS and four threads. Reused full database/probe/query metadata and
+actual E009 queryDB readback/member bytes must pass; do not rerun compiler or
+passed acquisition/conversion/createdb/probe/fit targets. Keep native automatic
+split/k dependence explicit. Check both pilots' actual exits, exclusive target-
+index timer sums, retained original whole-wall projection and new complete-
+remaining schedule before claiming classification/fit admission. Missing or
+failed outputs remain unavailable. All biological options/criteria stay fixed.
 
 Verify original full-reference pilots, complete remaining schedule, actual parent/
 crop caches, all 31 dispatch closures, frozen three-mode adapter seed/schedule/

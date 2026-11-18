@@ -1,6 +1,32 @@
 # Current Research State
 
-## E037 compiler passed; full-reference pilot memory refusal under repair
+## E037 repaired native classifier pilot is progressing
+
+[Verified live handoff](../experiments/E037-native-taxonomy/pilot-observed.json):
+`pilot-20261118T170206Z-8f05d0f`, exact source `8f05d0f`, nine fresh zero exits,
+unchanged passed setup/reference/probe/query reuse. Complete E009 queryDB native
+readback verifies 16,384 parents/eight members. Full-reference MMseqs2 now accepts
+the 40 GiB planner allowance within unchanged 52 GB cap and progresses through
+index/scoring split 1 into split 5 of 200, with no OOM event. Old 16G failure,
+all earlier journals, immutable learners/truth and E035/E031/E032 science remain.
+
+Fresh boot/process watcher and provider STOP pass: science deadline November 21
+at 15:38:23.720 Copenhagen, actual STOP 15:51:52.030. The common clock is unchanged.
+No full pilot exit, full annotations, crop admission, community fit or quality
+result is claimed. The large split count means hours of native qualification;
+both pilots and the complete remaining-schedule gate still precede science.
+
+[Allocation/storage](../experiments/E037-native-taxonomy/pilot-running-cost.json)
+remains under the same credit-covered $60, approximately $53.45 complete upper,
+with $35 delayed and $10 original-preservation reserves. Same existing highmem VM
+and original disks/512 GiB cache only. November 26 active review / December 3 tail
+remain; preserve required cache. **Next:** [inspect actual completion and apply
+frozen diagnostics](../experiments/E037-native-taxonomy/OPERATIONS.md#exact-following-prompt)
+after shutdown. Finish the unchanged conditional taxonomy test before inferring
+another architecture from operational failures; Q006, Oral GLM and unscored
+skin/real-assembly admission remain separate.
+
+## E037 inspected compiler: memory-planner failure, no MAG result
 
 [Verified closed inspection](../experiments/E037-native-taxonomy/pilot-failed-observed.json)
 establishes TERMINATED, actual parent exit 1 and matching watchdog; complete

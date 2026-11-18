@@ -1,0 +1,32 @@
+{
+  "status": "RUNNING_ALLOCATION_ESTIMATE_NOT_INVOICE",
+  "checked_epoch": 1795023589.470531,
+  "phase": "pilot-20261118T170206Z-8f05d0f",
+  "current_allocation_seconds_to_snapshot": 2234.440531015396,
+  "current_CPU_RAM_IP_upper_USD_to_snapshot": 0.22753968112795098,
+  "previous_allocation_seconds": 57991.65899991989,
+  "all_attempt_allocation_seconds_to_snapshot": 60226.09953093529,
+  "all_attempt_CPU_RAM_IP_upper_USD_to_snapshot": 6.133001658639726,
+  "task_storage_512_USD_per_day": 1.7042995839094717,
+  "complete_all_attempt_upper_USD": 53.45,
+  "ceiling_USD": 60,
+  "credit_gate": {
+    "bytes": 3998,
+    "sha256": "b8a42e72bf792d570bee4ec4d3e4f09b8c1b49533e9d89c1791416e4d5eb1429"
+  },
+  "native_financial_gate": {
+    "bytes": 7095,
+    "sha256": "583abd0a98731f1045a907e401a3cb8a90584f3e3431060f141a7557250e1578"
+  },
+  "original_preservation_reserved_separately_USD": 10,
+  "pending_usage_reserved_USD": 35,
+  "credit_delta_not_invoice": true,
+  "sampled_CPU_not_price_basis": true,
+  "cgroup_file_cache_not_process_RSS": true,
+  "unique_required_cache_not_disposable": true,
+  "active_end": "2026-11-26T00:00:00+01:00",
+  "automatic_tail_end": "2026-12-03T00:00:00+01:00",
+  "real_money_authorized": false,
+  "task_disk_creation_to_snapshot_USD": 6.970836041903447,
+  "all_attempt_compute_and_task_storage_upper_USD_to_snapshot": 13.103837700543174
+}

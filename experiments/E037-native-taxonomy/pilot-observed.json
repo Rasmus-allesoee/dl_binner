@@ -1,0 +1,839 @@
+{
+  "status": "RUNNING_REPAIRED_NATIVE_PILOT_NOT_COMPLETED",
+  "phase": "pilot-20261118T170206Z-8f05d0f",
+  "source": "8f05d0f183fbdd103968d9fb7ff11e727068e6fc",
+  "checked_epoch": 1795023589.470531,
+  "source_clean_exact_commit": true,
+  "native_source": {
+    "commit": "8f05d0f183fbdd103968d9fb7ff11e727068e6fc",
+    "status": ""
+  },
+  "source_transport": {
+    "kind": "private_exact_Git_bundle",
+    "path": "/Users/rasmusallesoeenielsen/Documents/dl_binner/artifacts/e037-native-taxonomy/pilot-launch-20261118/source-8f05d0f.bundle",
+    "bundle": {
+      "bytes": 43223,
+      "sha256": "dc17707181c81a09c826a1c9d3b723219f943968be5a55cb741d1986137425bf"
+    },
+    "base": "35439f0ac70cef753ef7528d0aa512cceeec0ce8",
+    "source": "8f05d0f183fbdd103968d9fb7ff11e727068e6fc"
+  },
+  "source_freeze_binding": {
+    "bytes": 4054,
+    "sha256": "042aea6fc1ea3c9b037d8dbd7f1553a0c6a19b565547d6de9c3ccd80744ba159"
+  },
+  "operational_repair_lock": {
+    "bytes": 2905,
+    "sha256": "b71e6ab2c015df4c3c29c114b7e60afc224cd7b7c8abcbbf3fa9bff912343b08"
+  },
+  "reuse_lock": {
+    "bytes": 3295,
+    "sha256": "ebccf2b3eaa4ad45a871587c1802a3dc36dce00c54db164a7e5dfe83ffcf18e0"
+  },
+  "frozen_scientific_source_lock": {
+    "bytes": 80544,
+    "sha256": "e0d90cab12c3860aaadbb2be0777de2d80202109a7a803e77b7587620e0298e3"
+  },
+  "prior_phase": {
+    "bytes": 10683,
+    "sha256": "c0bdbe76db27e3ccaebd71a6d233600d6e91743052022d938ad125037aaedba6"
+  },
+  "source_owner_uncommitted_changes_preserved": true,
+  "clean_detached_local_worktree_used": true,
+  "control_plane": {
+    "status": "RUNNING",
+    "last_start": "2026-11-18T09:02:35.030-08:00",
+    "machine": "e2-highmem-8",
+    "disks": [
+      {
+        "name": "dl-binner-cpu",
+        "size_GiB": "30"
+      },
+      {
+        "name": "dl-binner-work",
+        "size_GiB": "300"
+      },
+      {
+        "name": "e037-task-1794670128",
+        "size_GiB": "512"
+      }
+    ],
+    "provider": {
+      "bytes": 33532,
+      "sha256": "8af44b9e6f49412d6772c5f31e9bdf9d09e8feaf6a07e971328f8806f777ac71"
+    }
+  },
+  "guest": {
+    "bytes": 316,
+    "sha256": "665edd98694497cb3ed36558ae4700e0dc88a9e11747965ad3bb6fb97029f322"
+  },
+  "config": {
+    "bytes": 11102,
+    "sha256": "a61ce1313aee4d26a0508b5fdb42d478d2b55d9bbc846feb4338882b4b2afa07"
+  },
+  "supervision": {
+    "status": "ARMED_AND_TESTED",
+    "parent_unit": "e037-pilot-20261118T170206Z-8f05d0f.service",
+    "watchdog_timer": "e037-pilot-20261118T170206Z-8f05d0f-exit.timer",
+    "watchdog_service": "e037-pilot-20261118T170206Z-8f05d0f-exit.service",
+    "process": {
+      "pid": 1943,
+      "start_ticks": 4673,
+      "command_sha256": "253c70c9db2d2f30971039faf31d1ce8b5dba97aecacbdbf75d7a98515a84057"
+    },
+    "boot_id": "3b659fbd-4923-4df2-9069-a1f6eaeafa5f",
+    "source_commit": "8f05d0f183fbdd103968d9fb7ff11e727068e6fc",
+    "detector_bindings": {
+      "e009_exit_watchdog.py": {
+        "bytes": 5959,
+        "sha256": "f5b28369ac746582733559a0d004136f672136c0f0708d60af24f913c7c67b7f"
+      },
+      "e011_exit_watchdog.py": {
+        "bytes": 2426,
+        "sha256": "8f48058b470ff17001f6c5c8a847f152977e46e7a165dbac0b4219ebd1dc5c12"
+      }
+    },
+    "exit_grace_seconds": 60,
+    "timer_seconds": 30,
+    "original_vm_start_epoch": 1795012703.72,
+    "hard_deadline_epoch": 1795271903.72,
+    "provider_stop_epoch": 1795272712.03,
+    "native_normal_exit_and_crash_tests_passed": true,
+    "native_actual_systemd_exit_hook_normal_and_signal_passed": true,
+    "native_child_OOM_surviving_collection_passed": true
+  },
+  "current_watchdog": {
+    "boot_id": "3b659fbd-4923-4df2-9069-a1f6eaeafa5f",
+    "checked_utc": "2026-11-18T17:39:45.204964+00:00",
+    "decision": "workflow alive",
+    "expected_process": {
+      "command_sha256": "253c70c9db2d2f30971039faf31d1ce8b5dba97aecacbdbf75d7a98515a84057",
+      "pid": 1943,
+      "start_ticks": 4673
+    },
+    "observed_process": {
+      "command_sha256": "253c70c9db2d2f30971039faf31d1ce8b5dba97aecacbdbf75d7a98515a84057",
+      "pid": 1943,
+      "start_ticks": 4673
+    },
+    "shutdown": false,
+    "workflow_root": "/srv/dl_binner/experiments/e037/pilot-20261118T170206Z-8f05d0f"
+  },
+  "service": "MainPID=1943\nOOMPolicy=continue\nControlGroup=/system.slice/e037-pilot-20261118T170206Z-8f05d0f.service\nMemoryCurrent=38616408064\nMemoryPeak=51999997952\nActiveState=active\nSubState=running\n",
+  "timer": "active",
+  "new_actual_exits": {
+    "complete-native-runtime.exit.json": {
+      "command": [
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/env/bin/python",
+        "-I",
+        "-B",
+        "/srv/dl_binner/repo/scripts/e035_pool_runtime.py",
+        "--base",
+        "/srv/dl_binner/experiments/e021/portable-20261024T190419Z/cpu-setup-v1/env-cpu-v2",
+        "--reference",
+        "/srv/dl_binner/experiments/e021/portable-20261024T190419Z/cpu-E009-consumer-v5/gates/runtime-native.json",
+        "--candidate-lock",
+        "/srv/dl_binner/repo/experiments/E037-native-taxonomy/candidate-lock.json",
+        "--pysam-wheel",
+        "/srv/dl_binner/experiments/e033/multiscale-20261104T152005Z-a940769-r2/payload/pysam-0.23.3-cp310-cp310-manylinux_2_28_x86_64.whl",
+        "--output",
+        "/srv/dl_binner/experiments/e037/pilot-20261118T170206Z-8f05d0f/gates/runtime.json"
+      ],
+      "exit_code": 0,
+      "launched_pid": 2082,
+      "peak_sampled_rss_bytes": 291155968,
+      "rss_bytes_ceiling": 52000000000,
+      "sample_includes_coordinator": true,
+      "sampled_average_cpus": 0.7011170568988986,
+      "sampled_cpu_seconds": 19.16,
+      "scope": "sampled process tree; shared pages may be counted twice; short CPU work may be missed",
+      "seconds_ceiling": 243280.0488128662,
+      "stop_reason": null,
+      "wall_seconds": 27.327818959
+    },
+    "original-inputs-before.exit.json": {
+      "command": [
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/env/bin/python",
+        "-I",
+        "-B",
+        "/srv/dl_binner/repo/scripts/e037_native.py",
+        "--plan",
+        "/srv/dl_binner/experiments/e037/pilot-20261118T170206Z-8f05d0f/science-plan.json",
+        "--action",
+        "inputs",
+        "--output",
+        "/srv/dl_binner/experiments/e037/pilot-20261118T170206Z-8f05d0f/gates/inputs-before.json"
+      ],
+      "exit_code": 0,
+      "launched_pid": 2195,
+      "peak_sampled_rss_bytes": 54128640,
+      "rss_bytes_ceiling": 52000000000,
+      "sample_includes_coordinator": true,
+      "sampled_average_cpus": 0.3032060641784507,
+      "sampled_cpu_seconds": 17.63,
+      "scope": "sampled process tree; shared pages may be counted twice; short CPU work may be missed",
+      "seconds_ceiling": 243245.40881109238,
+      "stop_reason": null,
+      "wall_seconds": 58.145275055
+    },
+    "native-library-and-version.exit.json": {
+      "command": [
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/env/bin/python",
+        "-I",
+        "-B",
+        "/srv/dl_binner/repo/scripts/e037_binary.py",
+        "--binary",
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/classifier/mmseqs/bin/mmseqs",
+        "--output",
+        "/srv/dl_binner/experiments/e037/pilot-20261118T170206Z-8f05d0f/gates/classifier-native.json"
+      ],
+      "exit_code": 0,
+      "launched_pid": 2117,
+      "peak_sampled_rss_bytes": 69320704,
+      "rss_bytes_ceiling": 52000000000,
+      "sample_includes_coordinator": true,
+      "sampled_average_cpus": 1.1705528093248776,
+      "sampled_cpu_seconds": 0.56,
+      "scope": "sampled process tree; shared pages may be counted twice; short CPU work may be missed",
+      "seconds_ceiling": 243251.9613723755,
+      "stop_reason": null,
+      "wall_seconds": 0.4784064379999933
+    },
+    "actual-sparse-production-null.exit.json": {
+      "command": [
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/env/bin/python",
+        "-I",
+        "-B",
+        "/srv/dl_binner/repo/scripts/e037_null_fixture.py",
+        "--original-tiny",
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/tiny",
+        "--output",
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/tiny-production-null-repair"
+      ],
+      "exit_code": 0,
+      "launched_pid": 2134,
+      "peak_sampled_rss_bytes": 71102464,
+      "rss_bytes_ceiling": 52000000000,
+      "sample_includes_coordinator": true,
+      "sampled_average_cpus": 1.2026250917683317,
+      "sampled_cpu_seconds": 0.8399999999999999,
+      "scope": "sampled process tree; shared pages may be counted twice; short CPU work may be missed",
+      "seconds_ceiling": 243248.9165737629,
+      "stop_reason": null,
+      "wall_seconds": 0.6984720390000092
+    },
+    "restore-bootstrap.exit.json": {
+      "command": [
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/env/bin/python",
+        "-I",
+        "-B",
+        "/srv/dl_binner/repo/scripts/e037_restore.py",
+        "--kind",
+        "bootstrap",
+        "--output",
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/original-bootstrap"
+      ],
+      "exit_code": 0,
+      "launched_pid": 2411,
+      "peak_sampled_rss_bytes": 55115776,
+      "rss_bytes_ceiling": 52000000000,
+      "sample_includes_coordinator": true,
+      "sampled_average_cpus": 0.312725933520672,
+      "sampled_cpu_seconds": 1.3100000000000005,
+      "scope": "sampled process tree; shared pages may be counted twice; short CPU work may be missed",
+      "seconds_ceiling": 243187.2533032894,
+      "stop_reason": null,
+      "wall_seconds": 4.188971427000013
+    },
+    "restore-baseline.exit.json": {
+      "command": [
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/env/bin/python",
+        "-I",
+        "-B",
+        "/srv/dl_binner/repo/scripts/e037_restore.py",
+        "--kind",
+        "baseline",
+        "--output",
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/original-baseline"
+      ],
+      "exit_code": 0,
+      "launched_pid": 2413,
+      "peak_sampled_rss_bytes": 55054336,
+      "rss_bytes_ceiling": 52000000000,
+      "sample_includes_coordinator": true,
+      "sampled_average_cpus": 0.2975596193471567,
+      "sampled_cpu_seconds": 1.5699999999999985,
+      "scope": "sampled process tree; shared pages may be counted twice; short CPU work may be missed",
+      "seconds_ceiling": 243183.05451345444,
+      "stop_reason": null,
+      "wall_seconds": 5.27625355699999
+    },
+    "verify-passed-full-reference-probe-and-queries.exit.json": {
+      "command": [
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/env/bin/python",
+        "-I",
+        "-B",
+        "/srv/dl_binner/repo/scripts/e037_pilot_reuse.py",
+        "--config",
+        "/srv/dl_binner/experiments/e037/pilot-20261118T170206Z-8f05d0f/config.json"
+      ],
+      "exit_code": 0,
+      "launched_pid": 2414,
+      "peak_sampled_rss_bytes": 132866048,
+      "rss_bytes_ceiling": 52000000000,
+      "sample_includes_coordinator": true,
+      "sampled_average_cpus": 0.3146560838166134,
+      "sampled_cpu_seconds": 269.39,
+      "scope": "sampled process tree; shared pages may be counted twice; short CPU work may be missed",
+      "seconds_ceiling": 243177.76956868172,
+      "stop_reason": null,
+      "wall_seconds": 856.14108182
+    },
+    "unchanged-taxonomy-loss-contracts.exit.json": {
+      "command": [
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/env/bin/python",
+        "-I",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "/srv/dl_binner/repo/tests/product",
+        "-p",
+        "test_taxonomy.py",
+        "-v"
+      ],
+      "exit_code": 0,
+      "launched_pid": 2127,
+      "peak_sampled_rss_bytes": 238256128,
+      "rss_bytes_ceiling": 52000000000,
+      "sample_includes_coordinator": true,
+      "sampled_average_cpus": 0.8989240851173537,
+      "sampled_cpu_seconds": 2.1999999999999997,
+      "scope": "sampled process tree; shared pages may be counted twice; short CPU work may be missed",
+      "seconds_ceiling": 243251.453466177,
+      "stop_reason": null,
+      "wall_seconds": 2.447370180000007
+    },
+    "actual-native-resource-and-query-readback-tiny.exit.json": {
+      "command": [
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/env/bin/python",
+        "-I",
+        "-B",
+        "/srv/dl_binner/repo/scripts/e037_memory_tiny.py",
+        "--binary",
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/classifier/mmseqs/bin/mmseqs",
+        "--original",
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/tiny",
+        "--output",
+        "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/memory-tiny"
+      ],
+      "exit_code": 0,
+      "launched_pid": 2138,
+      "peak_sampled_rss_bytes": 983355392,
+      "rss_bytes_ceiling": 52000000000,
+      "sample_includes_coordinator": true,
+      "sampled_average_cpus": 2.188602730311864,
+      "sampled_cpu_seconds": 6.050000000000001,
+      "scope": "sampled process tree; shared pages may be counted twice; short CPU work may be missed",
+      "seconds_ceiling": 243248.18160700798,
+      "stop_reason": null,
+      "wall_seconds": 2.7643207769999947
+    }
+  },
+  "original_setup_reused": {
+    "actual-native-tiny.reuse.json": {
+      "status": "REUSED_ACCEPTED_NOT_EXECUTED",
+      "stage": "actual-native-tiny",
+      "original_receipt": {
+        "bytes": 949,
+        "sha256": "d7670fafc519b43d15430aeece394ab5434149276f9f876e877594468a263455"
+      },
+      "original_resources": {
+        "command": [
+          "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/env/bin/python",
+          "-I",
+          "-B",
+          "/srv/dl_binner/repo/scripts/e037_tiny.py",
+          "--root",
+          "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/tiny",
+          "--binary",
+          "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/classifier/mmseqs/bin/mmseqs",
+          "--workflow-python",
+          "/srv/dl_binner/experiments/e009/envs/data-cpu-v1-ae654b442315/bin/python"
+        ],
+        "exit_code": 0,
+        "launched_pid": 2312,
+        "peak_sampled_rss_bytes": 981204992,
+        "rss_bytes_ceiling": 52000000000,
+        "sample_includes_coordinator": true,
+        "sampled_average_cpus": 1.894288199534072,
+        "sampled_cpu_seconds": 149.82999999999998,
+        "scope": "sampled process tree; shared pages may be counted twice; short CPU work may be missed",
+        "seconds_ceiling": 251861.1961326599,
+        "stop_reason": null,
+        "wall_seconds": 79.095673001
+      },
+      "original_source": "915a738e80f61c9e733200f7bac89624d93e52b4",
+      "new_source": "8f05d0f183fbdd103968d9fb7ff11e727068e6fc",
+      "accepted_science_replayed": false
+    },
+    "owned-package-install.reuse.json": {
+      "status": "REUSED_ACCEPTED_NOT_EXECUTED",
+      "stage": "owned-package-install",
+      "original_receipt": {
+        "bytes": 1341,
+        "sha256": "9c248e1d083d8b8aee2508c3bfd831139fd7fa51405f8efcfedad9467c703d37"
+      },
+      "original_resources": {
+        "command": [
+          "/srv/dl_binner/experiments/e021/portable-20261024T190419Z/cpu-setup-v1/env-cpu-v2/bin/python",
+          "-I",
+          "-B",
+          "/srv/dl_binner/repo/scripts/e033_install.py",
+          "--base",
+          "/srv/dl_binner/experiments/e021/portable-20261024T190419Z/cpu-setup-v1/env-cpu-v2",
+          "--destination",
+          "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/env",
+          "--wheel",
+          "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/payload/dl_binner-0.1.0.dev11-py3-none-any.whl",
+          "--pysam-wheel",
+          "/srv/dl_binner/experiments/e033/multiscale-20261104T152005Z-a940769-r2/payload/pysam-0.23.3-cp310-cp310-manylinux_2_28_x86_64.whl",
+          "--lock",
+          "/srv/dl_binner/repo/experiments/E037-native-taxonomy/candidate-lock.json",
+          "--output",
+          "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/gates/install.json"
+        ],
+        "exit_code": 0,
+        "launched_pid": 2225,
+        "peak_sampled_rss_bytes": 96423936,
+        "rss_bytes_ceiling": 52000000000,
+        "sample_includes_coordinator": true,
+        "sampled_average_cpus": 0.6369943055849203,
+        "sampled_cpu_seconds": 1.4200000000000002,
+        "scope": "sampled process tree; shared pages may be counted twice; short CPU work may be missed",
+        "seconds_ceiling": 251885.10169315338,
+        "stop_reason": null,
+        "wall_seconds": 2.229219299999997
+      },
+      "original_source": "915a738e80f61c9e733200f7bac89624d93e52b4",
+      "new_source": "8f05d0f183fbdd103968d9fb7ff11e727068e6fc",
+      "accepted_science_replayed": false
+    }
+  },
+  "passed_reference_probe_query_reuse": {
+    "status": "PASS_VERIFIED_REUSE_NO_RECOMPILE",
+    "original_phase": "/srv/dl_binner/experiments/e037/compiler-20261118T145929Z-35439f0",
+    "database": {
+      "bytes": 1843,
+      "sha256": "0614ed4309f92f06678a215396b8d32da957764f9ec4b172a7ab988ca19198fe"
+    },
+    "full_native_members": {
+      "target": {
+        "bytes": 67705281461,
+        "sha256": "7180e532b82b5e75382a6fbd58a1bc8cf6a7f13e2164413755e563f5c9a05d01"
+      },
+      "tree.json": {
+        "bytes": 16923119,
+        "sha256": "f6ad8f988e1cd157c2041e622519bc0e84888a49243abbf1d94c517382c2cf27"
+      },
+      "target_h": {
+        "bytes": 5667537350,
+        "sha256": "b6c0e37a3236a19c455d1ee559c73758f7191877a4f49315181ea9aa74787102"
+      },
+      "target.dbtype": {
+        "bytes": 4,
+        "sha256": "6d58692645c9d1cfaf13541cbd258f86193ef63c2f1d38f6bbca9617372d7bd6"
+      },
+      "target_h.dbtype": {
+        "bytes": 4,
+        "sha256": "1a1c759509bee274cf02aea46848e86510f1da8d9321e78b61548148d7f3786d"
+      },
+      "target_taxonomy": {
+        "bytes": 34502480,
+        "sha256": "731ec54ac83802b6b986632f7525f1d1b106351d1fc6272b1c93cbac7d2d6f54"
+      },
+      "target_mapping": {
+        "bytes": 5366986953,
+        "sha256": "6b7ff509ecad5234141e17249da1a74a2d22452d1edae6fdbae4fc617091f75d"
+      },
+      "target.lookup": {
+        "bytes": 7890118090,
+        "sha256": "459639d217b5384a02d479264a4decc6b1411c228f021602dd173f92580e93c0"
+      },
+      "target.source": {
+        "bytes": 15,
+        "sha256": "0c93d9ae8171a6377a88bf3e48d070baa597ee0c7d2673a61e67de668bbdec8e"
+      },
+      "target_h.index": {
+        "bytes": 7824758609,
+        "sha256": "6a8d7da488942168b0a7bb0d05996d2a7bc21a2de87c14cc0209429a0102cbc4"
+      },
+      "target.index": {
+        "bytes": 8469272513,
+        "sha256": "df9129b9b06f500c8b308b9f5211bcbd06b612fe495f91a70aad08193dd7e6a7"
+      }
+    },
+    "source_map": {
+      "bytes": 33305681818,
+      "sha256": "7f2862ee56ea4dcbb73df925f55d705b1127f7e4b063fd0b2d60f7e6e4b8b0e6"
+    },
+    "tree_probe": {
+      "bytes": 1517,
+      "sha256": "528bc5fc149575db77caab814bfa40de2f8f2f34f84bc3b1799ebc11368bc8a3"
+    },
+    "E009_query_index": {
+      "bytes": 28487017,
+      "sha256": "2f3f08082c206bdb4501e78eb11d5731705e27a79b27913a4b46851ccb2b90cf"
+    },
+    "original_compiler_exit": {
+      "bytes": 1042,
+      "sha256": "cb8d3d84e7da0717c927e434802d2f60c2ed02d32aa32f0cb75556ba31c188dc"
+    },
+    "original_tree_exit": {
+      "bytes": 954,
+      "sha256": "22f98f1a98fd504694820ec625df19182580b1159dc2d08bf4909e3d2cf117f5"
+    },
+    "recompiled": false,
+    "regenerated_query": false,
+    "original_directories_preserved": true,
+    "epoch": 1795022381.9531846
+  },
+  "new_native_tiny": {
+    "status": "PASS_ACTUAL_NATIVE_RESOURCE_ONLY_TINY",
+    "old_options": [
+      "--lca-mode",
+      "3",
+      "--orf-filter",
+      "1",
+      "--tax-lineage",
+      "0",
+      "--tax-output-mode",
+      "0",
+      "--majority",
+      "0.5",
+      "--vote-mode",
+      "1",
+      "--translation-table",
+      "11",
+      "-s",
+      "2",
+      "-e",
+      "1",
+      "--max-seqs",
+      "300",
+      "--max-accept",
+      "30",
+      "--max-rejected",
+      "5",
+      "--min-length",
+      "30",
+      "--split-mode",
+      "0",
+      "--split-memory-limit",
+      "16G",
+      "--db-load-mode",
+      "2",
+      "--threads",
+      "4"
+    ],
+    "new_options": [
+      "--lca-mode",
+      "3",
+      "--orf-filter",
+      "1",
+      "--tax-lineage",
+      "0",
+      "--tax-output-mode",
+      "0",
+      "--majority",
+      "0.5",
+      "--vote-mode",
+      "1",
+      "--translation-table",
+      "11",
+      "-s",
+      "2",
+      "-e",
+      "1",
+      "--max-seqs",
+      "300",
+      "--max-accept",
+      "30",
+      "--max-rejected",
+      "5",
+      "--min-length",
+      "30",
+      "--split-mode",
+      "0",
+      "--split-memory-limit",
+      "40G",
+      "--db-load-mode",
+      "2",
+      "--threads",
+      "4"
+    ],
+    "raw_and_normalized_exact": true,
+    "queryDB_readback": {
+      "members": {
+        "queryDB_h.dbtype": {
+          "bytes": 4,
+          "sha256": "42f4aeb81c1ef81f771f3de8abca9dcf66901c575530e7672e4b1146474ae650"
+        },
+        "queryDB.source": {
+          "bytes": 14,
+          "sha256": "8af6283784d2c947f6eeee2bb24d634566269d7d43a71be5194fad6183f4fd5a"
+        },
+        "queryDB.dbtype": {
+          "bytes": 4,
+          "sha256": "67abdd721024f0ff4e0b3f4c2fc13bc5bad42d0b7851d456d88d203d15aaa450"
+        },
+        "queryDB_h": {
+          "bytes": 420,
+          "sha256": "2282eca5f60e460126a1ba9f8157b0d6c52e157bf7fe01a25336a9fe7c746b52"
+        },
+        "queryDB.index": {
+          "bytes": 473,
+          "sha256": "df3fd8cc6b63ada6aec7c7426d5613c65df9361fb2925c4a70b3681f38521371"
+        },
+        "queryDB.lookup": {
+          "bytes": 550,
+          "sha256": "6a5b32c169dac51f31565ebf2586d7286277a6bbe9946f66a935f7eccc5c1246"
+        },
+        "queryDB": {
+          "bytes": 105718,
+          "sha256": "2cd114f528a54c6a0d344b4dad05d46cc3e420cf77fb71b6a393eb2859cb24c1"
+        },
+        "queryDB_h.index": {
+          "bytes": 330,
+          "sha256": "5a5db96478f4eecfb61d02c75bfcdcd2ba3a44ab9631aff92f3cef9563bfbb99"
+        }
+      },
+      "readback": {
+        "rows": 35,
+        "canonical_sha256": "77a58f2acc02e483b94da35115a4bf1556c9c3d4df98b370f43ed1d2916e80ae"
+      }
+    },
+    "installed_source": {
+      "bytes": 4999,
+      "sha256": "e687d85d95ac99e5af99b1593acaa1a21c5a679d28ff6d2d973e1eaa5f3dac99"
+    },
+    "source_unchanged": true,
+    "training_repeated": false,
+    "actual_full_reference_qualified": false,
+    "full_corpus_result_invariance_claimed": false,
+    "exact_new_options": [
+      "--lca-mode",
+      "3",
+      "--orf-filter",
+      "1",
+      "--tax-lineage",
+      "0",
+      "--tax-output-mode",
+      "0",
+      "--majority",
+      "0.5",
+      "--vote-mode",
+      "1",
+      "--translation-table",
+      "11",
+      "-s",
+      "2",
+      "-e",
+      "1",
+      "--max-seqs",
+      "300",
+      "--max-accept",
+      "30",
+      "--max-rejected",
+      "5",
+      "--min-length",
+      "30",
+      "--split-mode",
+      "0",
+      "--split-memory-limit",
+      "40G",
+      "--db-load-mode",
+      "2",
+      "--threads",
+      "4"
+    ]
+  },
+  "native_pilot_past_prior_memory_plan_refusal": true,
+  "native_pilot_logs": {
+    "E009/taxonomy.log": {
+      "bytes": 13089,
+      "modified": 1795023589.3346798,
+      "tail": "\nForward frames                         \t1,2,3\nReverse frames                         \t1,2,3\nTranslation table                      \t11\nTranslate orf                          \t0\nUse all table starts                   \tfalse\nOffset of numeric ids                  \t0\nCreate lookup                          \t0\nOverlap between sequences              \t0\nSequence split mode                    \t1\nHeader split mode                      \t0\nChain overlapping alignments           \t0\nMerge query                            \t1\nSearch type                            \t0\nExhaustive search mode                 \tfalse\nFilter results during exhaustive search\t0\nStrand selection                       \t1\nLCA search mode                        \tfalse\nDisk space limit                       \t0\nMPI runner                             \t\nForce restart with latest tmp          \tfalse\nRemove temporary files                 \tfalse\nTranslation mode                       \t0\n\nextractorfs /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/pilot/E009/queryDB /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/pilot/E009/tmp/4015472925868917254/orfs_aa --min-length 30 --max-length 32734 --max-gaps 2147483647 --contig-start-mode 2 --contig-end-mode 2 --orf-start-mode 1 --forward-frames 1,2,3 --reverse-frames 1,2,3 --translation-table 11 --translate 1 --use-all-table-starts 0 --id-offset 0 --create-lookup 0 --threads 4 --compressed 0 -v 3 \n\n[=================================================================] 16.38K 0s 355ms\nTime for merging to orfs_aa_h: 0h 0m 0s 109ms\nTime for merging to orfs_aa: 0h 0m 0s 139ms\nTime for processing: 0h 0m 0s 849ms\nprefilter /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/pilot/E009/tmp/4015472925868917254/orfs_aa /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/database/target /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/pilot/E009/tmp/4015472925868917254/orfs_pref --sub-mat 'aa:blosum62.out,nucl:nucleotide.out' --seed-sub-mat 'aa:VTML80.out,nucl:nucleotide.out' -s 2 -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 1 --split 0 --split-mode 0 --split-memory-limit 40G -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 0 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 3 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 2 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 4 --compressed 0 -v 3 \n\nQuery database size: 473317 type: Aminoacid\nTarget split mode. Searching through 200 splits\nEstimated memory consumption: 29G\nTarget database size: 333384550 type: Aminoacid\nProcess prefiltering step 1 of 200\n\nIndex table k-mer threshold: 163 at k-mer size 7 \nIndex table: counting k-mers\n[=================================================================] 1.87M 25s 175ms\nIndex table: Masked residues: 4947369\nIndex table: fill\n[=================================================================] 1.87M 1m 9s 593ms\nIndex statistics\nEntries:          444372105\nDB size:          12308 MB\nAvg k-mer size:   0.347166\nTop 10 k-mers\n    GPGGKLL\t4970\n    LLGPGKT\t4227\n    GPGGKLA\t3460\n    SGQQRIA\t3444\n    LGNAGTT\t2236\n    IGGAGAA\t2088\n    GGQRVAR\t2056\n    YTGTGKG\t2040\n    PGGTLKA\t2031\n    SGEQRIA\t1986\nTime for index table init: 0h 1m 45s 258ms\nk-mer similarity threshold: 163\nStarting prefiltering scores calculation (step 1 of 200)\nQuery db start 1 to 473317\nTarget db start 1 to 1870418\n[=================================================================] 473.32K 25s 685ms\n\n30.328093 k-mers per position\n362 DB matches per sequence\n0 overflows\n0 sequences passed prefiltering per query sequence\n0 median result list length\n467044 sequences with 0 size result lists\nTime for merging to orfs_pref_tmp_0: 0h 0m 0s 94ms\nTime for merging to orfs_pref_tmp_0_tmp: 0h 0m 0s 67ms\nProcess prefiltering step 2 of 200\n\nIndex table k-mer threshold: 163 at k-mer size 7 \nIndex table: counting k-mers\n[=================================================================] 1.91M 20s 867ms\nIndex table: Masked residues: 5114652\nIndex table: fill\n[=================================================================] 1.91M 1m 6s 136ms\nIndex statistics\nEntries:          442484072\nDB size:          12297 MB\nAvg k-mer size:   0.345691\nTop 10 k-mers\n    GPGGKLL\t4983\n    LLGPGKT\t4116\n    SGQQRIA\t3740\n    GPGGKLA\t3707\n    LGNAGTT\t2449\n    VGGAGAA\t2287\n    GQQVARA\t2094\n    GLGNGKT\t2083\n    GGQRVAR\t2069\n    FGLPNGK\t2034\nTime for index table init: 0h 1m 36s 831ms\nk-mer similarity threshold: 163\nStarting prefiltering scores calculation (step 2 of 200)\nQuery db start 1 to 473317\nTarget db start 1870419 to 3784068\n[=================================================================] 473.32K 25s 659ms\n\n30.328093 k-mers per position\n360 DB matches per sequence\n0 overflows\n0 sequences passed prefiltering per query sequence\n0 median result list length\n467007 sequences with 0 size result lists\nTime for merging to orfs_pref_tmp_1: 0h 0m 0s 88ms\nTime for merging to orfs_pref_tmp_1_tmp: 0h 0m 0s 66ms\nProcess prefiltering step 3 of 200\n\nIndex table k-mer threshold: 163 at k-mer size 7 \nIndex table: counting k-mers\n[=================================================================] 1.93M 21s 467ms\nIndex table: Masked residues: 5251845\nIndex table: fill\n[=================================================================] 1.93M 1m 26s 140ms\nIndex statistics\nEntries:          443719920\nDB size:          12304 MB\nAvg k-mer size:   0.346656\nTop 10 k-mers\n    GPGGKLL\t4776\n    LLGPGKT\t3958\n    GPGGKLA\t3536\n    SGQQRIA\t3425\n    LGNAGTT\t2283\n    VGGAGAA\t2157\n    GLGNGKT\t2063\n    YTGTGKG\t2060\n    SGEQRIA\t2046\n    IGGAGAA\t2008\nTime for index table init: 0h 2m 1s 181ms\nk-mer similarity threshold: 163\nStarting prefiltering scores calculation (step 3 of 200)\nQuery db start 1 to 473317\nTarget db start 3784069 to 5717608\n[=================================================================] 473.32K 36s 663ms\n\n30.328093 k-mers per position\n360 DB matches per sequence\n0 overflows\n0 sequences passed prefiltering per query sequence\n0 median result list length\n466851 sequences with 0 size result lists\nTime for merging to orfs_pref_tmp_2: 0h 0m 0s 131ms\nTime for merging to orfs_pref_tmp_2_tmp: 0h 0m 0s 72ms\nProcess prefiltering step 4 of 200\n\nIndex table k-mer threshold: 163 at k-mer size 7 \nIndex table: counting k-mers\n[=================================================================] 1.94M 21s 331ms\nIndex table: Masked residues: 5287112\nIndex table: fill\n[=================================================================] 1.94M 1m 7s 632ms\nIndex statistics\nEntries:          443764166\nDB size:          12304 MB\nAvg k-mer size:   0.346691\nTop 10 k-mers\n    GPGGKLL\t4496\n    LLGPGKT\t3868\n    GPGGKLA\t3488\n    SGQQRIA\t3465\n    LGNAGTT\t2338\n    SGEQRIA\t2198\n    YTGTGKG\t2189\n    FGLPNGK\t2108\n    VGGAGAA\t2041\n    GLGNGKT\t1956\nTime for index table init: 0h 1m 41s 580ms\nk-mer similarity threshold: 163\nStarting prefiltering scores calculation (step 4 of 200)\nQuery db start 1 to 473317\nTarget db start 5717609 to 7653658\n[=================================================================] 473.32K 25s 854ms\n\n30.328093 k-mers per position\n359 DB matches per sequence\n0 overflows\n0 sequences passed prefiltering per query sequence\n0 median result list length\n466877 sequences with 0 size result lists\nTime for merging to orfs_pref_tmp_3: 0h 0m 0s 90ms\nTime for merging to orfs_pref_tmp_3_tmp: 0h 0m 0s 70ms\nProcess prefiltering step 5 of 200\n\nIndex table k-mer threshold: 163 at k-mer size 7 \nIndex table: counting k-mers\n[============================================"
+    },
+    "E009/createdb.reuse.json": {
+      "bytes": 1784,
+      "modified": 1795023008.7794087,
+      "tail": "{\n  \"status\": \"REUSED_ACCEPTED_NATIVE_QUERY_DB_NOT_RECREATED\",\n  \"source\": \"/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/compiler-20261118T145929Z-35439f0/pilot/E009\",\n  \"original_createdb_exit\": {\n    \"bytes\": 569,\n    \"sha256\": \"f14180430aae27d1321554cfedb1e325622b03bf761d6b3efe068742f55dfd45\"\n  },\n  \"members\": {\n    \"queryDB_h.dbtype\": {\n      \"bytes\": 4,\n      \"sha256\": \"42f4aeb81c1ef81f771f3de8abca9dcf66901c575530e7672e4b1146474ae650\"\n    },\n    \"queryDB.source\": {\n      \"bytes\": 14,\n      \"sha256\": \"8af6283784d2c947f6eeee2bb24d634566269d7d43a71be5194fad6183f4fd5a\"\n    },\n    \"queryDB.dbtype\": {\n      \"bytes\": 4,\n      \"sha256\": \"67abdd721024f0ff4e0b3f4c2fc13bc5bad42d0b7851d456d88d203d15aaa450\"\n    },\n    \"queryDB_h\": {\n      \"bytes\": 196608,\n      \"sha256\": \"5888ef1a3d0c6d3615400fcb28c6d469ef8f69312dcb2ec182833a24db7e0098\"\n    },\n    \"queryDB.index\": {\n      \"bytes\": 297674,\n      \"sha256\": \"8fa0042eb747bd5611cce4478e5cdc67dc1cfa6cfc86def5b11aec6ebc5b2f84\"\n    },\n    \"queryDB.lookup\": {\n      \"bytes\": 300186,\n      \"sha256\": \"e5e372b7e6b970b682d24b885146f163133fe58f4a5d3faac4b5e6280561c7a0\"\n    },\n    \"queryDB\": {\n      \"bytes\": 25679101,\n      \"sha256\": \"23fbb85bc9f30fe55fc9b9d5bc4ec2d2f075e1053b1e59cb5d494764cb4a1937\"\n    },\n    \"queryDB_h.index\": {\n      \"bytes\": 241772,\n      \"sha256\": \"4efe88aaf5d551dc6694b461a7f9c92a56c6f5542526cf5746cd5f730864fd66\"\n    }\n  },\n  \"readback\": {\n    \"rows\": 16384,\n    \"canonical_sha256\": \"a9ef44d3726e55e2e2a698c4d6543313f36a3cf97a939ae9ebc348f8fc9ea739\"\n  },\n  \"full_query_index\": {\n    \"bytes\": 28487017,\n    \"sha256\": \"2f3f08082c206bdb4501e78eb11d5731705e27a79b27913a4b46851ccb2b90cf\"\n  },\n  \"failed_taxonomy_internal_ORFs_not_admitted\": true,\n  \"epoch\": 1795023008.780035\n}\n"
+    },
+    "E009/query-readback.log": {
+      "bytes": 605,
+      "modified": 1795023007.9644113,
+      "tail": "convert2fasta /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/compiler-20261118T145929Z-35439f0/pilot/E009/queryDB /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/pilot/E009/old-query-readback.fna \n\nMMseqs Version:\t8cc5ce367b5638c4306c2d7cfc652dd099a4643f\nUse header DB\tfalse\nVerbosity    \t3\n\nStart writing file to /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/pilot/E009/old-query-readback.fna\nTime for processing: 0h 0m 0s 52ms\n"
+    }
+  },
+  "processes": [
+    {
+      "pid": 1943,
+      "command": "/usr/bin/python3 -I -B /srv/dl_binner/repo/scripts/e037_phase.py --config /srv/dl_binner/experiments/e037/pilot-20261118T170206Z-8f05d0f/config.json ",
+      "stat": "1943 (python3) S 1 1943 1943 0 -1 4194560 7528 713662 0 2722 12457 6401 14212 10121 20 0 2 0 4673 117288960 7733 18446744073709551615 4325376 7352253 140724628228688 0 0 0 0 16781312 8194 0 0 0 17 0 0 0 0 0 0 10653128 12216448 617635840 140724628229544 140724628229693 140724628229693 140724628230119 0\n",
+      "fds": []
+    },
+    {
+      "pid": 2859,
+      "command": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/env/bin/python -I -B /srv/dl_binner/repo/scripts/e037_classify.py --action pilot --binary /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/classifier/mmseqs/bin/mmseqs --database /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/database/database.json --fasta /srv/dl_binner/experiments/e009/data-stage-v1/parts/assembly/megahit/final.contigs.fa --features /srv/dl_binner/experiments/e011/phase-20261017T005141Z-ab80312/restore/candidate/features/features.npz --query-cache /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/query-cache/E009 --output /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/pilot/E009 --resource-repair --reuse-createdb /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/compiler-20261118T145929Z-35439f0/pilot/E009 ",
+      "stat": "2859 (python) S 1943 2859 2859 0 -1 4194304 49848 432 5 0 8492 9902 1 4 20 0 4 0 101482 307990528 31298 18446744073709551615 108728979816448 108728981879949 140731405680992 0 0 0 0 16781312 2 0 0 0 17 7 0 0 0 0 0 108728982906800 108728983128928 108729441570816 140731405682520 140731405683587 140731405683587 140731405684642 0\n",
+      "fds": []
+    },
+    {
+      "pid": 3190,
+      "command": "/bin/sh -e /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/pilot/E009/tmp/4015472925868917254/taxpercontig.sh /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/pilot/E009/queryDB /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/database/target /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/pilot/E009/taxa /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/pilot/E009/tmp/4015472925868917254 ",
+      "stat": "3190 (taxpercontig.sh) S 2859 2859 2859 0 -1 4194304 194 30837 0 0 0 0 163 30 20 0 1 0 164147 2883584 436 18446744073709551615 106007335895040 106007335979037 140721683705968 0 0 0 0 0 65538 1 0 0 17 4 0 0 0 0 0 106007336005072 106007336010272 106008325345280 140721683713801 140721683714529 140721683714529 140721683717969 0\n",
+      "fds": []
+    },
+    {
+      "pid": 3195,
+      "command": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/classifier/mmseqs/bin/mmseqs prefilter /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/pilot/E009/tmp/4015472925868917254/orfs_aa /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/database/target /srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/pilot/E009/tmp/4015472925868917254/orfs_pref --sub-mat b64:YWE6Ymxvc3VtNjIub3V0LG51Y2w6bnVjbGVvdGlkZS5vdXQ= --seed-sub-mat b64:YWE6VlRNTDgwLm91dCxudWNsOm51Y2xlb3RpZGUub3V0 -s 2 -k 0 --target-search-mode 0 --k-score seq:2147483647,prof:2147483647 --alph-size aa:21,nucl:5 --max-seq-len 65535 --max-seqs 1 --split 0 --split-mode 0 --split-memory-limit 40G -c 0 --cov-mode 0 --comp-bias-corr 1 --comp-bias-corr-scale 1 --diag-score 0 --exact-kmer-matching 0 --mask 1 --mask-prob 0.9 --mask-lower-case 0 --mask-n-repeat 0 --min-ungapped-score 3 --add-self-matches 0 --spaced-kmer-mode 1 --db-load-mode 2 --pca substitution:1.100,context:1.400 --pcb substitution:4.100,context:5.800 --threads 4 --compressed 0 -v 3 ",
+      "stat": "3195 (mmseqs) R 3190 2859 2859 0 -1 4194304 17895129 0 7074 0 208717 4381 0 0 20 0 4 0 164233 87583170560 4750931 18446744073709551615 4198400 11625133 140735251943456 0 0 0 0 0 0 0 0 0 17 6 0 0 0 0 0 20567776 20646448 316411904 140735251950870 140735251952097 140735251952097 140735251955604 0\n",
+      "fds": []
+    }
+  ],
+  "memory_events": "low 0\nhigh 0\nmax 14190\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+  "memory_stat": {
+    "anon": 19291930624,
+    "file": 19260039168,
+    "kernel": 63578112,
+    "pagetables": 38944768,
+    "file_mapped": 293527552
+  },
+  "filesystem_free_GiB": {
+    "/srv/dl_binner": 26.36418914794922,
+    "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f": 363.2126235961914
+  },
+  "science_completed": false,
+  "community_fits_admitted": false,
+  "classifier_pilot_exit_pending": true,
+  "full_classification_and_actual_view_schedule_pending": true,
+  "quality_result": "NOT_ASSESSED",
+  "science_deadline_epoch": 1795271903.72,
+  "provider_STOP_epoch": 1795272712.03,
+  "active_review": "2026-11-26T00:00:00+01:00",
+  "automatic_tail": "2026-12-03T00:00:00+01:00",
+  "clock_extended": false,
+  "resource_increase": false,
+  "reference_compiler_or_tree_probe_repeated": false,
+  "old_failed_journals_preserved": true,
+  "observation": {
+    "bytes": 245361,
+    "sha256": "2a91d10e6e919f82744a55a2cf4ef61ae5be681642d12303d9218037a1e1a6d4"
+  },
+  "read_only_transport_failure_preserved": {
+    "bytes": 1383,
+    "sha256": "e5dab7a4bc5b701b747bc2715020395917e06a61352cf0e411ef37c2b3b86eaf"
+  },
+  "native_memory_units_source": {
+    "URL": "https://github.com/soedinglab/MMseqs2/blob/8cc5ce367b5638c4306c2d7cfc652dd099a4643f/src/commons/ByteParser.h",
+    "Git_blob": "264dc2089303cc0408130063d5be15bed4d0d573",
+    "G_bytes": 1073741824
+  },
+  "next_decision": "Complete the unchanged conditional taxonomy comparison under native memory, full-schedule and return gates before another architecture decision",
+  "control_refresh_refusal": {
+    "bytes": 372,
+    "sha256": "f9cd46df9eadcc7841ac45cd8697756b243f0d476d8c3617bbd34f7ef1af3102"
+  },
+  "progress_observations": [
+    {
+      "path": "artifacts/e037-native-taxonomy/pilot-launch-20261118/observe-1795021506741087000/observation.json",
+      "binding": {
+        "bytes": 205578,
+        "sha256": "3dbd2e41a69d0c80ec9f09a061a3d42c78fa68bc5d7437bc178c0af7835617c1"
+      },
+      "checked_epoch": 1795021510.2801087
+    },
+    {
+      "path": "artifacts/e037-native-taxonomy/pilot-launch-20261118/observe-1795021654691944000/observation.json",
+      "binding": {
+        "bytes": 211822,
+        "sha256": "cf1958f30434a272aa9ffdeb16422c5afd1789c7e3edba117e9838f1c631172c"
+      },
+      "checked_epoch": 1795021659.0223014
+    },
+    {
+      "path": "artifacts/e037-native-taxonomy/pilot-launch-20261118/observe-1795021934331477000/observation.json",
+      "binding": {
+        "bytes": 214986,
+        "sha256": "32cd7b0083ba31103649f8835927bbebc8f77ab4197098245599f30c4c922ca0"
+      },
+      "checked_epoch": 1795021940.1701534
+    },
+    {
+      "path": "artifacts/e037-native-taxonomy/pilot-launch-20261118/observe-1795022268932231000/observation.json",
+      "binding": {
+        "bytes": 214996,
+        "sha256": "0e70965ebe1393390fab5a0e44e1bacca167c87aa5de2e11a70939db548109bc"
+      },
+      "checked_epoch": 1795022274.746614
+    },
+    {
+      "path": "artifacts/e037-native-taxonomy/pilot-launch-20261118/observe-1795022355816534000/observation.json",
+      "binding": {
+        "bytes": 215014,
+        "sha256": "49efac269cc61dd753048424c00c8104f9deaf97f4240ac792eb10d79b8deeb5"
+      },
+      "checked_epoch": 1795022360.4354644
+    },
+    {
+      "path": "artifacts/e037-native-taxonomy/pilot-launch-20261118/observe-1795022510427038000/observation.json",
+      "binding": {
+        "bytes": 230759,
+        "sha256": "a6b4efdef162d2c329ab94f1b2d598a80c91803ad94e5750b7fd7eeccede0d36"
+      },
+      "checked_epoch": 1795022515.1586833
+    },
+    {
+      "path": "artifacts/e037-native-taxonomy/pilot-launch-20261118/observe-1795022705654404000/observation.json",
+      "binding": {
+        "bytes": 231612,
+        "sha256": "a21f998cb6a72ee3ec5b5db786072b45e676b994ba85f96c28f2f040e6ccacae"
+      },
+      "checked_epoch": 1795022711.424569
+    },
+    {
+      "path": "artifacts/e037-native-taxonomy/pilot-launch-20261118/observe-1795022909343761000/observation.json",
+      "binding": {
+        "bytes": 231618,
+        "sha256": "28549f7327b0ab9096bf9d06dfceecb89f537111b6aeb8cb2270a905c283b58e"
+      },
+      "checked_epoch": 1795022914.294342
+    },
+    {
+      "path": "artifacts/e037-native-taxonomy/pilot-launch-20261118/observe-1795023084026800000/observation.json",
+      "binding": {
+        "bytes": 245247,
+        "sha256": "53662a0492530d7d8bd38594fe7b91a8c68a88390b057a70e58dca11e51c657d"
+      },
+      "checked_epoch": 1795023088.5574644
+    },
+    {
+      "path": "artifacts/e037-native-taxonomy/pilot-launch-20261118/observe-1795023223805220000/observation.json",
+      "binding": {
+        "bytes": 245266,
+        "sha256": "6060871addaf56de636ba3d57a97240fe71f01a792c054625a693ca108852fa4"
+      },
+      "checked_epoch": 1795023229.487087
+    },
+    {
+      "path": "artifacts/e037-native-taxonomy/pilot-launch-20261118/observe-1795023582917305000/observation.json",
+      "binding": {
+        "bytes": 245361,
+        "sha256": "2a91d10e6e919f82744a55a2cf4ef61ae5be681642d12303d9218037a1e1a6d4"
+      },
+      "checked_epoch": 1795023589.470531
+    }
+  ]
+}

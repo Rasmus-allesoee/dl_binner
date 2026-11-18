@@ -1,6 +1,24 @@
 # Google Cloud workspace operations
 
-## Current E037 pilot repair, November 18
+## Current E037 repaired native pilot, November 18
+
+[Live proof](../experiments/E037-native-taxonomy/pilot-observed.json) records
+`pilot-20261118T170206Z-8f05d0f`, exact source `8f05d0f`, nine fresh zero exits and
+strict passed database/probe/query/setup reuse. The native full-reference memory
+plan passes under 40 GiB/52 GB; index/scoring progresses into split 5 of 200.
+No full classifier/fit/quality completion is inferred. Fresh current-boot/process
+watcher/OOM/normal/crash tests and independent provider STOP verify; no OOM event.
+
+Same existing highmem-8/64 GiB and 30/300/512 GiB disk IDs; one VM/three disks,
+no snapshots/reserved addresses. Science deadline November 21 at 15:38:23.720
+Copenhagen and actual STOP 15:51:52.030 retain the same common clock. November
+26 active review / December 3 tail remain. [Current allocation estimate](../experiments/E037-native-taxonomy/pilot-running-cost.json)
+and [fresh coverage](../experiments/E037-native-taxonomy/pilot-cost.json) retain
+$60 / approximately $53.45 complete upper and separate $35 pending / $10 original
+preservation. Required cache is not disposable; later release follows delivery
+and preservation review. Original stopped configuration is restored afterward.
+
+## Inspected E037 pilot repair prerequisites, November 18
 
 [Closed inspection](../experiments/E037-native-taxonomy/pilot-failed-observed.json)
 independently verifies the failed compiler phase's shutdown and complete evidence.
