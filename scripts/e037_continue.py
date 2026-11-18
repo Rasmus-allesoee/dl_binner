@@ -93,12 +93,16 @@ def config_value(i, f, old):
              original_config=lock['original_config'], failed_config=lock['failed_config'],
              original_plan=lock['original_plan'], renewal=binding(EXP / 'compiler-schedule.json'),
              current_vm_start_epoch=i['vm_start_epoch'], provider_seconds=i['provider_seconds'])
-    return dict(old, root=i['root'], source_commit=i['source'], operations_source=i['source'],
+    value=dict(old, root=i['root'], source_commit=i['source'], operations_source=i['source'],
         vm_start_epoch=t, review_deadline_epoch=t+l['seconds'], provider_deadline_epoch=i['vm_start_epoch']+i['provider_seconds'],
         setup_deadline_epoch=i['vm_start_epoch']+3600, service_name=i['service_name'], archive_prefix=i['archive_prefix'],
         plan=i['root']+'/science-plan.json', financial=f, limits=l,
         task_filesystem=ORIGINAL+'/task/continuations/'+i['phase'],
         compiler_recovery=r)
+    if (EXP/'pilot-repair-lock.json').exists():
+        value['pilot_recovery']=dict(repair_lock=binding(EXP/'pilot-repair-lock.json'),
+            reuse_lock=binding(EXP/'pilot-reuse-lock.json'))
+    return value
 
 
 def host(i, c):
@@ -161,7 +165,7 @@ def start(output, use_running=False):
     source = subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip()
     if subprocess.check_output(['git','status','--porcelain','--untracked-files=no'],cwd=ROOT,text=True).strip()or f['source_transport']['source']!=source or (out/'identity.json').exists():
         raise ValueError('Fresh attempt and exact clean private source required')
-    phase = 'compiler-'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')+'-'+source[:7]
+    phase = ('pilot-' if (EXP/'pilot-repair-lock.json').exists()else 'compiler-')+datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')+'-'+source[:7]
     clock=json.loads((EXP/'compiler-clock.json').read_text());seconds=int(clock['provider_upper_epoch']-time.time()-120)
     if seconds < 3600:raise TimeoutError('Recorded common continuation clock exhausted')
     i = dict(source=source,repo=old['repo'],phase=phase,root='/srv/dl_binner/experiments/e037/'+phase,user=old['user'],

@@ -1,6 +1,25 @@
 # E037 operations
 
-## Current supervised compiler continuation, November 18
+## Compiler inspected: passed database; classifier resource repair
+
+[Closed inspection](pilot-failed-observed.json) verifies TERMINATED, parent exit
+1 and matching watchdog, complete archive/delivery and all 692 member bytes.
+Full 333,384,550-row compiler/native database and full-tree probe pass and are
+reusable. E009's first full-reference pilot failed in its memory planner; Oral
+pilot/full classification/fits/quality were not run. No MAG result exists.
+[Pinned diagnosis/prospective repair](pilot-repair.md) changes only the native
+memory allowance 16G → 40G inside the same 52 GB cap and source-bound accounting
+of target-only index time. Exact passed database/probe/query reuse replaces any
+repeat compiler/build/fit. All failures and scientific criteria remain immutable.
+
+[Fresh complete costs](pilot-cost.json): failed phase 49.54 allocation minutes /
+$0.303 CPU/RAM/IP; about $53.45 full all-attempt upper under the same $60. Same
+existing VM/disks, November 18 common clock, November 21 science/STOP, November
+26 review / December 3 tail. Full Linux pilot and schedule remain required before
+conditional community work. Current continuation evidence will be linked here
+after actual release; stopped state is not assumed success.
+
+## Historical supervised compiler handoff, November 18 — later failed
 
 [Verified live handoff](compiler-observed.json) binds phase `compiler-20261118T145929Z-35439f0`, native exact
 source `35439f0`, eight fresh zero exits and two verified-reused setup targets.

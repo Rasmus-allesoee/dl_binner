@@ -1,0 +1,335 @@
+{
+  "status": "VERIFIED_FAILED_MEMORY_PLANNER_NO_COMMUNITY_RESULT",
+  "phase": "compiler-20261118T145929Z-35439f0",
+  "executed_source": "35439f0ac70cef753ef7528d0aa512cceeec0ce8",
+  "checked_epoch": 1795020929.397024,
+  "GCP": {
+    "status": "TERMINATED",
+    "last_start": "2026-11-18T06:59:54.455-08:00",
+    "last_stop": "2026-11-18T07:49:26.714-08:00",
+    "provider": {
+      "bytes": 33511,
+      "sha256": "53e23a55707069e10a7666eef063c058d4a5b091e23568653380ca18b6dc5b15"
+    }
+  },
+  "guest": {
+    "bytes": 347,
+    "sha256": "b9964a3d1d4b27393e5fda83f43b009c151b040ce0b5af9fba45712358d0abb3"
+  },
+  "global_status": "FAILED",
+  "science_completed": false,
+  "parent": {
+    "kind": "systemd_main_process_actual_exit",
+    "source": "35439f0ac70cef753ef7528d0aa512cceeec0ce8",
+    "root": "/srv/dl_binner/experiments/e037/compiler-20261118T145929Z-35439f0",
+    "systemd": {
+      "SERVICE_RESULT": "exit-code",
+      "EXIT_CODE": "exited",
+      "EXIT_STATUS": "1"
+    },
+    "numeric_exit_code": 1,
+    "systemd_reports_success": false,
+    "scientific_success_inferred": false,
+    "epoch": 1795016814.3928394,
+    "boot_id": "bbf17cdb-254d-4056-b539-698a9cddc20e",
+    "config": {
+      "bytes": 7641,
+      "sha256": "e8cb95ede2f7327d31d361a3ed5047f030c9535cc1ab4368153c867dd63db638"
+    },
+    "started": {
+      "pid": 1934,
+      "identity": {
+        "pid": 1934,
+        "start_ticks": 6457,
+        "command_sha256": "406a00f41dafa81ddd9dfe3a8b95fbee7dfbf125057d1242cc35c4c92ea8b0e4"
+      },
+      "epoch": 1795014072.7893465
+    }
+  },
+  "watchdog": {
+    "bytes": 4031,
+    "sha256": "a5d939ec2af752d3a404082e4a6d93237e373774066d5195264092478b8ca158"
+  },
+  "archive": {
+    "uri": "gs://dl-binner-archive-167650584170/e037/compiler-20261118T145929Z-35439f0/comparison/slice-000/e033-evidence.tar.gz",
+    "generation": "1795016811978753",
+    "bytes": 34814190,
+    "sha256": "03dd6d0f137c331a7192f0096338ce3d484f5978a73f5391e63cb8cf4eba8bc2"
+  },
+  "physical_members": 692,
+  "aliases": 0,
+  "complete_object_integrity": {
+    "closed-delivery-tail.json": {
+      "generation": "1795016813891171",
+      "bytes": 343,
+      "sha256": "e42204b1961e3861b8ee9e985db01b171931175ef8523e8d4e6acf6c6a07bac7",
+      "MD5_verified": true,
+      "server_CRC32C": "zaEQBg=="
+    },
+    "comparison/collection.json": {
+      "generation": "1795016810609749",
+      "bytes": 3620,
+      "sha256": "23a28a9b23c6d07a626268a8d24b4b35251c2f82b514b68a2a008c7528a54196",
+      "MD5_verified": true,
+      "server_CRC32C": "FQELwA=="
+    },
+    "comparison/global-inventory.json": {
+      "generation": "1795016810880365",
+      "bytes": 123809,
+      "sha256": "29d551fe89d8eaf8259385174305fafb241dc238eeefbcdb87a6abd75d302ee8",
+      "MD5_verified": true,
+      "server_CRC32C": "oXhSbg=="
+    },
+    "comparison/inventory.json": {
+      "generation": "1795016811123687",
+      "bytes": 123809,
+      "sha256": "29d551fe89d8eaf8259385174305fafb241dc238eeefbcdb87a6abd75d302ee8",
+      "MD5_verified": true,
+      "server_CRC32C": "oXhSbg=="
+    },
+    "comparison/slice-000/collection.json": {
+      "generation": "1795016811395614",
+      "bytes": 296,
+      "sha256": "7264c3c0250995b2f6387a3d21f47b53ab3da34b209392783aba12ec9cd86734",
+      "MD5_verified": true,
+      "server_CRC32C": "XWbOCg=="
+    },
+    "comparison/slice-000/e033-evidence.tar.gz": {
+      "generation": "1795016811978753",
+      "bytes": 34814190,
+      "sha256": "03dd6d0f137c331a7192f0096338ce3d484f5978a73f5391e63cb8cf4eba8bc2",
+      "MD5_verified": true,
+      "server_CRC32C": "JCcyzQ=="
+    },
+    "comparison/slice-000/e033-evidence.tar.gz.sha256": {
+      "generation": "1795016812913833",
+      "bytes": 87,
+      "sha256": "a65d8ca0e2fcfb8517e64d49e77ac9cdd3581d20889098d466810f9f552e5569",
+      "MD5_verified": true,
+      "server_CRC32C": "dXST8Q=="
+    },
+    "comparison/slice-000/inventory.json": {
+      "generation": "1795016813143191",
+      "bytes": 123885,
+      "sha256": "83e34c267957ae81d2acf86336524d63753bd8727952c4618fd3ae49a2577d91",
+      "MD5_verified": true,
+      "server_CRC32C": "f+knSw=="
+    },
+    "completion.json": {
+      "generation": "1795016813628606",
+      "bytes": 24244,
+      "sha256": "988e9f6673c4cd468f1c6a72f54f5405a235ad1b420ef6c217f3ffdfd7b2b2f9",
+      "MD5_verified": true,
+      "server_CRC32C": "1nr2oQ=="
+    },
+    "filesystem.jsonl": {
+      "generation": "1795016813403805",
+      "bytes": 143205,
+      "sha256": "f6dc08170230c4ac7c9719fd1662eba6975d7d9bbdd7d466dbd8b230bd4eada6",
+      "MD5_verified": true,
+      "server_CRC32C": "XXGVGg=="
+    },
+    "parent-exit-delivery.json": {
+      "generation": "1795016815082781",
+      "bytes": 631,
+      "sha256": "fd0405e705d77fde06e8405df99f06332a6edb6a965f34be823b623d99fcf622",
+      "MD5_verified": true,
+      "server_CRC32C": "50XYnA=="
+    },
+    "parent-exit.json": {
+      "generation": "1795016814586381",
+      "bytes": 694,
+      "sha256": "57b095ae935ed3a89940fdface7f521565bbe32b9e7b3e2f68b7dc387e27a78d",
+      "MD5_verified": true,
+      "server_CRC32C": "gDda1g=="
+    },
+    "parent-terminal.log": {
+      "generation": "1795016814831504",
+      "bytes": 52952,
+      "sha256": "c3227e5208ed74fe528a9a672145424085056e2782e7519df5a8386068dee55e",
+      "MD5_verified": true,
+      "server_CRC32C": "QzylVA=="
+    },
+    "watchdog-exit.json": {
+      "generation": "1795016883116378",
+      "bytes": 4031,
+      "sha256": "a5d939ec2af752d3a404082e4a6d93237e373774066d5195264092478b8ca158",
+      "MD5_verified": true,
+      "server_CRC32C": "rptT6Q=="
+    }
+  },
+  "all_members_aliases_global_union_verified": true,
+  "executed_source_members": 590,
+  "source_members_byte_equal_Git": true,
+  "stages": [
+    {
+      "stage": "owned-package-install",
+      "status": "REUSED_ACCEPTED_NOT_EXECUTED",
+      "exit_code": 0,
+      "wall_seconds": 2.229219299999997,
+      "peak_sampled_rss_bytes": 96423936,
+      "stop_reason": null
+    },
+    {
+      "stage": "complete-native-runtime",
+      "status": "ACTUAL_EXIT",
+      "exit_code": 0,
+      "wall_seconds": 23.452642877000002,
+      "peak_sampled_rss_bytes": 318226432,
+      "stop_reason": null
+    },
+    {
+      "stage": "native-library-and-version",
+      "status": "ACTUAL_EXIT",
+      "exit_code": 0,
+      "wall_seconds": 0.4892350530000016,
+      "peak_sampled_rss_bytes": 71208960,
+      "stop_reason": null
+    },
+    {
+      "stage": "unchanged-taxonomy-loss-contracts",
+      "status": "ACTUAL_EXIT",
+      "exit_code": 0,
+      "wall_seconds": 1.9998745120000052,
+      "peak_sampled_rss_bytes": 238489600,
+      "stop_reason": null
+    },
+    {
+      "stage": "actual-native-tiny",
+      "status": "REUSED_ACCEPTED_NOT_EXECUTED",
+      "exit_code": 0,
+      "wall_seconds": 79.095673001,
+      "peak_sampled_rss_bytes": 981204992,
+      "stop_reason": null
+    },
+    {
+      "stage": "actual-sparse-production-null",
+      "status": "ACTUAL_EXIT",
+      "exit_code": 0,
+      "wall_seconds": 0.7041457579999957,
+      "peak_sampled_rss_bytes": 71258112,
+      "stop_reason": null
+    },
+    {
+      "stage": "actual-linux-ordered-compiler-tiny",
+      "status": "ACTUAL_EXIT",
+      "exit_code": 0,
+      "wall_seconds": 0.48095121000000063,
+      "peak_sampled_rss_bytes": 74584064,
+      "stop_reason": null
+    },
+    {
+      "stage": "original-inputs-before",
+      "status": "ACTUAL_EXIT",
+      "exit_code": 0,
+      "wall_seconds": 37.942826876,
+      "peak_sampled_rss_bytes": 54001664,
+      "stop_reason": null
+    },
+    {
+      "stage": "restore-bootstrap",
+      "status": "ACTUAL_EXIT",
+      "exit_code": 0,
+      "wall_seconds": 2.4315485829999943,
+      "peak_sampled_rss_bytes": 55111680,
+      "stop_reason": null
+    },
+    {
+      "stage": "restore-baseline",
+      "status": "ACTUAL_EXIT",
+      "exit_code": 0,
+      "wall_seconds": 3.298551666999998,
+      "peak_sampled_rss_bytes": 55185408,
+      "stop_reason": null
+    },
+    {
+      "stage": "full-reference-ordered-compiler",
+      "status": "ACTUAL_EXIT",
+      "exit_code": 0,
+      "wall_seconds": 2136.963184267,
+      "peak_sampled_rss_bytes": 171630592,
+      "stop_reason": null
+    },
+    {
+      "stage": "native-full-tree-loss-and-state",
+      "status": "ACTUAL_EXIT",
+      "exit_code": 0,
+      "wall_seconds": 12.506274016000134,
+      "peak_sampled_rss_bytes": 576061440,
+      "stop_reason": null
+    },
+    {
+      "stage": "full-database-pilot-E009",
+      "status": "ACTUAL_EXIT",
+      "exit_code": 1,
+      "wall_seconds": 444.35374886599993,
+      "peak_sampled_rss_bytes": 16608776192,
+      "stop_reason": null
+    },
+    {
+      "stage": "original-inputs-after",
+      "status": "ACTUAL_EXIT",
+      "exit_code": 0,
+      "wall_seconds": 45.76605345100006,
+      "peak_sampled_rss_bytes": 53600256,
+      "stop_reason": null
+    },
+    {
+      "stage": "verify-reused-bootstrap",
+      "status": "ACTUAL_EXIT",
+      "exit_code": 0,
+      "wall_seconds": 3.307183602999885,
+      "peak_sampled_rss_bytes": 54677504,
+      "stop_reason": null
+    },
+    {
+      "stage": "verify-reused-baseline",
+      "status": "ACTUAL_EXIT",
+      "exit_code": 0,
+      "wall_seconds": 4.138406052999926,
+      "peak_sampled_rss_bytes": 54427648,
+      "stop_reason": null
+    }
+  ],
+  "compiler": {
+    "rows": 333384550,
+    "proteins": 333384550,
+    "provided_genomes": 113104,
+    "ordered_join_passed": true,
+    "original_full_input_hashes_passed": true,
+    "native_createtaxdb_exit": 0,
+    "complete_native_database": {
+      "bytes": 1843,
+      "sha256": "0614ed4309f92f06678a215396b8d32da957764f9ec4b172a7ab988ca19198fe"
+    }
+  },
+  "passed_hierarchy_probe": {
+    "bytes": 1517,
+    "sha256": "528bc5fc149575db77caab814bfa40de2f8f2f34f84bc3b1799ebc11368bc8a3"
+  },
+  "failure": {
+    "stage": "full-database-pilot-E009",
+    "native_taxonomy_exit": 1,
+    "native_taxonomy_seconds": 19.927654399999938,
+    "reason": "Native planner cannot fit irreducible full-reference terms after resident DBReader subtraction",
+    "kernel_OOM_claimed": false,
+    "raw_log": {
+      "bytes": 8133,
+      "sha256": "0f82541c15833d92979fa2c7c40437305005ecfbeb456f6f605617f3952cfb99"
+    }
+  },
+  "not_run": [
+    "Oral pilot",
+    "complete community classification",
+    "actual annotation/crop cache",
+    "31 dispatch community workflow",
+    "adapter fit",
+    "MAG quality diagnostics"
+  ],
+  "original_inputs_after_verified": true,
+  "original_restores_after_verified": true,
+  "collection_upload_readback_and_terminal_delivered": true,
+  "biological_disposition": "NOT_ASSESSED",
+  "local_verified_root": "artifacts/e037-native-taxonomy/inspection-20261118-compiler",
+  "local_free_bytes": 12694134784
+}

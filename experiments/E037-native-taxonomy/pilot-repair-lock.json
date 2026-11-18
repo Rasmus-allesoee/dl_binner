@@ -1,0 +1,89 @@
+{
+  "kind": "Prospective full-reference native memory/resource and verified passed-target reuse overlay",
+  "parent_commit": "d817ffac5e9aa6f11fb54e8581e7ae4db58096c7",
+  "parent_layout_lock": {
+    "bytes": 2327,
+    "sha256": "e038f3909353527cf336140ec50add96d4ae33577ed9563ac390e42e6f48a25f"
+  },
+  "scientific_overrides": {},
+  "overrides": {
+    "scripts/e037_source.py": {
+      "before": {
+        "bytes": 5411,
+        "sha256": "0b74d8d6e45133c95f382267ec652aa46f25cb93cb867f3d5bfb27143cc38214"
+      },
+      "after": {
+        "bytes": 6520,
+        "sha256": "73b0bc8e26837e79c497a0def4ecc796651fb070b252005f7191beddbffe63d2"
+      }
+    },
+    "scripts/e037_phase.py": {
+      "before": {
+        "bytes": 27801,
+        "sha256": "cea866c9a0f10380e899b11fc83ebc8956b6aa0fc38d2bad244077b83c59f9ad"
+      },
+      "after": {
+        "bytes": 29576,
+        "sha256": "e44e2bc61bffb6e93a1dbc8ea53fcddc3481fc5dba63be484670c25c2ae77d66"
+      }
+    },
+    "scripts/e037_continue.py": {
+      "before": {
+        "bytes": 15872,
+        "sha256": "5831fdcf02a31625ddb84cca51f513695ce49acdb9dcd08d5e362749393768eb"
+      },
+      "after": {
+        "bytes": 16143,
+        "sha256": "b1152a7855c058107a3f660b70964e7934008f8a23d7081fe2a9ec198e500967"
+      }
+    },
+    "scripts/e037_classify.py": {
+      "before": {
+        "bytes": 6471,
+        "sha256": "648f319879cc5e3a21f3a96eb66cfeb573cf83fabaebb9d03017d9634b1f9426"
+      },
+      "after": {
+        "bytes": 7537,
+        "sha256": "6faf229f7c7526083ad68c9603c1c4ea206b15a7066d661b8138f5fc0d7333f0"
+      }
+    }
+  },
+  "extra_files": {
+    "scripts/e037_native_budget.py": {
+      "bytes": 3457,
+      "sha256": "58c209d870e69392176b71d63b4f39f12dc7e44f91740a350ad3d68cb5e305c6"
+    },
+    "scripts/e037_pilot_reuse.py": {
+      "bytes": 7781,
+      "sha256": "1d52b114fcae7332b2ba77a32a6376b48c31854e42c5bb4e314aa3a6680be12f"
+    },
+    "scripts/e037_memory_tiny.py": {
+      "bytes": 3888,
+      "sha256": "d0bb0a17a8d5ad1a0bd3ac4776f3d6d8614badeb3f4c3a40ab1410ab8e860f77"
+    },
+    "tests/test_e037_pilot_repair.py": {
+      "bytes": 4497,
+      "sha256": "9470077a3f2c7a8d4c3f13480c4a94a552160600539edfcf493b9c5fdda241e9"
+    },
+    "experiments/E037-native-taxonomy/pilot-repair.md": {
+      "bytes": 8055,
+      "sha256": "0c099c6050b545da7f184ebdd0d5db213f5962d61c82c73137024d271b1e23bd"
+    },
+    "experiments/E037-native-taxonomy/pilot-reuse-lock.json": {
+      "bytes": 3295,
+      "sha256": "ebccf2b3eaa4ad45a871587c1802a3dc36dce00c54db164a7e5dfe83ffcf18e0"
+    }
+  },
+  "memory_policy": {
+    "before": "16G",
+    "after": "40G",
+    "MemoryMax_bytes": 52000000000,
+    "threads": 4,
+    "other_native_options_unchanged": true,
+    "auto_split_and_k_may_depend_on_memory": true
+  },
+  "clock_extended": false,
+  "resources_changed": false,
+  "successful_science_replayed": false,
+  "scientific_criteria_unchanged": true
+}

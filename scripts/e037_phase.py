@@ -39,6 +39,7 @@ def validate_config(c, now=None):
               'task_filesystem', 'limits'}
     if 'recovery' in c: fields.add('recovery')
     if 'compiler_recovery' in c: fields.add('compiler_recovery')
+    if 'pilot_recovery' in c: fields.add('pilot_recovery')
     if set(c) != fields: raise ValueError('Incomplete/unknown E037 held-parent schema')
     n = time.time() if now is None else now; f = c['financial']; l = c['limits']
     if (c['source_commit'] != c['operations_source'] or len(c['source_commit']) != 40
@@ -66,6 +67,12 @@ def validate_config(c, now=None):
     if c.get('compiler_recovery'):
         from e037_continue import validate_recovery
         validate_recovery(c)
+        if (EXP/'pilot-repair-lock.json').exists()and not c.get('pilot_recovery'):
+            raise ValueError('Current compiler continuation must admit the prospective pilot repair')
+    if c.get('pilot_recovery'):
+        if not c.get('compiler_recovery')or c['pilot_recovery']!=dict(
+                repair_lock=binding(EXP/'pilot-repair-lock.json'),reuse_lock=binding(EXP/'pilot-reuse-lock.json')):
+            raise ValueError('Prospective native resource repair/reuse lock differs')
     return True
 
 
@@ -172,7 +179,8 @@ def collect(c, result):
     from e035_collect import pack, verify, compact_classification
     root = Path(c['root']); task = Path(c['task_filesystem']); science = task / 'science'; science.mkdir(exist_ok=True)
     admissions = science / 'native-admissions'; admissions.mkdir()
-    for label, source in [('full-tree-probe', task / 'full-tree-probe'), ('pilot', task / 'pilot'), ('tiny', task / 'tiny')]:
+    for label, source in [('full-tree-probe', task / 'full-tree-probe'), ('pilot', task / 'pilot'),
+                          ('memory-tiny',task/'memory-tiny'),('tiny', task / 'tiny')]:
         if not source.exists(): continue
         for f in source.rglob('*'):
             if not f.is_file() or f.is_symlink() or '.snakemake' in f.parts: continue
@@ -282,14 +290,24 @@ def run(path):
             tiny = Path(c['compiler_recovery']['original_root']) / 'task/tiny' if c.get('compiler_recovery') else task / 'tiny'
             command('actual-sparse-production-null', python([ROOT / 'scripts/e037_null_fixture.py', '--original-tiny',
                     tiny, '--output', task / 'tiny-production-null-repair']))
-        if c.get('compiler_recovery'):
+        if c.get('compiler_recovery') and not c.get('pilot_recovery'):
             command('actual-linux-ordered-compiler-tiny', python([ROOT / 'scripts/e037_compiler.py', '--action', 'tiny',
                 '--binary', binary, '--original', tiny / 'reference-lifecycle/preserved', '--output', task / 'compiler-tiny']))
+        if c.get('pilot_recovery'):
+            command('actual-native-resource-and-query-readback-tiny',python([ROOT/'scripts/e037_memory_tiny.py',
+                '--binary',binary,'--original',tiny,'--output',task/'memory-tiny']))
         command('original-inputs-before', python([ROOT / 'scripts/e037_native.py', '--plan', c['plan'], '--action', 'inputs', '--output', root / 'gates/inputs-before.json']))
         for kind in ['bootstrap', 'baseline']:
             original = Path(c['compiler_recovery']['original_root']) / 'task' if c.get('compiler_recovery') else task
             command('restore-' + kind, python([ROOT / 'scripts/e037_restore.py', '--kind', kind, '--output', original / ('original-' + kind)]))
-        if c.get('compiler_recovery'):
+        if c.get('pilot_recovery'):
+            command('verify-passed-full-reference-probe-and-queries',python([ROOT/'scripts/e037_pilot_reuse.py','--config',path]))
+            from e037_pilot_reuse import lock as pilot_lock
+            l=pilot_lock()
+            for label,key in [('full-reference-ordered-compiler','compiler_stage_exit'),('native-full-tree-loss-and-state','tree_stage_exit')]:
+                result['stages'].append(dict(stage=label,status='REUSED_ACCEPTED_NOT_EXECUTED',
+                    original_receipt=l[key],source_phase=l['passed_root']))
+        elif c.get('compiler_recovery'):
             command('full-reference-ordered-compiler', python([ROOT / 'scripts/e037_compiler.py', '--action', 'compile',
                 '--binary', binary, '--original', original / 'database', '--output', task / 'database']))
         else:
@@ -305,18 +323,22 @@ def run(path):
                     '--bytes', str(ref['proteins']['bytes']), '--md5', ref['proteins']['publisher_MD5'], '--output', source, *resume_args]))
             command('full-reference-build', python([ROOT / 'scripts/e037_reference.py', 'build', '--binary', binary, '--archive', source,
                     '--taxonomy', taxonomy[0], '--taxonomy', taxonomy[1], '--output', task / 'database']))
-        command('native-full-tree-loss-and-state', python([ROOT / 'scripts/e035_tree_probe.py', '--tree', task / 'database/tree.json', '--output', task / 'full-tree-probe']))
+        if not c.get('pilot_recovery'):
+            command('native-full-tree-loss-and-state', python([ROOT / 'scripts/e035_tree_probe.py', '--tree', task / 'database/tree.json', '--output', task / 'full-tree-probe']))
         for community in ['E009', 'oral']:
             e = p['units']['oral-noGLM' if community == 'oral' else 'E009-noGLM']
+            extra=['--resource-repair']if c.get('pilot_recovery')else []
+            if c.get('pilot_recovery')and community=='E009':extra+=['--reuse-createdb',Path(l['passed_task'])/'pilot/E009']
             command('full-database-pilot-' + community, python([ROOT / 'scripts/e037_classify.py', '--action', 'pilot', '--binary', binary,
                     '--database', task / 'database/database.json', '--fasta', e['fasta'], '--features', e['features'],
-                    '--query-cache', task / 'query-cache' / community, '--output', task / 'pilot' / community]))
+                    '--query-cache', task / 'query-cache' / community, '--output', task / 'pilot' / community,*extra]))
         command('whole-remainder-before-classification', python([ROOT / 'scripts/e037_native.py', '--plan', c['plan'], '--action', 'preliminary']))
         for community in ['E009', 'oral']:
             e = p['units']['oral-noGLM' if community == 'oral' else 'E009-noGLM']
             command('complete-classification-' + community, python([ROOT / 'scripts/e037_classify.py', '--action', 'classify', '--binary', binary,
                     '--database', task / 'database/database.json', '--fasta', e['fasta'], '--features', e['features'],
-                    '--query-cache', task / 'query-cache' / community, '--output', task / 'classification' / community]))
+                    '--query-cache', task / 'query-cache' / community, '--output', task / 'classification' / community,
+                    *(['--resource-repair']if c.get('pilot_recovery')else [])]))
         command('complete-reference-locus-context', python([ROOT / 'scripts/e037_collect.py', '--database', task / 'database',
                 '--E009', task / 'classification/E009', '--oral', task / 'classification/oral', '--output', task / 'science/reference']))
         # Stage/verify compact raw ORF records before forecasting the full return.

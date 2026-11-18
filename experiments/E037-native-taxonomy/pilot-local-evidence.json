@@ -1,0 +1,25 @@
+{
+  "status": "PASS_LOCAL_RESOURCE_ONLY_CONTRACTS_LINUX_FULL_PENDING",
+  "actual_native_tiny": {
+    "bytes": 3250,
+    "sha256": "9f51398969b078f0ae6f9d4efaebd3e8f495774a4b9b8a146fb98c615daf9dc4"
+  },
+  "failed_first_readback_log": {
+    "bytes": 615,
+    "sha256": "9ccd6b98fcd7e661e6391469c0c7c12e8165f8164b598a1ae4b0b3cf4d737d68"
+  },
+  "actual_classifier_not_repeated_for_readback_repair": true,
+  "tests": [
+    "5 real reader/resource/forecast/refusal tests",
+    "5 renewed compiler/producer/cache/native contracts",
+    "8 unchanged taxonomy product contracts"
+  ],
+  "installed_scientific_source_unchanged": true,
+  "whole_community_runs": 0,
+  "quality_diagnostics": 0,
+  "pilot_source_lock": {
+    "bytes": 2905,
+    "sha256": "b71e6ab2c015df4c3c29c114b7e60afc224cd7b7c8abcbbf3fa9bff912343b08"
+  },
+  "whole_native_full_reference_gate_passed": false
+}

@@ -74,6 +74,20 @@ def effective():
             own[name] = change['after']
         if set(layout['extra_files']) & set(scientific): raise ValueError('Layout cannot replace science')
         own.update(layout['extra_files']); own[str(layout_path.relative_to(ROOT))] = binding(layout_path)
+    pilot_path=new.parent/'pilot-repair-lock.json'
+    if pilot_path.exists():
+        pilot=json.loads(pilot_path.read_text())
+        allowed={'scripts/e037_source.py','scripts/e037_phase.py','scripts/e037_continue.py','scripts/e037_classify.py'}
+        if (pilot['parent_layout_lock']!=binding(layout_path)or set(pilot['overrides'])!=allowed
+                or pilot['scientific_overrides']or pilot['memory_policy']!=dict(before='16G',after='40G',
+                    MemoryMax_bytes=52000000000,threads=4,other_native_options_unchanged=True,
+                    auto_split_and_k_may_depend_on_memory=True)):
+            raise ValueError('Unknown full-reference native resource/reuse repair')
+        for name,change in pilot['overrides'].items():
+            if own[name]!=change['before']:raise ValueError('Native pilot repair predecessor differs')
+            own[name]=change['after']
+        if set(pilot['extra_files'])&set(scientific):raise ValueError('Pilot repair cannot replace frozen science')
+        own.update(pilot['extra_files']);own[str(pilot_path.relative_to(ROOT))]=binding(pilot_path)
     if any(own[n] != scientific[n] for n in set(own) & set(scientific)):
         raise ValueError('An operational lock cannot override frozen E035 science')
     return dict(scientific, **own)

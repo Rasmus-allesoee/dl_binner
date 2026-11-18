@@ -1,0 +1,92 @@
+{
+  "kind": "E037 passed compiler and closed failed-pilot verified reuse",
+  "parent_source": "35439f0ac70cef753ef7528d0aa512cceeec0ce8",
+  "passed_root": "/srv/dl_binner/experiments/e037/compiler-20261118T145929Z-35439f0",
+  "passed_task": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/compiler-20261118T145929Z-35439f0",
+  "passed_config": {
+    "bytes": 7641,
+    "sha256": "e8cb95ede2f7327d31d361a3ed5047f030c9535cc1ab4368153c867dd63db638"
+  },
+  "database_metadata": {
+    "database.json": {
+      "bytes": 1843,
+      "sha256": "0614ed4309f92f06678a215396b8d32da957764f9ec4b172a7ab988ca19198fe"
+    },
+    "completed.json": {
+      "bytes": 1772,
+      "sha256": "af1c046b1c0f0f2e724943e13b0a6f5fb339ab419a723147732092410b46c8cf"
+    },
+    "lifecycle-completed.json": {
+      "bytes": 3814,
+      "sha256": "a743f67cb78e69faf67ce9bdb4b9d89e57f02d543acef8f350bc04358147afe1"
+    },
+    "conversion-admission.json": {
+      "bytes": 976,
+      "sha256": "4c3acd9ca306bb57ad064371aa804737c0a2ce52f3516217f105d4d8a4b0b656"
+    },
+    "createdb-member-admission.json": {
+      "bytes": 1270,
+      "sha256": "f36bb5c9a0bf3e90bd9313013fd8503fb930a63686dddbfabbe2602a3259e331"
+    },
+    "ordered-mapping-admission.json": {
+      "bytes": 662,
+      "sha256": "ff6c3b61f7b378abd1e7eedf79ebedea716921f7799d4f395509ca226f591ca4"
+    },
+    "createtaxdb.exit.json": {
+      "bytes": 845,
+      "sha256": "80915157a3552f1df9760f07809e59c3365eb0f4daef06bf6da87f0ccc315f11"
+    },
+    "members.jsonl": {
+      "bytes": 26807998,
+      "sha256": "86e3d9ae95204eccd2e3d569b199c2e28eaceea1c411e3ec26bc0470738d492f"
+    },
+    "tree.json": {
+      "bytes": 16923119,
+      "sha256": "f6ad8f988e1cd157c2041e622519bc0e84888a49243abbf1d94c517382c2cf27"
+    }
+  },
+  "source_map": {
+    "bytes": 33305681818,
+    "sha256": "7f2862ee56ea4dcbb73df925f55d705b1127f7e4b063fd0b2d60f7e6e4b8b0e6"
+  },
+  "tree_probe": {
+    "bytes": 1517,
+    "sha256": "528bc5fc149575db77caab814bfa40de2f8f2f34f84bc3b1799ebc11368bc8a3"
+  },
+  "E009_sample": {
+    "bytes": 3203719,
+    "sha256": "19ed56d2ae967a115253a5fb573c8249351bd0650e5861ad22e60f0af862e3de"
+  },
+  "E009_createdb_exit": {
+    "bytes": 569,
+    "sha256": "f14180430aae27d1321554cfedb1e325622b03bf761d6b3efe068742f55dfd45"
+  },
+  "E009_query_index": {
+    "bytes": 28487017,
+    "sha256": "2f3f08082c206bdb4501e78eb11d5731705e27a79b27913a4b46851ccb2b90cf"
+  },
+  "archive": {
+    "uri": "gs://dl-binner-archive-167650584170/e037/compiler-20261118T145929Z-35439f0/comparison/slice-000/e033-evidence.tar.gz",
+    "generation": "1795016811978753",
+    "bytes": 34814190,
+    "sha256": "03dd6d0f137c331a7192f0096338ce3d484f5978a73f5391e63cb8cf4eba8bc2"
+  },
+  "compiler_stage_exit": {
+    "bytes": 1042,
+    "sha256": "cb8d3d84e7da0717c927e434802d2f60c2ed02d32aa32f0cb75556ba31c188dc"
+  },
+  "tree_stage_exit": {
+    "bytes": 954,
+    "sha256": "22f98f1a98fd504694820ec625df19182580b1159dc2d08bf4909e3d2cf117f5"
+  },
+  "query_bank_verified_before_consumption": true,
+  "no_successful_classifier_or_fit": true,
+  "memory_policy": {
+    "before": "16G",
+    "after": "40G",
+    "MemoryMax_bytes": 52000000000,
+    "threads": 4,
+    "other_native_options_unchanged": true,
+    "auto_split_and_k_may_depend_on_memory": true
+  }
+}

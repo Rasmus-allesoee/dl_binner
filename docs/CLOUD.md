@@ -1,6 +1,23 @@
 # Google Cloud workspace operations
 
-## Current E037 continuation, November 18
+## Current E037 pilot repair, November 18
+
+[Closed inspection](../experiments/E037-native-taxonomy/pilot-failed-observed.json)
+independently verifies the failed compiler phase's shutdown and complete evidence.
+The full native reference/probe passed; E009 pilot failed a planner bound, not a
+new OOM. Original stopped e2-highmem-8 / 64 GiB and the same attached 512 GiB cache
+are retained for [source-bound reuse](../experiments/E037-native-taxonomy/pilot-repair.md).
+No new resource, formatting, bulk acquisition, compiler or accepted fit replay.
+
+[Fresh allocation/storage/credit case](../experiments/E037-native-taxonomy/pilot-cost.json)
+keeps $60 all-attempt / approximately $53.45 full upper and $35 delayed / $10
+original preservation reserves. Same common deadline November 21 at 15:38:23.720
+Copenhagen, provider upper 15:53:23.720; November 26 active review / December 3
+automatic tail. Fresh boot/process watcher and remaining-duration provider STOP
+must precede release. Stopped task storage still costs about $1.70/day; preserve
+the only required cache before any release.
+
+## Historical E037 compiler handoff — later failed
 
 [Live proof](../experiments/E037-native-taxonomy/compiler-observed.json) binds
 `compiler-20261118T145929Z-35439f0`, source `35439f0`, fresh boot/PID/command watcher, tested OOM/normal/crash

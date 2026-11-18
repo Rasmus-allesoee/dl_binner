@@ -1,6 +1,30 @@
 # Current Research State
 
-## E037 exact compiler continuation is supervised and progressing
+## E037 compiler passed; full-reference pilot memory refusal under repair
+
+[Verified closed inspection](../experiments/E037-native-taxonomy/pilot-failed-observed.json)
+establishes TERMINATED, actual parent exit 1 and matching watchdog; complete
+692-member return/delivery and 590 executed source members verify. Full
+333,384,550-row ordered join, native database/member closure and full hierarchy
+probe passed. The first E009 pilot refused its memory plan; no Oral pilot, full
+annotations, community fit or MAG score exists. Inputs/restores after-checks pass.
+
+[Pinned root cause and prospective continuation](../experiments/E037-native-taxonomy/pilot-repair.md)
+corrects the native planner allowance from 16G to 40G inside unchanged 52 GB cap,
+rehashes/reuses passed database/probe/queries, and isolates proven target-only
+index time in the schedule forecast. All E035/E031/E032 science and biological
+criteria stay fixed. Real local tiny equality/readback and refusal contracts pass;
+actual full Linux memory/throughput and remaining schedule still gate science.
+
+[Current cost](../experiments/E037-native-taxonomy/pilot-cost.json): failed phase
+49.54 allocation minutes / $0.303 CPU/RAM/IP, about $53.45 complete upper under
+same $60, eligible Welcome DKK 1,456.54 / January 12, $35 pending and $10 original
+preservation reserved. Same existing VM and 512 GiB cache only. November 18 clock,
+November 21 shutdown, November 26 active review / December 3 tail remain. Preserve
+required cache and all evidence. Next: verified-reuse conditional continuation;
+no architectural inference follows from this operational refusal.
+
+## Historical E037 compiler handoff, November 18 — superseded by inspection
 
 [Live evidence](../experiments/E037-native-taxonomy/compiler-observed.json):
 `compiler-20261118T145929Z-35439f0`, exact native source `35439f0`, eight fresh zero exits plus verified
