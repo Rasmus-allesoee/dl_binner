@@ -42,7 +42,10 @@ def parent(output):
 def qualify(repo, root, unit, user):
     """Require the real Linux service to retain collection after a child OOM."""
     repo, root = Path(repo), Path(root); target = root / 'gates/actual-child-oom'
-    argv = ['systemd-run', '--wait', '--unit=' + unit + '-oom-probe', '--property=Type=oneshot',
+    # Type=oneshot waits for ExecStart to finish. RemainAfterExit retains the
+    # successful unit for property inspection; --wait would wait for deactivation.
+    argv = ['systemd-run', '--unit=' + unit + '-oom-probe', '--property=Type=oneshot',
+            '--property=RemainAfterExit=yes',
             '--property=User=' + user, '--property=OOMPolicy=continue', '--property=MemoryMax=100663296',
             '--property=RuntimeMaxSec=45', '/usr/bin/python3', '-I', '-B',
             str(repo / 'scripts/e037_oom_probe.py'), '--output', str(target)]
@@ -50,12 +53,15 @@ def qualify(repo, root, unit, user):
     (root / 'logs/actual-child-oom.log').write_text(r.stdout + r.stderr)
     value = json.loads((target / 'collected-after-oom.json').read_text())
     observed = subprocess.check_output(['systemctl', 'show', unit + '-oom-probe.service',
-                       '-p', 'OOMPolicy', '-p', 'ExecMainStatus', '-p', 'Result'], text=True)
-    if value['status'] != 'PASS_PARENT_SURVIVED_CHILD_OOM_AND_COLLECTED' or 'OOMPolicy=continue' not in observed or 'ExecMainStatus=0' not in observed:
+                       '-p', 'LoadState', '-p', 'ActiveState', '-p', 'OOMPolicy', '-p', 'ExecMainStatus', '-p', 'Result'], text=True)
+    if (r.returncode != 0 or value['status'] != 'PASS_PARENT_SURVIVED_CHILD_OOM_AND_COLLECTED'
+            or 'LoadState=loaded' not in observed or 'ActiveState=active' not in observed
+            or 'OOMPolicy=continue' not in observed or 'ExecMainStatus=0' not in observed):
         raise ValueError('Native actual OOM containment/collection failed')
     write(root / 'gates/oom-containment.json', dict(status='PASS', command=argv,
           systemd_exit=r.returncode, service_properties=observed, collected=value,
           test_memory_max_bytes=100663296, research_memory_max_bytes=52_000_000_000))
+    subprocess.run(['systemctl', 'stop', unit + '-oom-probe.service'], check=True, capture_output=True)
 
 
 if __name__ == '__main__':

@@ -1,0 +1,73 @@
+{
+  "kind": "Exact probe-lifetime readback and same-clock boot recovery; operation only",
+  "parent_commit": "f204346f31f88740a5b9a0b0bf782ad04f1418d8",
+  "parent_compiler_lock": {
+    "bytes": 4075,
+    "sha256": "301031e1f10db3bb71c2b7c9214c64486af972384fb736fbe9c68533f0984d19"
+  },
+  "scientific_overrides": {},
+  "overrides": {
+    "scripts/e037_source.py": {
+      "before": {
+        "bytes": 3518,
+        "sha256": "861f26e8f04e2eb8852598fba4f4f9be2e190d882981d4813c1bf61ba1cf1b99"
+      },
+      "after": {
+        "bytes": 4464,
+        "sha256": "ae701e2851ed58b37e6ab7a65ebbf117929c18f5ec0009c261445edafb9eccc0"
+      }
+    },
+    "scripts/e037_phase.py": {
+      "before": {
+        "bytes": 27766,
+        "sha256": "33e064769cbc97eed72fc1b06ab771ed0458f8db6c812489d2b1bf13268224df"
+      },
+      "after": {
+        "bytes": 27801,
+        "sha256": "cea866c9a0f10380e899b11fc83ebc8956b6aa0fc38d2bad244077b83c59f9ad"
+      }
+    },
+    "scripts/e037_continue.py": {
+      "before": {
+        "bytes": 13015,
+        "sha256": "ae294d1ef7c35438cc545af5c3e6e92921f01bc19158c8331d5c04cb7a77de0f"
+      },
+      "after": {
+        "bytes": 14899,
+        "sha256": "80454e493aeb74411688317bc9f14c909bd56e258d547a0929a450d73771c581"
+      }
+    },
+    "scripts/e037_oom_probe.py": {
+      "before": {
+        "bytes": 3619,
+        "sha256": "05f318b576a38df4c29793451e049bcc006f99c0aee98b19fefe9d9c584ad62e"
+      },
+      "after": {
+        "bytes": 4085,
+        "sha256": "99ac9c8bba21c49b4c88d7a1a2d260422757509d712561624e52a80f5d12f0b1"
+      }
+    },
+    "tests/test_e037_compiler_recovery.py": {
+      "before": {
+        "bytes": 5918,
+        "sha256": "72b2661f0e0cb23551b85f477969a94686e2f84a2dd5fc7ca85d2c918a0d20fd"
+      },
+      "after": {
+        "bytes": 7208,
+        "sha256": "8f38dbe75f0ff06e90913871163532f84fd8176dcd762e68c4990f130dc80112"
+      }
+    }
+  },
+  "extra_files": {
+    "experiments/E037-native-taxonomy/compiler-clock.json": {
+      "bytes": 983,
+      "sha256": "d6ba9272a4509fa4e035188ba7b603c4b84885445865f6d157063c0064cd98ca"
+    },
+    "experiments/E037-native-taxonomy/compiler-probe-repair.md": {
+      "bytes": 1807,
+      "sha256": "92c3984c9261f8e431a851cb3d7ab1eab12ae6b10f8fff312bb143f37c559c3c"
+    }
+  },
+  "clock_extended": false,
+  "scientific_treatment_unchanged": true
+}

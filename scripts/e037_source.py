@@ -48,6 +48,19 @@ def effective():
         if set(compiler['extra_files']) & set(scientific): raise ValueError('Compiler cannot replace science')
         own.update(compiler['extra_files'])
         own[str(compiler_path.relative_to(ROOT))] = binding(compiler_path)
+    fix_path = new.parent / 'compiler-fix-lock.json'
+    if fix_path.exists():
+        fix = json.loads(fix_path.read_text())
+        allowed = {'scripts/e037_source.py', 'scripts/e037_phase.py', 'scripts/e037_continue.py',
+                   'scripts/e037_oom_probe.py', 'tests/test_e037_compiler_recovery.py'}
+        if (fix['parent_compiler_lock'] != binding(compiler_path)
+                or set(fix['overrides']) != allowed or fix['scientific_overrides']):
+            raise ValueError('Unknown compiler probe/remaining-clock repair')
+        for name, change in fix['overrides'].items():
+            if own[name] != change['before']: raise ValueError('Compiler probe predecessor differs')
+            own[name] = change['after']
+        if set(fix['extra_files']) & set(scientific): raise ValueError('Compiler repair cannot replace science')
+        own.update(fix['extra_files']); own[str(fix_path.relative_to(ROOT))] = binding(fix_path)
     if any(own[n] != scientific[n] for n in set(own) & set(scientific)):
         raise ValueError('An operational lock cannot override frozen E035 science')
     return dict(scientific, **own)

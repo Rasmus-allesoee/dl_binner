@@ -34,9 +34,16 @@ def validate_recovery(c):
     expected = dict(original_root=ORIGINAL, failed_root=FAILED, task_disk_name=DISK, task_disk_id=DISK_ID,
                     original_config=lock['original_config'], failed_config=lock['failed_config'],
                     original_plan=lock['original_plan'], renewal=binding(EXP / 'compiler-schedule.json'))
-    if (r != expected or c.get('recovery') or c['task_filesystem'] != c['root'] + '/task'
+    fixed = {k:v for k,v in r.items() if k not in {'current_vm_start_epoch','provider_seconds'}}
+    clock = json.loads((EXP / 'compiler-clock.json').read_text())
+    if (set(r) != set(expected) | {'current_vm_start_epoch','provider_seconds'}
+            or fixed != expected or c.get('recovery') or c['task_filesystem'] != c['root'] + '/task'
             or c['python'] != ORIGINAL + '/task/env/bin/python'
-            or c['vm_start_epoch'] < json.loads((EXP / 'compiler-schedule.json').read_text())['authorized_after_epoch']):
+            or c['vm_start_epoch'] != clock['initial_vm_start_epoch']
+            or not c['vm_start_epoch'] <= r['current_vm_start_epoch'] < c['review_deadline_epoch']
+            or type(r['provider_seconds']) is not int or r['provider_seconds'] <= 0
+            or c['provider_deadline_epoch'] != r['current_vm_start_epoch'] + r['provider_seconds']
+            or c['provider_deadline_epoch'] > clock['provider_upper_epoch']):
         raise ValueError('Renewed compiler source/cache/schedule schema differs')
     return True
 
@@ -74,14 +81,16 @@ def verify_retained(c):
 
 def config_value(i, f, old):
     """Produce the complete held config before the cost-bearing start."""
-    l = json.loads((EXP / 'compiler-limits.json').read_text()); t = i['vm_start_epoch']
+    l = json.loads((EXP / 'compiler-limits.json').read_text())
+    clock = json.loads((EXP / 'compiler-clock.json').read_text()); t = clock['initial_vm_start_epoch']
     lock = json.loads((EXP / 'compiler-cache-lock.json').read_text())
     r = dict(original_root=ORIGINAL, failed_root=FAILED, task_disk_name=DISK, task_disk_id=DISK_ID,
              original_config=lock['original_config'], failed_config=lock['failed_config'],
-             original_plan=lock['original_plan'], renewal=binding(EXP / 'compiler-schedule.json'))
+             original_plan=lock['original_plan'], renewal=binding(EXP / 'compiler-schedule.json'),
+             current_vm_start_epoch=i['vm_start_epoch'], provider_seconds=i['provider_seconds'])
     return dict(old, root=i['root'], source_commit=i['source'], operations_source=i['source'],
-        vm_start_epoch=t, review_deadline_epoch=t+l['seconds'], provider_deadline_epoch=t+l['provider_STOP_seconds'],
-        setup_deadline_epoch=t+3600, service_name=i['service_name'], archive_prefix=i['archive_prefix'],
+        vm_start_epoch=t, review_deadline_epoch=t+l['seconds'], provider_deadline_epoch=i['vm_start_epoch']+i['provider_seconds'],
+        setup_deadline_epoch=i['vm_start_epoch']+3600, service_name=i['service_name'], archive_prefix=i['archive_prefix'],
         plan=i['root']+'/science-plan.json', financial=f, limits=l, task_filesystem=i['root']+'/task',
         compiler_recovery=r)
 
@@ -123,7 +132,17 @@ print('E037_COMPILER_HELD',str(root),flush=True)
     compile(code, 'Exact renewed E037 host/consumer', 'exec'); return code
 
 
-def start(output):
+def release(i, provider):
+    """Read back this boot's remaining STOP without resetting the common clock."""
+    code = render_release(i, provider)
+    for old, new in [("!=c['vm_start_epoch']", "!=c['compiler_recovery']['current_vm_start_epoch']"),
+                     ("!=c['limits']['provider_STOP_seconds']", "!=c['compiler_recovery']['provider_seconds']")]:
+        if code.count(old) != 1: raise ValueError('Accepted release predecessor differs')
+        code = code.replace(old, new)
+    compile(code, 'Same-clock fresh-boot E037 release', 'exec'); return code
+
+
+def start(output, use_running=False):
     """Start only the existing retained resources after complete fresh admission."""
     out = Path(output).absolute(); f = json.loads((out/'financial-gate.json').read_text())
     lock = json.loads((EXP/'compiler-cache-lock.json').read_text()); old = json.loads((out/'original-config.json').read_text())
@@ -132,9 +151,11 @@ def start(output):
     if subprocess.check_output(['git','status','--porcelain','--untracked-files=no'],cwd=ROOT,text=True).strip()or f['source_transport']['source']!=source or (out/'identity.json').exists():
         raise ValueError('Fresh attempt and exact clean private source required')
     phase = 'compiler-'+datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')+'-'+source[:7]
+    clock=json.loads((EXP/'compiler-clock.json').read_text());seconds=int(clock['provider_upper_epoch']-time.time()-120)
+    if seconds < 3600:raise TimeoutError('Recorded common continuation clock exhausted')
     i = dict(source=source,repo=old['repo'],phase=phase,root='/srv/dl_binner/experiments/e037/'+phase,user=old['user'],
              service_name='e037-'+phase,setup_timer='e037-compiler-setup-'+str(int(time.time())),
-             archive_prefix='gs://dl-binner-archive-167650584170/e037/'+phase+'/',vm_start_epoch=time.time())
+             archive_prefix='gs://dl-binner-archive-167650584170/e037/'+phase+'/',vm_start_epoch=time.time(),provider_seconds=seconds)
     c = config_value(i,f,old)
     from e037_phase import validate_config
     from e037_source import freeze
@@ -142,26 +163,30 @@ def start(output):
     cloud=Cloud(out/'launch-control');before=cloud.state();cloud.put('provider-before.json',before)
     disks=cloud.call(['compute','disks','list']);cloud.put('disks-before.json',disks)
     ids={d['name']:d['id']for d in disks}
-    if (before['status']!='TERMINATED'or not before['machineType'].endswith('/e2-standard-8')
+    expected_status='RUNNING' if use_running else 'TERMINATED'
+    if (before['status']!=expected_status or not before['machineType'].endswith('/e2-highmem-8')
             or ids!={'dl-binner-cpu':'6401360260466153002','dl-binner-work':'1715971271799544069',DISK:DISK_ID}
-            or any(d.get('users')for d in disks if d['name']==DISK)
-            or sorted(int(d['diskSizeGb'])for d in before['disks'])!=[30,300]):
-        raise ValueError('Original stopped VM/protected disks/detached exact cache required')
+            or any(d.get('users') != [before['selfLink']] for d in disks if d['name']==DISK)
+            or sorted(int(d['diskSizeGb'])for d in before['disks'])!=[30,300,512]):
+        raise ValueError('Recorded retained highmem VM/protected disks/attached exact cache required')
     dispatched=False
     try:
-        cloud.call(['compute','instances','attach-disk',CPU,'--disk='+DISK,'--device-name='+DISK],CPU_ZONE)
         cloud.call(['compute','disks','add-labels',DISK,'--labels=experiment=e037,active-review=20261126,automatic-tail=20261203'],CPU_ZONE)
-        cloud.call(['compute','instances','set-machine-type',CPU,'--machine-type=e2-highmem-8'],CPU_ZONE)
-        cloud.call(['compute','instances','set-scheduling',CPU,'--no-restart-on-failure','--max-run-duration='+str(c['limits']['provider_STOP_seconds'])+'s','--instance-termination-action=STOP'],CPU_ZONE)
+        # maxRunDuration is measured from this boot, even when configured later.
+        if use_running:
+            i['vm_start_epoch']=datetime.datetime.fromisoformat(before['lastStartTimestamp']).timestamp()
+            seconds=int(clock['provider_upper_epoch']-i['vm_start_epoch']-2)
+            i['provider_seconds']=seconds;c=config_value(i,f,old);validate_config(c)
+        cloud.call(['compute','instances','set-scheduling',CPU,'--no-restart-on-failure','--max-run-duration='+str(seconds)+'s','--instance-termination-action=STOP'],CPU_ZONE)
         checked=cloud.state();cloud.put('provider-STOP-before-start.json',checked)
         if (checked['scheduling']['instanceTerminationAction']!='STOP'
-                or int(checked['scheduling']['maxRunDuration']['seconds'])!=c['limits']['provider_STOP_seconds']
+                or int(checked['scheduling']['maxRunDuration']['seconds'])!=seconds
                 or not checked['machineType'].endswith('/e2-highmem-8')
                 or sorted(int(d['diskSizeGb'])for d in checked['disks'])!=[30,300,512]
                 or any(checked[k]!=before[k]for k in ['serviceAccounts','shieldedInstanceConfig','networkInterfaces'])
                 or checked.get('guestAccelerators')):
             raise ValueError('Existing-resource STOP/protected configuration readback differs')
-        cloud.call(['compute','instances','start',CPU],CPU_ZONE)
+        if not use_running:cloud.call(['compute','instances','start',CPU],CPU_ZONE)
         live=cloud.state();cloud.put('provider-start.json',live)
         i['vm_start_epoch']=datetime.datetime.fromisoformat(live['lastStartTimestamp']).timestamp();c=config_value(i,f,old)
         validate_config(c);save(out/'identity.json',i);save(out/'prospective-config.json',c)
@@ -175,7 +200,7 @@ def start(output):
         remote(out,'held-compiler-host',host(i,c),360)
         provider=cloud.state();cloud.put('provider-before-release.json',provider)
         save(out/'release-dispatched.json',dict(epoch=time.time()));dispatched=True
-        remote(out,'release',render_release(i,provider),90);save(out/'released.json',dict(epoch=time.time()))
+        remote(out,'release',release(i,provider),90);save(out/'released.json',dict(epoch=time.time()))
     except BaseException as error:
         save(out/('failure-'+str(time.time_ns())+'.json'),dict(error=repr(error),epoch=time.time()))
         if not dispatched:cloud.stop()
@@ -186,4 +211,5 @@ def start(output):
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--root',type=Path,required=True)
-    print(json.dumps(start(p.parse_args().root)),flush=True)
+    p.add_argument('--use-running',action='store_true');a=p.parse_args()
+    print(json.dumps(start(a.root,a.use_running)),flush=True)

@@ -1,0 +1,21 @@
+{
+  "kind": "Unchanged November 18 continuation clock across operational pre-release repair",
+  "initial_vm_start_epoch": 1795012703.72,
+  "science_deadline_epoch": 1795271903.72,
+  "provider_upper_epoch": 1795272803.72,
+  "first_attempt_root": "/srv/dl_binner/experiments/e037/compiler-20261118T143742Z-f204346",
+  "first_attempt_source": "f204346f31f88740a5b9a0b0bf782ad04f1418d8",
+  "first_attempt_config": {
+    "bytes": 8756,
+    "sha256": "1727061851978de0f8faafbba5aae65de80050fd678e88d333983761aa74dfb6"
+  },
+  "first_attempt_released": false,
+  "first_attempt_science_started": false,
+  "root_cause": "Dummy parent survived actual child OOM and collected; successful transient unit was unloaded before OOMPolicy readback",
+  "evidence": "artifacts/e037-native-taxonomy/compiler-20261118/oom-repair.log",
+  "evidence_binding": {
+    "bytes": 2104,
+    "sha256": "5deea83f4a9d486bc07db52975f1fcd5722e8da1d94e65955d0860b508837ade"
+  },
+  "no_clock_or_budget_extension": true
+}

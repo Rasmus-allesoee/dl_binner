@@ -45,7 +45,7 @@ def validate_config(c, now=None):
             or any(x not in '0123456789abcdef' for x in c['source_commit'])
             or c['review_deadline_epoch'] != c['vm_start_epoch'] + l['seconds']
             or not c['vm_start_epoch'] <= n < c['review_deadline_epoch']
-            or (not c.get('recovery') and c['provider_deadline_epoch'] != c['vm_start_epoch'] + l['provider_STOP_seconds'])
+            or (not c.get('recovery') and not c.get('compiler_recovery') and c['provider_deadline_epoch'] != c['vm_start_epoch'] + l['provider_STOP_seconds'])
             or c['provider_deadline_epoch'] > c['vm_start_epoch'] + l['provider_STOP_seconds']
             or not c['review_deadline_epoch'] < c['provider_deadline_epoch'] < datetime.datetime.fromisoformat(l['retention_end']).timestamp()
             or l != json.loads((EXP / ('compiler-limits.json' if c.get('compiler_recovery') else 'limits.json')).read_text())
