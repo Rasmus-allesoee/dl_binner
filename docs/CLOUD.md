@@ -1,6 +1,31 @@
 # Google Cloud workspace operations
 
-## November 18 E037 schedule renewal
+## Current E037 continuation, November 18
+
+[Live proof](../experiments/E037-native-taxonomy/compiler-observed.json) binds
+`compiler-20261118T145929Z-35439f0`, source `35439f0`, fresh boot/PID/command watcher, tested OOM/normal/crash
+collection and provider STOP. Canonical existing-mount reuse replaces a failed
+bind-mount layout; no copy/rebuild fallback or new resource. Current VM is
+RUNNING highmem-8 / 64 GiB with original 30/300 GiB and same 512 GiB IDs; exactly
+one VM/three disks, no snapshots/reserved addresses. Full 333,384,550-row/hash admission and native createtaxdb pass; final
+post-native byte closure and downstream gates remain pending; no community quality result. All failed journals remain preserved.
+
+Common deadline November 21 at 15:38:23.720 Copenhagen; actual STOP 15:51:48.455.
+Owner-renewed November 26 active review / December 3 seven-day tail; task labels
+and config limits match. Dates are internal charge/review controls, not automatic
+destruction of unique evidence. After delivery, assess cache reuse, restore stopped
+standard-8/scheduling and release only disposable task storage. The current cache
+is required and must remain. Existing originals/archives are covered separately.
+[Fresh complete upper](../experiments/E037-native-taxonomy/compiler-financial.json)
+~$53.44 under $60, $10 original preservation and $35 delayed reserve; Welcome
+DKK 1,457.96 / January 12 expiry. [Measured allocation/storage](../experiments/E037-native-taxonomy/compiler-resources-observed.json)
+retains every failed wake, current uptime, sampled RSS versus cgroup file cache,
+and original task creation duration. Credit delta is not an invoice. Private
+Git history remains private; no access/security scope changed.
+
+
+
+## Historical November 18 prospective schedule renewal
 
 The owner authorizes practical new dates. [Operational recovery](../experiments/E037-native-taxonomy/compiler-recovery.md)
 uses only the existing VM (conditional highmem-8) and same 512 GiB cache disk.

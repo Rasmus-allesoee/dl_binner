@@ -1,5 +1,17 @@
 # D015: a coherent prototype upgrade with selective ablations
 
+## November 18 supervised continuation
+
+[Native evidence](../../experiments/E037-native-taxonomy/compiler-observed.json)
+records exact compiler progress under the renewed common clock and unchanged
+E035/E031/E032 candidate. Eight fresh native/input gates and real OOM/link/null/
+tiny contracts pass; earlier operational failures are preserved. The full-row/hash join and native taxonomy command pass; final database byte
+closure and downstream admission remain pending, with no new recovery score or
+biological disposition. Complete this coherent information test before selecting
+another architecture from an operational crash. Current dates/costs and the
+inspection prompt are in E037 operations; older dates below remain historical.
+
+
 ## November 18: exact compiler continuation with explicitly renewed dates
 
 The owner renews E037's schedule after the chat-usage interruption.

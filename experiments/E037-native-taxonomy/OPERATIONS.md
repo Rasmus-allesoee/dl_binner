@@ -1,6 +1,32 @@
 # E037 operations
 
-## Current November 18 continuation authorization
+## Current supervised compiler continuation, November 18
+
+[Verified live handoff](compiler-observed.json) binds phase `compiler-20261118T145929Z-35439f0`, native exact
+source `35439f0`, eight fresh zero exits and two verified-reused setup targets.
+Real canonical-link/null/native tiny compiler and OOM/normal/crash/watchdog tests
+pass. Full source/createdb checksums and the complete **333,384,550-row ordered join**
+PASS, including both full input hashes. Native createtaxdb exits zero; final
+post-native member/manifest closure is still running before downstream gates. No
+community fit, classifier pilot or MAG result has yet been admitted.
+
+Two operational gates exposed and preserved probe-lifetime and bind-mount defects;
+[probe repair](compiler-probe-repair.md) and [canonical layout](compiler-layout-repair.md)
+fix the causes without copying/rebuilding the database or resetting the common
+clock. All prior failures remain. The failed-layout return's 646 members and its
+complete delivery verify; earlier probe/source prerequisites are privately backed up.
+Current actual provider STOP is **November 21 at 15:51:48.455 Copenhagen**, science
+deadline **15:38:23.720**. November 26 active review / December 3 automatic tail and
+[complete credit case](compiler-financial.json) remain. [Measured allocation/storage](compiler-resources-observed.json)
+is separate from sampled CPU and reclaimable file cache. No real-money spending.
+
+GCP refused a maximum-runtime change on the running diagnostic boot. That journal
+is retained; the VM was stopped before the remaining STOP was configured. Do not
+use the historical `--use-running` path for a maximum-runtime change. Current
+release used the tested stopped-VM path and the unchanged common clock.
+
+
+## Historical November 18 prospective continuation authorization
 
 [Compiler recovery](compiler-recovery.md), [new schedule](compiler-schedule.json),
 [limits](compiler-limits.json) and [fresh cost gate](compiler-financial.json)
@@ -11,8 +37,8 @@ ceiling, ~$53.44 complete upper; $10 protected-original storage and $35 pending
 usage reserved separately. No real money. Preserve the original source/repair
 locks; the prospective compiler overlay binds only operational changes.
 
-The following historical prompt is now being carried out with that explicit
-owner-directed schedule renewal. Linux/full-input and supervision gates remain
+The following historical prompt was carried out with that explicit
+owner-directed schedule renewal. See the current handoff above for native progress. Linux/full-input and supervision gates remain
 mandatory; no quality result follows from local preparation.
 
 
@@ -108,6 +134,75 @@ configuration. Original disks and unique evidence are protected. Stopping comput
 does not stop disk/storage charges, and this task renews no date.
 
 ## Exact following prompt
+
+Read AGENTS, PROJECT_INTENT, STATE/CLOUD, D013/D015 and E037's compiler recovery,
+compiler-observed.json, compiler-resources-observed.json, compiler/source/repair/
+fix/layout/cache/prerequisite locks, compiler-clock/schedule/limits and original
+E035 scientific protocol/criteria. Inspect phase `compiler-20261118T145929Z-35439f0` using executed source
+`35439f0`, preserving every E009–E037 input/truth/result/source freeze and failed
+journal. Original taxonomy OOM and November 18 probe/layout failures remain FAILED;
+none supplies a MAG result. E035/E031/E032 science stays fixed; E036 is not stacked.
+
+Check current GCP control plane, `e037-candidate/status`, parent/timer/process/boot
+and private completion under `gs://dl-binner-archive-167650584170/e037/compiler-20261118T145929Z-35439f0/`. Do not infer success from shutdown or a
+stale pointer. If healthy and running, report real progress and leave verified
+supervision/STOP intact without polling to completion. The current clock began
+November 18 at 15:38:23.720 Copenhagen; science deadline November 21 at 15:38:23.720,
+actual provider STOP November 21 at 15:51:48.455 (original renewed upper 15:53:23.720).
+All repairs share that clock. The owner permits justified credit-covered revisions;
+record any affected schedule/cost/shutdown change prospectively, without changing
+scientific criteria or treating old internal dates as an external prohibition.
+
+After independently verified shutdown, establish every fresh/reused setup exit,
+real canonical hard-link/OOM/normal/crash/watchdog gate, original config/source/
+wheel/runtime/input identities, complete 333,384,550-row order/hash/count admission,
+actual native taxonomy exit and full mapping/hierarchy/source/member closure. The
+old 0-byte mapping and unsealed tree are untouched and cannot be consumed. The
+current canonical work path is original task/continuations/compiler-20261118T145929Z-35439f0; old failed bind
+mount aliases may be empty after shutdown while their physical continuation
+subdirectories and private returns remain. Never confuse those locators or replay
+passed acquisition/conversion/createdb/compiler/classification/fit science.
+
+Verify original full-reference pilots, complete remaining schedule, actual parent/
+crop caches, all 31 dispatch closures, frozen three-mode adapter seed/schedule/
+loss/Adam/reload/unit geometry, sparse/128-query neighbors, E032/marker alternatives,
+complete DNA, original-input/restore after-checks, collection/upload/readback,
+actual parent exit/terminal delivery and matching watchdog. Missing evidence is
+unavailable rather than zero or successful. Diagnose/recover operational evidence
+with verified reuse within the covered task; never silently repeat accepted science.
+
+Refresh live credits/prices/delayed reserve and assess all allocation/storage/
+network against the revised $60 all-attempt envelope before export. Active storage
+review is November 26 at 00:00 Copenhagen; automatic seven-day tail through
+December 3 if deleted at review. Existing 30/300 GiB disks and unique evidence stay
+protected; no automatic destructive expiration is implied. Check actual local free
+space and swap; four threads / 8 GB sampled RSS / 8 GiB free reserve, sequential
+compact staging. Exact generation/SHA/MD5-or-CRC semantics and every archived
+member/alias/global union must pass before consuming new science. Preserve the
+verified 646-member failed-layout return and pre-release source/probe backup.
+
+Only valid completed new outputs receive frozen E009 conservative-v2 / separately
+named Oral provided-origin and known-shared diagnostics: full 156/799 denominators,
+3.3034% N-quarantine, all length/origin/annotation/rank/confidence/depth/eligibility/
+marker/unknown/non-target/excluded/unassigned and single-/multi-contig strata.
+Preserve failed Mac tolerance; exact whole-mode nulls reuse byte-proven E032
+summaries without a fit/rescore. Reuse E023 10.4163%, stronger E031/E023 anchors,
+E032/E036 and MetaBAT summaries unchanged. Apply original E035 joint criteria;
+no truth-selected thresholds, reference subsets, bins, K, model or routing change.
+Secondary threshold-based quality tiers remain distinct from formal MIMAG HQ.
+No reference-free or unseen-genome claim; both communities are development data.
+
+After independently verified complete delivery and a cache reuse/preservation
+review, restore original stopped standard-8/scheduling and release only verified
+disposable 512 GiB task storage. Do not delete the only required cache before
+preservation. No new resource, database population, external tool, Oral GLM or
+confirmation expansion in inspection. Keep Q006 and unscored skin/real-assembly
+source/genome/replicon/taxonomy/overlap/ambiguity/unique-versus-origin/depth/protocol/
+cost dependencies concrete. Update/check/structured commit; report completion,
+actual costs/storage, gains/trade-offs or missing contracts, at most one strongest
+next recovery decision and the exact next prompt.
+
+## Historical compiler-continuation prompt — carried out November 18
 
 Read AGENTS, PROJECT_INTENT, STATE/CLOUD, D013/D015 and E037's completed review,
 failed admission/archive/resource/cost/cache-preservation receipts, source/repair/

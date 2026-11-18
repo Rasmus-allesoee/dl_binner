@@ -1,5 +1,12 @@
 # E037: native taxonomy admission and conditional common comparison
 
+**Current:** [supervised exact-compiler continuation](compiler-observed.json) is
+RUNNING with native gates, full-row/hash verification and native taxonomy command
+passed; final database byte closure is progressing before downstream gates. No new
+MAG result yet. [Costs/resources](compiler-resources-observed.json) and
+[inspection prompt](OPERATIONS.md#exact-following-prompt) bind the current handoff.
+
+
 **November 18:** [exact compiler continuation](compiler-recovery.md) explicitly
 renews the clock and storage review to November 26 / December 3. Local repair
 contracts pass; actual Linux/full-reference gates precede unchanged science.

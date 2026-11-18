@@ -1,5 +1,15 @@
 # Questions and Hypotheses
 
+November 18 E037: [the unchanged taxonomy hypothesis is executing](../../experiments/E037-native-taxonomy/compiler-observed.json)
+under verified source/runtime/cache/boot/process/STOP contracts. Exact bounded-memory
+mapping passes all 333,384,550 rows/full hashes and the native taxonomy command;
+post-native byte closure, pilots and scientific outcomes remain pending.
+Probe-lifetime and mount-layout failures have explicit repairs and preserved
+journals. This is operational progress, not evidence for a MAG gain or against
+another information family. Owner-renewed schedule/storage replaces the expired
+calendar guard; biological criteria and strong comparators stay fixed.
+
+
 November 15 E037 inspection: the taxonomy information hypothesis remains unassessed.
 [Actual failure evidence](../../experiments/E037-native-taxonomy/completed-review.md)
 identifies an all-protein native hash join OOM, not a biological negative. The

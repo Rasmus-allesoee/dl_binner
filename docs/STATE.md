@@ -1,6 +1,36 @@
 # Current Research State
 
-## November 18: renewed exact-compiler continuation
+## E037 exact compiler continuation is supervised and progressing
+
+[Live evidence](../experiments/E037-native-taxonomy/compiler-observed.json):
+`compiler-20261118T145929Z-35439f0`, exact native source `35439f0`, eight fresh zero exits plus verified
+installation/three-tiny-fit reuse. Actual Linux canonical-link, sparse null/export,
+native tiny mapping/tree equivalence and OOM/live/normal/crash gates pass. Full
+retained source/native-member hashes verify. The full 333,384,550-row join and
+both input hashes **PASS**, and native createtaxdb exits zero (0.396 seconds).
+Process memory remains low with zero kernel OOM; final post-native byte/manifest
+closure, pilots/schedule/classification/actual crops and three-mode fits remain
+pending; no new quality result is claimed. Frozen E035/E031/E032 and old anchors
+are unchanged. Probe and mount-layout failures are preserved and their causes fixed.
+
+New common clock still begins November 18 at 15:38:23.720 Copenhagen, deadline
+November 21 at 15:38:23.720; actual independent STOP 15:51:48.455. Existing VM and
+same 512 GiB cache only. Owner-renewed active storage review November 26 at 00:00
+Copenhagen, automatic seven-day tail through December 3 if deleted then. The
+[complete cost case](../experiments/E037-native-taxonomy/compiler-financial.json)
+is ~$53.44 under revised $60, plus $10 original preservation / $35 pending reserves.
+[Allocation/storage snapshot](../experiments/E037-native-taxonomy/compiler-resources-observed.json)
+is not an invoice; CPU usage and file cache are not billed allocation. Original
+30/300 GiB disks, old evidence and private exact-source transport remain protected.
+
+Next: [completion inspection and frozen diagnostics](../experiments/E037-native-taxonomy/OPERATIONS.md#exact-following-prompt).
+If still healthy, report progress and leave supervision. After actual delivery,
+review cache reuse before restoring standard-8 and releasing disposable task disk.
+Oral GLM, Q006 and unscored skin/real-assembly confirmation remain separate.
+
+
+
+## Historical November 18 preparation, before native release
 
 The owner renews E037 after chat-usage delay. [Compiler recovery](../experiments/E037-native-taxonomy/compiler-recovery.md)
 keeps all scientific bytes/defaults fixed and prepares exact retained-cache reuse.

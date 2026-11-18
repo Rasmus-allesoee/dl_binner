@@ -1,0 +1,76 @@
+{
+  "status": "OBSERVED_RUNNING_NOT_INVOICE",
+  "checked_epoch": 1795015608.4788923,
+  "new_allocation_attempts": [
+    {
+      "attempt": "compiler-probe-v1",
+      "start": "2026-11-18T06:38:23.720-08:00",
+      "stop": "2026-11-18T06:40:21.209-08:00",
+      "seconds": 117.48900008201599,
+      "CPU_RAM_IP_upper_USD": 0.011964252010124105,
+      "provider": {
+        "bytes": 33425,
+        "sha256": "301ce2406f1c3b44c0adfd6308196bd03be3487fe1a098c70bf22900639168a3"
+      }
+    },
+    {
+      "attempt": "diagnostic-wake",
+      "start": "2026-11-18T06:42:15.323-08:00",
+      "stop": "2026-11-18T06:48:24.160-08:00",
+      "seconds": 368.83700013160706,
+      "CPU_RAM_IP_upper_USD": 0.037559761485349466,
+      "provider": {
+        "bytes": 33422,
+        "sha256": "63a3c0b780049a1c705d68a072e2b58ce625de09bf5f0fa0681111b26cdf15be"
+      }
+    },
+    {
+      "attempt": "canonical-layout-failed-v1",
+      "start": "2026-11-18T06:49:28.611-08:00",
+      "stop": "2026-11-18T06:55:18.340-08:00",
+      "seconds": 349.72899985313416,
+      "CPU_RAM_IP_upper_USD": 0.03561393736069454,
+      "provider": {
+        "bytes": 33511,
+        "sha256": "63a760e728fcea7d6b6237759c8d6c01fd6e8b74e608eb571035ce1ffe183947"
+      }
+    },
+    {
+      "attempt": "compiler-20261118T145929Z-35439f0",
+      "status": "RUNNING_AT_SNAPSHOT",
+      "start_epoch": 1795013994.455,
+      "observed_to_epoch": 1795015608.4788923,
+      "seconds": 1614.023892402649,
+      "CPU_RAM_IP_upper_USD": 0.16436082174149502
+    }
+  ],
+  "prior_allocation_seconds": 54183.34499979019,
+  "all_attempt_allocation_seconds_to_snapshot": 56633.4238922596,
+  "all_attempt_CPU_RAM_IP_upper_USD_to_snapshot": 5.7671488834714655,
+  "task_disk_512_cost_creation_to_snapshot_USD": 6.8134054779109245,
+  "incurred_compute_and_task_storage_upper_USD_to_snapshot": 12.58055436138239,
+  "incurred_incremental_upper_with_bounded_network_operations_allowance_USD": 12.73055436138239,
+  "network_operations_upper_allowance_USD": 0.15,
+  "additional_failure_archive_export_bytes": 25542515,
+  "additional_failure_archive_export_upper_USD": 0.0028545984998345373,
+  "complete_all_attempt_upper_USD": 53.437514233869926,
+  "ceiling_USD": 60,
+  "remaining_trial_headroom_after_complete_reservations_USD": 112.20883459324253,
+  "sampled_CPU_not_billing_basis": true,
+  "credit_delta_not_invoice": true,
+  "source_task_free_GiB": {
+    "/srv/dl_binner": 26.39691925048828,
+    "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/compiler-20261118T145929Z-35439f0": 363.7616539001465
+  },
+  "current_cgroup_memory": "MainPID=1934\nOOMPolicy=continue\nControlGroup=/system.slice/e037-compiler-20261118T145929Z-35439f0.service\nMemoryCurrent=51996192768\nMemoryPeak=51999997952\nActiveState=active\nSubState=running\n",
+  "current_cgroup_anon_file_bytes": {
+    "anon": 54571008,
+    "file": 51750019072,
+    "kernel": 193671168,
+    "pagetables": 368640,
+    "file_mapped": 15536128
+  },
+  "kernel_memory_events": "low 0\nhigh 0\nmax 6992\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+  "cgroup_file_cache_not_process_RSS": true,
+  "native_logs_have_sampled_tree_RSS": true
+}

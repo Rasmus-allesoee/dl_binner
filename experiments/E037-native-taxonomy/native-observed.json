@@ -263,5 +263,11 @@
     "sha256": "6daa64da5b7891c9d3e0aee2de56def7a0c6918a865ab3b8311121a8495f6d2c"
   },
   "inspection_Git_source": "Current record commit; original native source remains 08e7305",
-  "next_block": "next-block.md"
+  "next_block": "next-block.md",
+  "November18_current_continuation": {
+    "phase": "compiler-20261118T145929Z-35439f0",
+    "status": "RUNNING_UNDER_VERIFIED_SUPERVISION",
+    "receipt": "compiler-observed.json",
+    "prior_inspected_failure_preserved": true
+  }
 }
