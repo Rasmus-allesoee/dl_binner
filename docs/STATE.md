@@ -1,5 +1,19 @@
 # Current Research State
 
+## November 18: renewed exact-compiler continuation
+
+The owner renews E037 after chat-usage delay. [Compiler recovery](../experiments/E037-native-taxonomy/compiler-recovery.md)
+keeps all scientific bytes/defaults fixed and prepares exact retained-cache reuse.
+The new clock is 72 hours from actual restart, STOP 72.25 hours; active review
+November 26 at 00:00 Copenhagen, automatic tail December 3. Revised all-attempt
+$60 credit-only ceiling has a fresh ~$53.44 complete E037 upper, $10 original
+preservation reserve and $35 delayed-usage reserve. No new resource or real money.
+Local native recovery/byte/refusal and producer contracts pass; actual Linux OOM,
+full input join, classifier and schedule gates remain required. Prior OOM remains
+FAILED, with no community result. Current execution status is recorded in E037
+operations/native receipts; all older deadlines below are historical.
+
+
 ## E037 inspected: taxonomy join OOM; exact repair prepared, no new MAG score
 
 [Verified review](../experiments/E037-native-taxonomy/completed-review.md) establishes

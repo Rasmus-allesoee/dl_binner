@@ -1,5 +1,11 @@
 # E037: native taxonomy admission and conditional common comparison
 
+**November 18:** [exact compiler continuation](compiler-recovery.md) explicitly
+renews the clock and storage review to November 26 / December 3. Local repair
+contracts pass; actual Linux/full-reference gates precede unchanged science.
+The November 15 failed-admission evidence and all scientific comparators remain.
+
+
 **November 15 inspected outcome:** reference taxonomy mapping OOM; no community
 result. [Verified review](completed-review.md), [receipts](completed-observed.json),
 [cost/storage](completed-cost.json) and [exact compiler continuation](next-block.md).

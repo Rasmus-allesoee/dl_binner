@@ -1,0 +1,100 @@
+{
+  "kind": "E037 verified retained full reference cache; exact compiler continuation",
+  "original_root": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738",
+  "metadata": {
+    "release-archive.json": {
+      "bytes": 1372,
+      "sha256": "fc69a5038084afe3de4923172fede2f4d3feba94608fe3ea3c961b7ca6e0f51b"
+    },
+    "release-archive-absent.json": {
+      "bytes": 180,
+      "sha256": "93d2a0302ec031c06c1339edba54878b6f418529603601bc7cf541ed78df32ec"
+    },
+    "version.log": {
+      "bytes": 41,
+      "sha256": "20435472381b5058d4351075170ec054724ecec96a3686c41582f2fbae5bb279"
+    },
+    "createdb.exit.json": {
+      "bytes": 494,
+      "sha256": "478dd76254d42bfd3674690b42a1e3f0001c8389aab4c9f528ce05158afbc29e"
+    },
+    "members.jsonl": {
+      "bytes": 26807998,
+      "sha256": "86e3d9ae95204eccd2e3d569b199c2e28eaceea1c411e3ec26bc0470738d492f"
+    },
+    "release-fasta.json": {
+      "bytes": 747,
+      "sha256": "0de23687ad353e2daca727b3435dc052620bad54a8be306c35586b5432bf8c7f"
+    },
+    "conversion-admission.json": {
+      "bytes": 976,
+      "sha256": "4c3acd9ca306bb57ad064371aa804737c0a2ce52f3516217f105d4d8a4b0b656"
+    },
+    "version.exit.json": {
+      "bytes": 198,
+      "sha256": "5904ea96ad615408421d21118271308257b7c7c17caeee213b51888e5d3f2d24"
+    },
+    "createdb-member-admission.json": {
+      "bytes": 1270,
+      "sha256": "f36bb5c9a0bf3e90bd9313013fd8503fb930a63686dddbfabbe2602a3259e331"
+    },
+    "createdb.log": {
+      "bytes": 43876,
+      "sha256": "807961d83a570436d5db1b53aa490b986b820f856068baf70fb6b636b6fc76bc"
+    },
+    "release-fasta-absent.json": {
+      "bytes": 179,
+      "sha256": "ab3bb1887bec144a4764a5ae0a6e10c2b04f9d531a92b2cd83005d3a281dd28c"
+    },
+    "createtaxdb.log": {
+      "bytes": 1063,
+      "sha256": "09c4d9357514e50410ad7fa2165ab48dba5393214d1291467810ffdac5f8bf44"
+    },
+    "tree.json": {
+      "bytes": 16923119,
+      "sha256": "f6ad8f988e1cd157c2041e622519bc0e84888a49243abbf1d94c517382c2cf27"
+    },
+    "dump/delnodes.dmp": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "dump/names.dmp": {
+      "bytes": 7511927,
+      "sha256": "43b1629fcaf808d0799eeaa5a7773ab4f1b231e05f3ec6b6e2ed2d8dea1acc96"
+    },
+    "dump/nodes.dmp": {
+      "bytes": 9446292,
+      "sha256": "1963dd7db0c58207e8654bbe748f7ea9655ab6eccfde7006c4acbe9c0d2b66f0"
+    },
+    "dump/merged.dmp": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "proteins": 333384550,
+  "genomes": 113104,
+  "tree_nodes": 146381,
+  "taxonomy": [
+    {
+      "bytes": 83820569,
+      "sha256": "03dd92ecf0d5ee24d79df2cb913439b99a69f7ffb5a7785947b4a6f8c4b07652"
+    },
+    {
+      "bytes": 1776985,
+      "sha256": "8f824c59973a0655ab979f4496833be4aef28ee1fe55ab7bf311dc4180f726ce"
+    }
+  ],
+  "original_config": {
+    "bytes": 6400,
+    "sha256": "8b7abc61ef7c7a108cbf45d625c97eed0804d41ae91e6cfa5e63a32bef0ee455"
+  },
+  "original_plan": {
+    "bytes": 4345,
+    "sha256": "7c69d250f9b59e914668b6a289de1e21856049f907981393c32eaddf7b3ded16"
+  },
+  "failed_config": {
+    "bytes": 7018,
+    "sha256": "7bf8eac25250665e7e084d9a3470900cd828320ffaed8042f8b6e130ac5f7842"
+  },
+  "verified_failure_return": {}
+}

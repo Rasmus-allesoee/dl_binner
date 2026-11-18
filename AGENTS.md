@@ -482,6 +482,11 @@ states them. Do not turn an expired usage limit into a continuing prohibition on
 otherwise authorized research. Keep dated task exclusions and storage deadlines
 in STATE/operations; a later explicit owner scope can supersede them. Record the
 new scope before execution without rewriting the earlier journals or approval.
+When the owner explicitly authorizes agents to choose revised run and storage
+dates, record the replacement schedule, full credit-covered cost and shutdown
+controls before execution. Preserve the superseded schedule as evidence; its
+elapsed date alone is no longer a blocker. Do not infer renewal from silence or
+from general cost flexibility.
 
 Owner standing direction, October 29, 2026: runtime and monetary estimates are
 planning envelopes, not reasons to weaken a justified research treatment. Within

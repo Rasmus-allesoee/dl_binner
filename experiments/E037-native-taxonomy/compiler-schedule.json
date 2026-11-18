@@ -1,0 +1,17 @@
+{
+  "kind": "Explicit owner schedule renewal on November 18; no scientific change",
+  "authorized_after_epoch": 1795008651.764537,
+  "previous_start_epoch": 1794670128.532,
+  "previous_science_deadline_epoch": 1794929328.532,
+  "previous_provider_deadline_epoch": 1794930228.532,
+  "prior_allocated_seconds": 54183.34499979019,
+  "new_common_seconds": 259200,
+  "new_provider_STOP_seconds": 260100,
+  "active_retention_end": "2026-11-26T00:00:00+01:00",
+  "automatic_tail_end": "2026-12-03T00:00:00+01:00",
+  "complete_all_attempts_ceiling_USD": 60,
+  "reason": "Owner-directed renewal after three calendar days of chat usage unavailability; include all new verification, repair, science and collection in one 72-hour clock from actual restart",
+  "no_real_money": true,
+  "no_new_resources": true,
+  "scientific_criteria_unchanged": true
+}

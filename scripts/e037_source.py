@@ -31,6 +31,23 @@ def effective():
             own[n] = change['after']
         own.update(repair['extra_files'])
         own[str(repair_path.relative_to(ROOT))] = binding(repair_path)
+    compiler_path = new.parent / 'compiler-lock.json'
+    if compiler_path.exists():
+        compiler = json.loads(compiler_path.read_text())
+        if (compiler['parent_source_lock'] != binding(new)
+                or compiler['parent_repair_lock'] != binding(repair_path)
+                or compiler['scientific_source_lock'] != binding(old)
+                or compiler['scientific_overrides']):
+            raise ValueError('Exact compiler overlay predecessor/science differs')
+        allowed = {'AGENTS.md', 'scripts/e037_source.py', 'scripts/e037_phase.py',
+                   'scripts/e037_arm.py', 'scripts/e037_control.py'}
+        if set(compiler['overrides']) != allowed: raise ValueError('Unknown compiler operation scope')
+        for name, change in compiler['overrides'].items():
+            if own[name] != change['before']: raise ValueError('Compiler predecessor bytes differ')
+            own[name] = change['after']
+        if set(compiler['extra_files']) & set(scientific): raise ValueError('Compiler cannot replace science')
+        own.update(compiler['extra_files'])
+        own[str(compiler_path.relative_to(ROOT))] = binding(compiler_path)
     if any(own[n] != scientific[n] for n in set(own) & set(scientific)):
         raise ValueError('An operational lock cannot override frozen E035 science')
     return dict(scientific, **own)

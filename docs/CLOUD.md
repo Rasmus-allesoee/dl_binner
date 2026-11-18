@@ -1,5 +1,20 @@
 # Google Cloud workspace operations
 
+## November 18 E037 schedule renewal
+
+The owner authorizes practical new dates. [Operational recovery](../experiments/E037-native-taxonomy/compiler-recovery.md)
+uses only the existing VM (conditional highmem-8) and same 512 GiB cache disk.
+New 72-hour start clock / 72.25-hour STOP; November 26 at 00:00 Copenhagen active
+review and December 3 automatic tail supersede November 17/21/28 for this
+continuation. Fresh credit/price/resource inventory passes; complete E037 upper
+~$53.44 under revised $60, plus $10 protected-original preservation / $35 pending
+reserve. DKK 1,457.96 Welcome available, expiry January 12, displayed net zero
+with >24-hour reporting latency. Original disks, account/network/security and
+read-only GitHub remain. No new disk/VM/GPU. Task labels and actual config/STOP
+readback must reflect the new dates before release. Older approvals below remain
+historical evidence.
+
+
 ## E037 failed admission inspected; original stopped VM restored, cache retained
 
 [Independent completion review](../experiments/E037-native-taxonomy/completed-review.md)

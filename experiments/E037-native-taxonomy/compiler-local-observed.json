@@ -1,0 +1,29 @@
+{
+  "status": "PASS_LOCAL_COMPILER_AND_ACTUAL_NATIVE_TINY_RECOVERY",
+  "checked_epoch": 1795012626.086936,
+  "tests": 8,
+  "native_tests_mocked": false,
+  "logs": {
+    "artifacts/e037-native-taxonomy/compiler-20261118/local-tests-final.log": {
+      "bytes": 6159,
+      "sha256": "b5b6229e7c43068bb3e63b9923c50d9fc4b3fe47870b9ed4ed5680a49251036a"
+    },
+    "artifacts/e037-native-taxonomy/compiler-20261118/ordered-tests-final.log": {
+      "bytes": 824,
+      "sha256": "edcf91ab3d3766d69bef5bb8e27f9ccad92ceacb77a6bb2d02238f4e9d408d4b"
+    },
+    "artifacts/e037-native-taxonomy/compiler-20261118/docs-final.log": {
+      "bytes": 689,
+      "sha256": "8f06b93a3eefefcd548b03b889839496f99da934577a12c1f88c15db2ed2b859"
+    }
+  },
+  "full_Linux_order_and_compiler_pending": true,
+  "actual_Linux_child_OOM_pending": true,
+  "community_science_executed": false,
+  "current_local_free_bytes": 10753544192,
+  "old_scientific_source_members_unchanged": 542,
+  "source_overlay": {
+    "bytes": 4075,
+    "sha256": "301031e1f10db3bb71c2b7c9214c64486af972384fb736fbe9c68533f0984d19"
+  }
+}

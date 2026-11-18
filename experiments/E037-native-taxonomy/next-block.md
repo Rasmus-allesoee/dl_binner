@@ -1,5 +1,12 @@
 # Finish the frozen taxonomy information test through an exact compiler repair
 
+**November 18 renewal:** [the explicit continuation](compiler-recovery.md) now
+implements this plan under a new 72-hour clock, November 26 active review and
+December 3 automatic tail. The historical dates and estimates below are preserved;
+new controls/costs are in compiler-schedule.json, compiler-limits.json and
+compiler-financial.json. Scientific requirements remain unchanged.
+
+
 The [verified failure](completed-review.md) identifies a reference-compiler hash
 table, not a biological performance result. Complete this candidate before
 choosing another learning architecture. The ordered compiler helper is locally

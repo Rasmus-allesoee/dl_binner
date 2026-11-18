@@ -38,6 +38,7 @@ def validate_config(c, now=None):
               'financial', 'initial_filesystem_used_bytes', 'initial_filesystem_device', 'source_filesystem',
               'task_filesystem', 'limits'}
     if 'recovery' in c: fields.add('recovery')
+    if 'compiler_recovery' in c: fields.add('compiler_recovery')
     if set(c) != fields: raise ValueError('Incomplete/unknown E037 held-parent schema')
     n = time.time() if now is None else now; f = c['financial']; l = c['limits']
     if (c['source_commit'] != c['operations_source'] or len(c['source_commit']) != 40
@@ -47,7 +48,7 @@ def validate_config(c, now=None):
             or (not c.get('recovery') and c['provider_deadline_epoch'] != c['vm_start_epoch'] + l['provider_STOP_seconds'])
             or c['provider_deadline_epoch'] > c['vm_start_epoch'] + l['provider_STOP_seconds']
             or not c['review_deadline_epoch'] < c['provider_deadline_epoch'] < datetime.datetime.fromisoformat(l['retention_end']).timestamp()
-            or l != json.loads((EXP / 'limits.json').read_text())
+            or l != json.loads((EXP / ('compiler-limits.json' if c.get('compiler_recovery') else 'limits.json')).read_text())
             or l['threads'] != 4 or l['RSS_bytes'] != 52_000_000_000 or l['reserve_bytes'] != 25 * 1024 ** 3
             or not c['root'].startswith('/srv/dl_binner/experiments/e037/') or not c['service_name'].startswith('e037-')
             or f['real_money_authorized'] is not False
@@ -62,6 +63,9 @@ def validate_config(c, now=None):
     if c.get('recovery'):
         from e037_resume import recovery_shape
         recovery_shape(c)
+    if c.get('compiler_recovery'):
+        from e037_continue import validate_recovery
+        validate_recovery(c)
     return True
 
 
@@ -193,7 +197,7 @@ def collect(c, result):
         for f in directory.iterdir():
             if f.is_file() and (f.name.endswith(('.receipt.json', '.log', '.exit.json')) or f.name in
                     ['completed.json', 'lifecycle-completed.json', 'members.jsonl', 'database.json', 'tree.json',
-                     'conversion-admission.json', 'createdb-member-admission.json'] or f.name.startswith('release-')):
+                     'conversion-admission.json', 'createdb-member-admission.json', 'ordered-mapping-admission.json'] or f.name.startswith('release-')):
                 q = compact / directory.name / f.name; q.parent.mkdir(parents=True, exist_ok=True); os.link(f, q)
     work = task / 'science-return'; work.mkdir(); exclusions = []
     for f in science.rglob('*'):
@@ -228,9 +232,12 @@ def run(path):
         remaining = c['review_deadline_epoch'] - time.time() - reserve
         if remaining < 10: raise TimeoutError('Original E037 clock exhausted')
         status(c, dict(status='RUNNING', stage=label))
-        if c.get('recovery') and label in ['owned-package-install', 'actual-native-tiny']:
+        if (c.get('recovery') or c.get('compiler_recovery')) and label in ['owned-package-install', 'actual-native-tiny']:
             from e037_resume import reuse_stage
-            record = reuse_stage(c, label)
+            if c.get('compiler_recovery'):
+                from e037_continue import reuse_config
+                record = reuse_stage(reuse_config(c), label)
+            else: record = reuse_stage(c, label)
             result['stages'].append(dict(stage=label, status='REUSED_ACCEPTED_NOT_EXECUTED',
                   original_receipt=record['original_receipt'], resources=record['original_resources']))
             write(root / 'logs' / (label + '.reuse.json'), record); return record['original_resources']
@@ -252,15 +259,18 @@ def run(path):
         if c.get('recovery'):
             from e037_resume import verify_recovery
             verify_recovery(c)
+        if c.get('compiler_recovery'):
+            from e037_continue import verify_retained, reuse_config
+            verify_retained(c)
         disk = DiskHistory(c); disk.start(); (task / 'tmp').mkdir(exist_ok=bool(c.get('recovery')))
         command('owned-package-install', [str(Path(c['base']) / 'bin/python'), '-I', '-B', ROOT / 'scripts/e033_install.py',
                 '--base', c['base'], '--destination', Path(c['python']).parent.parent, '--wheel', c['wheel'], '--pysam-wheel',
                 c['pysam_wheel'], '--lock', EXP / 'candidate-lock.json', '--output', root / 'gates/install.json'])
         command('complete-native-runtime', python([ROOT / 'scripts/e035_pool_runtime.py', '--base', c['base'], '--reference',
                 c['reference'], '--candidate-lock', EXP / 'candidate-lock.json', '--pysam-wheel', c['pysam_wheel'], '--output', root / 'gates/runtime.json']))
-        if c.get('recovery'):
+        if c.get('recovery') or c.get('compiler_recovery'):
             from e037_resume import reused_classifier
-            binary, taxonomy = reused_classifier(c)
+            binary, taxonomy = reused_classifier(reuse_config(c) if c.get('compiler_recovery') else c)
         else: binary, taxonomy = classifier_payload(root)
         command('native-library-and-version', python([ROOT / 'scripts/e037_binary.py', '--binary', binary,
                 '--output', root / 'gates/classifier-native.json']))
@@ -268,24 +278,33 @@ def run(path):
                 ROOT / 'tests/product', '-p', 'test_taxonomy.py', '-v']))
         command('actual-native-tiny', python([ROOT / 'scripts/e037_tiny.py', '--root', task / 'tiny', '--binary', binary,
                 '--workflow-python', c['workflow_python']]))
-        if c.get('recovery'):
+        if c.get('recovery') or c.get('compiler_recovery'):
+            tiny = Path(c['compiler_recovery']['original_root']) / 'task/tiny' if c.get('compiler_recovery') else task / 'tiny'
             command('actual-sparse-production-null', python([ROOT / 'scripts/e037_null_fixture.py', '--original-tiny',
-                    task / 'tiny', '--output', task / 'tiny-production-null-repair']))
+                    tiny, '--output', task / 'tiny-production-null-repair']))
+        if c.get('compiler_recovery'):
+            command('actual-linux-ordered-compiler-tiny', python([ROOT / 'scripts/e037_compiler.py', '--action', 'tiny',
+                '--binary', binary, '--original', tiny / 'reference-lifecycle/preserved', '--output', task / 'compiler-tiny']))
         command('original-inputs-before', python([ROOT / 'scripts/e037_native.py', '--plan', c['plan'], '--action', 'inputs', '--output', root / 'gates/inputs-before.json']))
         for kind in ['bootstrap', 'baseline']:
-            command('restore-' + kind, python([ROOT / 'scripts/e037_restore.py', '--kind', kind, '--output', task / ('original-' + kind)]))
-        ref = json.loads((ROOT / 'experiments/E035-confidence-taxonomy/reference-lock.json').read_text())
-        source = task / 'sources/proteins.tar.gz'
-        resume_args = []
-        if c.get('recovery') and not source.with_name(source.name + '.receipt.json').exists():
-            resume_args = ['--verified-prefix', source, '--prefix-receipt', root / 'gates/verified-source-prefix.json']
-            source = task / 'sources/resumed-proteins.tar.gz'
-        command('current-reference-source-and-reader', python([ROOT / 'scripts/e037_reference.py', 'gate',
-                '--output', root / 'gates/reference-source-current.json']))
-        command('full-publisher-acquisition', python([ROOT / 'scripts/e037_reference.py', 'download', '--url', ref['proteins']['url'],
-                '--bytes', str(ref['proteins']['bytes']), '--md5', ref['proteins']['publisher_MD5'], '--output', source, *resume_args]))
-        command('full-reference-build', python([ROOT / 'scripts/e037_reference.py', 'build', '--binary', binary, '--archive', source,
-                '--taxonomy', taxonomy[0], '--taxonomy', taxonomy[1], '--output', task / 'database']))
+            original = Path(c['compiler_recovery']['original_root']) / 'task' if c.get('compiler_recovery') else task
+            command('restore-' + kind, python([ROOT / 'scripts/e037_restore.py', '--kind', kind, '--output', original / ('original-' + kind)]))
+        if c.get('compiler_recovery'):
+            command('full-reference-ordered-compiler', python([ROOT / 'scripts/e037_compiler.py', '--action', 'compile',
+                '--binary', binary, '--original', original / 'database', '--output', task / 'database']))
+        else:
+            ref = json.loads((ROOT / 'experiments/E035-confidence-taxonomy/reference-lock.json').read_text())
+            source = task / 'sources/proteins.tar.gz'
+            resume_args = []
+            if c.get('recovery') and not source.with_name(source.name + '.receipt.json').exists():
+                resume_args = ['--verified-prefix', source, '--prefix-receipt', root / 'gates/verified-source-prefix.json']
+                source = task / 'sources/resumed-proteins.tar.gz'
+            command('current-reference-source-and-reader', python([ROOT / 'scripts/e037_reference.py', 'gate',
+                    '--output', root / 'gates/reference-source-current.json']))
+            command('full-publisher-acquisition', python([ROOT / 'scripts/e037_reference.py', 'download', '--url', ref['proteins']['url'],
+                    '--bytes', str(ref['proteins']['bytes']), '--md5', ref['proteins']['publisher_MD5'], '--output', source, *resume_args]))
+            command('full-reference-build', python([ROOT / 'scripts/e037_reference.py', 'build', '--binary', binary, '--archive', source,
+                    '--taxonomy', taxonomy[0], '--taxonomy', taxonomy[1], '--output', task / 'database']))
         command('native-full-tree-loss-and-state', python([ROOT / 'scripts/e035_tree_probe.py', '--tree', task / 'database/tree.json', '--output', task / 'full-tree-probe']))
         for community in ['E009', 'oral']:
             e = p['units']['oral-noGLM' if community == 'oral' else 'E009-noGLM']
@@ -320,8 +339,9 @@ def run(path):
             if json.loads((root / 'gates/inputs-before.json').read_text()) != json.loads((root / 'gates/inputs-after.json').read_text()):
                 raise ValueError('Original accepted input changed')
         for kind in ['bootstrap', 'baseline']:
-            if (task / ('original-' + kind) / 'stream-admission.json').exists():
-                command('verify-reused-' + kind, python([ROOT / 'scripts/e037_restore.py', '--kind', kind, '--output', task / ('original-' + kind)]), reserve=1800)
+            original = Path(c['compiler_recovery']['original_root']) / 'task' if c.get('compiler_recovery') else task
+            if (original / ('original-' + kind) / 'stream-admission.json').exists():
+                command('verify-reused-' + kind, python([ROOT / 'scripts/e037_restore.py', '--kind', kind, '--output', original / ('original-' + kind)]), reserve=1800)
     except BaseException as error: result.update(status='FAILED', after_error=repr(error), after_traceback=traceback.format_exc())
     try:
         collect(c, result)

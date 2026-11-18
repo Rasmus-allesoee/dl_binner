@@ -1,0 +1,117 @@
+{
+  "kind": "E037 exact compiler and explicit owner schedule renewal; operational only",
+  "parent_source_commit": "08e73053794266577f30212b23b644b4bd71bb9b",
+  "inspected_parent_commit": "055fe0f",
+  "parent_source_lock": {
+    "bytes": 4054,
+    "sha256": "042aea6fc1ea3c9b037d8dbd7f1553a0c6a19b565547d6de9c3ccd80744ba159"
+  },
+  "parent_repair_lock": {
+    "bytes": 2782,
+    "sha256": "c7fed204cb1ebd979947eb9f5135fc2f712dba2b924d6d75f42b09e9bfd349a1"
+  },
+  "scientific_source_lock": {
+    "bytes": 80544,
+    "sha256": "e0d90cab12c3860aaadbb2be0777de2d80202109a7a803e77b7587620e0298e3"
+  },
+  "scientific_overrides": {},
+  "overrides": {
+    "AGENTS.md": {
+      "before": {
+        "bytes": 64525,
+        "sha256": "e78440ef6c73fca3e7e72260eced4b9fbfb46ede06279bd32e6b875528cee166"
+      },
+      "after": {
+        "bytes": 65663,
+        "sha256": "7107d828b1d91fcbbf80a6370d85dd3ac17b958890559189bb0d9182655487e5"
+      }
+    },
+    "scripts/e037_source.py": {
+      "before": {
+        "bytes": 2352,
+        "sha256": "00d2c2eaee830d5154b7f1642b35a3b1a43177187e9dc32c3b4dee370dd9aa85"
+      },
+      "after": {
+        "bytes": 3518,
+        "sha256": "861f26e8f04e2eb8852598fba4f4f9be2e190d882981d4813c1bf61ba1cf1b99"
+      }
+    },
+    "scripts/e037_phase.py": {
+      "before": {
+        "bytes": 26062,
+        "sha256": "65fe55f939e180b687b6d7e1ab6a976ad3f10b8f873158e32f95aa5dae4c5799"
+      },
+      "after": {
+        "bytes": 27766,
+        "sha256": "33e064769cbc97eed72fc1b06ab771ed0458f8db6c812489d2b1bf13268224df"
+      }
+    },
+    "scripts/e037_arm.py": {
+      "before": {
+        "bytes": 8986,
+        "sha256": "73cc2f2f7fbd39bc7a24340141be8ef4fc016b8215679f2e17bbc74939a4d176"
+      },
+      "after": {
+        "bytes": 9516,
+        "sha256": "fa02910c259bfb14f087bd0f81416a885f14a8b775a1a78eea1132f50709307d"
+      }
+    },
+    "scripts/e037_control.py": {
+      "before": {
+        "bytes": 12562,
+        "sha256": "152f60391c7fd7c7b8f45ef05bf58fafc75b7c5ac626dc0799fd687949323a1d"
+      },
+      "after": {
+        "bytes": 12832,
+        "sha256": "425c3147311b2e1766626ac9552aa5f1a499ddf9b6dc3eaadac8d42c20c50b05"
+      }
+    }
+  },
+  "extra_files": {
+    "scripts/e037_compiler.py": {
+      "bytes": 10213,
+      "sha256": "a3e6b6729b672b04b9615b6f24ce1b5b78ac83bc5ec37f7a62acc605aa8a03bc"
+    },
+    "scripts/e037_continue.py": {
+      "bytes": 13015,
+      "sha256": "ae294d1ef7c35438cc545af5c3e6e92921f01bc19158c8331d5c04cb7a77de0f"
+    },
+    "scripts/e037_oom_probe.py": {
+      "bytes": 3619,
+      "sha256": "05f318b576a38df4c29793451e049bcc006f99c0aee98b19fefe9d9c584ad62e"
+    },
+    "scripts/e037_ordered_taxonomy_mapping.py": {
+      "bytes": 5783,
+      "sha256": "b874ac1f1a17b66e3f6c12148c30bb8f1a0ea081ea2608ade71f39aa69618555"
+    },
+    "tests/test_e037_compiler_recovery.py": {
+      "bytes": 5918,
+      "sha256": "72b2661f0e0cb23551b85f477969a94686e2f84a2dd5fc7ca85d2c918a0d20fd"
+    },
+    "tests/test_e037_ordered_taxonomy_mapping.py": {
+      "bytes": 5377,
+      "sha256": "16564c1f960049bed71208ea1358ded2817f8fb82c18e2d425836093c39b0068"
+    },
+    "experiments/E037-native-taxonomy/compiler-cache-lock.json": {
+      "bytes": 3299,
+      "sha256": "acac50b5f958a45ba4a970b5f40a1d200268db19bd33cf3abe44254c85fd2dd6"
+    },
+    "experiments/E037-native-taxonomy/compiler-schedule.json": {
+      "bytes": 841,
+      "sha256": "e218b6c9eb83c72683ef40cc907fce00f292cc4c639f16e55c0272d5568e96d3"
+    },
+    "experiments/E037-native-taxonomy/compiler-limits.json": {
+      "bytes": 645,
+      "sha256": "3ae61bacb03e623882469538f14dfb37192a8dfff332cae3c4c532ba1528cbb1"
+    },
+    "experiments/E037-native-taxonomy/compiler-recovery.md": {
+      "bytes": 4519,
+      "sha256": "725700bfd99aeff7e2def1f49b86ded824af62a38b27049a243e802a59594100"
+    }
+  },
+  "scientific_treatment_unchanged": true,
+  "original_failures_preserved": true,
+  "old_clock_preserved_in_history": true,
+  "owner_renewal_record": "experiments/E037-native-taxonomy/compiler-schedule.json",
+  "existing_task_disk_id": "8879575107724755095"
+}

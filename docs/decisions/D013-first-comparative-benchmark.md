@@ -1,5 +1,17 @@
 # D013: reusable assembly data and comparisons that inform improvements
 
+## November 18: exact compiler continuation with explicitly renewed dates
+
+The owner renews E037's schedule after the chat-usage interruption.
+[Exact recovery](../../experiments/E037-native-taxonomy/compiler-recovery.md)
+retains every E035/E031/E032 scientific contract and strong comparator. Finish
+the verified-reuse bounded-memory compiler before drawing biological conclusions
+or replacing the candidate. New 72-hour clock / 72.25-hour STOP, November 26 active
+review / December 3 tail, and fresh ~$53.44 complete E037 upper under a $60 ceiling
+are explicit operational changes; previous deadlines and OOM journals remain.
+No new resource, reference subset, scientific threshold or confirmation is added.
+
+
 ## November 15: finish taxonomy admission with an exact compiler repair
 
 [E037 inspection](../../experiments/E037-native-taxonomy/completed-review.md) proves

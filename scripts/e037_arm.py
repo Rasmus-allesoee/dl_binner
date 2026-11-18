@@ -47,9 +47,15 @@ def arm(path):
         'Description=E037 bounded taxonomy admission and common comparison')
     service=service.replace('Restart=no\n','ExecStopPost=/usr/bin/python3 -I -B '+str(repo/'scripts/e037_exit.py')+' --config '+str(path)+'\nRestart=no\n',1)
     service=service.replace('[Unit]\n','[Unit]\nRefuseManualStop=yes\n',1)
-    service=service.replace('Restart=no\n','Restart=no\nMemoryMax=52000000000\nCPUAffinity=0 1 2 3 4 5 6 7\nRuntimeMaxSec='+str(remaining)+'\n',1)
+    service=service.replace('Restart=no\n','Restart=no\nOOMPolicy=continue\nMemoryMax=52000000000\nCPUAffinity=0 1 2 3 4 5 6 7\nRuntimeMaxSec='+str(remaining)+'\n',1)
+    if cfg.get('compiler_recovery'):
+        from e037_oom_probe import qualify
+        qualify(repo, root, unit, user)
     Path('/run/systemd/system/'+unit+'.service').write_text(service)
     run(['systemctl','daemon-reload']);run(['systemctl','start',unit+'.service'])
+    properties=run(['systemctl','show',unit+'.service','-p','OOMPolicy','-p','MemoryMax']).stdout
+    if 'OOMPolicy=continue'not in properties or 'MemoryMax=52000000000'not in properties:raise ValueError('Actual parent OOM/RSS policy differs')
+    (root/'logs/native-memory-policy.txt').write_text(properties)
     for _ in range(100):
         pid=int(run(['systemctl','show',unit+'.service','--property=MainPID','--value']).stdout)
         if pid and (root/'started.json').exists():break
@@ -95,7 +101,7 @@ def arm(path):
     observed_pid=int(run(['systemctl','show',unit+'.service','--property=MainPID','--value']).stdout)
     if not restart.returncode or 'refus'not in(restart.stdout+restart.stderr).lower()or observed_pid!=pid:raise ValueError('Current held-parent restart protection failed')
     (root/'logs/maintenance-restart-refused.json').write_text(json.dumps(dict(status='PASS',pid_before=pid,pid_after=observed_pid,exit=restart.returncode,stderr=restart.stderr),indent=2)+'\n')
-    receipt=dict(status='ARMED_AND_TESTED',parent_unit=unit+'.service',watchdog_timer=watch+'.timer',watchdog_service=watch+'.service',process=identity,boot_id=host['boot_id'],source_commit=cfg['source_commit'],detector_bindings=bindings,exit_grace_seconds=60,timer_seconds=30,original_vm_start_epoch=cfg['vm_start_epoch'],hard_deadline_epoch=cfg['review_deadline_epoch'],provider_stop_epoch=cfg['provider_deadline_epoch'],native_normal_exit_and_crash_tests_passed=True,native_actual_systemd_exit_hook_normal_and_signal_passed=True)
+    receipt=dict(status='ARMED_AND_TESTED',parent_unit=unit+'.service',watchdog_timer=watch+'.timer',watchdog_service=watch+'.service',process=identity,boot_id=host['boot_id'],source_commit=cfg['source_commit'],detector_bindings=bindings,exit_grace_seconds=60,timer_seconds=30,original_vm_start_epoch=cfg['vm_start_epoch'],hard_deadline_epoch=cfg['review_deadline_epoch'],provider_stop_epoch=cfg['provider_deadline_epoch'],native_normal_exit_and_crash_tests_passed=True,native_actual_systemd_exit_hook_normal_and_signal_passed=True,native_child_OOM_surviving_collection_passed=bool(cfg.get('compiler_recovery')))
     target=root/'logs/supervision.json';target.write_text(json.dumps(receipt,indent=2)+'\n');os.chown(target,account.pw_uid,account.pw_gid)
     print('E037_POOL_SUPERVISION_READY',json.dumps(receipt),flush=True)
 

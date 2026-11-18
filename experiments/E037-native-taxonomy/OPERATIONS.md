@@ -1,5 +1,21 @@
 # E037 operations
 
+## Current November 18 continuation authorization
+
+[Compiler recovery](compiler-recovery.md), [new schedule](compiler-schedule.json),
+[limits](compiler-limits.json) and [fresh cost gate](compiler-financial.json)
+supersede the historical November 17/21/28 dates for this execution. Same frozen
+science and existing resources; 72-hour new common clock / 72.25-hour STOP,
+November 26 active review / December 3 automatic tail. Revised $60 all-attempt
+ceiling, ~$53.44 complete upper; $10 protected-original storage and $35 pending
+usage reserved separately. No real money. Preserve the original source/repair
+locks; the prospective compiler overlay binds only operational changes.
+
+The following historical prompt is now being carried out with that explicit
+owner-directed schedule renewal. Linux/full-input and supervision gates remain
+mandatory; no quality result follows from local preparation.
+
+
 ## Current inspected outcome, November 15
 
 The original phase failed in the taxonomy join after full source/conversion/protein

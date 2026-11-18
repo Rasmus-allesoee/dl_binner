@@ -1,0 +1,49 @@
+{
+  "status": "PASS_COMPLETE_CREDIT_ONLY_RENEWAL_NOT_INVOICE",
+  "checked_epoch": 1795012425.954556,
+  "rates_USD": {
+    "4AF8-7C1F-39C4": 0.0024999999999974144,
+    "6AE1-525F-8B80": 0.09999999999989657,
+    "C054-7F72-A02E": 0.004999999999994829,
+    "CF4E-A0C7-E3BF": 0.021811589854348182,
+    "D973-5D65-BAB2": 0.03999999999995863,
+    "F449-33EC-A5EF": 0.0029235299638690013
+  },
+  "DKK_per_USD": 6.712250000006942,
+  "price_catalog": {
+    "bytes": 9154,
+    "sha256": "79d32b26074ea21744bdd8ca9630853ff6cb5c7cca5aa8d5c1306c89905a6577"
+  },
+  "PD_base_hours": 721,
+  "new_VM_max_allocation_hours": 72.25,
+  "new_VM_CPU_RAM_IP_upper_USD": 26.48675148874314,
+  "previous_allocations_seconds": 54183.34499979019,
+  "previous_CPU_RAM_IP_upper_USD": 5.517650110873802,
+  "task_disk_512_creation_to_active_end_USD": 19.279874071176227,
+  "task_disk_USD_per_day": 1.7042995839094717,
+  "current_task_disk_creation_to_now_USD": 6.750627990616912,
+  "complete_E037_all_attempts_upper_USD": 53.437514233869926,
+  "revised_all_attempts_ceiling_USD": 60,
+  "original_ceiling_USD": 50,
+  "reason_for_revision": "Owner renewed schedule after usage-limited delay; preserve complete frozen science, existing passed cache and inspection time",
+  "original_disks_and_existing_archives_remaining_USD": 8.014925668924523,
+  "existing_archive_automatic_7day_tail_upper_USD": 0.36174872576034645,
+  "original_preservation_credit_reserve_USD": 10,
+  "pending_usage_reserve_USD": 35,
+  "Welcome_remaining_USD": 217.20883459324253,
+  "credit_headroom_after_ceiling_delay_and_preservation_USD": 112.20883459324253,
+  "export_upper_GiB": 12,
+  "export_upper_USD": 1.44,
+  "operation_and_prior_export_allowance_USD": 0.6,
+  "new_return_storage_tail_upper_USD": 0.11323856307676529,
+  "active_end": "2026-11-26T00:00:00+01:00",
+  "automatic_tail_end": "2026-12-03T00:00:00+01:00",
+  "public_sources": [
+    "https://docs.cloud.google.com/free/docs/free-cloud-features",
+    "https://cloud.google.com/storage/pricing"
+  ],
+  "eligibility": "Ordinary first-party E2 CPU/RAM/IP, balanced/standard PD, Iowa Standard GCS and network; no GPU, Marketplace or third-party paid model",
+  "real_money_authorized": false,
+  "sampled_CPU_not_allocation_price": true,
+  "credit_delta_not_invoice": true
+}

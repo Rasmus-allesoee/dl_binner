@@ -49,6 +49,12 @@ def read_plan(path, engineering=False, held=False):
         if len(relative.parts) != 3 or relative.parts[1:] != ('task', 'science'):
             raise ValueError('Fresh phase-owned taxonomy work required')
         expected = json.loads((EXP / 'runtime-plan.json').read_text().replace('NEW_PHASE', relative.parts[0]))
+        config = Path(path).parent / 'config.json'
+        if config.is_file():
+            c = json.loads(config.read_text())
+            if c.get('compiler_recovery'):
+                from e037_continue import expected_plan
+                expected = expected_plan(c)
         if p != expected: raise ValueError('Unfrozen native taxonomy plan or scientific input')
         if not held:
             release = os.environ.get('E037_RELEASE_FILE')
