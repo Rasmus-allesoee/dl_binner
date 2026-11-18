@@ -36,8 +36,9 @@ def validate_recovery(c):
                     original_plan=lock['original_plan'], renewal=binding(EXP / 'compiler-schedule.json'))
     fixed = {k:v for k,v in r.items() if k not in {'current_vm_start_epoch','provider_seconds'}}
     clock = json.loads((EXP / 'compiler-clock.json').read_text())
+    canonical = ORIGINAL + '/task/continuations/' + Path(c['root']).name
     if (set(r) != set(expected) | {'current_vm_start_epoch','provider_seconds'}
-            or fixed != expected or c.get('recovery') or c['task_filesystem'] != c['root'] + '/task'
+            or fixed != expected or c.get('recovery') or c['task_filesystem'] != canonical
             or c['python'] != ORIGINAL + '/task/env/bin/python'
             or c['vm_start_epoch'] != clock['initial_vm_start_epoch']
             or not c['vm_start_epoch'] <= r['current_vm_start_epoch'] < c['review_deadline_epoch']
@@ -70,6 +71,10 @@ def verify_retained(c):
         if binding(Path(root) / 'config.json') != r[key]: raise ValueError('Historical native config differs')
     for root in [Path(ORIGINAL), Path(FAILED)]:
         if (root / 'gates/science-admission.json').exists(): raise ValueError('An older science admission exists; inspect instead of replaying')
+    prerequisites=json.loads((EXP/'compiler-prerequisites.json').read_text())
+    if prerequisites['original_root']!=ORIGINAL:raise ValueError('Native setup prerequisite owner differs')
+    for name,expected in prerequisites['files'].items():
+        if binding(Path(ORIGINAL)/name)!=expected:raise ValueError('Original setup receipt changed: '+name)
     if (Path(ORIGINAL) / 'task/science/barrier/done.json').exists():
         raise ValueError('Previously released community science found; do not replay')
     from e037_resume import reuse_stage
@@ -91,12 +96,13 @@ def config_value(i, f, old):
     return dict(old, root=i['root'], source_commit=i['source'], operations_source=i['source'],
         vm_start_epoch=t, review_deadline_epoch=t+l['seconds'], provider_deadline_epoch=i['vm_start_epoch']+i['provider_seconds'],
         setup_deadline_epoch=i['vm_start_epoch']+3600, service_name=i['service_name'], archive_prefix=i['archive_prefix'],
-        plan=i['root']+'/science-plan.json', financial=f, limits=l, task_filesystem=i['root']+'/task',
+        plan=i['root']+'/science-plan.json', financial=f, limits=l,
+        task_filesystem=ORIGINAL+'/task/continuations/'+i['phase'],
         compiler_recovery=r)
 
 
 def host(i, c):
-    """Mount the same disk and bind only a fresh subdirectory; never format."""
+    """Mount the same disk and use one canonical mount for all links; never format."""
     code = '''import json,os,pathlib,shutil,subprocess,sys,time
 ident=@@IDENT@@;c=@@CONFIG@@;repo=pathlib.Path(c['repo']);root=pathlib.Path(c['root']);old=pathlib.Path(@@ORIGINAL@@);mount=old/'task'
 if not os.path.ismount('/srv/dl_binner')or os.cpu_count()!=8:raise ValueError('Original source mount/eight CPUs required')
@@ -108,8 +114,7 @@ if len(rows)!=1 or rows[0]['size']!=512*1024**3 or rows[0]['fstype']!='ext4'or r
 if not os.path.ismount(mount):subprocess.run(['sudo','-n','mount','-o','nodev,nosuid',str(dev),str(mount)],check=True)
 actual=pathlib.Path(subprocess.check_output(['findmnt','-n','-o','SOURCE','--target',str(mount)],text=True).strip())
 if actual.resolve()!=dev.resolve():raise ValueError('Retained device identity differs')
-fresh=mount/'continuations'/ident['phase'];fresh.mkdir(parents=True,exist_ok=False);task=root/'task';task.mkdir()
-subprocess.run(['sudo','-n','mount','--bind',str(fresh),str(task)],check=True)
+task=pathlib.Path(c['task_filesystem']);task.mkdir(parents=True,exist_ok=False)
 if os.stat(task).st_dev!=os.stat(mount).st_dev:raise ValueError('Fresh work is not on retained task disk')
 sys.path.insert(0,str(repo/'scripts'))
 from e021_control_json import publish
@@ -118,12 +123,18 @@ from e037_continue import expected_plan,verify_retained
 from e037_phase import validate_config
 from e024_coverage import binding
 freeze();c['initial_filesystem_device']=os.stat(task).st_dev;validate_config(c)
+source=mount/'database/target.dbtype';probe=task/'layout-link-probe'
+expected=json.loads((mount/'database/createdb-member-admission.json').read_text())['target']['target.dbtype']
+if binding(source)!=expected:raise ValueError('Passed native link probe input differs')
+os.link(source,probe)
+if binding(probe)!=expected or probe.stat().st_ino!=source.stat().st_ino:raise ValueError('Actual canonical native hard-link contract failed')
+publish(dict(status='PASS_ACTUAL_CANONICAL_MOUNT_LINK',source=str(source),destination=str(probe),binding=expected,same_inode=True,same_device=True),root/'gates/native-link-layout.json');probe.unlink()
 for path in (old/'payload').iterdir():
  if path.is_file()and path.name!='financial-gate.json':os.link(path,root/'payload'/path.name)
 publish(c['financial'],root/'payload/financial-gate.json');publish(expected_plan(c),root/'science-plan.json')
 usage=shutil.disk_usage(task);base=shutil.disk_usage('/srv/dl_binner')
 if min(usage.free,base.free)<25*1024**3:raise ValueError('Separate source/task reserves unavailable')
-publish(dict(user=c['user'],boot_id=pathlib.Path('/proc/sys/kernel/random/boot_id').read_text().strip(),filesystem=usage._asdict(),source_filesystem=base._asdict(),device=c['initial_filesystem_device'],retained_device=str(dev),fresh_subdirectory=str(fresh),mounted_without_format=True,epoch=time.time()),root/'host.json')
+publish(dict(user=c['user'],boot_id=pathlib.Path('/proc/sys/kernel/random/boot_id').read_text().strip(),filesystem=usage._asdict(),source_filesystem=base._asdict(),device=c['initial_filesystem_device'],retained_device=str(dev),fresh_subdirectory=str(task),mounted_without_format=True,epoch=time.time()),root/'host.json')
 publish(c,root/'config.json')
 p=subprocess.run(['sudo','-n','/usr/bin/python3','-I','-B',str(repo/'scripts/e037_arm.py'),'--config',str(root/'config.json')],capture_output=True,text=True,timeout=240)
 (root/'logs/arming.log').write_text(p.stdout+p.stderr);print(p.stdout+p.stderr,flush=True);p.check_returncode()

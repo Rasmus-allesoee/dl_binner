@@ -61,6 +61,19 @@ def effective():
             own[name] = change['after']
         if set(fix['extra_files']) & set(scientific): raise ValueError('Compiler repair cannot replace science')
         own.update(fix['extra_files']); own[str(fix_path.relative_to(ROOT))] = binding(fix_path)
+    layout_path = new.parent / 'compiler-layout-lock.json'
+    if layout_path.exists():
+        layout = json.loads(layout_path.read_text())
+        allowed = {'AGENTS.md', 'scripts/e037_source.py', 'scripts/e037_continue.py',
+                   'scripts/e037_control.py', 'tests/test_e037_compiler_recovery.py'}
+        if (layout['parent_fix_lock'] != binding(fix_path)
+                or set(layout['overrides']) != allowed or layout['scientific_overrides']):
+            raise ValueError('Unknown canonical-mount compiler repair')
+        for name, change in layout['overrides'].items():
+            if own[name] != change['before']: raise ValueError('Canonical-mount predecessor differs')
+            own[name] = change['after']
+        if set(layout['extra_files']) & set(scientific): raise ValueError('Layout cannot replace science')
+        own.update(layout['extra_files']); own[str(layout_path.relative_to(ROOT))] = binding(layout_path)
     if any(own[n] != scientific[n] for n in set(own) & set(scientific)):
         raise ValueError('An operational lock cannot override frozen E035 science')
     return dict(scientific, **own)

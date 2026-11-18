@@ -543,6 +543,10 @@ member namespace. Keep operational receipts outside native filename-prefix
 namespaces too: a file added beside a database can become an unintended member
 when its writer discovers files by prefix. Test the final producer-to-consumer
 inventory, not only the underlying data values.
+For strict hard-link cache reuse, test a real admitted source file against the
+actual destination mount before release. Equal device numbers do not guarantee
+that Linux permits links across distinct mount points. Prefer canonical paths on
+one mount; do not add a large copy fallback without its space/provenance contract.
 Compact staging must include every companion file required by
 the actual strict consumer, including decision ledgers declared in cache manifests.
 Test the archive-to-stage-to-reader path, not only successful member extraction.

@@ -1,0 +1,73 @@
+{
+  "kind": "Canonical same-mount cache reuse and exact native link-path qualification",
+  "parent_commit": "c3583bdf1ee75832987cb98c49ebff49c2ed618e",
+  "parent_fix_lock": {
+    "bytes": 2337,
+    "sha256": "d559e488cd57a0ceab50c98999194d70a14b4d7b65e32f949b08c6289d4b2499"
+  },
+  "scientific_overrides": {},
+  "overrides": {
+    "AGENTS.md": {
+      "before": {
+        "bytes": 65663,
+        "sha256": "7107d828b1d91fcbbf80a6370d85dd3ac17b958890559189bb0d9182655487e5"
+      },
+      "after": {
+        "bytes": 65985,
+        "sha256": "315ff4f5672cb766671f3fb7c1c17a9816a9fc7c76339cd1a0395749aebde3bc"
+      }
+    },
+    "scripts/e037_source.py": {
+      "before": {
+        "bytes": 4464,
+        "sha256": "ae701e2851ed58b37e6ab7a65ebbf117929c18f5ec0009c261445edafb9eccc0"
+      },
+      "after": {
+        "bytes": 5411,
+        "sha256": "0b74d8d6e45133c95f382267ec652aa46f25cb93cb867f3d5bfb27143cc38214"
+      }
+    },
+    "scripts/e037_continue.py": {
+      "before": {
+        "bytes": 14899,
+        "sha256": "80454e493aeb74411688317bc9f14c909bd56e258d547a0929a450d73771c581"
+      },
+      "after": {
+        "bytes": 15872,
+        "sha256": "5831fdcf02a31625ddb84cca51f513695ce49acdb9dcd08d5e362749393768eb"
+      }
+    },
+    "scripts/e037_control.py": {
+      "before": {
+        "bytes": 12832,
+        "sha256": "425c3147311b2e1766626ac9552aa5f1a499ddf9b6dc3eaadac8d42c20c50b05"
+      },
+      "after": {
+        "bytes": 12845,
+        "sha256": "bd9ebe03edf90c330cebb334fdd03f6766a15179ac81ad738357ac1c07461642"
+      }
+    },
+    "tests/test_e037_compiler_recovery.py": {
+      "before": {
+        "bytes": 7208,
+        "sha256": "8f38dbe75f0ff06e90913871163532f84fd8176dcd762e68c4990f130dc80112"
+      },
+      "after": {
+        "bytes": 7373,
+        "sha256": "1988f782d830369aded2562b8446e44b895746e74aae11b04c1da9d3bf5e746e"
+      }
+    }
+  },
+  "extra_files": {
+    "experiments/E037-native-taxonomy/compiler-layout-repair.md": {
+      "bytes": 1952,
+      "sha256": "470bf7ad0f75807f35dddae6189dcd61782904765a033a22c21967420c4028b5"
+    },
+    "experiments/E037-native-taxonomy/compiler-prerequisites.json": {
+      "bytes": 832,
+      "sha256": "f7c39b29f98929edb68a2d443d2e92f9c77f87277687dccd076d935367bc2e47"
+    }
+  },
+  "no_copy_fallback": true,
+  "no_clock_or_budget_extension": true
+}

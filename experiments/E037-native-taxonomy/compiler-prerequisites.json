@@ -1,0 +1,23 @@
+{
+  "kind": "Original passed native setup receipts from independently verified failure return",
+  "original_root": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738",
+  "files": {
+    "gates/install.json": {
+      "bytes": 608,
+      "sha256": "776c8380fc3725b11117f282efdf5aa1dc5c42ad367301ed3e5bcff1d9f22e36"
+    },
+    "gates/classifier-payload.json": {
+      "bytes": 763,
+      "sha256": "006dc8d8b7da0e459bc8883d2716e2ee01d15df0bad6c9b6091b578efd59cf34"
+    },
+    "logs/owned-package-install.exit.json": {
+      "bytes": 1341,
+      "sha256": "9c248e1d083d8b8aee2508c3bfd831139fd7fa51405f8efcfedad9467c703d37"
+    },
+    "logs/actual-native-tiny.exit.json": {
+      "bytes": 949,
+      "sha256": "d7670fafc519b43d15430aeece394ab5434149276f9f876e877594468a263455"
+    }
+  },
+  "reused_not_reexecuted": true
+}

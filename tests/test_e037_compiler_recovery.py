@@ -44,7 +44,9 @@ class CompilerRecovery(unittest.TestCase):
 
     def test_rendered_actual_host_mounts_existing_without_format_or_new_fit(self):
         i,c=self.config();code=producer.host(i,c);compile(code,'actual host','exec')
-        self.assertNotIn('@@',code);self.assertNotIn('mkfs',code);self.assertIn("'--bind'",code)
+        self.assertNotIn('@@',code);self.assertNotIn('mkfs',code);self.assertNotIn("'--bind'",code)
+        self.assertIn('PASS_ACTUAL_CANONICAL_MOUNT_LINK',code)
+        self.assertEqual(c['task_filesystem'],producer.ORIGINAL+'/task/continuations/'+i['phase'])
         self.assertIn("from e037_continue import expected_plan",code)
         release=producer.release(i,{})
         self.assertIn("c['compiler_recovery']['current_vm_start_epoch']",release)
