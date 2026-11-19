@@ -1,7 +1,7 @@
 # E038 · Indexed taxonomy for E009
 
-Local implementation and engineering qualification are complete. Native
-full-index throughput and community recovery remain unassessed.
+Local qualification is complete and the native phase is supervised on the
+existing VM. Full-index throughput and community recovery remain unassessed.
 
 The [E037 pilot](../E037-native-taxonomy/efficiency-review.md) spent almost
 12 hours rebuilding target indexes before its 14.52-hour E009 query finished.
@@ -15,5 +15,6 @@ Oral transfer test.
 - [E009 source and cache reuse lock](reuse-lock.json)
 - [Scientific source overlay](source-lock.json)
 - [Local engineering evidence](local-observed.json)
-- [Proposed resource and clock limits](native-plan.json)
+- [Native handoff and observed resources](native-observed.json)
+- [Frozen resource and clock limits](native-plan.json)
 - [Native qualification, price and next prompt](OPERATIONS.md)

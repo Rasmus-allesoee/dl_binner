@@ -1,5 +1,24 @@
 # Google Cloud workspace operations
 
+## E038 supervised execution, November 19
+
+One existing `e2-highmem-8` VM and the original 30, 300 and 512 GiB disks.
+Native headroom before release was about 360.3 GiB on the 512 GiB task disk
+and 26.3 GiB on the source filesystem. The current parent and current-boot
+watchdog are active, including actual normal, signal and child OOM proof.
+The separately checked GCP STOP is November 21 at 00:42:58 Copenhagen
+under the unchanged original clock. The three stopped setup failures remain
+separate observations. [Native handoff](../experiments/E038-indexed-taxonomy/native-observed.json).
+
+The refreshed conservative case is about $23.24 gross within the new $25,
+with up to $11.09 VM allocation, about $10.63 task storage through the review,
+up to $0.48 export, about $0.04 new archive storage and $1 operations reserve.
+The separate delayed-usage and original-preservation reserves are $35 and
+$10. The signed-in Welcome credit was DKK 1,408.08 available through January
+12, 2027 with DKK 0 displayed November net. Billing may lag. All planned
+services are first-party and covered. No resource or retention increase.
+November 26 at 00:00 Copenhagen and the December 3 automatic tail remain.
+
 ## E038 local preparation, November 19
 
 Read-only provider checks confirm the existing `e2-highmem-8` is

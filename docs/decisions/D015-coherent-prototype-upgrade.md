@@ -12,8 +12,9 @@ separately. Repeat performance claims at the actual resource configuration.
 [E038](../../experiments/E038-indexed-taxonomy/README.md) pins the exact
 published GTDB 214.1 + human index and Metabuli 1.1.1. A real synthetic
 index and the publisher hierarchy pass locally, along with actual installed
-E035 fit/geometry/selection/return mechanics. Native throughput and E009
-recovery still need the separately priced run. The first full fit holds the
+E035 fit/geometry/selection/return mechanics. The [authorized native run](../../experiments/E038-indexed-taxonomy/native-observed.json)
+passed its Linux gates and began publisher index acquisition. Full-index
+throughput and E009 recovery remain open. The first full fit holds the
 strong E031 GLM path and E032 constructor fixed. Its practical recovery
 criterion determines whether to fund same-backend Oral transfer.
 

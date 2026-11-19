@@ -1,14 +1,36 @@
 # E038 indexed taxonomy operations
 
-## Preparation and the next release
+## Supervised native handoff, November 19
 
-Local engineering is complete. The existing high-memory CPU VM remains
-stopped. Its prior 30, 300 and 512 GiB disks and the E037 archives are
-protected. November 26 at 00:00 Copenhagen remains the active storage review
-and December 3 the automatic object tail if deleted at review. Use the
+Phase `indexed-20261119T175240Z-5384b99` is acquiring the pinned publisher
+index. The existing Iowa VM is running with the original disks. Six actual
+Linux exits are zero, including the native loader, end-to-end tiny exercise,
+publisher transport, plan and original input checks. Transfer averaged about
+2.5 MiB/s over the observed 166 seconds, with substantial variation between
+samples. At the observed average, the 68.89 GiB compressed transfer takes
+about 7.9 hours before materialization and validation. The acquisition cap
+remains 10 hours.
+The full index, paired E009 pilot, technical admission and E009 fit remain
+pending. [Live and rate evidence](native-observed.json).
+
+The fresh current-boot watchdog is active and the independent provider STOP
+is November 21 at 00:42:58 Copenhagen. The held parent science clock ends at
+00:27:58. The third repair reuses the already installed wheel, binary and
+verified loader files. It preserves the original absolute timing limit and
+uses the same 8 vCPU / 64 GiB VM and 30, 300 and 512 GiB disks. The verified
+complete cost quote is about $23.24 gross under the $25 credit-only envelope.
+November 26 at 00:00 Copenhagen remains the active storage review and
+December 3 the automatic object tail.
+
+## Historical local preparation
+
+Local engineering finished with the existing high-memory CPU VM stopped. Its
+30, 300 and 512 GiB disks and the E037 archives are protected. November 26 at
+00:00 Copenhagen remains the active storage review and December 3 the automatic
+object tail if deleted at review. Use the
 [E037 closed evidence](../E037-native-taxonomy/efficiency-observed.json) for
-the original cost record. E038 has no new VM allocation, provisioned storage,
-full database search, community fit or score to report.
+the previous experiment's cost record. See the current E038 handoff below for
+native allocation and evidence.
 
 The [publisher lock](reference-lock.json) binds nine objects totaling
 73,972,977,965 bytes (68.89 GiB). The two very large gzip files have
@@ -141,7 +163,37 @@ before spending. Use only ordinary covered services.
    any diagnostics or cleanup. If local free space is tight, stream-verify
    all slices and materialize only the required review members one at a time.
 
-## Exact following prompt
+## Native setup failures and verified reuse
+
+The first three attempts exited 1 before any public index acquisition, E009
+pilot or community fit. The first passed package installation and numerical
+runtime resolution. Its tiny gate received the E031 ancestry plan instead
+of the verified E037 candidate plan with state and vector fields. Linux
+protected-hardlink rules refused a root-owned watcher receipt in the
+collector. The repair selects the sealed candidate input and copies only
+bounded closed control bytes with digest readback.
+
+The second proved that the checksum-bound Linux executable could not start
+with its host library search path. The native exit was 127 and `ldd` found
+`libatomic.so.1` and `libgomp.so.1` unresolved on the existing Ubuntu 24.04 VM.
+The collector built the small failure archive but wrote twice to an
+exclusive ledger path. The revised collector publishes one receipt per
+object. Both GCC runtime files derive from verified Ubuntu archive-signed
+packages, opened in a private loader directory without changing the host
+or the numerical prefix. [Library lock](ubuntu-loader-lock.json).
+
+The third attempt proved the loader resolved and started the official
+executable. The wrapper expected a release number in the banner. The
+executable actually reports the pinned source SHA
+`a65c014fa739d61fdea7db727eb4988b8d8c0f6a`. The final wrapper binds the exact
+printed SHA, the libraries and the executable. The third failure archive
+delivered all seven objects and was independently member-verified. The
+first three VM allocations total 865.036 seconds and about $0.088 for
+CPU, RAM and IP. These are priced provider allocations. Prior failure
+journals, received objects and the original runtime remain available for
+reuse and inspection. [Operational source lock](native-operations-lock.json).
+
+## Authorized launch prompt
 
 Carry out E038's prepared native indexed-taxonomy qualification and
 conditional full E009 GLM-on comparison. Use the exact clean prepared
@@ -174,3 +226,43 @@ support, R95/T90 and fragmented versus singleton recovery, and the decision
 about a later Oral transfer. Keep the existing storage review and failed
 evidence. Update records, check and commit with a purpose prefix and the
 structured what changed / why body.
+
+## Exact following prompt
+
+Inspect E038 phase `indexed-20261119T175240Z-5384b99` using
+[the native handoff](native-observed.json). Check GCP control-plane state,
+`e038-candidate/status` and the private completion, parent exit and
+watchdog objects under
+`gs://dl-binner-archive-167650584170/e038/indexed-20261119T175240Z-5384b99/`.
+If still healthy and running, report the actual stage and leave supervision
+intact. After independently verified TERMINATED, establish actual exits
+and delivery before any score. Preserve the three original stopped repair
+journals, complete archive/member/alias bytes, and unchanged inputs.
+
+Reconcile all allocation intervals, task storage through November 26 at
+00:00 Copenhagen and the December 3 automatic tail. Refresh credit, price,
+delayed-usage and staging headroom before export against the original $25.
+Verify exact object generations, whole-object SHA256, member and alias
+union, and actual source/runtime. Use a bounded streaming local review if
+necessary. Recover missing evidence only with verified reuse and an
+assessed schedule and cost inside the original authorization. Preserve
+the fixed clock and the preserved disks and accepted results.
+
+Verify each native acquisition/admission, paired pilot and actual Linux
+cache/hierarchy/schedule gate. Report native setup and download separately
+from warm/cold annotation, RAM and data-ready work. If the full E009 GLM-on
+run completed, close classifier and length/rank support, all adapter and
+E032 construction audits, exact reload, fallback, full axes, and all DNA
+populations. Use only the frozen E009 conservative sequence truth v2 and
+its 156 full provided-reference denominators, 3.3034% N-quarantine, and
+all scoped partitions and populations. Preserve the Mac tolerance and
+reuse the retained baselines. Verify and record the exact E032 fallback
+when the native result is a complete information null.
+
+Report pre/post R95 and T90, singleton and fragmented recovery,
+availability, measured cost, and whether the frozen criteria justify a
+separate Oral handoff, with the explicit E032 matched, E031/E023, E023
+and retained MetaBAT2 context. If a gate failed, separate the unavailable
+MAG outcome from the measured annotation and pipeline evidence. Update
+records, run checks and commit with a purpose prefix and the structured
+what changed / why body.

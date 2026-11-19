@@ -1,0 +1,255 @@
+{
+  "status": "RUNNING_CURRENT_WATCHDOG_VERIFIED",
+  "phase": "indexed-20261119T175240Z-5384b99",
+  "science_source": "ab0ada4f09f7ee68f63d26d8ef08a4460e6f930b",
+  "executed_operations_source": "5384b994462c057d9e7fefceebbfff2106d4643a",
+  "original_start": "2026-11-19T18:29:17+01:00",
+  "resumed_start": "2026-11-19T18:52:40+01:00",
+  "science_deadline": "2026-11-21T00:27:58+01:00",
+  "provider_STOP": "2026-11-21T00:42:58+01:00",
+  "provider_duration_seconds": 107418,
+  "original_limits_unchanged": true,
+  "observed": "2026-11-19T18:58:24+01:00",
+  "current_stage": "publisher-index-acquire-and-validate",
+  "log": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e038/indexed-20261119T175240Z-5384b99/logs/publisher-index-acquire-and-validate.log",
+  "guest_attribute": "e038-candidate/status",
+  "private_prefix": "gs://dl-binner-archive-167650584170/e038/indexed-20261119T175240Z-5384b99/",
+  "local_journal": "artifacts/e038-indexed-taxonomy/native-execution-20261119",
+  "native_release": {
+    "config": {
+      "bytes": 7157,
+      "sha256": "4ee4fc736a2cd990da930881ab6d5932e28c00c5e180dd4024a2187a92590992"
+    },
+    "boot_id": "6d450759-5bfe-4849-ac99-b53dc6b9491a",
+    "process": {
+      "pid": 1971,
+      "start_ticks": 5320,
+      "command_sha256": "8a08e398277ffdc2d6b8ddea15f4b8aee5214ee0d3eaa0f0ac2cf871e1278cb1"
+    },
+    "provider_stop_epoch": 1795218178.637,
+    "provider_seconds": 107418,
+    "provider_status": "RUNNING",
+    "provider_action": "STOP",
+    "provider": {
+      "bytes": 33531,
+      "sha256": "331e9c50ebd523e1748eaf778cf95e9cb70ee54e73ba79d6059b4d6c792d089e"
+    },
+    "source": "5384b994462c057d9e7fefceebbfff2106d4643a",
+    "supervision": {
+      "bytes": 1254,
+      "sha256": "791bb1bbe5b4d665b56565a7e85ba0a0e76e9a8e1f1bffad28a9731cc88de578"
+    },
+    "epoch": 1795110826.3775268
+  },
+  "provider": {
+    "status": "RUNNING",
+    "hardware": "e2-highmem-8, 8 vCPU, 64 GiB",
+    "disks_GiB": [
+      30,
+      300,
+      512
+    ],
+    "no_resource_increase": true,
+    "proof": {
+      "bytes": 33531,
+      "sha256": "331e9c50ebd523e1748eaf778cf95e9cb70ee54e73ba79d6059b4d6c792d089e"
+    }
+  },
+  "matching_parent_and_watchdog": {
+    "boot_id": "6d450759-5bfe-4849-ac99-b53dc6b9491a",
+    "checked_utc": "2026-11-19T17:58:15.970934+00:00",
+    "decision": "workflow alive",
+    "expected_process": {
+      "command_sha256": "8a08e398277ffdc2d6b8ddea15f4b8aee5214ee0d3eaa0f0ac2cf871e1278cb1",
+      "pid": 1971,
+      "start_ticks": 5320
+    },
+    "observed_process": {
+      "command_sha256": "8a08e398277ffdc2d6b8ddea15f4b8aee5214ee0d3eaa0f0ac2cf871e1278cb1",
+      "pid": 1971,
+      "start_ticks": 5320
+    },
+    "shutdown": false,
+    "workflow_root": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e038/indexed-20261119T175240Z-5384b99"
+  },
+  "memory_events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+  "native_gates": {
+    "retained-inputs-before.exit.json": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 5.478948628000012,
+      "peak_sampled_rss_bytes": 350920704
+    },
+    "publisher-transport.exit.json": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 17.440652846999996,
+      "peak_sampled_rss_bytes": 75923456
+    },
+    "native-metabuli-loader.exit.json": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 0.4785963140000007,
+      "peak_sampled_rss_bytes": 70778880
+    },
+    "native-runtime.exit.json": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 28.222184093000003,
+      "peak_sampled_rss_bytes": 313552896
+    },
+    "prepare-plan.exit.json": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 8.960509782999992,
+      "peak_sampled_rss_bytes": 71827456
+    },
+    "actual-linux-tiny.exit.json": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 20.434122582,
+      "peak_sampled_rss_bytes": 504606720
+    }
+  },
+  "failed_attempts": [
+    {
+      "phase": "indexed-20261119T172917Z-2a4ee16",
+      "source": "2a4ee16205e30531e1a322e8bd138ec489169e84",
+      "provider": "TERMINATED",
+      "actual_parent_exit": 1,
+      "seconds": 268.657,
+      "CPU_RAM_IP_USD": 0.027358136081165954,
+      "cause": "Wrong retained tiny plan shape and root-owned evidence hard link",
+      "compact_path": "artifacts/e038-indexed-taxonomy/native-launch-20261119",
+      "control": {
+        "bytes": 33512,
+        "sha256": "9f59db171bbcbd0462f7255c22a6fe188fba9a7ee7bbcba58fbd9fd42c95b20d"
+      },
+      "completion": {
+        "bytes": 8990,
+        "sha256": "e0ef9e272af850eaf530c775d7b944180bd2b50eaaf4978c29983215baab1a90"
+      },
+      "parent": {
+        "bytes": 784,
+        "sha256": "8252b1f7e2e62b272e5b38ffb3ebbe360c18b6f59db72d657cf80b958a849923"
+      },
+      "watchdog": {
+        "bytes": 4098,
+        "sha256": "24dea27a96176df364b115ba48258f14880bcb68d237972b9ba0ced7d0bd2352"
+      }
+    },
+    {
+      "phase": "indexed-20261119T173608Z-df5c2b0",
+      "source": "df5c2b08ff57bb6dd30572398baf5300703c2feb",
+      "provider": "TERMINATED",
+      "actual_parent_exit": 1,
+      "seconds": 241.949,
+      "CPU_RAM_IP_USD": 0.024638381529988138,
+      "cause": "Metabuli lacked libatomic and libgomp and per-object ledger reused one exclusive name",
+      "compact_path": "artifacts/e038-indexed-taxonomy/native-recovery-20261119",
+      "control": {
+        "bytes": 33512,
+        "sha256": "1773f9552372217026a5b9d268513de5d1eb327fade3a16b7df7279dceda9ec8"
+      },
+      "completion": {
+        "bytes": 6958,
+        "sha256": "6a6b4c18b7464bd8bc91f7d258af237f1c97103b0a6733f31d1d6ed74f861d28"
+      },
+      "parent": {
+        "bytes": 786,
+        "sha256": "7f18150b2cac400edceb70e78bb83002664550f621955f5ea737df2819ebb0d4"
+      },
+      "watchdog": {
+        "bytes": 4092,
+        "sha256": "85a5cc0eff4c0ee5a74ee9184a5764a74c265bab907e669b6e9c8221d1687e66"
+      }
+    },
+    {
+      "phase": "indexed-20261119T174507Z-859ee03",
+      "source": "859ee034c861b7d5e46c9480f8f5a83331c01936",
+      "provider": "TERMINATED",
+      "actual_parent_exit": 1,
+      "seconds": 354.43,
+      "CPU_RAM_IP_USD": 0.03609265409517582,
+      "cause": "Wrapper expected version number while the linked binary printed the exact locked commit",
+      "compact_path": "artifacts/e038-indexed-taxonomy/native-loader-recovery-20261119",
+      "control": {
+        "bytes": 33511,
+        "sha256": "e62f78dfd50f378a4688969336c8d4d1c18f2f3f63dc002b2f72242b77ca8673"
+      },
+      "completion": {
+        "bytes": 7366,
+        "sha256": "c63bd06343a75a643ae93db99dbb360d26b402e0ca9cbf43b2cba84264f2c874"
+      },
+      "parent": {
+        "bytes": 785,
+        "sha256": "6e35436752b439e60f44949d6a475afc375b3daf9261daa546e35a0174f509f1"
+      },
+      "watchdog": {
+        "bytes": 4099,
+        "sha256": "c6afa592b30b14331cc73b5c608abac86160c5982ccf7111e749ddb7939be620"
+      },
+      "full_failure_archive": {
+        "verified_members": 691,
+        "aliases": 0,
+        "collection": {
+          "status": "PASS",
+          "members": 1,
+          "slices": 1,
+          "compressed_bytes": 1735564,
+          "all_aliases_verified": true
+        },
+        "archive_prefix": "gs://dl-binner-archive-167650584170/e038/indexed-20261119T174507Z-859ee03/"
+      }
+    }
+  ],
+  "active_stage_since": "2026-11-19T18:55:08+01:00",
+  "observed_transfer": {
+    "partial_bytes": {
+      "diffIdx.gz": 440401920,
+      "acc2taxid.map": 2308497,
+      "db.parameters": 224,
+      "database_report.tsv": 7105725
+    },
+    "first_total_bytes": 17803054,
+    "last_total_bytes": 449816366,
+    "interval_seconds": 165.99385166168213,
+    "recent_MiB_per_sec": 2.482019640340123,
+    "total_locked_bytes": 73972977965,
+    "scope": "Sampled wire progress; full publisher and native index admission pending."
+  },
+  "native_current_free_bytes": {
+    "source": 28220915712,
+    "task": 386431234048
+  },
+  "maximum_return_GiB": 4,
+  "cost": {
+    "estimate_receipt": {
+      "bytes": 2226,
+      "sha256": "0fbd2e064d9d4c53dcc7112579a7df3a05263f045c1e84c9bbce41cdbe4a0343"
+    },
+    "complete_upper_USD": 23.23937786302733,
+    "ceiling_USD": 25,
+    "closed_failed_VM_CPU_RAM_IP_USD": 0.0880891717063299,
+    "observed_all_attempts_CPU_RAM_IP_USD": 0.12306157809035047,
+    "total_allocated_seconds_through_observation": 1208.465163230896,
+    "storage_incurs_while_stopped": true,
+    "provider_measured_allocation_estimate_not_invoice": true,
+    "original_pending_reserve_USD": 35
+  },
+  "storage_review": "2026-11-26T00:00:00+01:00",
+  "automatic_tail": "2026-12-03T00:00:00+01:00",
+  "full_index_admitted": false,
+  "full_E009_classification_completed": false,
+  "E009_comparison_completed": false,
+  "scoring_performed": false,
+  "oral_executed": false,
+  "provider_guest_status": {
+    "status": "RUNNING",
+    "stage": "publisher-index-acquire-and-validate",
+    "proof": {
+      "bytes": 474,
+      "sha256": "1e7636bc55792f15e8b8f4e7363a3e7b4e040777c93d0b0416c75a401dd241f6"
+    }
+  }
+}

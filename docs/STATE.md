@@ -1,6 +1,25 @@
 # Current Research State
 
-## E038 indexed taxonomy is ready for native qualification
+## E038 indexed taxonomy is running under the native qualification gates
+
+Phase `indexed-20261119T175240Z-5384b99` uses the existing high-memory CPU
+VM, the same three disks and the original $25 credit-covered envelope.
+Preparation preserved the E038 scientific source at `ab0ada4`. The
+operational continuation `5384b99` uses the retained native wheel and
+executable with the verified loader repair. The first three setup attempts
+are closed and add about $0.088 in allocated CPU, RAM and IP. None acquired
+the index or ran an E009 fit.
+
+The current-boot process watchdog and provider STOP verify. The science
+deadline is November 21 at 00:27:58 Copenhagen and the provider STOP is
+00:42:58. The November 26 storage review and December 3 automatic tail
+remain. Native loader, tiny end-to-end, publisher transport and exact retained
+input gates passed. The pinned index transfer is progressing.
+See the [live handoff](../experiments/E038-indexed-taxonomy/native-observed.json)
+and [inspection prompt](../experiments/E038-indexed-taxonomy/OPERATIONS.md#exact-following-prompt).
+E009 MAG recovery is pending and Oral remains a separate transfer decision.
+
+## E038 local preparation
 
 The pinned Metabuli 1.1.1 provider decoded the publisher's actual GTDB 214.1
 + human hierarchy and passed native Mac tests against an indexed synthetic
@@ -10,12 +29,10 @@ and a no-op resume. The full indexed search and recovery hypothesis remain
 unassessed. See [E038 evidence](../experiments/E038-indexed-taxonomy/local-observed.json)
 and [decision criteria](../experiments/E038-indexed-taxonomy/design.md).
 
-Next, use the [separately priced E038 release](../experiments/E038-indexed-taxonomy/OPERATIONS.md#exact-following-prompt)
-to qualify the full index on the existing 8 vCPU / 64 GiB VM. If the whole
-schedule passes, fit one E009 GLM-on arm and compare it with retained E032,
-E031/E023 and E023. Oral transfer depends on that recovery result and its
-own scale qualification. The VM is stopped and the original disks, November
-26 review and December 3 tail remain in place.
+The [authorized E038 plan](../experiments/E038-indexed-taxonomy/OPERATIONS.md#authorized-launch-prompt)
+qualifies the full index on the existing 8 vCPU / 64 GiB VM. If the full
+remaining schedule passes, it fits one E009 GLM-on arm for comparison with
+retained E032, E031/E023 and E023.
 
 ## E037 pilot closure and reason for replacing the classifier
 
