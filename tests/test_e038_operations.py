@@ -8,7 +8,7 @@ import unittest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from e024_coverage import binding
 from e038_launch import mount_code, provider_stop, release_code
-from e038_phase import EXP, GIB, clock, financial, return_projection, source_members, verify_release
+from e038_phase import EXP, GIB, clock, financial, linked_files, return_projection, source_members, verify_release
 
 
 class E038Operations(unittest.TestCase):
@@ -48,6 +48,7 @@ class E038Operations(unittest.TestCase):
             proof = root / 'logs/supervision.json'
             proof.write_text('{}')
             c = dict(root=tmp, source_commit='x', provider_deadline_epoch=108900)
+            c['provider_seconds'] = 108900
             proc = dict(pid=5, start_ticks=500, command_sha256='abc')
             watch = dict(boot_id='boot', decision='workflow alive',
                          expected_process=proc, observed_process=proc)
@@ -67,6 +68,17 @@ class E038Operations(unittest.TestCase):
                 f.truncate(2 * GIB)
             with self.assertRaises(ValueError):
                 return_projection(work)
+
+    def test_independent_compact_copy_retains_closed_bytes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / 'original').mkdir()
+            source = root / 'original/proof.json'
+            source.write_text('{"closed":true}\n')
+            linked_files(source.parent, root / 'evidence', compact_copy=True)
+            target = root / 'evidence/proof.json'
+            self.assertEqual(binding(target), binding(source))
+            self.assertNotEqual(target.stat().st_ino, source.stat().st_ino)
 
 
 if __name__ == '__main__':

@@ -152,7 +152,7 @@ pid=int(subprocess.check_output(['systemctl','show',parent,'-p','MainPID','--val
 live=json.loads((r/'logs/watchdog-live-before-release.json').read_text())
 boot=pathlib.Path('/proc/sys/kernel/random/boot_id').read_text().strip()
 release=dict(config=binding(cfg),boot_id=boot,process=identity(pid),provider_stop_epoch=c['provider_deadline_epoch'],
-    provider_seconds=108900,provider_status='RUNNING',provider_action='STOP',provider=PROOF,
+    provider_seconds=c['provider_seconds'],provider_status='RUNNING',provider_action='STOP',provider=PROOF,
     source=c['source_commit'],supervision=binding(supervision),epoch=time.time())
 verify_release(actual,cfg,release,identity(pid),live,boot)
 publish(release,r/'release.json')
@@ -161,7 +161,7 @@ subprocess.run(['sudo','-n','systemctl','stop',c['setup_timer']+'.timer'],check=
 '''.replace('CONFIG', repr(c), 1).replace('PROOF', repr(provider_proof), 1)
 
 
-def start(out, financial_file):
+def start(out, financial_file, prior=None):
     """Launch one new phase and stop deterministically if pre-release setup fails."""
     f = json.loads(financial_file.read_text())
     financial(f, time.time())
@@ -209,33 +209,70 @@ def start(out, financial_file):
                                   for n, x in required.items()):
         raise ValueError('Existing-resource charges or live regional quota differ')
     cloud.put('quota-before.json', {k: quotas[k] for k in required})
+    recovery = None
+    seconds = 108900
+    if prior is not None:
+        old = json.loads((prior / 'identity.json').read_text())
+        outcome = prior / 'early-completion.json'
+        done = json.loads(outcome.read_text())
+        parent = json.loads((prior / 'early-parent-exit.json').read_text())
+        watch = json.loads((prior / 'early-watchdog-exit.json').read_text())
+        closed = json.loads((prior / 'control/first-attempt-final.json').read_text())
+        parent_delivery = json.loads((prior / 'early-parent-exit-delivery.json').read_text())
+        if (done['status'] != 'FAILED' or done['science_completed'] or parent['numeric_exit_code'] != 1
+                or parent_delivery['binding'] != binding(prior / 'early-parent-exit.json')
+                or parent_delivery['readback_verified'] is not True
+                or not watch['shutdown'] or watch['expected_process'] != parent['started']['identity']
+                or watch['boot_id'] != parent['boot_id'] or old['root'] != watch['workflow_root']
+                or closed['status'] != 'TERMINATED' or before['lastStopTimestamp'] != closed['lastStopTimestamp']
+                or before['lastStartTimestamp'] != closed['lastStartTimestamp']
+                or before['id'] != closed['id'] or old['source_commit'] != done['source']
+                or old['vm_start_epoch'] != clock(closed['lastStartTimestamp'])
+                or time.time() >= old['setup_deadline_epoch'] - 600):
+            raise ValueError('First failed attempt is not a verified recoverable original-clock case')
+        recovery = dict(root=old['root'], source=old['source_commit'], completion=binding(outcome),
+                        parent=binding(prior / 'early-parent-exit.json'),
+                        watcher=binding(prior / 'early-watchdog-exit.json'),
+                        closed=binding(prior / 'control/first-attempt-final.json'))
+        original_start = old['vm_start_epoch']
+        # Positive margin covers provider configuration and activation latency.
+        # The exact follow-up provider timestamp still has to pass before release.
+        seconds = int(original_start + 108900 - time.time()) - 120
     policy_readback = False
     wake_requested = False
     try:
         cloud.call(['compute', 'instances', 'set-scheduling', CPU, '--no-restart-on-failure',
-                    '--max-run-duration=108900s', '--instance-termination-action=STOP'], CPU_ZONE)
+                    '--max-run-duration=' + str(seconds) + 's', '--instance-termination-action=STOP'], CPU_ZONE)
         changed = cloud.state()
-        provider_stop(changed, before, 108900)
+        provider_stop(changed, before, seconds)
         cloud.put('provider-STOP-before-start.json', changed)
         policy_readback = True
         financial(f, time.time())
         wake_requested = True
         cloud.call(['compute', 'instances', 'start', CPU], CPU_ZONE)
         live = cloud.state()
-        provider_stop(live, before, 108900)
+        provider_stop(live, before, seconds)
         if live['status'] != 'RUNNING' or live['lastStartTimestamp'] == before['lastStartTimestamp']:
             raise ValueError('Fresh actual GCP start not observed')
         cloud.put('provider-start.json', live)
         began = clock(live['lastStartTimestamp'])
+        start_epoch = original_start if recovery else began
+        stop_epoch = began + seconds
+        if not (start_epoch + 100000 < stop_epoch <= start_epoch + 108900):
+            raise ValueError('Recovery provider STOP cannot extend the original start clock')
         phase = 'indexed-' + datetime.fromtimestamp(began, timezone.utc).strftime('%Y%m%dT%H%M%SZ') + '-' + head[:7]
         root = MOUNT / 'e038' / phase
         c = dict(root=str(root), repo=NATIVE_REPO, service_name='e038-' + phase, user=USER,
                  setup_timer='e038-setup-' + str(int(began)), source_commit=head, science_source=FROZEN,
                  operations_lock=binding(lock_path), source_transport=transport, financial=f,
-                 vm_start_epoch=began, review_deadline_epoch=began + 108000,
-                 setup_deadline_epoch=began + 3600, provider_deadline_epoch=began + 108900,
+                 vm_start_epoch=start_epoch, allocation_start_epoch=began,
+                 review_deadline_epoch=min(start_epoch + 108000, stop_epoch - 900),
+                 setup_deadline_epoch=start_epoch + 3600, provider_deadline_epoch=stop_epoch,
+                 provider_seconds=seconds,
                  archive_prefix=BUCKET + phase + '/', source_filesystem='/srv/dl_binner',
                  task_filesystem=str(MOUNT), limits=json.loads((EXP / 'native-plan.json').read_text()))
+        if recovery:
+            c['recovery'] = recovery
         save(out / 'identity.json', c)
         for n in range(8):
             probe = subprocess.run(SSH + ['true'], capture_output=True, text=True, timeout=55)
@@ -254,7 +291,7 @@ def start(out, financial_file):
             'experiments/e031/source-transports', 'experiments/e038/source-transports')
         remote(out, 'private-exact-source', source)
         remote(out, 'native-filesystems', mount_code(c))
-        for name in lock['payload']:
+        for name in ([] if recovery else lock['payload']):
             destination = shlex.quote(str(root / 'payload' / name))
             with (archive / name).open('rb') as stream:
                 result = subprocess.run(SSH + ['set -C && umask 077 && cat > ' + destination],
@@ -266,7 +303,7 @@ def start(out, financial_file):
         remote(out, 'held-and-native-watchdog-tests', 'import subprocess\nsubprocess.run(' + repr(arm)
                + ',check=True)\n', seconds=300)
         live = cloud.state()
-        provider_stop(live, before, 108900)
+        provider_stop(live, before, seconds)
         if live['status'] != 'RUNNING' or clock(live['lastStartTimestamp']) != began:
             raise ValueError('Current provider start changed before release')
         cloud.put('provider-verified-release.json', live)
@@ -290,8 +327,9 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--out', type=Path, required=True)
     p.add_argument('--financial', type=Path, required=True)
+    p.add_argument('--recover', type=Path)
     a = p.parse_args()
-    start(a.out.absolute(), a.financial)
+    start(a.out.absolute(), a.financial, a.recover)
 
 
 if __name__ == '__main__':

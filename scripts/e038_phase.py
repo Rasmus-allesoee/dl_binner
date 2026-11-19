@@ -62,10 +62,11 @@ def validate(c, now=None):
             or c['repo'] != str(ROOT) or c['science_source'] != FROZEN
             or c['service_name'] != 'e038-' + r.name
             or c['archive_prefix'] != BUCKET + r.name + '/'
-            or c['review_deadline_epoch'] != c['vm_start_epoch'] + 108000
-            or c['provider_deadline_epoch'] != c['vm_start_epoch'] + 108900
+            or not c['review_deadline_epoch'] <= c['vm_start_epoch'] + 108000
+            or not c['review_deadline_epoch'] < c['provider_deadline_epoch'] <= c['vm_start_epoch'] + 108900
+            or c['provider_deadline_epoch'] != c['allocation_start_epoch'] + c['provider_seconds']
             or c['setup_deadline_epoch'] != c['vm_start_epoch'] + 3600
-            or not c['vm_start_epoch'] <= now < c['setup_deadline_epoch']
+            or not c['vm_start_epoch'] <= c['allocation_start_epoch'] <= now < c['setup_deadline_epoch']
             or c['provider_deadline_epoch'] >= c['financial']['retention_end_epoch']
             or c['limits'] != json.loads((EXP / 'native-plan.json').read_text())
             or c['source_filesystem'] != '/srv/dl_binner' or c['task_filesystem'] != str(MOUNT)
@@ -121,7 +122,7 @@ def verify_release(c, cfg, release, current, watch, boot):
             or current != watch['expected_process'] or current != watch['observed_process']
             or watch['boot_id'] != boot or release['source'] != c['source_commit']
             or release['provider_stop_epoch'] != c['provider_deadline_epoch']
-            or release['provider_seconds'] != 108900 or release['provider_status'] != 'RUNNING'
+            or release['provider_seconds'] != c['provider_seconds'] or release['provider_status'] != 'RUNNING'
             or release['provider_action'] != 'STOP' or release['supervision'] != binding(
                 Path(c['root']) / 'logs/supervision.json')):
         raise ValueError('E038 held release does not bind the current parent/watchdog/provider')
@@ -150,7 +151,7 @@ def source_members(c):
     return members
 
 
-def linked_files(source, destination, skip_scheduler=False):
+def linked_files(source, destination, skip_scheduler=False, compact_copy=False):
     """Stage closed regular files on the same disk without duplicate allocations."""
     skipped = []
     for path in sorted(source.rglob('*')):
@@ -164,7 +165,14 @@ def linked_files(source, destination, skip_scheduler=False):
         if path.is_file():
             target = destination / relative
             target.parent.mkdir(parents=True, exist_ok=True)
-            target.hardlink_to(path)
+            if compact_copy:
+                if path.stat().st_size > 64 * 1024 ** 2:
+                    raise ValueError('Compact control exceeds its 64 MiB cap')
+                shutil.copyfile(path, target)
+                if binding(path) != binding(target):
+                    raise ValueError('Closed compact control copy differs')
+            else:
+                target.hardlink_to(path)
     return skipped
 
 
@@ -198,7 +206,18 @@ def collect(c, outcome):
         if f.is_file():
             (evidence / name).hardlink_to(f)
     for name in ['gates', 'logs']:
-        linked_files(r / name, evidence / name)
+        linked_files(r / name, evidence / name, compact_copy=True)
+    if c.get('recovery'):
+        old = Path(c['recovery']['root'])
+        retained = evidence / 'previous-attempt'
+        retained.mkdir()
+        for name in ['config.json', 'host.json', 'release.json', 'science.json', 'completion.json',
+                     'parent-exit.json', 'parent-exit-delivery.json', 'collection-filesystem-summary.json']:
+            f = old / name
+            if f.is_file():
+                shutil.copyfile(f, retained / name)
+        for name in ['gates', 'logs']:
+            linked_files(old / name, retained / name, compact_copy=True)
     for name in ['plan.json', 'original-inputs-before.json', 'fit-admission.json']:
         f = r / 'comparison' / name
         if f.is_file():
@@ -260,6 +279,38 @@ def finish(path):
     delivery = storage_upload(r / 'parent-exit.json', c['archive_prefix'] + 'parent-exit.json')
     publish(delivery, r / 'parent-exit-delivery.json')
     storage_upload(r / 'parent-exit-delivery.json', c['archive_prefix'] + 'parent-exit-delivery.json')
+
+
+def recovered_setup(c, op):
+    """Admit the passed owned runtime and binary directly from the old attempt."""
+    old = Path(c['recovery']['root'])
+    if old.parent != MOUNT / 'e038' or binding(old / 'completion.json') != c['recovery']['completion']:
+        raise ValueError('Original failed completion bytes differ')
+    done = json.loads((old / 'completion.json').read_text())
+    passed = ['owned-offline-install', 'native-runtime', 'exact-metabuli-binary']
+    if (done['source'] != c['recovery']['source'] or done['science_completed']
+            or done['original_start_epoch'] != c['vm_start_epoch']
+            or [x['stage'] for x in done['stages']] != passed + [
+                'actual-linux-tiny', 'collect-and-private-readback']):
+        raise ValueError('Original run had different accepted-stage or science history')
+    proof = {}
+    for row in done['stages'][:3]:
+        name, exit = row['stage'], row['actual_exit']
+        path = old / 'logs' / (name + '.exit.json')
+        if exit != json.loads(path.read_text()) or exit['exit_code'] != 0 or exit['stop_reason'] is not None:
+            raise ValueError('Original passed native setup exit drift')
+        proof[name] = binding(path)
+    for name, b in op['payload'].items():
+        if binding(old / 'payload' / name) != b:
+            raise ValueError('Retained wheel or native executable archive drift')
+    binary = old / 'metabuli'
+    release = json.loads((EXP / 'reference-lock.json').read_text())
+    native = json.loads((old / 'gates/runtime.json').read_text())
+    if (binding(binary) != release['executables']['linux_x86_64_avx2']['binary']
+            or native['package_files'] != op['runtime']['package_files']
+            or native['status'] != 'PASS_COMPLETE_READONLY_BASE_AND_NEW_OWNED_PACKAGE'):
+        raise ValueError('Retained native package/binary proof differs')
+    return old / 'env/bin/python', binary, proof
 
 
 def run(cfg):
@@ -327,25 +378,30 @@ def run(cfg):
         gates = r / 'gates'
         payload = r / 'payload'
         op = json.loads((EXP / 'native-operations-lock.json').read_text())
-        for name, b in op['payload'].items():
-            if binding(payload / name) != b:
-                raise ValueError('Native payload differs ' + name)
-        wheel = payload / 'dl_binner-0.1.0.dev11-py3-none-any.whl'
         pysam = Path(op['pysam_wheel_path'])
         runtime_lock = gates / 'runtime-lock.json'
         write(runtime_lock, op['runtime'])
-        command('owned-offline-install', [Path(base) / 'bin/python', '-I', '-B',
-                ROOT / 'scripts/e033_install.py', '--base', base, '--destination', r / 'env',
-                '--wheel', wheel, '--pysam-wheel', pysam, '--lock', runtime_lock,
-                '--output', gates / 'install.json'], seconds=600)
+        if c.get('recovery'):
+            python, binary, setup = recovered_setup(c, op)
+            write(gates / 'retained-passed-setup.json', dict(status='PASS_VERIFIED_REUSE', exits=setup,
+                  old_runtime=str(python), old_binary=str(binary), no_reinstall_or_recopy=True))
+        else:
+            for name, b in op['payload'].items():
+                if binding(payload / name) != b:
+                    raise ValueError('Native payload differs ' + name)
+            wheel = payload / 'dl_binner-0.1.0.dev11-py3-none-any.whl'
+            command('owned-offline-install', [Path(base) / 'bin/python', '-I', '-B',
+                    ROOT / 'scripts/e033_install.py', '--base', base, '--destination', r / 'env',
+                    '--wheel', wheel, '--pysam-wheel', pysam, '--lock', runtime_lock,
+                    '--output', gates / 'install.json'], seconds=600)
+            worker('exact-metabuli-binary', 'e038_metabuli_reference.py', 'install', '--archive',
+                   payload / 'metabuli-linux-avx2-1.1.1.tar.gz', '--platform', 'linux_x86_64_avx2',
+                   '--output', binary, seconds=60)
         worker('native-runtime', 'e035_pool_runtime.py', '--base', base, '--reference', runtime,
                '--candidate-lock', runtime_lock, '--pysam-wheel', pysam,
                '--output', gates / 'runtime.json', seconds=900)
-        worker('exact-metabuli-binary', 'e038_metabuli_reference.py', 'install', '--archive',
-               payload / 'metabuli-linux-avx2-1.1.1.tar.gz', '--platform', 'linux_x86_64_avx2',
-               '--output', binary, seconds=60)
         worker('actual-linux-tiny', 'e038_tiny.py', '--binary', binary, '--retained-tiny',
-               MOUNT / 'tiny/ancestry/plan.json', '--workflow-python', installed,
+               MOUNT / 'tiny/candidate/plan.json', '--workflow-python', installed,
                '--output', r / 'tiny', seconds=900)
         worker('publisher-transport', 'e038_native.py', '--action', 'transport', '--output',
                gates / 'publisher.json', '--deadline', str(time.time() + 300), seconds=330)

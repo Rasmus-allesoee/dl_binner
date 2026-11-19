@@ -7,24 +7,24 @@
   },
   "files": {
     "scripts/e038_phase.py": {
-      "bytes": 27036,
-      "sha256": "05e4d5e52a367c7406505be9f40f4c6157bf598627acfc8f1207021a78598099"
+      "bytes": 30452,
+      "sha256": "06311ae1a6f2b691183ab8f8dd67fe1f7cd8f7a73d72c201dd073913d1c14c8b"
     },
     "scripts/e038_arm.py": {
       "bytes": 7384,
       "sha256": "80338d5909078e7a8704ce2aa6e3511374da7e24bb966383c6b3e745f3826b1b"
     },
     "scripts/e038_launch.py": {
-      "bytes": 17463,
-      "sha256": "d257ca3a14c118987eaa1ac56089905ce78213aa9b69941d5819ee948dd61998"
+      "bytes": 20209,
+      "sha256": "d589c5686eb4c69ecc8714ff457426dd5aaf52207ea68c6b33cbb4ca9c6e064c"
     },
     "scripts/e038_native.py": {
       "bytes": 9423,
       "sha256": "d61c9799b1cf9af13dfea3b7114b0e697bb9944de26766cbd96047989c466497"
     },
     "tests/test_e038_operations.py": {
-      "bytes": 3827,
-      "sha256": "1d67a6005e0fe7946b658c722322cc35e8d614c0fe4089debdc66f3796126eb8"
+      "bytes": 4439,
+      "sha256": "cf87fd33daf2235588544ab271b15ddfff7d6cf9db2d18305bb1db510456e64b"
     },
     "tests/test_e009_exit_watchdog.py": {
       "bytes": 3318,
