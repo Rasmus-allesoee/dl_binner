@@ -417,8 +417,15 @@ def run(cfg):
                '--candidate-lock', runtime_lock, '--pysam-wheel', pysam,
                '--output', gates / 'runtime.json', seconds=900)
         native_libs = r / 'metabuli-libs'
+        extra = []
+        if c.get('loader_reuse'):
+            retained = Path(c['loader_reuse'])
+            if retained.parent != MOUNT / 'e038':
+                raise ValueError('Foreign previously extracted loader libraries')
+            payload = retained / 'payload'
+            extra = ['--retained', retained / 'metabuli-libs']
         worker('native-metabuli-loader', 'e038_native.py', '--action', 'linker',
-               '--binary', binary, '--payload', payload, '--output', native_libs, seconds=120)
+               '--binary', binary, '--payload', payload, '--output', native_libs, *extra, seconds=120)
         linked = json.loads((native_libs / 'completed.json').read_text())
         if linked['status'] != 'PASS_NATIVE_LOADER':
             raise ValueError('Native Metabuli version/library admission missing')

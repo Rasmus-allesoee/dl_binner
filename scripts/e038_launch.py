@@ -187,7 +187,7 @@ def prior_receipt(folder):
     return old, closed, record
 
 
-def start(out, financial_file, prior=None, setup_source=None):
+def start(out, financial_file, prior=None, setup_source=None, reuse_loader=False):
     """Launch one new phase and stop deterministically if pre-release setup fails."""
     f = json.loads(financial_file.read_text())
     financial(f, time.time())
@@ -246,7 +246,8 @@ def start(out, financial_file, prior=None, setup_source=None):
                 or first['vm_start_epoch'] != old['vm_start_epoch']
                 or time.time() >= old['setup_deadline_epoch'] - 600):
             raise ValueError('First failed attempt is not a verified recoverable original-clock case')
-        recovery = dict(setup=setup, attempts=list({r['root']: r for r in [setup, last]}.values()))
+        attempts = [setup, *old.get('recovery', {}).get('attempts', []), last]
+        recovery = dict(setup=setup, attempts=list({r['root']: r for r in attempts}.values()))
         original_start = old['vm_start_epoch']
         # Positive margin covers provider configuration and activation latency.
         # The exact follow-up provider timestamp still has to pass before release.
@@ -286,6 +287,10 @@ def start(out, financial_file, prior=None, setup_source=None):
                  task_filesystem=str(MOUNT), limits=json.loads((EXP / 'native-plan.json').read_text()))
         if recovery:
             c['recovery'] = recovery
+        if reuse_loader:
+            if not recovery:
+                raise ValueError('Loader reuse requires a closed same-phase predecessor')
+            c['loader_reuse'] = old.get('loader_reuse', old['root'])
         save(out / 'identity.json', c)
         for n in range(8):
             probe = subprocess.run(SSH + ['true'], capture_output=True, text=True, timeout=55)
@@ -304,7 +309,7 @@ def start(out, financial_file, prior=None, setup_source=None):
             'experiments/e031/source-transports', 'experiments/e038/source-transports')
         remote(out, 'private-exact-source', source)
         remote(out, 'native-filesystems', mount_code(c))
-        transfer = lock['loader_payload'] if recovery else lock['payload'] | lock['loader_payload']
+        transfer = ({} if reuse_loader else lock['loader_payload']) if recovery else lock['payload'] | lock['loader_payload']
         for name in transfer:
             destination = shlex.quote(str(root / 'payload' / name))
             with (archive / name).open('rb') as stream:
@@ -343,8 +348,9 @@ def main():
     p.add_argument('--financial', type=Path, required=True)
     p.add_argument('--recover', type=Path)
     p.add_argument('--setup-source', type=Path)
+    p.add_argument('--reuse-loader', action='store_true')
     a = p.parse_args()
-    start(a.out.absolute(), a.financial, a.recover, a.setup_source)
+    start(a.out.absolute(), a.financial, a.recover, a.setup_source, a.reuse_loader)
 
 
 if __name__ == '__main__':

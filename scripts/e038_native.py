@@ -47,22 +47,24 @@ def transport(output, deadline):
     write(output, dict(status='PASS', members=proof, full_GB_payload_retained=False))
 
 
-def linker(binary, payload, output):
+def linker(binary, payload, output, retained=None):
     """Supply the two archive-signed GCC runtime members without changing the host."""
     import platform
+    from dl_binner.taxonomy.metabuli import VERSION
     lock = json.loads((EXP / 'ubuntu-loader-lock.json').read_text())
     os_release = dict(x.split('=', 1) for x in Path('/etc/os-release').read_text().splitlines() if '=' in x)
     if platform.machine() != 'x86_64' or os_release.get('VERSION_CODENAME', '').strip('"') != 'noble':
         raise ValueError('The pinned Ubuntu 24.04 x86-64 loader scope differs')
     output.mkdir()
-    lib = output / 'usr/lib/x86_64-linux-gnu'
+    lib = (retained or output) / 'usr/lib/x86_64-linux-gnu'
     expected = {}
     for package in lock['packages']:
         filename = Path(package['url']).name
         deb = payload / filename
         if binding(deb) != package['binding']:
             raise ValueError('Archive-signed native package bytes differ')
-        subprocess.run(['/usr/bin/dpkg-deb', '--extract', deb, output], check=True, timeout=30)
+        if retained is None:
+            subprocess.run(['/usr/bin/dpkg-deb', '--extract', deb, output], check=True, timeout=30)
         soname = lib / package['soname']
         target = soname.resolve(strict=True)
         if (target != lib / package['member'] or binding(target) != package['library']):
@@ -70,10 +72,11 @@ def linker(binary, payload, output):
         expected[package['soname']] = dict(path=str(target), binding=binding(target))
     env = dict(os.environ, LD_LIBRARY_PATH=str(lib))
     version = subprocess.run([binary, '--help'], env=env, capture_output=True,
-                             text=True, check=True, timeout=30)
-    if 'metabuli Version: 1.1.1' not in version.stdout + version.stderr:
-        raise ValueError('Metabuli native linked version differs')
-    (output / 'version.log').write_text(version.stdout + version.stderr)
+                             text=True, timeout=30)
+    banner = version.stdout + version.stderr
+    (output / 'version.log').write_text(banner)
+    if version.returncode or 'metabuli Version: ' + VERSION not in banner.splitlines():
+        raise ValueError('Metabuli native linked source commit differs')
     actual = subprocess.run(['/usr/bin/ldd', binary], env=env, capture_output=True,
                             text=True, check=True, timeout=30)
     (output / 'ldd.log').write_text(actual.stdout + actual.stderr)
@@ -87,7 +90,8 @@ def linker(binary, payload, output):
         raise ValueError('Native Metabuli resolved a foreign provider library')
     write(output / 'completed.json', dict(status='PASS_NATIVE_LOADER', lock=binding(
           EXP / 'ubuntu-loader-lock.json'), binary=binding(binary), actual_loaded=resolved,
-          library_path=str(lib), version=binding(output / 'version.log'),
+          library_path=str(lib), version=binding(output / 'version.log'), source_commit=VERSION,
+          retained_library_members=retained is not None,
           no_system_or_numerical_prefix_modification=True))
 
 
@@ -207,7 +211,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--action', choices=['transport', 'pilot', 'original', 'annotation', 'linker'], required=True)
     p.add_argument('--output', type=Path, required=True)
-    for name in ['pilot', 'previous', 'database', 'plan', 'binary', 'payload']:
+    for name in ['pilot', 'previous', 'database', 'plan', 'binary', 'payload', 'retained']:
         p.add_argument('--' + name, type=Path)
     p.add_argument('--deadline', type=float)
     a = p.parse_args()
@@ -220,7 +224,7 @@ def main():
     elif a.action == 'annotation':
         annotation_status(a.plan, a.output)
     else:
-        linker(a.binary, a.payload, a.output)
+        linker(a.binary, a.payload, a.output, a.retained)
 
 
 if __name__ == '__main__':
