@@ -1,6 +1,17 @@
 # Google Cloud workspace operations
 
-## E038 resumed publisher acquisition, November 19
+## E038 verified-probe continuation, November 19
+
+The same VM started at 23:40:34 Copenhagen with its same attached
+30, 300 and 512 GiB disks. Fresh quota, credit, price and device checks
+passed. The native rate gate passed after reusing the first probe.
+The revised driver cutoff is November 21 at 09:10:34 Copenhagen and
+independent STOP at 09:25:34, with 33.75 allocated hours priced in the
+$24.96 complete credit-only upper bound. November 26 active storage
+and December 3 automatic tail boundaries remain unchanged.
+[Current observed controls and finance](../experiments/E038-indexed-taxonomy/range-native-observed.json).
+
+## Historical E038 resumed publisher acquisition, November 19
 
 The existing VM started at 23:23:13 Copenhagen and the same three disks
 remain attached. Exact attached-device checks found about 354.75 GiB free
@@ -9,7 +20,7 @@ checks price the original four allocations, 33.25-hour provider fallback,
 retained task disk, bounded return and operations at $24.83 gross within
 the original $25. These are upper estimates. The active storage review
 remains November 26 at midnight Copenhagen, with the December 3 object tail.
-See [E038 operations](../experiments/E038-indexed-taxonomy/OPERATIONS.md#resumable-native-continuation-and-first-rate-probe-november-19).
+See [E038 operations](../experiments/E038-indexed-taxonomy/OPERATIONS.md#historical-resumable-continuation-and-first-rate-probe-november-19).
 
 ## E038 verified guest shutdown, November 19
 

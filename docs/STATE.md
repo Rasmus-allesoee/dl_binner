@@ -1,6 +1,19 @@
 # Current Research State
 
-## E038 verified exact-range recovery and measured publisher rates
+## E038 running with verified probe reuse
+
+Phase `indexed-20261119T224034Z-8e20311` reverified and reused the
+original prefix and all eight accepted ranges. The complete rate gate
+passed on the existing VM and the remaining bounded download is active.
+The current boot/process watchdog and independent provider STOP verify.
+The complete estimated bound is $24.96 within the original $25
+credit-only scope and the November 26 / December 3 boundaries. Next are
+full publisher and native index validation, the unchanged cold/warm
+E009 pilot and the conditional E009 GLM-on comparison. Oral stays separate.
+[Current evidence](../experiments/E038-indexed-taxonomy/range-native-observed.json)
+and [exact inspection prompt](../experiments/E038-indexed-taxonomy/OPERATIONS.md#exact-following-prompt).
+
+## Historical E038 exact-range recovery and measured publisher rates
 
 Phase `indexed-20261119T222313Z-aa439a3` ran on the existing VM.
 The tested repair uses bounded publisher ranges and preserves the failed

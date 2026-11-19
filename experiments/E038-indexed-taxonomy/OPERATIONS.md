@@ -1,6 +1,28 @@
 # E038 indexed taxonomy operations
 
-## Resumable native continuation and first rate probe, November 19
+## Active verified-range continuation, November 19
+
+Phase `indexed-20261119T224034Z-8e20311` is running the pinned publisher
+download. The existing VM copied and reverified the exact earlier
+5,944,953,244-byte stopped prefix and all eight probe ranges, with no
+repeat of those HTTP requests. The full rate gate passed with 44,792.10
+seconds available, 42,417.82 seconds projected with the original 20%
+margin, and 600 seconds reserved for companions. The two larger files
+are fetching further ranges. [Live proof](range-native-observed.json).
+
+The active 33.5-hour driver clock ends November 21 at 09:10:34
+Copenhagen. The independently read back provider STOP is 09:25:34.
+The watchdog matches the current boot and workflow process and passed
+the native exit probes. Existing 30, 300 and 512 GiB disks were verified.
+The updated **$24.96 gross** bound includes all five previous allocations,
+the full 33.75-hour provider STOP window, disk, bounded export, archive
+tail and operations. The original $25 Free Trial credit-only scope,
+November 26 storage review and December 3 tail still apply.
+
+The complete reference, native cold/warm annotation pilot and conditional
+E009 GLM-on comparison remain ahead. No new MAG performance is available.
+
+## Historical resumable continuation and first rate probe, November 19
 
 Phase `indexed-20261119T222313Z-aa439a3` uses the same VM, attached disks,
 pinned publisher objects and unchanged E009 GLM-on science. The exact
@@ -40,6 +62,7 @@ driver clock and 33.75-hour fallback, with the actual hourly Iowa disk
 SKU and all elapsed allocation priced under the same $25. The 20% rate
 margin, 19-hour downstream reserve and two hours for index admission
 remain in the schedule.
+[Verified stopped probe and returned checksums](range-probe-observed.json).
 
 ## Verified acquisition failure, November 19
 
@@ -420,9 +443,10 @@ operational history, check and commit the closure.
 
 ## Exact following prompt
 
-Inspect the latest live or closed E038 continuation phase on the original
-VM. Use its exact source, current-boot watchdog and GCP provider STOP,
-and the phase-specific private return prefix.
+Inspect E038 phase `indexed-20261119T224034Z-8e20311` on the original VM.
+Use [the native handoff](range-native-observed.json), exact source
+`8e20311`, current-boot watchdog, GCP provider STOP and phase-specific
+private return prefix.
 Read the actual stage, process and disk progress if it is still running.
 Preserve successful ranges and keep the original $25 credit-only scope
 and November 26 / December 3 boundaries. Diagnose and continue any

@@ -19,5 +19,7 @@ Oral transfer test.
 - [Local engineering evidence](local-observed.json)
 - [Native handoff and observed resources](native-observed.json)
 - [Closed native inspection and actual costs](inspection-observed.json)
+- [Verified stopped range probe](range-probe-observed.json)
+- [Active exact-range continuation](range-native-observed.json)
 - [Frozen resource and clock limits](native-plan.json)
 - [Native qualification, price and next prompt](OPERATIONS.md)

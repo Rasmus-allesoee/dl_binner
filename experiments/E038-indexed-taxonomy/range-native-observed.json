@@ -1,0 +1,354 @@
+{
+  "status": "RUNNING_RANGE_RATE_GATE_VERIFIED",
+  "phase": "indexed-20261119T224034Z-8e20311",
+  "observed": "2026-11-19T23:47:26.545239+01:00",
+  "scientific_commit": "ab0ada4f09f7ee68f63d26d8ef08a4460e6f930b",
+  "operational_commit": "8e20311aa48ae23078793c19dda6c745250ecea1",
+  "allocation_start": "2026-11-19T23:40:34.402000+01:00",
+  "driver_deadline": "2026-11-21T09:10:34.402000+01:00",
+  "provider_STOP": "2026-11-21T09:25:34.402000+01:00",
+  "provider_STOP_seconds": 121500,
+  "current_stage": "publisher-exact-range-resume",
+  "provider_control_plane": {
+    "bytes": 33531,
+    "sha256": "77f14356ff99fde72062049426acdf37194db76656ac19e3040729a3c7c428f7"
+  },
+  "process_release": {
+    "config": {
+      "bytes": 12460,
+      "sha256": "88ffa1f098288465fb7f0c37c5080c683052f7e8dfbbe33bb40f89a616dd9f9f"
+    },
+    "boot_id": "417d34df-7ed1-4d4f-99cc-85158601df1c",
+    "process": {
+      "pid": 2138,
+      "start_ticks": 5220,
+      "command_sha256": "090a0912fd37ba1889274945b9e8ad4d6b261032397a894fc0435fb096d0d4fa"
+    },
+    "provider_stop_epoch": 1795249534.402,
+    "provider_seconds": 121500,
+    "provider_status": "RUNNING",
+    "provider_action": "STOP",
+    "provider": {
+      "bytes": 33531,
+      "sha256": "77f14356ff99fde72062049426acdf37194db76656ac19e3040729a3c7c428f7"
+    },
+    "source": "8e20311aa48ae23078793c19dda6c745250ecea1",
+    "supervision": {
+      "bytes": 1254,
+      "sha256": "1e989769b9549f198073e807ce0d43c51618cf9a53ee6cab30f776e6d037b420"
+    },
+    "epoch": 1795128107.4564347
+  },
+  "watchdog": {
+    "boot_id": "417d34df-7ed1-4d4f-99cc-85158601df1c",
+    "checked_utc": "2026-11-19T22:47:22.333684+00:00",
+    "decision": "workflow alive",
+    "expected_process": {
+      "command_sha256": "090a0912fd37ba1889274945b9e8ad4d6b261032397a894fc0435fb096d0d4fa",
+      "pid": 2138,
+      "start_ticks": 5220
+    },
+    "observed_process": {
+      "command_sha256": "090a0912fd37ba1889274945b9e8ad4d6b261032397a894fc0435fb096d0d4fa",
+      "pid": 2138,
+      "start_ticks": 5220
+    },
+    "shutdown": false,
+    "workflow_root": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e038/indexed-20261119T224034Z-8e20311"
+  },
+  "stage_exits": {
+    "retained-inputs-before.exit.json": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 5.468375812000005,
+      "peak_sampled_rss_bytes": 350625792
+    },
+    "native-metabuli-loader.exit.json": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 0.47728799299999025,
+      "peak_sampled_rss_bytes": 71430144
+    },
+    "native-runtime.exit.json": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 28.264894711999993,
+      "peak_sampled_rss_bytes": 426332160
+    },
+    "prepare-plan.exit.json": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 8.953575504,
+      "peak_sampled_rss_bytes": 71786496
+    }
+  },
+  "device_free_bytes": {
+    "source": 28219539456,
+    "task": 366513283072
+  },
+  "prior_verified_probe": {
+    "root": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e038/indexed-20261119T222313Z-aa439a3",
+    "source": "aa439a3c576dd85e7c885dc2e2b72b4f6812034f",
+    "closed": {
+      "bytes": 33511,
+      "sha256": "71c72e819138e94f9efd311f8e88fb7c7feaaaff6414c75c6c28b98f665a086f"
+    },
+    "completion": {
+      "bytes": 11806,
+      "sha256": "41e06e6d4f6eb433c5d59c42962c5b15d02c8019fb1d41ffff3e9c80d5bc2756"
+    },
+    "parent": {
+      "bytes": 784,
+      "sha256": "3d2121606b6ad873140a6ae0f7bb2b1124fddad953a373b5888df5f8824e8d23"
+    },
+    "watcher": {
+      "bytes": 4098,
+      "sha256": "07fe902dc2317f7d8c81f1d1f4085882fc74060dbd43952a36e02c51617d8392"
+    },
+    "schedule": {
+      "bytes": 381,
+      "sha256": "49cd246df6b6b0cbfa4def4168934b1417bd66ecc6fe873bdf4407faa95acce9"
+    },
+    "range_receipts": {
+      "diffIdx.gz": {
+        "prefix.json": {
+          "bytes": 1230,
+          "sha256": "28865b0384da7e932b1ac0770a52aa3e15a3e67309f7400ef63dce973fe92dbb"
+        },
+        "range-005944953244.json": {
+          "bytes": 152,
+          "sha256": "42101839abc7b1ddf78ec32c822094c4aa1ae14085e8e19354cc56434bea7dae"
+        },
+        "range-006079170972.json": {
+          "bytes": 152,
+          "sha256": "9b8fe7484d0c1a0abdd98eb97b7a66e858a47e5d80f2e4b1cef7acf3affd3953"
+        },
+        "range-006213388700.json": {
+          "bytes": 152,
+          "sha256": "7ba507a9fc1292839d65f30edcdba4e8b497fb0c6bf41913468c548f1a920e91"
+        },
+        "range-006347606428.json": {
+          "bytes": 152,
+          "sha256": "56329e1f0e1e4e4c8ec698d391d5c0bfa14f4a33420c590a8f764e4c52653f05"
+        }
+      },
+      "info.gz": {
+        "prefix.json": {
+          "bytes": 265,
+          "sha256": "8c0829f8b6278ebb924fc2ff7b7cf5ce26a2fd30756d25481e7aac64c5ad1f45"
+        },
+        "range-000000000000.json": {
+          "bytes": 142,
+          "sha256": "77c242372ad70033cb0521bad509aee2deba1f12981cf4341e7d6d8a67b2c256"
+        },
+        "range-000134217728.json": {
+          "bytes": 150,
+          "sha256": "d28594982f96fe14f2d1a0e4c6af786e4fec5ced627507356e7503beb03e1413"
+        },
+        "range-000268435456.json": {
+          "bytes": 150,
+          "sha256": "312aa50ebfb93b03d029f332a8ba32369dd3cad593bbea1bed3a30b0f2f6e261"
+        },
+        "range-000402653184.json": {
+          "bytes": 150,
+          "sha256": "731a5b37c932491d28a45ee81aea30e51328003361acff9d6f75a530c3c114d5"
+        }
+      }
+    },
+    "seconds": 873.581
+  },
+  "resumed_prefix": {
+    "path": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e038/indexed-20261119T175240Z-5384b99/reference/publisher/diffIdx.gz",
+    "identity": {
+      "bytes": 5944953244,
+      "sha256": "ea31f448c2461d1a598ce278d967a97b001ff867a08e602bdb209d2a64748756",
+      "md5": "24667182eead08c7e47278bf958022db"
+    },
+    "sampled_ranges": [
+      {
+        "response": {
+          "start": 0,
+          "end": 65535,
+          "total": 37608609841,
+          "bytes": 65536,
+          "sha256": "8bf7dd96e75bd7ab1cd3b94f163438e870507da91941a68c2747b1dc5803aa33"
+        },
+        "retained_overlap": {
+          "bytes": 65536,
+          "sha256": "8bf7dd96e75bd7ab1cd3b94f163438e870507da91941a68c2747b1dc5803aa33",
+          "md5": "869412d0e7861fc1702538130440284c"
+        }
+      },
+      {
+        "response": {
+          "start": 5944887708,
+          "end": 5945018779,
+          "total": 37608609841,
+          "bytes": 131072,
+          "sha256": "289ea692dc082f6c828cb5dfa4f30c59f4a58ad04eac138e65c7d262ca2f0be7"
+        },
+        "retained_overlap": {
+          "bytes": 65536,
+          "sha256": "f9e2e82cd2a8ea618faaedc024d03d3f5bff42cc4e89e72ddedfc057413dd830",
+          "md5": "50240d7a3ea18e1ddc9824da895a8a0d"
+        }
+      }
+    ],
+    "original_preserved": true
+  },
+  "latest_ranges": {
+    "diffIdx.gz": {
+      "assembled_bytes": 6616041884,
+      "committed_ranges_count": 5,
+      "read_attempts": [
+        54525952
+      ],
+      "sealed": false,
+      "prefix": {
+        "publisher": {
+          "bytes": 37608609841,
+          "md5": "fa1715c2f531a33bbe32d48613180367",
+          "record": 12207189,
+          "url": "https://zenodo.org/api/records/12207189/files/diffIdx.gz/content"
+        },
+        "prefix": {
+          "path": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e038/indexed-20261119T175240Z-5384b99/reference/publisher/diffIdx.gz",
+          "identity": {
+            "bytes": 5944953244,
+            "sha256": "ea31f448c2461d1a598ce278d967a97b001ff867a08e602bdb209d2a64748756",
+            "md5": "24667182eead08c7e47278bf958022db"
+          },
+          "sampled_ranges": [
+            {
+              "response": {
+                "start": 0,
+                "end": 65535,
+                "total": 37608609841,
+                "bytes": 65536,
+                "sha256": "8bf7dd96e75bd7ab1cd3b94f163438e870507da91941a68c2747b1dc5803aa33"
+              },
+              "retained_overlap": {
+                "bytes": 65536,
+                "sha256": "8bf7dd96e75bd7ab1cd3b94f163438e870507da91941a68c2747b1dc5803aa33",
+                "md5": "869412d0e7861fc1702538130440284c"
+              }
+            },
+            {
+              "response": {
+                "start": 5944887708,
+                "end": 5945018779,
+                "total": 37608609841,
+                "bytes": 131072,
+                "sha256": "289ea692dc082f6c828cb5dfa4f30c59f4a58ad04eac138e65c7d262ca2f0be7"
+              },
+              "retained_overlap": {
+                "bytes": 65536,
+                "sha256": "f9e2e82cd2a8ea618faaedc024d03d3f5bff42cc4e89e72ddedfc057413dd830",
+                "md5": "50240d7a3ea18e1ddc9824da895a8a0d"
+              }
+            }
+          ],
+          "original_preserved": true
+        },
+        "bytes": 5944953244,
+        "sha256": "ea31f448c2461d1a598ce278d967a97b001ff867a08e602bdb209d2a64748756"
+      },
+      "failed_requests": 0
+    },
+    "info.gz": {
+      "assembled_bytes": 671088640,
+      "committed_ranges_count": 5,
+      "read_attempts": [
+        20971520
+      ],
+      "sealed": false,
+      "prefix": {
+        "publisher": {
+          "bytes": 36162952756,
+          "md5": "cf6d355948e0ea288880016c1e92614d",
+          "record": 12207057,
+          "url": "https://zenodo.org/api/records/12207057/files/info.gz/content"
+        },
+        "prefix": null,
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "failed_requests": 0
+    }
+  },
+  "new_committed_bytes_since_original_failure": 1342177280,
+  "new_committed_bytes_since_probe": 268435456,
+  "measured_range_schedule": {
+    "status": "PASS",
+    "measured": {
+      "diffIdx.gz": {
+        "bytes": 6481824156,
+        "newly_committed": 536870912,
+        "seconds": 407.728701931,
+        "remaining": 31126785685
+      },
+      "info.gz": {
+        "bytes": 536870912,
+        "newly_committed": 536870912,
+        "seconds": 532.683067485,
+        "remaining": 35626081844
+      }
+    },
+    "forecast_guarded_seconds": 42417.81806752142,
+    "available_seconds": 44792.10149741173,
+    "small_member_reserve_seconds": 600,
+    "workers": 2,
+    "prior_completed_probe_bytes_reused": true
+  },
+  "run_root": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e038/indexed-20261119T224034Z-8e20311",
+  "log": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e038/indexed-20261119T224034Z-8e20311/logs/publisher-exact-range-resume.log",
+  "guest_attribute": "e038-candidate/status",
+  "private_archive_prefix": "gs://dl-binner-archive-167650584170/e038/indexed-20261119T224034Z-8e20311/",
+  "local_evidence": "artifacts/e038-indexed-taxonomy/native-range-reuse-20261119",
+  "local_latest_observation": {
+    "bytes": 11038,
+    "sha256": "a2ab8d0a371850762d94a66c16e8802a9e3016850b958458ded5accc0f4ac77b"
+  },
+  "finance": {
+    "verified_credit_only": true,
+    "estimated_upper_USD": 24.959304239848063,
+    "ceiling_USD": 25,
+    "CPU_RAM_IP_upper_USD": 12.958758237106267,
+    "priced_prior_allocation_seconds": 5755.055,
+    "priced_new_provider_limit_seconds": 121500,
+    "continued_task_disk_reserve_USD": 10.486317121451345,
+    "export_reserve_USD": 0.48,
+    "archive_tail_reserve_USD": 0.03422888129045444,
+    "operations_reserve_USD": 1,
+    "protected_existing_reserve_USD": 10,
+    "delayed_usage_reserve_USD": 35,
+    "credit_checked": {
+      "checked_epoch": 1795126866.151371,
+      "status": "Available",
+      "scope": "Certain usage; see Free Trial terms",
+      "account": "Paid",
+      "net_DKK": 0,
+      "gross_display_rounded_DKK": 312,
+      "savings_display_rounded_DKK": 312,
+      "remaining_DKK": 1391.4,
+      "expiry": "2027-01-12",
+      "usage_reporting_may_lag": true
+    },
+    "price_catalog": {
+      "bytes": 9154,
+      "sha256": "d86f7a29b329b9806aee60124bd31d4586b610a450433a83b089fccb4d299baa"
+    },
+    "actual_invoice": false,
+    "active_review": "2026-11-26T00:00:00+01:00",
+    "archive_automatic_tail": "2026-12-03T00:00:00+01:00"
+  },
+  "next_required": [
+    "full publisher size and MD5",
+    "full native index validation",
+    "exact matched E009 cold/warm qualification",
+    "scientific comparison if all scheduling and evidence gates pass"
+  ],
+  "Oral": "DEFERRED",
+  "complete_index_verified": false,
+  "new_MAG_results_available": false
+}
