@@ -28,6 +28,8 @@ GIB = 1024 ** 3
 MOUNT = Path('/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task')
 BUCKET = 'gs://dl-binner-archive-167650584170/e038/'
 FROZEN = 'ab0ada4f09f7ee68f63d26d8ef08a4460e6f930b'
+RANGE_REVIEW = 'd12dc29'
+RANGE_PROVIDER_SECONDS = 33 * 3600 + 900
 
 
 def clock(s):
@@ -49,7 +51,7 @@ def financial(f, now):
             or not math.isfinite(f['welcome_remaining_DKK'])
             or f['welcome_remaining_DKK'] / f['DKK_per_USD'] <=
                f['ceiling_USD'] + f['delayed_usage_reserve_USD'] + f['protected_existing_reserve_USD']
-            or now + 108900 >= end):
+            or now + f.get('allocation_limit_seconds', 108900) >= end):
         raise ValueError('Fresh E038 $25 credit/retention case did not pass')
 
 
@@ -58,14 +60,27 @@ def validate(c, now=None):
     now = time.time() if now is None else now
     r = Path(c['root'])
     financial(c['financial'], now)
+    origin = c['vm_start_epoch']
+    seconds = 108900
+    if 'range_recovery' in c:
+        origin = c['allocation_start_epoch']
+        seconds = RANGE_PROVIDER_SECONDS
+        f = c['financial']
+        if (f['allocation_limit_seconds'] != seconds or c['provider_seconds'] != seconds
+                or not c['vm_start_epoch'] < origin
+                or f['prior_allocation_seconds'] <= 0
+                or not math.isclose(f['compute_upper_USD'],
+                    (f['prior_allocation_seconds'] + seconds) / 3600 * f['compute_CPU_RAM_IP_per_hour_USD'])
+                or c['range_recovery'] not in c['recovery']['attempts']):
+            raise ValueError('E038 revised clock lacks its prior allocation/phase binding')
     if (r.parent != MOUNT / 'e038' or not r.name.startswith('indexed-')
             or c['repo'] != str(ROOT) or c['science_source'] != FROZEN
             or c['service_name'] != 'e038-' + r.name
             or c['archive_prefix'] != BUCKET + r.name + '/'
-            or not c['review_deadline_epoch'] <= c['vm_start_epoch'] + 108000
-            or not c['review_deadline_epoch'] < c['provider_deadline_epoch'] <= c['vm_start_epoch'] + 108900
+            or not c['review_deadline_epoch'] <= origin + seconds - 900
+            or not c['review_deadline_epoch'] < c['provider_deadline_epoch'] <= origin + seconds
             or c['provider_deadline_epoch'] != c['allocation_start_epoch'] + c['provider_seconds']
-            or c['setup_deadline_epoch'] != c['vm_start_epoch'] + 3600
+            or c['setup_deadline_epoch'] != origin + 3600
             or not c['vm_start_epoch'] <= c['allocation_start_epoch'] <= now < c['setup_deadline_epoch']
             or c['provider_deadline_epoch'] >= c['financial']['retention_end_epoch']
             or c['limits'] != json.loads((EXP / 'native-plan.json').read_text())
@@ -216,6 +231,10 @@ def collect(c, outcome):
         f = r / name
         if f.is_file():
             (evidence / name).hardlink_to(f)
+    for name in ['range-schedule.json', 'compressed-complete.json']:
+        f = r / 'reference' / name
+        if f.is_file():
+            (evidence / name).hardlink_to(f)
     for name in ['gates', 'logs']:
         linked_files(r / name, evidence / name, compact_copy=True)
     for attempt in c.get('recovery', {}).get('attempts', []):
@@ -328,6 +347,29 @@ def recovered_setup(c, op):
     return old / 'env/bin/python', binary, proof
 
 
+def verify_stopped_transfer(c):
+    """Reuse only the verified predecessor with no admitted publisher index or pilot."""
+    prior = c['range_recovery']
+    old = Path(prior['root'])
+    for name, key in [('completion.json', 'completion'), ('parent-exit.json', 'parent'),
+                      ('tiny/completed.json', 'tiny'), ('gates/before.json', 'original_inputs')]:
+        if old.parent != MOUNT / 'e038' or binding(old / name) != prior[key]:
+            raise ValueError('Stopped transfer evidence differs: ' + name)
+    done = json.loads((old / 'completion.json').read_text())
+    expected = [('native-runtime', 0), ('native-metabuli-loader', 0), ('actual-linux-tiny', 0),
+                ('publisher-transport', 0), ('prepare-plan', 0), ('retained-inputs-before', 0),
+                ('publisher-index-acquire-and-validate', 1), ('collect-and-private-readback', 0)]
+    if (done['source'] != prior['source'] or done['status'] != 'FAILED' or done['science_completed']
+            or done['original_start_epoch'] != c['vm_start_epoch']
+            or [(s['stage'], s['actual_exit']['exit_code']) for s in done['stages']] != expected
+            or (old / 'reference/index').exists() or (old / 'reference/admission').exists()
+            or (old / 'pilot').exists()
+            or json.loads((old / 'parent-exit.json').read_text())['numeric_exit_code'] != 1
+            or json.loads((old / 'tiny/completed.json').read_text())['status'] != 'PASS'):
+        raise ValueError('Retained stopped index attempt has a different execution history')
+    return old
+
+
 def run(cfg):
     """Run the fixed one-community sequence and independently bounded collection."""
     c = json.loads(cfg.read_text())
@@ -431,11 +473,17 @@ def run(cfg):
             raise ValueError('Native Metabuli version/library admission missing')
         write(gates / 'native-metabuli-loader.json', linked)
         provider = dict(provider_lib=linked['library_path'])
-        worker('actual-linux-tiny', 'e038_tiny.py', '--binary', binary, '--retained-tiny',
-               MOUNT / 'tiny/candidate/plan.json', '--workflow-python', installed,
-               '--output', r / 'tiny', seconds=900, **provider)
-        worker('publisher-transport', 'e038_native.py', '--action', 'transport', '--output',
-               gates / 'publisher.json', '--deadline', str(time.time() + 300), seconds=330)
+        stopped = None
+        if 'range_recovery' in c:
+            stopped = verify_stopped_transfer(c)
+            write(gates / 'retained-linux-tiny.json', dict(status='PASS_VERIFIED_REUSE',
+                  previous=c['range_recovery'], no_replay=True))
+        else:
+            worker('actual-linux-tiny', 'e038_tiny.py', '--binary', binary, '--retained-tiny',
+                   MOUNT / 'tiny/candidate/plan.json', '--workflow-python', installed,
+                   '--output', r / 'tiny', seconds=900, **provider)
+            worker('publisher-transport', 'e038_native.py', '--action', 'transport', '--output',
+                   gates / 'publisher.json', '--deadline', str(time.time() + 300), seconds=330)
         annotations = r / 'comparison/work/classifications/E009/annotations'
         worker('prepare-plan', 'e038_compare.py', '--prepare-annotations', annotations,
                '--workflow-python', installed, '--output', r / 'comparison', seconds=600)
@@ -444,7 +492,14 @@ def run(cfg):
                '--output', gates / 'before.json', seconds=600)
         if time.time() >= c['setup_deadline_epoch']:
             raise TimeoutError('Native setup consumed more than its hour')
-        end_acquire = min(time.time() + 36000, review - 19 * 3600)
+        end_acquire = review - 19 * 3600
+        if stopped is not None:
+            end_ranges = end_acquire - 7200
+            worker('publisher-exact-range-resume', 'e038_ranges.py', '--stopped',
+                   stopped / 'reference/publisher', '--output', references,
+                   '--deadline', str(end_ranges), reserve=21 * 3600)
+        else:
+            end_acquire = min(time.time() + 36000, end_acquire)
         if end_acquire <= time.time():
             raise TimeoutError('No admitted acquisition and full remaining schedule')
         worker('publisher-index-acquire-and-validate', 'e038_metabuli_reference.py', 'acquire',

@@ -15,7 +15,8 @@ from e021_portable_cloud import Cloud, CPU, CPU_ZONE
 from e024_coverage import binding
 from e031_launch import save, source_code
 from e033_launch import SSH, remote
-from e038_phase import BUCKET, EXP, FROZEN, GIB, MOUNT, ROOT, clock, financial, source_members
+from e038_phase import (BUCKET, EXP, FROZEN, GIB, MOUNT, RANGE_PROVIDER_SECONDS,
+                        RANGE_REVIEW, ROOT, clock, financial, source_members)
 
 BRANCH = 'indexed-taxonomy-e009'
 BASE = '8f05d0f183fbdd103968d9fb7ff11e727068e6fc'
@@ -28,7 +29,8 @@ SKUS = {'cpu': 'CF4E-A0C7-E3BF', 'memory': 'F449-33EC-A5EF', 'ip': 'C054-7F72-A0
         'balanced': '6AE1-525F-8B80', 'standard': 'D973-5D65-BAB2'}
 
 
-def credit_case(browser, price_catalog, existing_archive_bytes, now):
+def credit_case(browser, price_catalog, existing_archive_bytes, now, prior_seconds=0,
+                original_start=None):
     """Price actual existing resources and record delayed-usage and export reserves."""
     data = json.loads(price_catalog.read_text())
     if not 0 <= now - data['checked_epoch'] <= 7200:
@@ -52,8 +54,11 @@ def credit_case(browser, price_catalog, existing_archive_bytes, now):
     # Use a 30-day denominator as a conservative bound over the exact month.
     hours = (end - now) / 3600
     compute_hourly = rates['cpu'] * 8 + rates['memory'] * 64 + rates['ip']
-    compute = 30.25 * compute_hourly
-    task = 512 * rates['balanced'] * hours / 720
+    allocation = RANGE_PROVIDER_SECONDS if prior_seconds else 108900
+    if prior_seconds and (original_start is None or not 0 < original_start < now):
+        raise ValueError('Revised price needs prior allocation and original retention start')
+    compute = (allocation + prior_seconds) / 3600 * compute_hourly
+    task = 512 * rates['balanced'] * (end - (original_start or now)) / 3600 / 720
     store_hourly = .000027397
     export = .12 * 4
     archive = 4 * (tail - now) / 3600 * store_hourly
@@ -68,6 +73,8 @@ def credit_case(browser, price_catalog, existing_archive_bytes, now):
              protected_existing_reserve_USD=10, protected_existing_forecast_USD=protected,
              existing_archive_bytes=existing_archive_bytes, retention_end_epoch=end, storage_tail_epoch=tail,
              rates_USD=rates, compute_CPU_RAM_IP_per_hour_USD=compute_hourly, compute_upper_USD=compute,
+             allocation_limit_seconds=allocation, prior_allocation_seconds=prior_seconds,
+             original_E038_start_epoch=original_start,
              task_disk_to_active_end_USD=task, max_export_USD=export, new_archive_to_tail_USD=archive,
              ingress_USD=0, operations_reserve_USD=1, ceiling_USD=25,
              complete_E038_estimate_USD=compute + task + export + archive + 1,
@@ -187,7 +194,49 @@ def prior_receipt(folder):
     return old, closed, record
 
 
-def start(out, financial_file, prior=None, setup_source=None, reuse_loader=False):
+def stopped_range_receipt(folder, setup_source, stopped, f):
+    """Bind the stopped boot, latest failure and verified earlier installed setup."""
+    first, original, setup = prior_receipt(setup_source)
+    old_provider = folder / 'control/provider.json'
+    provider = json.loads(old_provider.read_text())
+    prior_start = clock(provider['lastStartTimestamp'])
+    prior_stop = clock(provider['lastStopTimestamp'])
+    receipt = json.loads((EXP / 'inspection-observed.json').read_text())
+    if (receipt['status'] != 'FAILED_INDEX_ACQUISITION_RETURN_VERIFIED'
+            or provider['status'] != 'TERMINATED'
+            or any(stopped[k] != provider[k] for k in ['id', 'lastStartTimestamp', 'lastStopTimestamp'])
+            or stopped['id'] != original['id']
+            or f['original_E038_start_epoch'] != first['vm_start_epoch']
+            or abs(f['prior_allocation_seconds'] - receipt['price']['allocated_four_starts_seconds']) > .001
+            or abs((prior_stop - prior_start) - receipt['control_plane']['allocation_seconds']) > .001):
+        raise ValueError('The exact inspected stopped phase and total prior allocation must match')
+    root = folder / 'objects'
+    archived = folder / 'restored/evidence'
+    done = json.loads((root / 'completion.json').read_text())
+    parent = json.loads((root / 'parent-exit.json').read_text())
+    watch = json.loads((root / 'watchdog-exit.json').read_text())
+    old = json.loads((archived / 'config.json').read_text())
+    for name in ['completion.json', 'watchdog-exit.json', 'parent-exit.json']:
+        if binding(root / name) != {k: receipt['return_verification']['objects'][name][k]
+                                    for k in ['bytes', 'sha256']}:
+            raise ValueError('Verified failure return drift: ' + name)
+    if (done['status'] != 'FAILED' or done['science_completed'] or done['phase'] != receipt['phase']
+            or parent['numeric_exit_code'] != 1 or parent['root'] != old['root']
+            or not watch['shutdown'] or watch['workflow_root'] != old['root']
+            or watch['boot_id'] != parent['boot_id'] or watch['expected_process'] != parent['started']['identity']
+            or done['source'] != old['source_commit'] or done['config'] != binding(archived / 'config.json')
+            or clock(provider['lastStartTimestamp']) != old['allocation_start_epoch']
+            or old['recovery']['setup'] != setup):
+        raise ValueError('Stopped acquisition journal does not bind its predecessor and watchdog')
+    last = dict(root=old['root'], source=old['source_commit'], completion=binding(root / 'completion.json'),
+                parent=binding(root / 'parent-exit.json'), watcher=binding(root / 'watchdog-exit.json'),
+                closed=binding(old_provider), tiny=binding(archived / 'tiny/completed.json'),
+                original_inputs=binding(archived / 'gates/before.json'))
+    recovery = dict(setup=setup, attempts=[*old['recovery']['attempts'], last])
+    return old, recovery, last
+
+
+def start(out, financial_file, prior=None, setup_source=None, reuse_loader=False, range_folder=None):
     """Launch one new phase and stop deterministically if pre-release setup fails."""
     f = json.loads(financial_file.read_text())
     financial(f, time.time())
@@ -195,10 +244,11 @@ def start(out, financial_file, prior=None, setup_source=None, reuse_loader=False
     lock_path = EXP / 'native-operations-lock.json'
     lock = json.loads(lock_path.read_text())
     source_members(dict(operations_lock=binding(lock_path)))
+    diff_base = RANGE_REVIEW if range_folder else FROZEN
     if (subprocess.check_output(['git', 'status', '--porcelain', '--untracked-files=no'],
                                 text=True, cwd=ROOT).strip()
             or subprocess.check_output(['git', 'branch', '--show-current'], text=True, cwd=ROOT).strip() != BRANCH
-            or not (set(subprocess.check_output(['git', 'diff', '--name-only', FROZEN, head],
+            or not (set(subprocess.check_output(['git', 'diff', '--name-only', diff_base, head],
                                                 text=True, cwd=ROOT).splitlines())
                     <= set(lock['files']) | {str(lock_path.relative_to(ROOT))})):
         raise ValueError('Exact clean prepared science plus the explicit operational overlay required')
@@ -236,8 +286,17 @@ def start(out, financial_file, prior=None, setup_source=None, reuse_loader=False
         raise ValueError('Existing-resource charges or live regional quota differ')
     cloud.put('quota-before.json', {k: quotas[k] for k in required})
     recovery = None
+    range_recovery = None
     seconds = 108900
-    if prior is not None:
+    if range_folder is not None:
+        if prior is not None or not setup_source or not reuse_loader:
+            raise ValueError('Range recovery requires the inspected phase and retained setup/loader')
+        if f['allocation_limit_seconds'] != RANGE_PROVIDER_SECONDS:
+            raise ValueError('Fresh coverage for the revised allocation is required')
+        old, recovery, range_recovery = stopped_range_receipt(range_folder, setup_source, before, f)
+        original_start = old['vm_start_epoch']
+        seconds = RANGE_PROVIDER_SECONDS
+    elif prior is not None:
         old, closed, last = prior_receipt(prior)
         first, original, setup = prior_receipt(setup_source or prior)
         if (before['lastStopTimestamp'] != closed['lastStopTimestamp']
@@ -272,21 +331,27 @@ def start(out, financial_file, prior=None, setup_source=None, reuse_loader=False
         began = clock(live['lastStartTimestamp'])
         start_epoch = original_start if recovery else began
         stop_epoch = began + seconds
-        if not (start_epoch + 100000 < stop_epoch <= start_epoch + 108900):
+        if not range_recovery and not (start_epoch + 100000 < stop_epoch <= start_epoch + 108900):
             raise ValueError('Recovery provider STOP cannot extend the original start clock')
+        if range_recovery and stop_epoch >= f['retention_end_epoch']:
+            raise ValueError('Actual revised provider STOP would cross the approved retention review')
         phase = 'indexed-' + datetime.fromtimestamp(began, timezone.utc).strftime('%Y%m%dT%H%M%SZ') + '-' + head[:7]
         root = MOUNT / 'e038' / phase
         c = dict(root=str(root), repo=NATIVE_REPO, service_name='e038-' + phase, user=USER,
                  setup_timer='e038-setup-' + str(int(began)), source_commit=head, science_source=FROZEN,
                  operations_lock=binding(lock_path), source_transport=transport, financial=f,
                  vm_start_epoch=start_epoch, allocation_start_epoch=began,
-                 review_deadline_epoch=min(start_epoch + 108000, stop_epoch - 900),
-                 setup_deadline_epoch=start_epoch + 3600, provider_deadline_epoch=stop_epoch,
+                 review_deadline_epoch=(stop_epoch - 900 if range_recovery
+                                        else min(start_epoch + 108000, stop_epoch - 900)),
+                 setup_deadline_epoch=(began if range_recovery else start_epoch) + 3600,
+                 provider_deadline_epoch=stop_epoch,
                  provider_seconds=seconds,
                  archive_prefix=BUCKET + phase + '/', source_filesystem='/srv/dl_binner',
                  task_filesystem=str(MOUNT), limits=json.loads((EXP / 'native-plan.json').read_text()))
         if recovery:
             c['recovery'] = recovery
+        if range_recovery:
+            c['range_recovery'] = range_recovery
         if reuse_loader:
             if not recovery:
                 raise ValueError('Loader reuse requires a closed same-phase predecessor')
@@ -336,8 +401,13 @@ def start(out, financial_file, prior=None, setup_source=None, reuse_loader=False
         if wake_requested:
             cloud.stop()
         if policy_readback and cloud.state()['status'] == 'TERMINATED':
-            cloud.put('original-CPU.json', before)
-            cloud.restore_original_schedule()
+            previous = int(before['scheduling']['maxRunDuration']['seconds'])
+            cloud.call(['compute', 'instances', 'set-scheduling', CPU, '--no-restart-on-failure',
+                        '--max-run-duration=' + str(previous) + 's',
+                        '--instance-termination-action=STOP'], CPU_ZONE)
+            restored = cloud.state()
+            provider_stop(restored, before, previous)
+            cloud.put('original-schedule-restored.json', restored)
         raise
 
 
@@ -349,8 +419,9 @@ def main():
     p.add_argument('--recover', type=Path)
     p.add_argument('--setup-source', type=Path)
     p.add_argument('--reuse-loader', action='store_true')
+    p.add_argument('--range-recover', type=Path)
     a = p.parse_args()
-    start(a.out.absolute(), a.financial, a.recover, a.setup_source, a.reuse_loader)
+    start(a.out.absolute(), a.financial, a.recover, a.setup_source, a.reuse_loader, a.range_recover)
 
 
 if __name__ == '__main__':
