@@ -70,6 +70,11 @@ Commit experimental protocols and executable configurations before expensive run
 
 Before finishing substantial work, inspect the diff, run appropriate checks, update affected records, commit the coherent local unit, and report the Git state. Preserve unrelated owner changes. Check what is staged; do not use broad staging to collect unreviewed data.
 
+When handing off a next experiment step, put its full exact prompt in the
+owning operations document. Include a short copy-ready prompt in the chat
+handoff that names the experiment, relevant commit or phase, scope and any
+approval boundary.
+
 When a GitHub remote is established, use issues for bounded work or unresolved implementation problems, and PRs for substantial reviewable changes. Link `Q`/`H`/`D`/`E` identifiers. Close issues with a link to the durable record, including negative outcomes. Use milestones only for actual deliverables, tags for verified reproducible states, and releases plus an appropriate archive for material supporting a paper. Introduce automated checks when there is a remote and a useful check to run; do not require elaborate labels or project boards now.
 
 Repository creation, visibility, licensing, and first publication are separate owner choices when publication is requested. Local work continues without them. That no-remote/CI statement describes foundation setup only; the current GitHub/CI and GCP workspace are already established in STATE/D014. Do not repeat repository setup or accepted tests merely to adopt a new provider. Before first push, review source-paper/thesis packaging and the full history: an ignore rule or `git rm --cached` does not remove files from earlier commits. See [D001's clarification](decisions/D001-research-record.md#source-packaging-clarification-2026-09-17); do not rewrite history without owner agreement.

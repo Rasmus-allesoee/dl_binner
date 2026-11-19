@@ -1,7 +1,9 @@
 # E038 · Indexed taxonomy for E009
 
-Local qualification is complete and the native phase is supervised on the
-existing VM. Full-index throughput and community recovery remain unassessed.
+Local and native Linux engineering checks passed. The publisher download
+failed before index admission, and the watchdog stopped the existing VM.
+The complete [failure return](inspection-observed.json) is verified. Native
+classification throughput and community recovery remain unassessed.
 
 The [E037 pilot](../E037-native-taxonomy/efficiency-review.md) spent almost
 12 hours rebuilding target indexes before its 14.52-hour E009 query finished.
@@ -16,5 +18,6 @@ Oral transfer test.
 - [Scientific source overlay](source-lock.json)
 - [Local engineering evidence](local-observed.json)
 - [Native handoff and observed resources](native-observed.json)
+- [Closed native inspection and actual costs](inspection-observed.json)
 - [Frozen resource and clock limits](native-plan.json)
 - [Native qualification, price and next prompt](OPERATIONS.md)

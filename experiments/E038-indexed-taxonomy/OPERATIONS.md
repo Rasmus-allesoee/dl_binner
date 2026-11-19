@@ -1,6 +1,69 @@
 # E038 indexed taxonomy operations
 
-## Supervised native handoff, November 19
+## Verified acquisition failure, November 19
+
+Phase `indexed-20261119T175240Z-5384b99` closed with parent exit 1. The
+watchdog matched the released boot, PID, start ticks and command digest,
+then requested guest shutdown. GCP recorded the guest stop at 19:59:37
+Copenhagen after 66 minutes and 56 seconds of allocation. The VM is
+`TERMINATED`. All three disks remain attached.
+
+| Closed stage | Exit | Observation |
+| --- | ---: | --- |
+| Native runtime and Metabuli loader | 0 each | Retained installed environment and binary verified |
+| Actual Linux tiny | 0 | Synthetic indexed workflow through export and no-op resume |
+| Publisher transport | 0 | Bounded ranges and the start of each ordinary GET |
+| Prepare plan and retained inputs before | 0 each | Frozen candidate and input identities accepted before acquisition |
+| Publisher index acquisition and validation | 1 | First large object, `diffIdx.gz`, failed size or checksum after 61.72 min |
+| Collection and private readback | 0 | Complete failure return independently verified |
+
+All 13 object generations pass size, MD5 and CRC32C. The comparison objects
+and parent exit also match their recorded SHA256 and readback receipts.
+The slice contains 1,181 regular members including the embedded manifest,
+1,180 physical payload members and zero aliases. The global work union
+contains only the scope receipt. The 571 executed source files match the
+archived inventory and exact Git source `5384b99`. The three prior failure
+journals remain preserved. No native index admission, cold or warm E009
+pilot, full annotation, fit, fallback comparison, R95 or T90 followed.
+The final original-input check was not reached. See the
+[closed inspection receipt](inspection-observed.json).
+
+The full HTTP GET admitted the advertised 37,608,609,841-byte length and
+then reached the combined `Publisher file checksum or size differs` guard.
+The workflow had sealed three small members. The final filesystem sample
+shows about **5.54 GiB** of additional reference blocks, strongly supporting
+a short transfer. The exact partial length, SHA256 and network-side cause
+are unresolved. The digest/size guard worked, but its error omitted both
+actual values. The failed command had no monitor stop reason, reached only
+about 80 MB sampled peak RSS, and the source and task drives held about
+26.28 and 354.75 GiB free, respectively. The native validator never ran.
+
+The run averaged about **1.53 MiB/s** for this transfer, versus about
+2.48 MiB/s in the early handoff sample. At the longer measured rate, the
+remaining compressed bytes alone would take about **11.8 hours**, assuming
+the prefix is reusable. Native unpacking and validation are extra. At
+inspection the old deadline left about 6.4 hours for those steps after
+the unchanged 19-hour downstream reserve. The existing launcher also
+refuses recovery after bulk acquisition begins and uses the original
+one-hour setup cutoff. A blind restart cannot satisfy these conditions.
+Small local probes confirmed byte ranges at 5 GiB into both objects.
+Their responses showed no ETag or Last-Modified header. Those probes
+establish neither native throughput nor prefix identity.
+
+The four E038 allocations totaled 4,881.474 seconds and **$0.497** gross
+CPU/RAM/IP at the refreshed Iowa rate. The 375.50 sampled CPU-seconds are a
+separate measure. The complete 2.84 MiB export cost at most **$0.00034**.
+The 512 GiB disk accrues **$1.68/day**, including stopped time. Pricing it
+from the first E038 start through November 26 at 00:00 Copenhagen gives
+$10.49. New archive storage, including the December 3 soft-delete tail,
+is below $0.001. The conservative inspection total remains $12.13 under
+the $25 ceiling, including the preflight storage allowance and $1 for
+operations. These are priced measurements and reserves. The signed-in
+billing view showed DKK 0 net and active Welcome credit through January
+12, 2027, with delayed usage reserved separately. This inspection did
+not start the VM or extend the clock or storage.
+
+## Historical supervised native handoff, November 19
 
 Phase `indexed-20261119T175240Z-5384b99` is acquiring the pinned publisher
 index. The existing Iowa VM is running with the original disks. Six actual
@@ -227,7 +290,7 @@ about a later Oral transfer. Keep the existing storage review and failed
 evidence. Update records, check and commit with a purpose prefix and the
 structured what changed / why body.
 
-## Exact following prompt
+## Historical authorized inspection prompt
 
 Inspect E038 phase `indexed-20261119T175240Z-5384b99` using
 [the native handoff](native-observed.json). Check GCP control-plane state,
@@ -266,3 +329,50 @@ and retained MetaBAT2 context. If a gate failed, separate the unavailable
 MAG outcome from the measured annotation and pipeline evidence. Update
 records, run checks and commit with a purpose prefix and the structured
 what changed / why body.
+
+## Exact following prompt
+
+Carry out E038's verified-reuse acquisition repair on the existing VM and
+disks. Start with the [closed failure receipt](inspection-observed.json)
+and preserve all four previous attempts. Prepare a new operational source
+lock. Keep the published Metabuli executable and reference, E009 GLM-on
+scientific path and recovery criteria identical. Keep Oral as a separate
+transfer decision.
+
+Implement and test bounded HTTP byte ranges with durable progress. Cover
+exact 206, requested start/end/total and identity encoding, incorrect
+offset/length, a 200 response to Range, early EOF, changed or corrupt
+prefix, deadline/disk exhaustion, resume and final whole-object checksum
+failure. Preserve failed bytes. On the task disk, inventory and hash the
+exact stopped `diffIdx.gz` prefix, compare publisher ranges at the start
+and across the measured resume boundary, and bind the prefix to its own
+receipt. Sampled filesystem blocks cannot serve as an offset. Resume in a
+fresh destination while preserving the original. Use disjoint monotonic
+ranges, bounded retries for transport failures and separate status/length/
+digest diagnostics. Independently verify final publisher MD5, exact size,
+new SHA256 and all existing native database and taxonomy admission gates
+before use. Do not silently re-download a failed or unverifiable member.
+Bind sealed small files and passed native runtime, loader, tiny and input
+evidence to the continuation and rerun only freshness or changed-contract
+gates.
+
+Refresh credit, pricing, quota, publisher transport and actual disk headroom.
+Retain the original absolute clock unless an explicitly recorded,
+credit-covered revised schedule fits the entire original **$25 gross**
+envelope and the existing November 26 / December 3 boundaries. For
+scale, 32 additional driver hours plus 15 minutes for STOP would price
+at about $24.47 total with prior compute, disk, 4 GiB export and reserves.
+That example is prospective. Use a measured native multi-range rate,
+materialization and validation reserves and the complete downstream
+schedule before committing to the run. Test the continuation and prove
+fresh parent/watchdog identity and independent provider STOP before
+releasing any work. Preserve every existing guard and capture actual
+allocation, progress and exit receipts. If the full schedule fails,
+record which gate blocks it and leave the VM stopped.
+
+On passing native reference admission, run the unchanged matched cold/warm
+pilot and only conditionally the unchanged E009 GLM-on comparison.
+Collect and verify actual exits and all archive bytes before evaluating.
+Report engineering, acquisition and data-ready science separately and
+include a short copy-ready next prompt in chat. Preserve private
+operational history, check and commit the closure.

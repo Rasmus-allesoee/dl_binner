@@ -1,6 +1,24 @@
 # Google Cloud workspace operations
 
-## E038 supervised execution, November 19
+## E038 verified guest shutdown, November 19
+
+GCP confirms the sole VM `dl-binner-cpu` stopped at 19:59:37 Copenhagen
+after the matching workflow watchdog requested guest shutdown. Parent exit
+1 and failure archive delivery verify independently. All 30, 300 and
+512 GiB disks remain attached. No start, deletion, provisioning, scheduling
+change or retention change was needed during inspection.
+
+Four E038 allocations total 4,881.474 seconds, priced at $0.497 gross
+CPU/RAM/IP. The 2.84 MiB evidence export costs at most $0.00034. The
+512 GiB disk accrues $1.68/day, with $10.38 for the stopped period from
+shutdown through the November 26 00:00 Copenhagen storage review.
+The private Iowa archive still has seven-day soft deletion, with the
+approved December 3 automatic tail. Fresh billing displayed DKK 1,391.40
+Welcome credit available through January 12, 2027 and DKK 0 November
+net. The display can lag and its change does not price this run.
+[Closed cost, storage and integrity receipt](../experiments/E038-indexed-taxonomy/inspection-observed.json).
+
+## Historical E038 supervised execution, November 19
 
 One existing `e2-highmem-8` VM and the original 30, 300 and 512 GiB disks.
 Native headroom before release was about 360.3 GiB on the 512 GiB task disk

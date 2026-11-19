@@ -1,5 +1,19 @@
 # D015: a coherent prototype upgrade with selective ablations
 
+## November 19: retain the E038 question and repair reference transport
+
+The indexed run passed actual Linux engineering and then failed during
+the first large publisher GET. The size/checksum refusal, parent exit,
+watchdog shutdown and complete delivery are verified. The paired pilot
+and MAG comparison were never reached. The measured wire rate makes a
+blind restart incompatible with the retained schedule, and there is no
+qualifying observation on Metabuli annotation speed or utility. Preserve
+and verify the stopped prefix, use bounded ranges and refresh the entire
+remaining schedule under the original cost and storage envelope before
+releasing a continuation. Keep the classifier/database, E009 GLM-on
+science and recovery criteria fixed, with Oral a later transfer decision.
+[Inspection and decision inputs](../../experiments/E038-indexed-taxonomy/inspection-observed.json).
+
 ## November 19 approval and local E038 evidence
 
 The owner approves implementing the indexed provider and starting with E009.

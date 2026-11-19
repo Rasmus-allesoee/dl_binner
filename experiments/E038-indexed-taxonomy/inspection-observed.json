@@ -1,0 +1,400 @@
+{
+  "status": "FAILED_INDEX_ACQUISITION_RETURN_VERIFIED",
+  "phase": "indexed-20261119T175240Z-5384b99",
+  "inspected_utc": "2026-11-19T22:01:56.192274+00:00",
+  "executed_source": "5384b994462c057d9e7fefceebbfff2106d4643a",
+  "scientific_source": "ab0ada4f09f7ee68f63d26d8ef08a4460e6f930b",
+  "control_plane": {
+    "status": "TERMINATED",
+    "last_start_utc": "2026-11-19T17:52:40.637000+00:00",
+    "last_stop_utc": "2026-11-19T18:59:37.075000+00:00",
+    "guest_status": [
+      {
+        "key": "status",
+        "namespace": "e038-candidate",
+        "value": "{\"status\": \"FAILED\", \"stage\": \"closed\", \"root\": \"/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e038/indexed-20261119T175240Z-5384b99\", \"source\": \"5384b994462c057d9e7fefceebbfff2106d4643a\", \"archive_prefix\": \"gs://dl-binner-archive-167650584170/e038/indexed-20261119T175240Z-5384b99/\", \"epoch\": 1795114618.288378}"
+      }
+    ],
+    "provider_STOP_seconds": 107418,
+    "provider_STOP_fired": false,
+    "watchdog_shutdown_request_utc": "2026-11-19T18:58:09.975439+00:00",
+    "stop_after_watchdog_seconds": 87.09956097602844,
+    "provider_guest_termination_verified": true,
+    "actual_parent_exit": 1,
+    "systemd": {
+      "SERVICE_RESULT": "exit-code",
+      "EXIT_CODE": "exited",
+      "EXIT_STATUS": "1"
+    },
+    "boot_id": "6d450759-5bfe-4849-ac99-b53dc6b9491a",
+    "process": {
+      "pid": 1971,
+      "start_ticks": 5320,
+      "command_sha256": "8a08e398277ffdc2d6b8ddea15f4b8aee5214ee0d3eaa0f0ac2cf871e1278cb1"
+    },
+    "allocation_seconds": 4016.438,
+    "disk_inventory": {
+      "dl-binner-cpu": {
+        "size_GiB": 30,
+        "status": "READY",
+        "attached": true
+      },
+      "dl-binner-work": {
+        "size_GiB": 300,
+        "status": "READY",
+        "attached": true
+      },
+      "e037-task-1794670128": {
+        "size_GiB": 512,
+        "status": "READY",
+        "attached": true
+      }
+    },
+    "vm_restarted_during_inspection": false,
+    "resource_or_retention_changes": false
+  },
+  "actual_stages": {
+    "native-runtime": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 28.222184093000003,
+      "peak_sampled_rss_bytes": 313552896,
+      "sampled_cpu_seconds": 19.77
+    },
+    "native-metabuli-loader": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 0.4785963140000007,
+      "peak_sampled_rss_bytes": 70778880,
+      "sampled_cpu_seconds": 0.6000000000000005
+    },
+    "actual-linux-tiny": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 20.434122582,
+      "peak_sampled_rss_bytes": 504606720,
+      "sampled_cpu_seconds": 21.7
+    },
+    "publisher-transport": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 17.440652846999996,
+      "peak_sampled_rss_bytes": 75923456,
+      "sampled_cpu_seconds": 2.1099999999999994
+    },
+    "prepare-plan": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 8.960509782999992,
+      "peak_sampled_rss_bytes": 71827456,
+      "sampled_cpu_seconds": 2.9000000000000012
+    },
+    "retained-inputs-before": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 5.478948628000012,
+      "peak_sampled_rss_bytes": 350920704,
+      "sampled_cpu_seconds": 4.34
+    },
+    "publisher-index-acquire-and-validate": {
+      "exit_code": 1,
+      "stop_reason": null,
+      "wall_seconds": 3702.93514365,
+      "peak_sampled_rss_bytes": 79699968,
+      "sampled_cpu_seconds": 320.19
+    },
+    "collect-and-private-readback": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 6.06683810100003,
+      "peak_sampled_rss_bytes": 78508032,
+      "sampled_cpu_seconds": 3.8899999999999864
+    }
+  },
+  "runtime": {
+    "executed_source_members_verified_against_exact_Git_commit": 571,
+    "setup_runtime": "PASS_COMPLETE_READONLY_BASE_AND_NEW_OWNED_PACKAGE",
+    "native_loader": "PASS_NATIVE_LOADER",
+    "native_tiny": "PASS",
+    "original_inputs_before": "PASS",
+    "original_inputs_after": "NOT_REACHED",
+    "earlier_failed_completions_and_parent_records_verified": 3
+  },
+  "download": {
+    "first_failed_member": "diffIdx.gz",
+    "expected_bytes": 37608609841,
+    "publisher_md5": "fa1715c2f531a33bbe32d48613180367",
+    "declared_transport": "whole-object HTTP 200 with expected Content-Length, identity encoding",
+    "failure": "Publisher file checksum or size differs",
+    "detail": "The combined guard omitted the actual HTTP body bytes and MD5.",
+    "last_sample_reference_physical_bytes": 5954392064,
+    "sealed_members": {
+      "acc2taxid.map": {
+        "bytes": 2308497,
+        "sha256": "bf35f17cbe17e1bd9f1d632c9a007803dfbfb49f58bf520ed7f3c0f80ed319c8"
+      },
+      "database_report.tsv": {
+        "bytes": 7105725,
+        "sha256": "61202a6f10d91aa06061b27be3b6e35fa6828c8f5d3a8ea423493a8404a8ba6b"
+      },
+      "db.parameters": {
+        "bytes": 224,
+        "sha256": "a15cf853b7f0c59ba5860ca3ca46b6f7c5a6efda650ec0994a10060fd2e9a8b0"
+      }
+    },
+    "estimated_failed_prefix_physical_bytes": 5944977618,
+    "partial_admitted": false,
+    "prefix_exact_bytes_and_sha256_verified": false,
+    "transport_root_cause_proven": false,
+    "likely_problem": "Early end to a declared whole-object body. Filesystem use strongly supports truncation.",
+    "estimated_failed_transfer_MiB_per_second": 1.5311022866871178,
+    "estimated_remaining_wire_hours": 11.768496421042059,
+    "local_public_interior_range_probe": {
+      "diffIdx.gz": {
+        "first": {
+          "headers": {
+            "Content-Range": "bytes 5368709120-5368713215/37608609841",
+            "Content-Length": "4096",
+            "ETag": null,
+            "Last-Modified": null,
+            "Accept-Ranges": "bytes",
+            "Content-Encoding": null
+          },
+          "bytes": 4096,
+          "sha256": "7d7c7bf70ae4e26787cf88bdfa9a06802608f28852b4b6a938e6eba91e2cab4b",
+          "elapsed_seconds": 0.6202701650327072
+        },
+        "second_if_range": null,
+        "advisory_only": true
+      },
+      "info.gz": {
+        "first": {
+          "headers": {
+            "Content-Range": "bytes 5368709120-5368713215/36162952756",
+            "Content-Length": "4096",
+            "ETag": null,
+            "Last-Modified": null,
+            "Accept-Ranges": "bytes",
+            "Content-Encoding": null
+          },
+          "bytes": 4096,
+          "sha256": "d156a239ac4d06b5d451559b3d865380256b0da16a58b560199ef976ccf017e1",
+          "elapsed_seconds": 0.45392289001028985
+        },
+        "second_if_range": null,
+        "advisory_only": true
+      }
+    },
+    "whole_index_materialized": false,
+    "full_index_admitted": false,
+    "certified_E009_annotation_rate": null
+  },
+  "filesystem": {
+    "science": {
+      "history": {
+        "bytes": 269423,
+        "sha256": "28790dfd3364a1597dd6729090c250cc7d93ebe8e2b1aacecb352359fc4912fd"
+      },
+      "samples": 1893,
+      "minimum_free_bytes": 28220915712,
+      "minimum_source_free_bytes": 28220915712,
+      "minimum_task_free_bytes": 380924911616,
+      "maximum_original_baseline_growth_bytes": 5964349440,
+      "maximum_task_used_bytes": 159036604416,
+      "original_task_baseline_bytes": 153072254976,
+      "monitor_error": null,
+      "scope": "Current recovery science/collection sampled devices; original task baseline retained; earlier missing sort peak not reconstructed"
+    },
+    "collection": {
+      "history": {
+        "bytes": 715,
+        "sha256": "57fdaf13ac2c7b3cecc1f3c8f7b2cb4a0e01d1e3939d9f1880c49f21b7361026"
+      },
+      "samples": 5,
+      "minimum_free_bytes": 28220915712,
+      "minimum_source_free_bytes": 28220915712,
+      "minimum_task_free_bytes": 380911583232,
+      "maximum_original_baseline_growth_bytes": 5977677824,
+      "maximum_task_used_bytes": 159049932800,
+      "original_task_baseline_bytes": 153072254976,
+      "monitor_error": null,
+      "scope": "Current recovery science/collection sampled devices; original task baseline retained; earlier missing sort peak not reconstructed"
+    },
+    "task_disk_retained": true,
+    "source_floor_GiB": 25,
+    "task_floor_GiB": 25
+  },
+  "return_verification": {
+    "status": "PASS_COMPLETE_FAILURE_RETURN",
+    "archive_prefix": "gs://dl-binner-archive-167650584170/e038/indexed-20261119T175240Z-5384b99/",
+    "objects": {
+      "collection-filesystem-summary.json": {
+        "generation": "1795114617804965",
+        "bytes": 522,
+        "sha256": "e603ed266e7993c91ddb0c652242ebb2b66158dd1a505e9e0af7ea0c996443b0",
+        "md5": "Xu3VUPZCWcqfOGw3s6VV/w==",
+        "crc32c": "J4gINA=="
+      },
+      "collection-filesystem.jsonl": {
+        "generation": "1795114617487650",
+        "bytes": 715,
+        "sha256": "57fdaf13ac2c7b3cecc1f3c8f7b2cb4a0e01d1e3939d9f1880c49f21b7361026",
+        "md5": "wVUgoLpmX0AkoPypFoc03A==",
+        "crc32c": "8KttLA=="
+      },
+      "completion.json": {
+        "generation": "1795114618081901",
+        "bytes": 13504,
+        "sha256": "af1f06b8f2d836952f73beebc0b4e7832d35eb7d2e19d758475f860f780bf37e",
+        "md5": "UTCbkdm05N09IMTvyYsxPQ==",
+        "crc32c": "st/SPw=="
+      },
+      "parent-exit-delivery.json": {
+        "generation": "1795114619021807",
+        "bytes": 258,
+        "sha256": "e47b833a8613d8c99985e8141769f0a80cb991667d0d2b74daed0f3822ffe67d",
+        "md5": "8ZX8Y2arW2vqR3mhAQs/TQ==",
+        "crc32c": "FUH2Zw=="
+      },
+      "parent-exit.json": {
+        "generation": "1795114618728719",
+        "bytes": 786,
+        "sha256": "274980e80aed2140f777a3e9afc0525488d9fd8f6a2d949fe2417b613f6496bd",
+        "md5": "G8laLoqNO9WrNUrDUkC1Sg==",
+        "crc32c": "BsRPMg=="
+      },
+      "watchdog-exit.json": {
+        "generation": "1795114690235603",
+        "bytes": 4100,
+        "sha256": "5b6b03774eca882f679fd5e6767c06b28b59339fb5029799d6cb206f17d9b294",
+        "md5": "OyxR+A9cjQ1omKi671LfLA==",
+        "crc32c": "Z9XL9w=="
+      },
+      "comparison/collection.json": {
+        "generation": "1795114615318653",
+        "bytes": 803,
+        "sha256": "13cee5391813767fc458dc0b51893e327f5afd95cb94ce542fcfc53c119567b2",
+        "md5": "mKQHsbY/0whJzjlk6hhg+Q==",
+        "crc32c": "pv7qBQ=="
+      },
+      "comparison/global-inventory.json": {
+        "generation": "1795114615582704",
+        "bytes": 211241,
+        "sha256": "a11d66a22330b68fbf3a3cff1b7f4d2ec3f77b774d18c82c264a0eb4023e45ce",
+        "md5": "RXiOCix5j9aGDmef2TyLSg==",
+        "crc32c": "aqtiLQ=="
+      },
+      "comparison/inventory.json": {
+        "generation": "1795114615807836",
+        "bytes": 211241,
+        "sha256": "a11d66a22330b68fbf3a3cff1b7f4d2ec3f77b774d18c82c264a0eb4023e45ce",
+        "md5": "RXiOCix5j9aGDmef2TyLSg==",
+        "crc32c": "aqtiLQ=="
+      },
+      "comparison/slice-000/collection.json": {
+        "generation": "1795114616042968",
+        "bytes": 295,
+        "sha256": "9e02e2801959e0028338760c0e6f6226cc3224e330c133185d54cc7781a6fa2b",
+        "md5": "DH3jJcyrLPR42ehrq23Dxg==",
+        "crc32c": "HmiEAg=="
+      },
+      "comparison/slice-000/e033-evidence.tar.gz": {
+        "generation": "1795114616305538",
+        "bytes": 2327309,
+        "sha256": "4173617b598c006501758d7c95fd2291192fdea0771663a2bcca0644923ac24a",
+        "md5": "Ue6EDDSeOXQs4KLflOECKg==",
+        "crc32c": "Hyf+/w=="
+      },
+      "comparison/slice-000/e033-evidence.tar.gz.sha256": {
+        "generation": "1795114616557558",
+        "bytes": 87,
+        "sha256": "82c3ea9999c203b4fc3a2a9134e54837a814e04db911bdbad52a54aae225412d",
+        "md5": "5stOKhkvlJCk/m/vfc8HIw==",
+        "crc32c": "6bXGfg=="
+      },
+      "comparison/slice-000/inventory.json": {
+        "generation": "1795114616804206",
+        "bytes": 211317,
+        "sha256": "4eae976dbd915db4767ad1743fee8490561a5e34ecca3d52b4ceff12c9569778",
+        "md5": "Eqe0XwW8fQRfexVtbDu+lA==",
+        "crc32c": "VdW1Qw=="
+      }
+    },
+    "embedded_inventory": true,
+    "regular_tar_members": 1181,
+    "physical_payload_members": 1180,
+    "exact_aliases": 0,
+    "sliced_work_union": {
+      "return-scope.json": {
+        "bytes": 283,
+        "sha256": "0ea71152eee24064f39daca210a454b5e2939585b795925173b8081a245d44ac"
+      }
+    },
+    "compact_restored_source": "exact Git archive verified independently",
+    "local_control_root": "artifacts/e038-indexed-taxonomy/inspection-20261119/control",
+    "complete_comparison_outputs": false
+  },
+  "price": {
+    "billing": {
+      "observed": "2026-11-19T21:56:35.515071+00:00",
+      "currency": "DKK",
+      "available": 1391.4,
+      "displayed_percent": 71,
+      "expires": "2027-01-12",
+      "scope": "certain usage per Free Trial terms, paid account, net pricing",
+      "overview_interval": "November 1\u201319",
+      "gross_display_rounded": 312,
+      "savings_display_rounded": 312,
+      "net_display": 0,
+      "usage_not_realtime": true
+    },
+    "refreshed_catalog_binding": {
+      "bytes": 9155,
+      "sha256": "caa4308c8e7161a4964655d5463ec6d155604946b63e9403d41de474c0d454c3"
+    },
+    "rates_match_launch": true,
+    "gross_ceiling_USD": 25,
+    "existing_original_protection_reserve_USD": 10,
+    "delayed_usage_reserve_USD": 35,
+    "allocated_four_starts_seconds": 4881.474,
+    "aggregate_VM_CPU_RAM_IP_USD": 0.4970949201720912,
+    "CPU_RAM_IP_per_hour_USD": 0.3665986365223964,
+    "sampled_stage_CPU_seconds": 375.5,
+    "task_disk_USD_per_day": 1.6832876712328768,
+    "task_disk_from_first_start_to_last_stop_USD": 0.10559651263511345,
+    "task_disk_from_last_stop_until_review_USD": 10.380720608827078,
+    "task_disk_from_first_start_through_review_USD": 10.486317121462191,
+    "new_archive_14d_upper_USD": 2.5566776752263305e-05,
+    "verified_export_bytes": 2982178,
+    "verified_export_upper_USD": 0.0003332843631505966,
+    "operations_reserve_USD": 1,
+    "conservative_scoped_total_including_reserve_USD": 12.132422744258276,
+    "active_storage_review": "2026-11-26T00:00:00+01:00",
+    "automatic_soft_delete_tail_through": "2026-12-03T00:00:00+01:00",
+    "bucket_soft_delete_seconds": 604800,
+    "invoice_verified": false,
+    "free_trial_credit_only": true
+  },
+  "science": {
+    "native_paired_pilot": "NOT_RUN",
+    "annotation": "NOT_RUN",
+    "fit": "NOT_RUN",
+    "MAG_R95": null,
+    "MAG_T90": null,
+    "scoring": "NOT_PERFORMED_NO_NEW_COMPARISON",
+    "Oral": "DEFERRED",
+    "architecture_decision": "UNCHANGED"
+  },
+  "followup": {
+    "original_science_deadline": "2026-11-21T00:27:58+01:00",
+    "inherited_post_acquisition_reserve_hours": 19,
+    "remaining_original_wire_and_validation_hours_at_review": 6.434012423886195,
+    "current_launcher_can_resume": false,
+    "retry_launched": false,
+    "decisions": [
+      "Preserve and try to admit the stopped prefix via a checksum-audited exact-range continuation.",
+      "Require a new operational lock with tiny positive and negative transport tests and native rate proof.",
+      "Reuse passed exact setup; require original or prospectively revised timing inside $25 and existing retention before a continuation."
+    ]
+  }
+}

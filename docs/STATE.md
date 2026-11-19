@@ -1,6 +1,26 @@
 # Current Research State
 
-## E038 indexed taxonomy is running under the native qualification gates
+## E038 stopped at the publisher index download
+
+GCP confirms `TERMINATED` for phase `indexed-20261119T175240Z-5384b99`.
+The Linux setup, native tiny, transport preflight, exact plan and input
+checks passed. The first large publisher file, `diffIdx.gz`, failed the
+size/checksum guard after 61.72 minutes. Parent exit 1, matching watchdog,
+13 object generations and the complete returned archive verify.
+The stopped task disk holds the unadmitted partial file. No full index,
+matched pilot, E009 annotation, comparison or MAG score exists.
+[Closed receipt](../experiments/E038-indexed-taxonomy/inspection-observed.json).
+
+At 1.53 MiB/s across this attempt, the remaining wire transfer alone
+projects to 11.8 hours if its prefix is reusable. The original clock
+cannot support that rate with the existing downstream reserve. Prepare
+and verify bounded resumable ranges and a complete measured schedule
+before continuing. The preserved scientific plan remains E009 GLM-on
+only, with Oral considered after an actual recovery result. Storage
+review remains November 26 at 00:00 Copenhagen with the December 3 tail.
+[Exact following prompt](../experiments/E038-indexed-taxonomy/OPERATIONS.md#exact-following-prompt).
+
+## Historical E038 supervised native handoff
 
 Phase `indexed-20261119T175240Z-5384b99` uses the existing high-memory CPU
 VM, the same three disks and the original $25 credit-covered envelope.
@@ -16,7 +36,7 @@ deadline is November 21 at 00:27:58 Copenhagen and the provider STOP is
 remain. Native loader, tiny end-to-end, publisher transport and exact retained
 input gates passed. The pinned index transfer is progressing.
 See the [live handoff](../experiments/E038-indexed-taxonomy/native-observed.json)
-and [inspection prompt](../experiments/E038-indexed-taxonomy/OPERATIONS.md#exact-following-prompt).
+and [authorized inspection prompt](../experiments/E038-indexed-taxonomy/OPERATIONS.md#historical-authorized-inspection-prompt).
 E009 MAG recovery is pending and Oral remains a separate transfer decision.
 
 ## E038 local preparation
