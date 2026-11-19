@@ -7,24 +7,24 @@
   },
   "files": {
     "scripts/e038_phase.py": {
-      "bytes": 30452,
-      "sha256": "06311ae1a6f2b691183ab8f8dd67fe1f7cd8f7a73d72c201dd073913d1c14c8b"
+      "bytes": 31973,
+      "sha256": "f9fbc2a4d5370420b42f73a4976b2856e4ed7bdaf447cd3ca5155b8810b55201"
     },
     "scripts/e038_arm.py": {
       "bytes": 7384,
       "sha256": "80338d5909078e7a8704ce2aa6e3511374da7e24bb966383c6b3e745f3826b1b"
     },
     "scripts/e038_launch.py": {
-      "bytes": 20209,
-      "sha256": "d589c5686eb4c69ecc8714ff457426dd5aaf52207ea68c6b33cbb4ca9c6e064c"
+      "bytes": 20976,
+      "sha256": "a50d5808236b96d20e88074a55feb4c72b3d9abb2da7262e378ed2b391fe6b11"
     },
     "scripts/e038_native.py": {
-      "bytes": 9423,
-      "sha256": "d61c9799b1cf9af13dfea3b7114b0e697bb9944de26766cbd96047989c466497"
+      "bytes": 12278,
+      "sha256": "9ec1a13067c27310f930f234f0252e3ffb285f97d9b8a9250f3f86416ef718ef"
     },
     "tests/test_e038_operations.py": {
-      "bytes": 4439,
-      "sha256": "cf87fd33daf2235588544ab271b15ddfff7d6cf9db2d18305bb1db510456e64b"
+      "bytes": 5207,
+      "sha256": "6cc19d4e3907ffcb5a64097e5840febb19dab8adcb61f0125c24bb058f6750da"
     },
     "tests/test_e009_exit_watchdog.py": {
       "bytes": 3318,
@@ -93,6 +93,10 @@
     "scripts/e037_oom_probe.py": {
       "bytes": 4085,
       "sha256": "99ac9c8bba21c49b4c88d7a1a2d260422757509d712561624e52a80f5d12f0b1"
+    },
+    "experiments/E038-indexed-taxonomy/ubuntu-loader-lock.json": {
+      "bytes": 1618,
+      "sha256": "d6845602974e625fc04623f9dcb47a9e658a5b3938f6df6f310bb6f8448f2226"
     }
   },
   "payload": {
@@ -501,5 +505,15 @@
       }
     }
   },
-  "pysam_wheel_path": "/srv/dl_binner/experiments/e033/multiscale-20261104T152005Z-a940769-r2/payload/pysam-0.23.3-cp310-cp310-manylinux_2_28_x86_64.whl"
+  "pysam_wheel_path": "/srv/dl_binner/experiments/e033/multiscale-20261104T152005Z-a940769-r2/payload/pysam-0.23.3-cp310-cp310-manylinux_2_28_x86_64.whl",
+  "loader_payload": {
+    "libatomic1_14.2.0-4ubuntu2~24.04.1_amd64.deb": {
+      "bytes": 10466,
+      "sha256": "fe49cbbc7be753528380c724a8eef5f1e31dffa9221f692c5069048d81c7449d"
+    },
+    "libgomp1_14.2.0-4ubuntu2~24.04.1_amd64.deb": {
+      "bytes": 148062,
+      "sha256": "e8a95ec58125b4933597f30ff56c2ae10edf90f287262e366d4b6edea3019144"
+    }
+  }
 }

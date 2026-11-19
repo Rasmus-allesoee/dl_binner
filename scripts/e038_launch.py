@@ -161,7 +161,33 @@ subprocess.run(['sudo','-n','systemctl','stop',c['setup_timer']+'.timer'],check=
 '''.replace('CONFIG', repr(c), 1).replace('PROOF', repr(provider_proof), 1)
 
 
-def start(out, financial_file, prior=None):
+def prior_receipt(folder):
+    """Require actual failed pre-acquisition exit, checksum delivery and shutdown."""
+    old = json.loads((folder / 'identity.json').read_text())
+    outcome = folder / 'early-completion.json'
+    done = json.loads(outcome.read_text())
+    parent = json.loads((folder / 'early-parent-exit.json').read_text())
+    watch_path = folder / 'early-watchdog-exit.json'
+    watch = json.loads(watch_path.read_text())
+    closed_path = folder / 'control/first-attempt-final.json'
+    closed = json.loads(closed_path.read_text())
+    delivery = json.loads((folder / 'early-parent-exit-delivery.json').read_text())
+    if (done['status'] != 'FAILED' or done['science_completed'] or parent['numeric_exit_code'] != 1
+            or delivery['binding'] != binding(folder / 'early-parent-exit.json')
+            or delivery['readback_verified'] is not True
+            or not watch['shutdown'] or watch['expected_process'] != parent['started']['identity']
+            or watch['boot_id'] != parent['boot_id'] or old['root'] != watch['workflow_root']
+            or closed['status'] != 'TERMINATED' or old['source_commit'] != done['source']
+            or old.get('allocation_start_epoch', old['vm_start_epoch']) != clock(closed['lastStartTimestamp'])
+            or any(s['stage'] == 'publisher-index-acquire-and-validate' for s in done['stages'])):
+        raise ValueError('Closed original-clock pre-acquisition failure proof differs')
+    record = dict(root=old['root'], source=old['source_commit'], completion=binding(outcome),
+                  parent=binding(folder / 'early-parent-exit.json'),
+                  watcher=binding(watch_path), closed=binding(closed_path))
+    return old, closed, record
+
+
+def start(out, financial_file, prior=None, setup_source=None):
     """Launch one new phase and stop deterministically if pre-release setup fails."""
     f = json.loads(financial_file.read_text())
     financial(f, time.time())
@@ -178,7 +204,7 @@ def start(out, financial_file, prior=None):
         raise ValueError('Exact clean prepared science plus the explicit operational overlay required')
     out.mkdir(parents=True, exist_ok=False)
     archive = ROOT / 'artifacts/e038-indexed-taxonomy/local'
-    for name, b in lock['payload'].items():
+    for name, b in (lock['payload'] | lock['loader_payload']).items():
         if binding(archive / name) != b:
             raise ValueError('Local approved payload differs: ' + name)
     packet = out / ('source-' + head + '.bundle')
@@ -212,28 +238,15 @@ def start(out, financial_file, prior=None):
     recovery = None
     seconds = 108900
     if prior is not None:
-        old = json.loads((prior / 'identity.json').read_text())
-        outcome = prior / 'early-completion.json'
-        done = json.loads(outcome.read_text())
-        parent = json.loads((prior / 'early-parent-exit.json').read_text())
-        watch = json.loads((prior / 'early-watchdog-exit.json').read_text())
-        closed = json.loads((prior / 'control/first-attempt-final.json').read_text())
-        parent_delivery = json.loads((prior / 'early-parent-exit-delivery.json').read_text())
-        if (done['status'] != 'FAILED' or done['science_completed'] or parent['numeric_exit_code'] != 1
-                or parent_delivery['binding'] != binding(prior / 'early-parent-exit.json')
-                or parent_delivery['readback_verified'] is not True
-                or not watch['shutdown'] or watch['expected_process'] != parent['started']['identity']
-                or watch['boot_id'] != parent['boot_id'] or old['root'] != watch['workflow_root']
-                or closed['status'] != 'TERMINATED' or before['lastStopTimestamp'] != closed['lastStopTimestamp']
+        old, closed, last = prior_receipt(prior)
+        first, original, setup = prior_receipt(setup_source or prior)
+        if (before['lastStopTimestamp'] != closed['lastStopTimestamp']
                 or before['lastStartTimestamp'] != closed['lastStartTimestamp']
-                or before['id'] != closed['id'] or old['source_commit'] != done['source']
-                or old['vm_start_epoch'] != clock(closed['lastStartTimestamp'])
+                or before['id'] != closed['id'] or before['id'] != original['id']
+                or first['vm_start_epoch'] != old['vm_start_epoch']
                 or time.time() >= old['setup_deadline_epoch'] - 600):
             raise ValueError('First failed attempt is not a verified recoverable original-clock case')
-        recovery = dict(root=old['root'], source=old['source_commit'], completion=binding(outcome),
-                        parent=binding(prior / 'early-parent-exit.json'),
-                        watcher=binding(prior / 'early-watchdog-exit.json'),
-                        closed=binding(prior / 'control/first-attempt-final.json'))
+        recovery = dict(setup=setup, attempts=list({r['root']: r for r in [setup, last]}.values()))
         original_start = old['vm_start_epoch']
         # Positive margin covers provider configuration and activation latency.
         # The exact follow-up provider timestamp still has to pass before release.
@@ -291,7 +304,8 @@ def start(out, financial_file, prior=None):
             'experiments/e031/source-transports', 'experiments/e038/source-transports')
         remote(out, 'private-exact-source', source)
         remote(out, 'native-filesystems', mount_code(c))
-        for name in ([] if recovery else lock['payload']):
+        transfer = lock['loader_payload'] if recovery else lock['payload'] | lock['loader_payload']
+        for name in transfer:
             destination = shlex.quote(str(root / 'payload' / name))
             with (archive / name).open('rb') as stream:
                 result = subprocess.run(SSH + ['set -C && umask 077 && cat > ' + destination],
@@ -328,8 +342,9 @@ def main():
     p.add_argument('--out', type=Path, required=True)
     p.add_argument('--financial', type=Path, required=True)
     p.add_argument('--recover', type=Path)
+    p.add_argument('--setup-source', type=Path)
     a = p.parse_args()
-    start(a.out.absolute(), a.financial, a.recover)
+    start(a.out.absolute(), a.financial, a.recover, a.setup_source)
 
 
 if __name__ == '__main__':

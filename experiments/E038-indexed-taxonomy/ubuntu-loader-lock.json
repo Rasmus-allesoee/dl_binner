@@ -1,0 +1,47 @@
+{
+  "status": "Verified_Ubuntu_archive_2018_signature_and_signed_package_hashes",
+  "suite": "noble-updates/main/binary-amd64",
+  "InRelease": {
+    "bytes": 126125,
+    "sha256": "cfcb9db564bbbb2a171a00a2b93bae8b2f41f95b637aec9fbc9d3df035f9a0c5"
+  },
+  "signed_archive_FPR": "F6ECB3762474EDA9D21B7022871920D1991BC93C",
+  "Packages_xz": {
+    "bytes": 1474756,
+    "sha256": "f547ca60bef947d3fc55d2307b27d2158bcbdfff169059cb524d1bd17462a03e"
+  },
+  "packages": [
+    {
+      "package": "libatomic1",
+      "version": "14.2.0-4ubuntu2~24.04.1",
+      "architecture": "amd64",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gcc-14/libatomic1_14.2.0-4ubuntu2~24.04.1_amd64.deb",
+      "binding": {
+        "bytes": 10466,
+        "sha256": "fe49cbbc7be753528380c724a8eef5f1e31dffa9221f692c5069048d81c7449d"
+      },
+      "soname": "libatomic.so.1",
+      "member": "libatomic.so.1.2.0",
+      "library": {
+        "bytes": 35120,
+        "sha256": "9d8a34468e614a71a6427dbabb0ac24eb8cb1e324dc6aa3bf95eb6f59201f000"
+      }
+    },
+    {
+      "package": "libgomp1",
+      "version": "14.2.0-4ubuntu2~24.04.1",
+      "architecture": "amd64",
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/g/gcc-14/libgomp1_14.2.0-4ubuntu2~24.04.1_amd64.deb",
+      "binding": {
+        "bytes": 148062,
+        "sha256": "e8a95ec58125b4933597f30ff56c2ae10edf90f287262e366d4b6edea3019144"
+      },
+      "soname": "libgomp.so.1",
+      "member": "libgomp.so.1.0.0",
+      "library": {
+        "bytes": 352304,
+        "sha256": "135f3c8f006d2fe5e68e51281c7974cb991a03de3bfb3593d68d174dfcf854d1"
+      }
+    }
+  ]
+}

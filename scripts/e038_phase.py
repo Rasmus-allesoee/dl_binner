@@ -194,6 +194,17 @@ def return_projection(work):
                 planned_max_bytes=actual + future, effective_delivery_byte_cap=4 * GIB)
 
 
+def deliver_files(files, root, ledger, prefix, upload=storage_upload):
+    """Save one exclusive generation/readback receipt per returned object."""
+    deliveries = {}
+    ledger.mkdir()
+    for number, f in enumerate(sorted(files)):
+        name = f.relative_to(root).as_posix()
+        deliveries[name] = upload(f, prefix + name)
+        publish(dict(name=name, delivery=deliveries[name]), ledger / f'{number:04d}.json')
+    return deliveries
+
+
 def collect(c, outcome):
     """Close all work, failure journals and source before private upload/readback."""
     import e035_collect as collector
@@ -207,10 +218,12 @@ def collect(c, outcome):
             (evidence / name).hardlink_to(f)
     for name in ['gates', 'logs']:
         linked_files(r / name, evidence / name, compact_copy=True)
-    if c.get('recovery'):
-        old = Path(c['recovery']['root'])
-        retained = evidence / 'previous-attempt'
-        retained.mkdir()
+    for attempt in c.get('recovery', {}).get('attempts', []):
+        old = Path(attempt['root'])
+        if old.parent != MOUNT / 'e038' or binding(old / 'completion.json') != attempt['completion']:
+            raise ValueError('Earlier failed journal identity differs')
+        retained = evidence / 'previous-attempts' / old.name
+        retained.mkdir(parents=True)
         for name in ['config.json', 'host.json', 'release.json', 'science.json', 'completion.json',
                      'parent-exit.json', 'parent-exit-delivery.json', 'collection-filesystem-summary.json']:
             f = old / name
@@ -218,12 +231,16 @@ def collect(c, outcome):
                 shutil.copyfile(f, retained / name)
         for name in ['gates', 'logs']:
             linked_files(old / name, retained / name, compact_copy=True)
+        for name in ['build.log', 'build.exit.json']:
+            f = old / 'tiny/reference' / name
+            if f.is_file():
+                shutil.copyfile(f, retained / ('tiny-' + name))
     for name in ['plan.json', 'original-inputs-before.json', 'fit-admission.json']:
         f = r / 'comparison' / name
         if f.is_file():
             (evidence / name).hardlink_to(f)
     # The active collection logs and parent terminal are delivered after closure.
-    for relative in ['reference/publisher', 'reference/admission', 'raw-cache', 'tiny']:
+    for relative in ['reference/publisher', 'reference/admission', 'raw-cache', 'metabuli-libs', 'tiny']:
         for f in (r / relative).rglob('*'):
             if (not f.is_file() or f.is_symlink() or '.snakemake' in f.parts
                     or f.suffix not in ['.log', '.json', '.jsonl']):
@@ -255,11 +272,8 @@ def collect(c, outcome):
     total = sum(f.stat().st_size for f in files)
     if total > 4 * GIB:
         raise ValueError('Complete E038 delivery exceeds 4 GiB')
-    deliveries = {}
-    for f in sorted(files):
-        name = f.relative_to(returned).as_posix()
-        deliveries[name] = storage_upload(f, c['archive_prefix'] + 'comparison/' + name)
-        write(r / 'delivery-ledger.json', deliveries)
+    deliveries = deliver_files(files, returned, r / 'delivery-ledger',
+                              c['archive_prefix'] + 'comparison/')
     publish(dict(status='PASS', deliveries=deliveries, aggregate_export_bytes=total,
                  complete_work_members=len(proof['all_work_members']), all_aliases_verified=True),
             r / 'collection-delivery.json')
@@ -283,12 +297,13 @@ def finish(path):
 
 def recovered_setup(c, op):
     """Admit the passed owned runtime and binary directly from the old attempt."""
-    old = Path(c['recovery']['root'])
-    if old.parent != MOUNT / 'e038' or binding(old / 'completion.json') != c['recovery']['completion']:
+    setup = c['recovery']['setup']
+    old = Path(setup['root'])
+    if old.parent != MOUNT / 'e038' or binding(old / 'completion.json') != setup['completion']:
         raise ValueError('Original failed completion bytes differ')
     done = json.loads((old / 'completion.json').read_text())
     passed = ['owned-offline-install', 'native-runtime', 'exact-metabuli-binary']
-    if (done['source'] != c['recovery']['source'] or done['science_completed']
+    if (done['source'] != setup['source'] or done['science_completed']
             or done['original_start_epoch'] != c['vm_start_epoch']
             or [x['stage'] for x in done['stages']] != passed + [
                 'actual-linux-tiny', 'collect-and-private-readback']):
@@ -340,7 +355,7 @@ def run(cfg):
                    science_completed=False, comparisons=0, stages=[])
     devices = Devices(c)
 
-    def command(label, argv, reserve=7200, seconds=None):
+    def command(label, argv, reserve=7200, seconds=None, provider_lib=None):
         here = time.time()
         available = review - here - reserve
         if seconds is not None:
@@ -350,7 +365,8 @@ def run(cfg):
         log = r / 'logs' / (label + '.log')
         status(c, label)
         try:
-            return sup.supervise(argv, log, available, 52_000_000_000, env, sample_root=os.getpid())
+            environment = env if provider_lib is None else dict(env, LD_LIBRARY_PATH=str(provider_lib))
+            return sup.supervise(argv, log, available, 52_000_000_000, environment, sample_root=os.getpid())
         finally:
             exit_proof = log.with_suffix('.exit.json')
             outcome['stages'].append(dict(stage=label, log=str(log),
@@ -400,9 +416,17 @@ def run(cfg):
         worker('native-runtime', 'e035_pool_runtime.py', '--base', base, '--reference', runtime,
                '--candidate-lock', runtime_lock, '--pysam-wheel', pysam,
                '--output', gates / 'runtime.json', seconds=900)
+        native_libs = r / 'metabuli-libs'
+        worker('native-metabuli-loader', 'e038_native.py', '--action', 'linker',
+               '--binary', binary, '--payload', payload, '--output', native_libs, seconds=120)
+        linked = json.loads((native_libs / 'completed.json').read_text())
+        if linked['status'] != 'PASS_NATIVE_LOADER':
+            raise ValueError('Native Metabuli version/library admission missing')
+        write(gates / 'native-metabuli-loader.json', linked)
+        provider = dict(provider_lib=linked['library_path'])
         worker('actual-linux-tiny', 'e038_tiny.py', '--binary', binary, '--retained-tiny',
                MOUNT / 'tiny/candidate/plan.json', '--workflow-python', installed,
-               '--output', r / 'tiny', seconds=900)
+               '--output', r / 'tiny', seconds=900, **provider)
         worker('publisher-transport', 'e038_native.py', '--action', 'transport', '--output',
                gates / 'publisher.json', '--deadline', str(time.time() + 300), seconds=330)
         annotations = r / 'comparison/work/classifications/E009/annotations'
@@ -418,12 +442,12 @@ def run(cfg):
             raise TimeoutError('No admitted acquisition and full remaining schedule')
         worker('publisher-index-acquire-and-validate', 'e038_metabuli_reference.py', 'acquire',
                '--binary', binary, '--output', references, '--deadline', str(end_acquire),
-               reserve=19 * 3600, seconds=end_acquire - time.time())
+               reserve=19 * 3600, seconds=end_acquire - time.time(), **provider)
         classifier = ['--binary', binary, '--db', references / 'index', '--admission', data,
                       '--query-index', original['query_index'], '--features', original['unit']['features']]
         worker('matched-cold-warm-E009', 'e038_metabuli.py', '--action', 'qualify', *classifier,
                '--output', r / 'pilot', '--deadline', str(min(time.time() + 7200, review - 17 * 3600)),
-               reserve=17 * 3600, seconds=7200)
+               reserve=17 * 3600, seconds=7200, **provider)
         previous = Path(original['query_index']).parents[2] / 'pilot/E009'
         worker('matched-E037-named-rank-diagnostics', 'e038_native.py', '--action', 'pilot',
                '--pilot', r / 'pilot', '--previous', previous, '--database', data.parent,
@@ -450,7 +474,7 @@ def run(cfg):
             raise ValueError('Native measured complete remainder cannot fit')
         worker('complete-E009-annotation', 'e038_metabuli.py', '--action', 'annotate', *classifier,
                '--output', annotations, '--cache-dir', r / 'raw-cache', '--qualification',
-               qualification, '--deadline', str(review - 7200), seconds=9000)
+               qualification, '--deadline', str(review - 7200), seconds=9000, **provider)
         cache = list((r / 'raw-cache').glob('*/completed.json'))
         if len(cache) != 1:
             raise ValueError('Single complete native annotation cache required')

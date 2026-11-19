@@ -8,7 +8,8 @@ import unittest
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from e024_coverage import binding
 from e038_launch import mount_code, provider_stop, release_code
-from e038_phase import EXP, GIB, clock, financial, linked_files, return_projection, source_members, verify_release
+from e038_phase import (EXP, GIB, clock, deliver_files, financial, linked_files,
+                        return_projection, source_members, verify_release)
 
 
 class E038Operations(unittest.TestCase):
@@ -79,6 +80,22 @@ class E038Operations(unittest.TestCase):
             target = root / 'evidence/proof.json'
             self.assertEqual(binding(target), binding(source))
             self.assertNotEqual(target.stat().st_ino, source.stat().st_ino)
+
+    def test_each_private_return_object_has_a_unique_receipt(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            files = [root / 'one', root / 'two']
+            for path in files:
+                path.write_text(path.name)
+            ledger = root / 'ledger'
+
+            def upload(path, destination):
+                return dict(uri=destination, binding=binding(path), readback_verified=True)
+
+            result = deliver_files(files, root, ledger, 'fixture://', upload)
+            self.assertEqual(set(result), {'one', 'two'})
+            self.assertEqual([json.loads(p.read_text())['name'] for p in sorted(ledger.iterdir())],
+                             ['one', 'two'])
 
 
 if __name__ == '__main__':

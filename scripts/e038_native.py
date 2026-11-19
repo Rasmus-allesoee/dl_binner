@@ -3,7 +3,10 @@
 import argparse
 from collections import Counter
 import json
+import os
 from pathlib import Path
+import re
+import subprocess
 import sys
 import time
 import urllib.request
@@ -42,6 +45,50 @@ def transport(output, deadline):
         proof[name] = dict(full_get_status=200, length=size, ranges=records)
         print('E038_PUBLISHER_TRANSPORT_PASS', name, size, flush=True)
     write(output, dict(status='PASS', members=proof, full_GB_payload_retained=False))
+
+
+def linker(binary, payload, output):
+    """Supply the two archive-signed GCC runtime members without changing the host."""
+    import platform
+    lock = json.loads((EXP / 'ubuntu-loader-lock.json').read_text())
+    os_release = dict(x.split('=', 1) for x in Path('/etc/os-release').read_text().splitlines() if '=' in x)
+    if platform.machine() != 'x86_64' or os_release.get('VERSION_CODENAME', '').strip('"') != 'noble':
+        raise ValueError('The pinned Ubuntu 24.04 x86-64 loader scope differs')
+    output.mkdir()
+    lib = output / 'usr/lib/x86_64-linux-gnu'
+    expected = {}
+    for package in lock['packages']:
+        filename = Path(package['url']).name
+        deb = payload / filename
+        if binding(deb) != package['binding']:
+            raise ValueError('Archive-signed native package bytes differ')
+        subprocess.run(['/usr/bin/dpkg-deb', '--extract', deb, output], check=True, timeout=30)
+        soname = lib / package['soname']
+        target = soname.resolve(strict=True)
+        if (target != lib / package['member'] or binding(target) != package['library']):
+            raise ValueError('Resolved library link or exact member differs')
+        expected[package['soname']] = dict(path=str(target), binding=binding(target))
+    env = dict(os.environ, LD_LIBRARY_PATH=str(lib))
+    version = subprocess.run([binary, '--help'], env=env, capture_output=True,
+                             text=True, check=True, timeout=30)
+    if 'metabuli Version: 1.1.1' not in version.stdout + version.stderr:
+        raise ValueError('Metabuli native linked version differs')
+    (output / 'version.log').write_text(version.stdout + version.stderr)
+    actual = subprocess.run(['/usr/bin/ldd', binary], env=env, capture_output=True,
+                            text=True, check=True, timeout=30)
+    (output / 'ldd.log').write_text(actual.stdout + actual.stderr)
+    if 'not found' in actual.stdout or actual.stderr:
+        raise ValueError('Metabuli has unresolved native shared libraries')
+    resolved = {}
+    for name, location in re.findall(r'^\s*(\S+)\s+=>\s+(/\S+)\s+\(', actual.stdout, re.M):
+        target = Path(location).resolve(strict=True)
+        resolved[name] = dict(path=str(target), binding=binding(target))
+    if any(resolved.get(k) != b for k, b in expected.items()):
+        raise ValueError('Native Metabuli resolved a foreign provider library')
+    write(output / 'completed.json', dict(status='PASS_NATIVE_LOADER', lock=binding(
+          EXP / 'ubuntu-loader-lock.json'), binary=binding(binary), actual_loaded=resolved,
+          library_path=str(lib), version=binding(output / 'version.log'),
+          no_system_or_numerical_prefix_modification=True))
 
 
 def compare_pilot(pilot, previous, database, output):
@@ -158,9 +205,9 @@ def annotation_status(plan, output):
 def main():
     """Expose native probes that never score, change cloud resources or train."""
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--action', choices=['transport', 'pilot', 'original', 'annotation'], required=True)
+    p.add_argument('--action', choices=['transport', 'pilot', 'original', 'annotation', 'linker'], required=True)
     p.add_argument('--output', type=Path, required=True)
-    for name in ['pilot', 'previous', 'database', 'plan']:
+    for name in ['pilot', 'previous', 'database', 'plan', 'binary', 'payload']:
         p.add_argument('--' + name, type=Path)
     p.add_argument('--deadline', type=float)
     a = p.parse_args()
@@ -170,8 +217,10 @@ def main():
         compare_pilot(a.pilot, a.previous, a.database, a.output)
     elif a.action == 'original':
         original(a.plan, a.output)
-    else:
+    elif a.action == 'annotation':
         annotation_status(a.plan, a.output)
+    else:
+        linker(a.binary, a.payload, a.output)
 
 
 if __name__ == '__main__':
