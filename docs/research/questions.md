@@ -1,5 +1,11 @@
 # Questions and Hypotheses
 
+November 19 E037: the completed E009 pilot and stopped Oral throughput audit
+establish a practical runtime limit for the current full-reference CPU search.
+Genome recovery from taxonomic context remains unassessed. Qualify one indexed
+annotation input before testing the unchanged recovery mechanism on full E009.
+See [E037 efficiency review](../../experiments/E037-native-taxonomy/efficiency-review.md).
+
 November 18 E037: [the unchanged taxonomy hypothesis is executing](../../experiments/E037-native-taxonomy/compiler-observed.json)
 under verified source/runtime/cache/boot/process/STOP contracts. Exact bounded-memory
 mapping passes all 333,384,550 rows/full hashes and the native taxonomy command;

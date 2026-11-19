@@ -1,6 +1,17 @@
 # Google Cloud workspace operations
 
-## Current E037 repaired native pilot, November 18
+## Current E037 controlled stop, November 19
+
+GCP independently reports `TERMINATED` for the existing highmem VM as of
+November 19 at 10:19:51 Copenhagen. The E009 pilot closed successfully and
+Oral was interrupted before full classification. Parent exit, watchdog,
+complete delivery and archive contents verify. Allocation was 16.29 hours,
+about $5.97 CPU/RAM/IP, against the original E037 covered scope. The complete
+reference on the 512 GiB disk and original 30/300 GiB disks remain attached.
+The task disk accrues about $1.70/day. Active review stays November 26 at
+00:00 Copenhagen, with December 3 automatic tail. See [closed evidence](../experiments/E037-native-taxonomy/efficiency-observed.json).
+
+## Historical E037 repaired native pilot handoff, November 18
 
 [Live proof](../experiments/E037-native-taxonomy/pilot-observed.json) records
 `pilot-20261118T170206Z-8f05d0f`, exact source `8f05d0f`, nine fresh zero exits and

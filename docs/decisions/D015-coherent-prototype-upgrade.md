@@ -1,5 +1,15 @@
 # D015: a coherent prototype upgrade with selective ablations
 
+## November 19: qualify indexed taxonomy before a community recovery test
+
+E037’s measured full-reference classifier pilot makes its current CPU search
+impractical in the owner’s 12–15 hour per-sample envelope. Qualify one reusable
+prebuilt classifier and begin with full E009 GLM-on if usable annotation and a
+credible complete schedule pass. This tests the information path on the main
+version with a matched E032 anchor. Oral and a joint promotion decision remain
+separate. Keep the E035 adapter and strong ancestry while qualifying the new
+provider’s evidence and confidence semantics prospectively. [Measured review and alternatives](../../experiments/E037-native-taxonomy/efficiency-review.md).
+
 ## November 18 supervised continuation
 
 [Native evidence](../../experiments/E037-native-taxonomy/compiler-observed.json)

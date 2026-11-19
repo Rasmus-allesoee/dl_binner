@@ -1,0 +1,436 @@
+{
+  "status": "CLOSED_CONTROLLED_STOP_PRECLASSIFICATION",
+  "phase": "pilot-20261118T170206Z-8f05d0f",
+  "executed_source": "8f05d0f183fbdd103968d9fb7ff11e727068e6fc",
+  "shutdown": "2026-11-19T01:19:51.223000-08:00",
+  "provider_state": "TERMINATED",
+  "watchdog_and_parent_match": true,
+  "received_all_deliveries": true,
+  "scientific_status": "FAILED",
+  "science_completed": false,
+  "biological_disposition": "NOT_ASSESSED",
+  "return_archive": {
+    "generation": "1795079822874581",
+    "bytes": 40164904,
+    "sha256": "132c92e2c39aa19274316946a8bb4c1abaf004e9f06286af30794badb9eff1db",
+    "MD5_verified": true,
+    "server_CRC32C": "h5XLKA=="
+  },
+  "physical_members": 729,
+  "aliases": 0,
+  "source_members_byte_verified": 597,
+  "local_evidence_directory": "artifacts/e037-native-taxonomy/efficiency-20261119",
+  "actual_stage_exits": [
+    {
+      "stage": "owned-package-install",
+      "exit": 0,
+      "status": "REUSED_ACCEPTED_NOT_EXECUTED",
+      "stop_reason": null
+    },
+    {
+      "stage": "complete-native-runtime",
+      "exit": 0,
+      "status": "actual",
+      "stop_reason": null
+    },
+    {
+      "stage": "native-library-and-version",
+      "exit": 0,
+      "status": "actual",
+      "stop_reason": null
+    },
+    {
+      "stage": "unchanged-taxonomy-loss-contracts",
+      "exit": 0,
+      "status": "actual",
+      "stop_reason": null
+    },
+    {
+      "stage": "actual-native-tiny",
+      "exit": 0,
+      "status": "REUSED_ACCEPTED_NOT_EXECUTED",
+      "stop_reason": null
+    },
+    {
+      "stage": "actual-sparse-production-null",
+      "exit": 0,
+      "status": "actual",
+      "stop_reason": null
+    },
+    {
+      "stage": "actual-native-resource-and-query-readback-tiny",
+      "exit": 0,
+      "status": "actual",
+      "stop_reason": null
+    },
+    {
+      "stage": "original-inputs-before",
+      "exit": 0,
+      "status": "actual",
+      "stop_reason": null
+    },
+    {
+      "stage": "restore-bootstrap",
+      "exit": 0,
+      "status": "actual",
+      "stop_reason": null
+    },
+    {
+      "stage": "restore-baseline",
+      "exit": 0,
+      "status": "actual",
+      "stop_reason": null
+    },
+    {
+      "stage": "verify-passed-full-reference-probe-and-queries",
+      "exit": 0,
+      "status": "actual",
+      "stop_reason": null
+    },
+    {
+      "stage": "full-reference-ordered-compiler",
+      "exit": null,
+      "status": "REUSED_ACCEPTED_NOT_EXECUTED",
+      "stop_reason": null
+    },
+    {
+      "stage": "native-full-tree-loss-and-state",
+      "exit": null,
+      "status": "REUSED_ACCEPTED_NOT_EXECUTED",
+      "stop_reason": null
+    },
+    {
+      "stage": "full-database-pilot-E009",
+      "exit": 0,
+      "status": "actual",
+      "stop_reason": null
+    },
+    {
+      "stage": "full-database-pilot-oral",
+      "exit": -15,
+      "status": "actual",
+      "stop_reason": "KeyboardInterrupt: "
+    },
+    {
+      "stage": "original-inputs-after",
+      "exit": 0,
+      "status": "actual",
+      "stop_reason": null
+    },
+    {
+      "stage": "verify-reused-bootstrap",
+      "exit": 0,
+      "status": "actual",
+      "stop_reason": null
+    },
+    {
+      "stage": "verify-reused-baseline",
+      "exit": 0,
+      "status": "actual",
+      "stop_reason": null
+    }
+  ],
+  "pilots": {
+    "E009_measured": {
+      "status": "PASS_NATIVE_FULL_DATABASE_PILOT",
+      "sample_rows": 16384,
+      "sample_bp": 25646333,
+      "full_rows": 145702,
+      "full_bp": 231678157,
+      "length_populations": [
+        {
+          "start_bp": 0,
+          "end_bp": 500,
+          "sample": 6292,
+          "full": 56661
+        },
+        {
+          "start_bp": 500,
+          "end_bp": 1000,
+          "sample": 5822,
+          "full": 51922
+        },
+        {
+          "start_bp": 1000,
+          "end_bp": 1500,
+          "sample": 1893,
+          "full": 16406
+        },
+        {
+          "start_bp": 1500,
+          "end_bp": 2000,
+          "sample": 818,
+          "full": 7159
+        },
+        {
+          "start_bp": 2000,
+          "end_bp": 5000,
+          "sample": 1097,
+          "full": 9522
+        },
+        {
+          "start_bp": 5000,
+          "end_bp": 10000,
+          "sample": 229,
+          "full": 1948
+        },
+        {
+          "start_bp": 10000,
+          "end_bp": 100000,
+          "sample": 207,
+          "full": 1820
+        },
+        {
+          "start_bp": 100000,
+          "end_bp": 1000000000000,
+          "sample": 26,
+          "full": 264
+        }
+      ],
+      "taxonomy_seconds": 52257.553983763,
+      "forecast_full_classification_seconds": 255042.72239628143,
+      "target_only_index_seconds": 42888.901,
+      "target_index_timer_records": 400,
+      "query_scaled_seconds": 9368.652983763,
+      "conservative_query_scale": 9.033578289730544,
+      "old_whole_wall_times_bp_upper_seconds": 944145.4102842866,
+      "rule": "2x (measured target-only index time + all remaining wall time times max(row ratio,bp ratio)); remaining floor 30 seconds",
+      "missing_timer_policy": "No timer means all measured wall time scales; no invented fixed cost",
+      "source": "Pinned MMseqs2 Prefiltering::getIndexTable exclusive target-only Timer, commit 8cc5ce367b5638c4306c2d7cfc652dd099a4643f",
+      "forecast_semantics": "Prospective source-informed target-only timer separation; every other cost scales with max rows/bp, 2x",
+      "database": {
+        "bytes": 1843,
+        "sha256": "0614ed4309f92f06678a215396b8d32da957764f9ec4b172a7ab988ca19198fe"
+      },
+      "exact_options": [
+        "--lca-mode",
+        "3",
+        "--orf-filter",
+        "1",
+        "--tax-lineage",
+        "0",
+        "--tax-output-mode",
+        "0",
+        "--majority",
+        "0.5",
+        "--vote-mode",
+        "1",
+        "--translation-table",
+        "11",
+        "-s",
+        "2",
+        "-e",
+        "1",
+        "--max-seqs",
+        "300",
+        "--max-accept",
+        "30",
+        "--max-rejected",
+        "5",
+        "--min-length",
+        "30",
+        "--split-mode",
+        "0",
+        "--split-memory-limit",
+        "40G",
+        "--db-load-mode",
+        "2",
+        "--threads",
+        "4"
+      ],
+      "query_cache": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/query-cache/E009",
+      "scientific_annotations_admitted": false,
+      "truth_accessed": false
+    },
+    "oral_partial_stop": {
+      "sample_rows": 16384,
+      "sample_bp": 20535705,
+      "full_rows": 1286547,
+      "full_bp": 1669981123,
+      "native_candidate_ORFs": 320436,
+      "last_split": 31,
+      "sample_sha256": "8688957e2c3a764241c4dfc35836b87ad8a8bc29325de1f27e957bf7e027549a"
+    },
+    "populations": {
+      "E009": {
+        "sample_bp": 25646333,
+        "sample_rows": 16384,
+        "full_bp": 231678157,
+        "full_rows": 145702,
+        "sample_binding": {
+          "bytes": 3203719,
+          "sha256": "31afd5118bb9b944d19251258a72d77520a727ae8e266c86f45851639317c456"
+        }
+      },
+      "oral": {
+        "sample_bp": 20535705,
+        "sample_rows": 16384,
+        "full_bp": 1669981123,
+        "full_rows": 1286547,
+        "sample_binding": {
+          "bytes": 4099227,
+          "sha256": "8688957e2c3a764241c4dfc35836b87ad8a8bc29325de1f27e957bf7e027549a"
+        }
+      }
+    },
+    "native_stats": {
+      "E009": [
+        {
+          "candidate_ORFs": 473317,
+          "target_index_seconds": 21498.42399999999,
+          "query_score_seconds": 5799.355,
+          "query_scoring_splits": 200,
+          "score_median_seconds": 27.598,
+          "pass_seconds": 27899.658
+        },
+        {
+          "candidate_ORFs": 35923,
+          "target_index_seconds": 21390.477000000006,
+          "query_score_seconds": 1641.586,
+          "query_scoring_splits": 200,
+          "score_median_seconds": 7.7735,
+          "pass_seconds": 23627.041
+        }
+      ],
+      "oral": [
+        {
+          "candidate_ORFs": 320436,
+          "target_index_seconds": 3115.49,
+          "query_score_seconds": 483.288,
+          "query_scoring_splits": 30,
+          "score_median_seconds": 15.007,
+          "pass_seconds": null
+        }
+      ]
+    }
+  },
+  "candidate_ORFs": {
+    "E009": 4256134,
+    "oral": 26289376,
+    "oral_exact": true,
+    "exact_native_receipt": {
+      "bytes": 1636,
+      "sha256": "5b0f6f68552f87cfcea27ffc712b06d1a3a13e9ea06c5ec99f9023c2af213751"
+    }
+  },
+  "projection": {
+    "measurement_scope": "Both mappings run once per assembly, independent of GLM. Central: observed E009 target index fixed, all other native classifier time scaled by exact raw candidate ORF ratio. Oral partial check substitutes mean of first 30 query-scoring durations for the first pass. Retention rate, second-pass work, I/O, throughput and memory can change at scale.",
+    "E009_classifier_hours": 35.314768169824255,
+    "E009_frozen_guard_classifier_hours": 70.84520066563373,
+    "oral_classifier_hours_E009_proxy": 156.45850153648755,
+    "oral_classifier_hours_partial_proxy": 140.40897684774689,
+    "oral_classifier_conservative_scenario_hours": 312.9170030729751,
+    "fit_only_existing_upper_hours": {
+      "E009-noGLM": 1.9606789422999555,
+      "E009-GLM": 1.9606789422999555,
+      "oral-noGLM": 11.200660164633078
+    },
+    "shared_cache_backend_collection_reserve_hours": 16,
+    "CPU_RAM_IP_hourly_USD": 0.3665986365223964,
+    "task_disk_hourly_USD": 0.07101248266289466,
+    "E009_compute_classifier_USD": 12.946345860162095,
+    "E009_frozen_guard_classifier_compute_USD": 25.97175396817689,
+    "oral_classifier_compute_USD": [
+      51.47373946788873,
+      57.35747333561359
+    ],
+    "both_classifier_plus_downstream_compute_USD": 81.7131085784499,
+    "E009_two_arm_classifier_plus_downstream_compute_USD": 20.249488498331115,
+    "old_classifier_full_runs_executed": false
+  },
+  "measured_cost": {
+    "allocated_seconds": 58636.193,
+    "current_phase_CPU_RAM_IP_USD": 5.971096779073357,
+    "E037_all_attempt_CPU_RAM_IP_USD": 11.876558756585133,
+    "task_disk_creation_to_stop_USD": 8.083399505616544,
+    "task_disk_USD_per_day": 1.7042995839094717,
+    "bounded_archive_export_USD": 0.004997687861323356,
+    "combined_compute_and_task_storage_through_stop_USD": 19.959958262201678,
+    "active_storage_review": "2026-11-26T00:00:00+01:00",
+    "automatic_tail": "2026-12-03T00:00:00+01:00",
+    "estimate_not_invoice": true
+  },
+  "filesystem": {
+    "history": {
+      "bytes": 3057853,
+      "sha256": "eeb2cdb2d863d4e3525eb8e2c69dc1f245b6997c5828329950205518fd2cd93f"
+    },
+    "samples": 29195,
+    "minimum_free_bytes": 28224606208,
+    "minimum_source_free_bytes": 28224606208,
+    "minimum_task_free_bytes": 387038568448,
+    "maximum_original_baseline_growth_bytes": 152922918912,
+    "maximum_task_used_bytes": 152922947584,
+    "original_task_baseline_bytes": 28672,
+    "monitor_error": null,
+    "scope": "Current recovery science/collection sampled devices; original task baseline retained; earlier missing sort peak not reconstructed"
+  },
+  "exact_ORF_input_and_count_contract": {
+    "status": "PASS_EXACT_NATIVE_COUNT",
+    "version": "8cc5ce367b5638c4306c2d7cfc652dd099a4643f",
+    "flags": [
+      "--min-length",
+      "30",
+      "--max-length",
+      "32734",
+      "--max-gaps",
+      "2147483647",
+      "--contig-start-mode",
+      "2",
+      "--contig-end-mode",
+      "2",
+      "--orf-start-mode",
+      "1",
+      "--forward-frames",
+      "1,2,3",
+      "--reverse-frames",
+      "1,2,3",
+      "--translation-table",
+      "11",
+      "--translate",
+      "1",
+      "--use-all-table-starts",
+      "0",
+      "--id-offset",
+      "0",
+      "--create-lookup",
+      "0",
+      "--threads",
+      "4",
+      "--compressed",
+      "0",
+      "-v",
+      "3"
+    ],
+    "no_reference_search": true,
+    "threads": 4,
+    "chunk_max_payload_bytes": 25165824,
+    "local_reserve_bytes": 7516192768,
+    "communities": {
+      "E009": {
+        "fasta": "artifacts/e009-gcp-review/20261015/returned/data-stage-v1/parts/assembly/megahit/final.contigs.fa",
+        "binding": {
+          "bytes": 237732361,
+          "sha256": "d8ea66f546d9ae74078fb0db59a96b0521be1c3612dc3923ec16a9d245442f33"
+        },
+        "query_rows": 145702,
+        "query_bp": 231678157,
+        "predicted_six_frame_candidate_ORFs": 4256134,
+        "pilot_candidate_ORFs": 473317,
+        "chunks": 14
+      },
+      "oral": {
+        "fasta": "artifacts/e014-multiview-reconstruction/model-input-v1/oral.fna",
+        "binding": {
+          "bytes": 1757466319,
+          "sha256": "ecf1c24c01f3c9498c79703dfe82fff20422b907954f0b11ef4e87ea342ff65d"
+        },
+        "query_rows": 1286547,
+        "query_bp": 1669981123,
+        "predicted_six_frame_candidate_ORFs": 26289376,
+        "pilot_candidate_ORFs": 320436,
+        "chunks": 66
+      }
+    }
+  }
+}

@@ -1,6 +1,16 @@
 # E037 operations
 
-## Current repaired native pilot is progressing under supervision
+## November 19 closure and next priority
+
+The repaired E009 pilot completed, and its measured classifier workload rules
+out the remaining schedule. The Oral pilot was interrupted and the matching
+watchdog stopped the VM after verified delivery. All 729 physical members and
+597 executed source members verify. Community classification, fits and any
+MAG results are unavailable. Preserve the 512 GiB cache and all original data
+under the existing November 26 / December 3 storage controls. See the
+[efficiency review](efficiency-review.md) and [closed receipt](efficiency-observed.json).
+
+## Historical repaired native pilot handoff, November 18
 
 [Actual handoff](pilot-observed.json) binds `pilot-20261118T170206Z-8f05d0f`, exact
 source `8f05d0f`, nine fresh zero exits and verified earlier setup/reference/probe/
@@ -178,6 +188,28 @@ configuration. Original disks and unique evidence are protected. Stopping comput
 does not stop disk/storage charges, and this task renews no date.
 
 ## Exact following prompt
+
+Read the current project guidance, the E035 taxonomy design and E037’s
+[efficiency review](efficiency-review.md) and [closed receipt](efficiency-observed.json).
+Prepare and locally test one indexed Metabuli annotation provider with the
+published TaxVAMB GTDB v214.1 + human configuration as the starting candidate.
+Pin the actual usable publisher payload, executable, hierarchy, score semantics
+and label-free confidence policy. Verify small classified, ambiguous, omitted and
+zero-length fixtures. Keep the full source-blind DNA axis, exact intrinsic fallback,
+the E035 adapter, E031 GLM ancestry, E032 construction, retained baselines and all
+previous evidence. Use a cache keyed by DNA, reference and actual annotation policy.
+
+Prepare a separately priced cold/warm annotation qualification with early
+throughput and integrity gates, targeting up to two hours for full E009
+annotation and a credible 12–15 hour data-ready end-to-end path. If the later
+qualification is admitted, the first recovery experiment is full E009 GLM-on
+against its preserved E032 arm with the stronger E031/E023 and E023 anchors.
+Keep the original truth denominators and report annotation/rank/length and
+recovery trade-offs. Oral remains the same-backend transfer test. Keep the VM
+stopped during this local preparation, preserve the November 26 review and
+December 3 tail, and prepare rather than start bulk acquisition or community work.
+
+## Historical exact following prompt for the November 18 classifier continuation
 
 Read AGENTS, PROJECT_INTENT, STATE/CLOUD, D013/D015 and E037's closed pilot inspection/repair, pilot-observed.json, pilot-cost.json, pilot-repair/
 reuse locks, compiler/source/repair/fix/layout/cache/prerequisite locks, compiler-clock/schedule/limits and original

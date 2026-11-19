@@ -1,6 +1,23 @@
 # Current Research State
 
-## E037 repaired native classifier pilot is progressing
+## E037 pilot closed and classifier replaced as the next priority
+
+The E009 native pilot completed in **14.52 hours**, including **11.91 hours**
+building target indexes. The first Oral pass had scored 30 of 200 target
+splits when it was stopped through the verified parent and watchdog. Full
+E009 classification alone fails the remaining-clock forecast. Independent
+GCP shutdown and complete delivery verify. Community annotation, fits and
+MAG recovery remain unassessed. See the [efficiency review](../experiments/E037-native-taxonomy/efficiency-review.md)
+and [closed receipt](../experiments/E037-native-taxonomy/efficiency-observed.json).
+
+Next, qualify one prebuilt Metabuli indexed annotation provider, then consider
+one full E009 GLM-on recovery test under explicit runtime and lineage gates.
+Keep the stronger frozen comparators and full truth denominators. Oral and
+joint conclusions depend on successful qualification at its larger scale.
+VM TERMINATED, existing disks preserved, November 26 active review and
+December 3 automatic tail. Follow [E037 operations](../experiments/E037-native-taxonomy/OPERATIONS.md#exact-following-prompt).
+
+## Historical E037 repaired native classifier handoff, November 18
 
 [Verified live handoff](../experiments/E037-native-taxonomy/pilot-observed.json):
 `pilot-20261118T170206Z-8f05d0f`, exact source `8f05d0f`, nine fresh zero exits,
