@@ -1,5 +1,22 @@
 # D015: a coherent prototype upgrade with selective ablations
 
+## November 19 approval and local E038 evidence
+
+The owner approves implementing the indexed provider and starting with E009.
+The 12–15-hour figure is a usability guide that depends on the hardware.
+TaxVAMB's 60 threads and 1,300 GB describe its requested allocation, while
+E037 measured four active numerical threads under a 40 GiB search planner
+allowance. Compare cold setup, native annotation, cached reuse and binning
+separately. Repeat performance claims at the actual resource configuration.
+
+[E038](../../experiments/E038-indexed-taxonomy/README.md) pins the exact
+published GTDB 214.1 + human index and Metabuli 1.1.1. A real synthetic
+index and the publisher hierarchy pass locally, along with actual installed
+E035 fit/geometry/selection/return mechanics. Native throughput and E009
+recovery still need the separately priced run. The first full fit holds the
+strong E031 GLM path and E032 constructor fixed. Its practical recovery
+criterion determines whether to fund same-backend Oral transfer.
+
 ## November 19: qualify indexed taxonomy before a community recovery test
 
 E037’s measured full-reference classifier pilot makes its current CPU search

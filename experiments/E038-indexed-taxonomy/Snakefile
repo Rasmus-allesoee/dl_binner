@@ -1,0 +1,31 @@
+"""Serial E009 GLM annotation-consumer science with sealed stage exits."""
+
+STAGES = [
+    "barrier", "view-cache", "student", "student-embed", "student-graph",
+    "retrieve", "forest", "construct", "e023", "select", "audit",
+]
+TARGETS = ["barrier/done.json"] + [f"E009-GLM/{s}/done.json" for s in STAGES[1:]]
+STAGE_BY_PATH = dict(zip(TARGETS, STAGES))
+PREDECESSOR = dict(zip(TARGETS[1:], TARGETS[:-1]))
+EXTRA = "--engineering" if config["engineering"] == "true" else ""
+
+
+rule all:
+    input: TARGETS[-1]
+
+
+rule barrier:
+    output: "barrier/done.json"
+    threads: 4
+    shell:
+        "{config[python]:q} -I -B {config[worker]:q} --plan {config[plan]:q} --stage barrier {EXTRA}"
+
+
+rule stage:
+    input: lambda wc: PREDECESSOR[f"E009-GLM/{wc.target}/done.json"]
+    output: "E009-GLM/{target}/done.json"
+    wildcard_constraints:
+        target="|".join(STAGES[1:])
+    threads: 4
+    shell:
+        "{config[python]:q} -I -B {config[worker]:q} --plan {config[plan]:q} --stage {wildcards.target:q} {EXTRA}"

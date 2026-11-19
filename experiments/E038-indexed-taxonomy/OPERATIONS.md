@@ -1,0 +1,176 @@
+# E038 indexed taxonomy operations
+
+## Preparation and the next release
+
+Local engineering is complete. The existing high-memory CPU VM remains
+stopped. Its prior 30, 300 and 512 GiB disks and the E037 archives are
+protected. November 26 at 00:00 Copenhagen remains the active storage review
+and December 3 the automatic object tail if deleted at review. Use the
+[E037 closed evidence](../E037-native-taxonomy/efficiency-observed.json) for
+the original cost record. E038 has no new VM allocation, provisioned storage,
+full database search, community fit or score to report.
+
+The [publisher lock](reference-lock.json) binds nine objects totaling
+73,972,977,965 bytes (68.89 GiB). The two very large gzip files have
+publisher sizes/MD5 and tested HTTP ranges. Small metadata independently
+checks the exact database name, accession-level build and native taxonomy.
+The maximum native split offsets and gzip trailer lengths are consistent
+with at least 100.33 GiB unpacked for the two index members. Gzip trailers
+record lengths modulo 2³², so the full uncompressed lengths remain to be
+measured. Reserve up to 128 GiB for the unpacked index. The nine streams and
+unpacked index coexist. Instrument incoming rates and the device before
+acquisition. At 3 MiB/s, compressed transfer alone takes about 6.5 hours.
+Acquire and hash using the locked publisher URLs, validate once, record
+actual reference/dump bytes, then reuse those exact bytes across passes.
+
+Plan on the existing Iowa `e2-highmem-8` with 8 allocated vCPUs and 64 GiB
+RAM. Run the indexed classifier with 8 threads and `--max-ram 40` inside a
+52 GB resident-memory and cgroup guard. Metabuli's flag budgets query/match
+buffers and does not independently bound all process or filesystem memory.
+The unchanged adapter and constructors use 4 numerical threads. Bind the
+original disk device and reserve 25 GiB separately on the source and task
+filesystems. With up to 52 GiB for package, science, temporary and return
+growth, plan for **274 GiB task free space** including reserve. Recheck actual
+coexistence and retained files. The last E037 sampled task minimum was
+360.39 GiB free. That is a historical observation. The source filesystem
+had much less headroom. Put new work on the existing task disk. Reuse the
+passed E009 bootstraps, query FASTA/index, views, tokens and markers by exact
+proof. Evaluate cleanup separately after a verified return.
+
+## Runtime and credit case
+
+| Allocation | Prospective bound |
+| --- | ---: |
+| Setup, clean exact source, runtime and native tiny checks | 1 h |
+| Bounded public index acquisition, materialization and admission | 10 h |
+| Paired 16,384-row E009 qualification | 2 h |
+| Conditional full E009 annotation | 2 h |
+| Full actual view cache and native hierarchy/gradient/reload checks | 2 h |
+| Adapter fit reserve, refined by the native shape probe | 8 h |
+| Grouping, selection and DNA audit | 3 h |
+| Complete return, readback and collection | 2 h |
+| Cumulative driver clock / independent provider STOP | 30 h / 30.25 h |
+
+A tiny synthetic update at the actual **113,326-node** hierarchy shape averaged
+around **1.31 s** locally on four numerical threads. At 89,041 eligible E009
+parents, batch 256 and 20 epochs, this gives about 2.53 hours at those synthetic
+steps. A 3× reserve gives about 7.58 hours. Replace that planning allowance with
+the actual Linux shape/view measurements before the fit. The existing E032
+cached three-mode comparison finished its native stages in about 16 minutes
+but omitted new learning and cannot measure this integrated return's cost.
+E037's native four-thread 14.52-hour annotation remains a different algorithm
+and reference. TaxVAMB's 60-thread and 1,300 GB schedule was a resource request.
+A 2–5-hour result on a larger machine is a plausible scenario with unresolved
+memory, I/O, batching and thread scaling. Report those measurements explicitly.
+[Local shape proof](local-observed.json),
+[E032 allocation](../E032-biological-candidate-selection/cost-observed.json),
+[E037 timed components](../E037-native-taxonomy/efficiency-review.md).
+
+Target about two hours for full E009 annotation and a 12–15-hour data-ready
+binning path on this node. The paired pilot compares a first read after
+per-file eviction advice with a natural repeat. Record both, query batches,
+measured RSS and expansion of native buffers. This index exceeds host RAM.
+Plan for an index scan per native query batch and report both scan-dominated
+and query-scaled projections. The configured 2-hour annotation gate is for
+this initial envelope. If measurements support a worthwhile complete run
+but exceed the conservative projection, record a prospective full-cost
+schedule or hardware decision before release. Keep the original receipt and
+scientific criteria. Separate acquisition, feature-cache availability and
+ready-to-bin runtime.
+
+Using the previously checked Iowa rates, 30.25 allocated hours are about
+$11.09 for CPU, RAM and IP. Seven days of existing 512 GiB task storage are
+about $11.93 ($1.70/day), including stopped time. A 4 GiB return at $0.12/GiB,
+14-day archive/tail allowance and $1 for operations bring this conservative
+quote to **about $24.54 gross**. Public ingress is priced at $0 in the case.
+Reserve existing 30/300 GiB and older archive costs separately to avoid
+double counting or missing them. This is a **proposed new $25 credit-only
+scope** for the bounded qualification and conditional E009 comparison. Old
+E037 authorizations do not carry over. Refresh live Welcome credits, scope,
+expiry, delayed usage, quota, SKUs, storage accrual and full retention cost
+before spending. Use only ordinary covered services.
+[GCP compute prices](https://cloud.google.com/compute/vm-instance-pricing),
+[GCP block storage prices](https://cloud.google.com/products/block-storage),
+[GCS prices](https://cloud.google.com/storage/pricing).
+
+## Native stage order
+
+1. Verify the exact source overlay, new wheel contents and an owned prefix
+   using admitted numeric dependencies. Use the normal GitHub route when
+   public history is admitted. This branch inherits private cloud/billing
+   history. Use the previously approved exact-commit private transfer where
+   publication is unsafe. Preserve old executions, runtimes and journals.
+2. Arm a fresh held-parent, boot/PID/start/argv-bound watchdog before work
+   release. Check its live, normal-exit and signal behavior with the accepted
+   owner supervisor and systemd exit hooks. Set and independently read back
+   the provider STOP. Capture actual allocation and per-device samples.
+3. Use `scripts/e038_metabuli_reference.py install` to verify the official AVX2
+   member. Close the real synthetic native tests on Linux before the
+   `acquire` stage. Range-test current publisher transport before large
+   writes. Capture actual flat member identities and native validator exits.
+   Keep partial downloads and failed directories as such. Reuse sealed
+   accepted files and never force a refresh to fix downstream failures.
+4. Run `scripts/e038_metabuli.py --action qualify` on the locked E037 index
+   of E009 query DNA. The first completed pass immediately checks throughput.
+   The second repeats the exact same hash-selected sample and verifies the
+   per-ID outputs. Compare with the retained E037 sample and report yield,
+   length/rank agreement and disagreements without using truth to tune.
+   Stay within the remaining common clock, archive reserve and credit plan.
+5. Build the one-mode plan with `scripts/e038_compare.py --prepare-annotations`.
+   Declare `work/classifications/E009/annotations` under its fresh root before
+   the provider writes anything there. Release full E009 classification only
+   if the native qualification and projected complete schedule pass. Use
+   `--action annotate` with the exact qualification, cache root and declared
+   output. Keep the raw calls, query index, admission and classifier exits as
+   compact evidence.
+6. A zero informative result requires explicit
+   byte verification of the retained E032 fallback and reuses its metrics.
+   Run barrier and actual view-cache and the inherited hierarchy-shape probe
+   before `--tree-probe` fit admission. Bind the external held release in
+   `E038_RELEASE_FILE` to the exact plan/candidate and clock. Run the serial
+   workflow once with stage seals. Resume only with verified retained members,
+   captured failed attempts and sufficient authorized time and costs.
+7. Check original inputs after, close every stage and output, then use the
+   existing verified-slice collector. Bound total compressed return to 4 GiB
+   and individual members to its supported slice sizes. The archive retains
+   raw/normalized per-contig evidence, adapter, geometry, both partitions,
+   full DNA audit and logs. Index bytes are regenerable from the pinned
+   publisher sources and stay on the task disk. Bind compact source commands,
+   file identities, checksum manifests, reserved volumes and completion.
+   Independently verify readback, exits, watchdog and TERMINATED before
+   any diagnostics or cleanup. If local free space is tight, stream-verify
+   all slices and materialize only the required review members one at a time.
+
+## Exact following prompt
+
+Carry out E038's prepared native indexed-taxonomy qualification and
+conditional full E009 GLM-on comparison. Use the exact clean prepared
+commit, the published Metabuli 1.1.1 GTDB v214.1 + T2T byte lock, and the
+unchanged E035/E031/E032 scientific path. This authorizes a new **$25 gross
+Free Trial credit-only** scope, the current 8 vCPU / 64 GiB VM and existing
+disks, a **30-hour** cumulative clock and **30.25-hour** provider STOP,
+subject to fresh complete price/credit/quota/resource checks and the November
+26 / December 3 boundaries. Apply the owner's standing allowance for
+reasoned, documented credit-covered schedule changes. Preserve every
+accepted result, old runtime, query cache, scientific gate and failure.
+
+Verify and arm a current-boot/process held-parent exit watcher and provider
+STOP before release. Run the owned Linux runtime and real tiny provider
+gates, bounded index acquisition and exact member admission, matched first
+and repeat E009 pilot, and initial throughput/schedule assessment. If the
+gates pass, classify the complete E009 opaque DNA once and run the unchanged
+adapter and full E032 bin construction for E009 GLM-on only, after actual
+view/cache/shape/schedule and return gates. Repair recoverable operational
+errors with verified reuse and retained journals inside the approved
+envelope. Preserve no-hit, ambiguous, partial, short and unassigned DNA.
+No Oral execution or benchmark-driven tuning.
+
+Collect and independently verify complete exits, archive/member/alias
+integrity, delivery, cost and shutdown before any scoring. Evaluate only
+new outputs with conservative E009 v2, fixed 156 denominators and quarantine,
+full populations and the frozen matched E032/strong reference benchmarks.
+Report per-dataset costs separately from sampled CPU, native annotation
+support, R95/T90 and fragmented versus singleton recovery, and the decision
+about a later Oral transfer. Keep the existing storage review and failed
+evidence. Update records, check and commit with a purpose prefix and the
+structured what changed / why body.

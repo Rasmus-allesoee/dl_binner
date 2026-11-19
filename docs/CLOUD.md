@@ -1,6 +1,20 @@
 # Google Cloud workspace operations
 
-## Current E037 controlled stop, November 19
+## E038 local preparation, November 19
+
+Read-only provider checks confirm the existing `e2-highmem-8` is
+`TERMINATED`, with the original 30/300 GiB disks and the E037 512 GiB task
+disk ready. E038 performed local engineering and bounded public publisher
+reads. New compute allocation is zero.
+[Local and control-plane proof](../experiments/E038-indexed-taxonomy/local-observed.json).
+
+The [prospective E038 quote](../experiments/E038-indexed-taxonomy/OPERATIONS.md#runtime-and-credit-case)
+separates a possible 30.25-hour allocation, complete existing task-disk
+storage, and bounded export. No new resource is planned. Refresh live credit,
+eligibility, pending usage and actual reserved filesystem headroom before
+release. November 26 active review and December 3 tail remain.
+
+## E037 controlled stop, November 19
 
 GCP independently reports `TERMINATED` for the existing highmem VM as of
 November 19 at 10:19:51 Copenhagen. The E009 pilot closed successfully and

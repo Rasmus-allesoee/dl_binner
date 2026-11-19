@@ -805,6 +805,15 @@ copies while retaining exact member proofs and their existing archive ownership.
 
 Record the owner's actual allocation for every performance run; recommendations and tool thread counts are not allocated vCPUs. Future owner-run resource drivers must accept explicit allocation inputs and use them for thread limits and charged core-hour estimates. Host CPU/RAM reports may describe the whole shared node. Smaller allocations are allowed; extrapolate only at the measured allocation, not by assuming proportional speedup. Distinguish expected runtime from a timeout. Preserve raw returned records and append corrections when allocation was wrong.
 
+Owner clarification, November 19, 2026: about 12–15 hours per data-ready
+assembly is a usability guide whose interpretation depends on the machine.
+Separate cold reference/model setup, reusable annotation/feature generation
+and per-assembly binning. Report allocated vCPUs/RAM, actual threads, memory
+guards, I/O and query size together. A scheduler request does not measure its
+job's peak memory or runtime. Quote larger-machine speedups only as scenarios
+until their bottlenecks and scaling are measured. Explicit provider and
+experiment stop controls still govern individual runs.
+
 UCloud's former shared-storage quota is inaccessible and is not a GCP entitlement.
 Size provisioned working storage from the authorized sample count and peak live
 intermediates, then grow it only when useful. Keep code and compact provenance in
@@ -900,6 +909,15 @@ Git-bundle transfer is a scoped fallback, not the default product workflow.
 Review the actual outgoing history; private financial/account records or secrets
 remain a reason to use private transfer until their publication is explicitly
 authorized. Do not rewrite preserved history merely to publish a research branch.
+
+Owner direction, November 18, 2026: keep completed, evaluated task branches on
+the public GitHub remote so other AI agents can inspect the research history
+without local file uploads. As part of handoff, push a completed branch's
+committed tip to its same-named remote branch after reviewing its full outgoing
+history. Keep uncommitted work local, avoid broad pushes that include active
+or unfinished branches, and verify the live remote tips after pushing. The
+privacy review above still applies; financial/account records or secrets need
+explicit publication authorization.
 
 Check destination visibility before publishing operational records. Private
 compute/source transfer and public Git publication are separate actions. If

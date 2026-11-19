@@ -1,6 +1,23 @@
 # Current Research State
 
-## E037 pilot closed and classifier replaced as the next priority
+## E038 indexed taxonomy is ready for native qualification
+
+The pinned Metabuli 1.1.1 provider decoded the publisher's actual GTDB 214.1
++ human hierarchy and passed native Mac tests against an indexed synthetic
+reference. The installed package passed the single-mode E031/E035/E032
+engineering DAG, including exact reload, bin export, archive verification
+and a no-op resume. The full indexed search and recovery hypothesis remain
+unassessed. See [E038 evidence](../experiments/E038-indexed-taxonomy/local-observed.json)
+and [decision criteria](../experiments/E038-indexed-taxonomy/design.md).
+
+Next, use the [separately priced E038 release](../experiments/E038-indexed-taxonomy/OPERATIONS.md#exact-following-prompt)
+to qualify the full index on the existing 8 vCPU / 64 GiB VM. If the whole
+schedule passes, fit one E009 GLM-on arm and compare it with retained E032,
+E031/E023 and E023. Oral transfer depends on that recovery result and its
+own scale qualification. The VM is stopped and the original disks, November
+26 review and December 3 tail remain in place.
+
+## E037 pilot closure and reason for replacing the classifier
 
 The E009 native pilot completed in **14.52 hours**, including **11.91 hours**
 building target indexes. The first Oral pass had scored 30 of 200 target
@@ -10,12 +27,9 @@ GCP shutdown and complete delivery verify. Community annotation, fits and
 MAG recovery remain unassessed. See the [efficiency review](../experiments/E037-native-taxonomy/efficiency-review.md)
 and [closed receipt](../experiments/E037-native-taxonomy/efficiency-observed.json).
 
-Next, qualify one prebuilt Metabuli indexed annotation provider, then consider
-one full E009 GLM-on recovery test under explicit runtime and lineage gates.
-Keep the stronger frozen comparators and full truth denominators. Oral and
-joint conclusions depend on successful qualification at its larger scale.
-VM TERMINATED, existing disks preserved, November 26 active review and
-December 3 automatic tail. Follow [E037 operations](../experiments/E037-native-taxonomy/OPERATIONS.md#exact-following-prompt).
+The original [E037 handoff](../experiments/E037-native-taxonomy/OPERATIONS.md#exact-following-prompt)
+defined the now implemented E038 provider. E037's executed source, failure and
+timing records are preserved.
 
 ## Historical E037 repaired native classifier handoff, November 18
 

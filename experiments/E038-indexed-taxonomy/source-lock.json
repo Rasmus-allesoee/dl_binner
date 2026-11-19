@@ -1,0 +1,95 @@
+{
+  "files": {
+    "AGENTS.md": {
+      "bytes": 67149,
+      "sha256": "30d81125a71df09c987e7b23fcfccc98a7e6bba7487b2a01298aa11eb5994176"
+    },
+    "experiments/E038-indexed-taxonomy/Snakefile": {
+      "bytes": 1011,
+      "sha256": "892ecef4d367ffae6c7f4dd671b5e057d12730c29206a9c08c89b7d7f650f8be"
+    },
+    "experiments/E038-indexed-taxonomy/design.md": {
+      "bytes": 7182,
+      "sha256": "b165b7945dfb0b18f8c4b6ba41aa910616f8d4135bf86f91387db8afd2db56bb"
+    },
+    "experiments/E038-indexed-taxonomy/native-plan.json": {
+      "bytes": 1373,
+      "sha256": "a1414b9211967da19ff0252bce83286714294397064e5559c8af2a7ea7a5cd0b"
+    },
+    "experiments/E038-indexed-taxonomy/reference-lock.json": {
+      "bytes": 3474,
+      "sha256": "48ec8c27add672799a265dd968320cba170166f46dea70222543dc07ef42c7ee"
+    },
+    "experiments/E038-indexed-taxonomy/reuse-lock.json": {
+      "bytes": 2297,
+      "sha256": "0b960855c588a378fb6e166e42d3803ba8346c37d2efd288b17918b2cf12d16c"
+    },
+    "scripts/e037_exit.py": {
+      "bytes": 3008,
+      "sha256": "9948ca077ad4b7caaedb5f44d2888d8a6a4cc1ae6c1c1d056e5fe2a7a9878d45"
+    },
+    "scripts/e037_native.py": {
+      "bytes": 12283,
+      "sha256": "a95fb5e824c2b3b8e100d5d819dc01a30e8ed3b060b1a83beb3d1a6162db35a2"
+    },
+    "scripts/e037_restore.py": {
+      "bytes": 3004,
+      "sha256": "4b3350e41cccae186961c63c1332ec5e28543b3f38206e9ba2101a847131aab1"
+    },
+    "scripts/e038_compare.py": {
+      "bytes": 9317,
+      "sha256": "b97041511bdd3bb4b763c81399195345da0d40f1445f097809a931d64d6ef93d"
+    },
+    "scripts/e038_metabuli.py": {
+      "bytes": 13785,
+      "sha256": "78f8ecfb1bf5297a40abfb5a2dca0efe06ba66b2c5c7b9e02dae5ae30cd6e8b4"
+    },
+    "scripts/e038_metabuli_reference.py": {
+      "bytes": 11277,
+      "sha256": "0384541ad057ed0a5ac23d5fad7684c22c90ed1f6d50ab7956bf4f314ffc29b9"
+    },
+    "scripts/e038_tiny.py": {
+      "bytes": 5196,
+      "sha256": "57151dc69c768a0dca4e585a3c02ed9b788023f05f56ec19d248809aaccea671"
+    },
+    "src/dl_binner/taxonomy/metabuli.py": {
+      "bytes": 12192,
+      "sha256": "5f609aef9326d909f652b8d1747008f3410a4c2dbe5260d23b11b56e0ce791fb"
+    },
+    "src/dl_binner/taxonomy/metabuli_tree.py": {
+      "bytes": 3296,
+      "sha256": "23844501318261c6576a7ea4159ed938583f15b4324d4ea61159e1f13a0befe0"
+    },
+    "tests/test_e038_metabuli.py": {
+      "bytes": 10689,
+      "sha256": "0a3fad88ef2b051b30179b51f57cdcc0bcfc6361448c612d4361c4c4845d1667"
+    }
+  },
+  "kind": "E038 exact provider and E009-GLM operational overlay",
+  "overrides": {
+    "scripts/e035_control.py": {
+      "after": {
+        "bytes": 11085,
+        "sha256": "36ef213bd20b13fe88c33f0c66896be032d9b45e89b8333d19301812944d1b6c"
+      },
+      "before": {
+        "bytes": 10764,
+        "sha256": "0a9ccd2eefa21485d388b4e914c6320cbfe12afe4c85f87942795d7611ae2bc5"
+      }
+    },
+    "src/dl_binner/taxonomy/annotations.py": {
+      "after": {
+        "bytes": 12327,
+        "sha256": "82d737959f0841c4749e261ff125c10ecc34d33aab179ab2c04c39740eefe7d9"
+      },
+      "before": {
+        "bytes": 12022,
+        "sha256": "ee94f5456f3e6007858a94f43a6c37255b89019d221f1e6c535028711597aa87"
+      }
+    }
+  },
+  "predecessor": {
+    "bytes": 80544,
+    "sha256": "e0d90cab12c3860aaadbb2be0777de2d80202109a7a803e77b7587620e0298e3"
+  }
+}

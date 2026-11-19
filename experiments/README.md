@@ -72,3 +72,5 @@ or stopped job is not a successful experiment; inspect its receipts and outputs.
 - [E035: confidence-aware hierarchical taxonomy and pooled-support reassessment](E035-confidence-taxonomy/README.md) — local preparation; no community outcome
 
 - [E037: native taxonomy admission and common comparison](E037-native-taxonomy/README.md) — frozen E035 science; separately authorized native gates
+
+- [E038: indexed taxonomy for E009](E038-indexed-taxonomy/README.md) — Metabuli local qualification and one prepared matched recovery test

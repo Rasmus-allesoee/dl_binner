@@ -1,5 +1,10 @@
 # Questions and Hypotheses
 
+November 19 E038 implements and locally tests the indexed taxonomy provider.
+The shared adapter and one matched E009 GLM-on arm are prepared. The taxonomy
+recovery hypothesis remains open pending full-index native feasibility and
+complete recovery evidence. [E038 design and criteria](../../experiments/E038-indexed-taxonomy/design.md).
+
 November 19 E037: the completed E009 pilot and stopped Oral throughput audit
 establish a practical runtime limit for the current full-reference CPU search.
 Genome recovery from taxonomic context remains unassessed. Qualify one indexed

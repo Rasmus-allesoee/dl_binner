@@ -1,0 +1,36 @@
+{
+  "baseline_cache": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/original-baseline",
+  "exact_retained_query_index": {
+    "bytes": 28487017,
+    "sha256": "2f3f08082c206bdb4501e78eb11d5731705e27a79b27913a4b46851ccb2b90cf"
+  },
+  "kind": "E038 one-mode reuse of admitted E031 informational ancestry and E037 opaque query",
+  "native_prior_input_exit": {
+    "bytes": 857,
+    "sha256": "ba30bab4583e5161873bd73220e68ecbe006a4390febbed21d67a5be8613bd90"
+  },
+  "native_prior_plan": {
+    "bytes": 4525,
+    "sha256": "a5f768efdffe111620b42c09f006f2f547dee6c77722117c7666f8ac5facf8d1"
+  },
+  "native_prior_sample": {
+    "bytes": 3203719,
+    "sha256": "31afd5118bb9b944d19251258a72d77520a727ae8e266c86f45851639317c456"
+  },
+  "original_compare": "experiments/E032-biological-candidate-selection/comparison-review.json",
+  "prior_exact_source": "8f05d0f183fbdd103968d9fb7ff11e727068e6fc",
+  "prior_phase": "pilot-20261118T170206Z-8f05d0f",
+  "query_index": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/continuations/pilot-20261118T170206Z-8f05d0f/query-cache/E009/index.json",
+  "unit": {
+    "checkpoint": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/original-bootstrap/work/E009-GLM/train/result/checkpoint.pt",
+    "community": "E009",
+    "embeddings": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/original-bootstrap/work/E009-GLM/embed/embeddings.npz",
+    "fasta": "/srv/dl_binner/experiments/e009/data-stage-v1/parts/assembly/megahit/final.contigs.fa",
+    "features": "/srv/dl_binner/experiments/e011/phase-20261017T005141Z-ab80312/restore/candidate/features/features.npz",
+    "frozen": "/srv/dl_binner/experiments/e021/portable-20261024T190419Z/cpu-E009-recovery-v7/work/units/E009-hybrid/frozen",
+    "marker_evidence": "/srv/dl_binner/experiments/e022/marker-20261026T012935Z-e88dc8a-r2/work/units/E009-relational/refine/quality-evidence.json",
+    "tokens": "/srv/dl_binner/experiments/e027/common-20261030T223337Z-243b8ac/work/units/E009-GLM/admit/tokens",
+    "views": "/srv/dl_binner/experiments/e027/common-20261030T223337Z-243b8ac/work/units/E009-GLM/admit/views.npz"
+  },
+  "workflow_python": "/srv/dl_binner/experiments/e009/envs/data-cpu-v1-ae654b442315/bin/python"
+}

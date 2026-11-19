@@ -1,0 +1,95 @@
+{
+  "benchmarks_source": "414e1d8b1d61f33022176dc25651751282c6f824",
+  "code_license": "GPL-3.0",
+  "database": "GTDB214.1+humanT2T",
+  "database_build_source": "6eeb7e5fb0551ec7dbead8232ade84c8ad807e08",
+  "database_license": "CC-BY-4.0",
+  "executables": {
+    "linux_x86_64_avx2": {
+      "archive": {
+        "bytes": 16346567,
+        "sha256": "7974d75d537c1a61e01534c47e2d1899912bca92340a90bf1a02a33219fd6d67"
+      },
+      "binary": {
+        "bytes": 27713712,
+        "sha256": "1380ca2af989b212353fc3ef1e874eea4562c4a8cd680068f3e194bc27cec5d5"
+      },
+      "member": "metabuli/bin/metabuli",
+      "url": "https://github.com/steineggerlab/Metabuli/releases/download/1.1.1/metabuli-linux-avx2.tar.gz"
+    },
+    "macos_universal": {
+      "archive": {
+        "bytes": 17944959,
+        "sha256": "c2bf1dd576953c5ff45916c9937f30060b262d2106eb8a2e80a5396b34585867"
+      },
+      "binary": {
+        "bytes": 127759688,
+        "sha256": "fdf8d0dbead961767295eaade772783d4327bc03c8bf1ba3db269af5f1e676f0"
+      },
+      "member": "metabuli/bin/metabuli",
+      "url": "https://github.com/steineggerlab/Metabuli/releases/download/1.1.1/metabuli-osx-universal.tar.gz"
+    }
+  },
+  "provider": "metabuli_1.1.1",
+  "publisher_files": {
+    "acc2taxid.map": {
+      "bytes": 2308497,
+      "md5": "da5b25ad063803cb875bc950b1591d7c",
+      "record": 12207189,
+      "sha256": "bf35f17cbe17e1bd9f1d632c9a007803dfbfb49f58bf520ed7f3c0f80ed319c8",
+      "url": "https://zenodo.org/api/records/12207189/files/acc2taxid.map/content"
+    },
+    "database_report.tsv": {
+      "bytes": 7105725,
+      "md5": "acbcf6499dd41c7cc6ce487f395d4d2c",
+      "record": 12207189,
+      "url": "https://zenodo.org/api/records/12207189/files/database_report.tsv/content"
+    },
+    "db.parameters": {
+      "bytes": 224,
+      "md5": "1a86e28a093188a5fc1681cc2d63b60d",
+      "record": 12207189,
+      "sha256": "a15cf853b7f0c59ba5860ca3ca46b6f7c5a6efda650ec0994a10060fd2e9a8b0",
+      "url": "https://zenodo.org/api/records/12207189/files/db.parameters/content"
+    },
+    "diffIdx.gz": {
+      "bytes": 37608609841,
+      "md5": "fa1715c2f531a33bbe32d48613180367",
+      "record": 12207189,
+      "url": "https://zenodo.org/api/records/12207189/files/diffIdx.gz/content"
+    },
+    "info.gz": {
+      "bytes": 36162952756,
+      "md5": "cf6d355948e0ea288880016c1e92614d",
+      "record": 12207057,
+      "url": "https://zenodo.org/api/records/12207057/files/info.gz/content"
+    },
+    "my.accession2taxid": {
+      "bytes": 2512722,
+      "md5": "9c5af96bb8e3b40a1940621fa57eb5dd",
+      "record": 12207189,
+      "url": "https://zenodo.org/api/records/12207189/files/my.accession2taxid/content"
+    },
+    "split": {
+      "bytes": 98304,
+      "md5": "095fff827ac9d9f9eab60d81a5b75cfb",
+      "record": 12207189,
+      "url": "https://zenodo.org/api/records/12207189/files/split/content"
+    },
+    "taxID_list": {
+      "bytes": 766440,
+      "md5": "8252e55c19c92d7a0594457d841d5658",
+      "record": 12207189,
+      "url": "https://zenodo.org/api/records/12207189/files/taxID_list/content"
+    },
+    "taxonomyDB": {
+      "bytes": 188623456,
+      "md5": "4a32d54029581efb37647fc898d7b754",
+      "record": 12207189,
+      "sha256": "94e7013f91f1aeb8dd54dc9d9a68b7351958bc481b9b0f3b96c9fa354784073e",
+      "url": "https://zenodo.org/api/records/12207189/files/taxonomyDB/content"
+    }
+  },
+  "source": "a65c014fa739d61fdea7db727eb4988b8d8c0f6a",
+  "total_bytes": 73972977965
+}

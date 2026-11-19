@@ -63,7 +63,7 @@ def inputs(p,u):
     return dict(unit=e,source=binding(EXP/'source-lock.json') if not p['engineering'] else None,files=files)
 
 
-def verify_inputs(p):
+def verify_inputs(p, units=UNITS):
     """Validate classifier/source/full axes and common declared availability modes."""
     product_scope()
     from dl_binner.multiview.views import load
@@ -72,7 +72,7 @@ def verify_inputs(p):
     import numpy as np
     result={};trees=[]
     reuse=json.loads((ROOT/'experiments/E033-multiscale-bam/reuse-lock.json').read_text())
-    for u in UNITS:
+    for u in units:
         e=p['units'][u];d,m=load(e['features']);a,am,t=read(e['annotations'],e['features']);b,bm=load_arrays(e['embeddings'],'embeddings')
         if bool(e['frozen']) != (u=='E009-GLM') or not np.array_equal(d['ids'],b['ids']):raise ValueError('Full GLM/mode/parent-vector contract differs')
         if am['provenance']['synthetic_reference'] is not p['engineering']:raise ValueError('Synthetic annotations cannot admit community fits')
@@ -98,11 +98,21 @@ def verify_inputs(p):
 
 def stage(path,name,u=None,engineering=False):
     """Run a fresh scientific target or verify its sealed exact no-op resume."""
-    product_scope();p=read_plan(path,engineering);work=Path(p['work'])
-    if name=='barrier':u=UNITS[0];target=work/'barrier'
-    elif name in STAGES and u in UNITS:target=work/u/name
+    product_scope()
+    p = read_plan(path, engineering)
+    return run_stage(p, name, u, verify_inputs)
+
+
+def run_stage(p, name, u, verify_inputs, units=UNITS, source=None):
+    """Execute unchanged stage kernels for an explicitly pre-admitted plan."""
+    work = Path(p['work'])
+    engineering = p['engineering']
+    if name=='barrier':u=units[0];target=work/'barrier'
+    elif name in STAGES and u in units:target=work/u/name
     else:raise ValueError('Unknown E035 stage/mode')
     expected=inputs(p,u)
+    if source is not None:
+        expected['source'] = source
     if (target/'done.json').is_file():
         old=verify_seal(target)
         if old['inputs']!=expected:raise ValueError('E035 sealed input drift; no replay')

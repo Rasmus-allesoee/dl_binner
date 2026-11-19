@@ -1,0 +1,187 @@
+{
+  "checks": {
+    "E035_E037_operations": 50,
+    "E038": 4,
+    "dated_E037_test_note": "Original wall-clock invocation has 49/50 passes. The historical schema fixture reaches past its fixed November 21 deadline on November 19. It passes with its original November 14 fixture clock. No changes to the original test or production gate.",
+    "taxonomy_product": 7
+  },
+  "cloud": {
+    "VM": "e2-highmem-8",
+    "last_stop": "2026-11-19T10:19:51.223+01:00",
+    "new_cloud_compute_USD": 0,
+    "retained_disks_GiB": [
+      30,
+      300,
+      512
+    ],
+    "status": "TERMINATED",
+    "unchanged_active_review": "2026-11-26T00:00:00+01:00",
+    "unchanged_automatic_tail": "2026-12-03T00:00:00+01:00",
+    "verification": "fresh read-only instance and disk inventory"
+  },
+  "date": "2026-11-19",
+  "local_failure_evidence": [
+    "Original shared feature loader correctly refused a zero-bp inserted feature row. Kept E031 unchanged and tested explicit original zero row at the parser axis.",
+    "Sandbox process sampling denied ps initially. It was exercised with local approval.",
+    "Metabuli native options rejected explicit --hamming-margin 0. Its pinned default is zero and must be verified in the actual log.",
+    "Isolated CLI initially could not import sibling scripts. Final installed-wheel test exercised explicit script paths.",
+    "First batch-planner fixture did not cross an additional batch boundary. The corrected synthetic size does and only changes the fixture."
+  ],
+  "local_installed_package": {
+    "bytes": 10760,
+    "path": "artifacts/e038-indexed-taxonomy/local/package-completed.json",
+    "sha256": "43a52af79952fc425e746ef92a350f3f382275bf63ad489ea4c7a2d1c1c72d01"
+  },
+  "publisher_hierarchy": {
+    "actual_adapter_nodes_including_root_sentinel": 113326,
+    "actual_external_taxids": 601194,
+    "actual_human_branch": "s__Homo sapiens",
+    "actual_synthetic_gradient_reload": {
+      "bytes": 1516,
+      "path": "artifacts/e038-indexed-taxonomy/local/publisher-hierarchy-shape.json",
+      "sha256": "fbfd2835581f4e4c6476f37d6305e6c57cf81706981665c3b4f2cb5b01653768"
+    },
+    "four_thread_Mac_mean_update_seconds": 1.3060999841462555,
+    "largest_siblings": 948,
+    "native_taxdump": {
+      "taxonomyDB_merged.dmp": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "taxonomyDB_names.dmp": {
+        "bytes": 30507888,
+        "sha256": "8d3b8a4ad2e42687eb6e8f99692ad7ef06a870731784d7f5960e5c65cbbd69f7"
+      },
+      "taxonomyDB_nodes.dmp": {
+        "bytes": 17312580,
+        "sha256": "9f7f9934d474e8db1e6809c6d16ef94276268942fc99e004ea3c4f214d9b8182"
+      }
+    },
+    "taxonomyDB": {
+      "bytes": 188623456,
+      "sha256": "94e7013f91f1aeb8dd54dc9d9a68b7351958bc481b9b0f3b96c9fa354784073e"
+    },
+    "wall_seconds": 22.114523221971467
+  },
+  "status": "PASS_LOCAL_ENGINEERING_NATIVE_FULL_COMPARISON_PENDING",
+  "synthetic_run": {
+    "adapter_epochs": 20,
+    "all_bp": 105648,
+    "classifier_states": {
+      "classified": 20,
+      "no_hit": 15
+    },
+    "community_score": false,
+    "engineered_native_metabuli": true,
+    "exact_model_reload": true,
+    "exact_per_row_intrinsic_fallback": true,
+    "full_DNA_audit": {
+      "bytes": 337,
+      "path": "artifacts/e038-indexed-taxonomy/local/tiny-DNA-audit.json",
+      "sha256": "d319ac7e51e51d63cad27150944621fec48d5c589206e8c926636fb42373c770"
+    },
+    "native_index_admission": {
+      "bytes": 1674,
+      "path": "artifacts/e038-indexed-taxonomy/local/tiny-native-index.json",
+      "sha256": "58139fdc78061c35b10f58dac59715d423bbda942720438f480690913bc8eea8"
+    },
+    "no_op_resume": true,
+    "old_E031_refit": false,
+    "ordered_parents": 35,
+    "receipt": {
+      "bytes": 3064,
+      "path": "artifacts/e038-indexed-taxonomy/local/tiny-completed.json",
+      "sha256": "1413d9602dd4b345d2c702255fdaa6b5da5e002cec9b2e144428ae04c37f83f4"
+    },
+    "returned_archive": {
+      "all_aliases_verified": true,
+      "compressed_bytes": 723921,
+      "members": 169,
+      "slices": 1,
+      "status": "PASS"
+    },
+    "serial_closed_science_stages": 11,
+    "synthetic_depth_GLM_and_marker_inputs": true
+  },
+  "test_logs": {
+    "e037-historical-clock.log": {
+      "bytes": 210,
+      "path": "artifacts/e038-indexed-taxonomy/local/e037-historical-clock.log",
+      "sha256": "ee4831b255b7826c996c063ced86ab590450d6a73c2a2f27a32ba1a45548e494"
+    },
+    "final-native-contract-r2.log": {
+      "bytes": 610,
+      "path": "artifacts/e038-indexed-taxonomy/local/final-native-contract-r2.log",
+      "sha256": "3cc0e6043f0cada4010a9fdb42eaee92abf847fe1a33a0fe75983b33f399dd78"
+    },
+    "final-native-contract.log": {
+      "bytes": 1195,
+      "path": "artifacts/e038-indexed-taxonomy/local/final-native-contract.log",
+      "sha256": "f68967dae8ed3c1ee079b10ca1ee96bc9a05d43021a83e4cbcbd0155f53aa25f"
+    },
+    "first-contract.log": {
+      "bytes": 1804,
+      "path": "artifacts/e038-indexed-taxonomy/local/first-contract.log",
+      "sha256": "e2b8cbf6522e4c0212c756b189dcd2548901795fae1b8da57ef0bdf80817db65"
+    },
+    "integrated-r1.log": {
+      "bytes": 229,
+      "path": "artifacts/e038-indexed-taxonomy/local/integrated-r1.log",
+      "sha256": "1312e5699aba4a115d2bbbfe3c679edda959ead0a6b6c6c1a294a7d93abb75ca"
+    },
+    "integrated-r2.log": {
+      "bytes": 20213,
+      "path": "artifacts/e038-indexed-taxonomy/local/integrated-r2.log",
+      "sha256": "7a73b0e65b787863104389820677d44ab775af084563e097d445392300c96717"
+    },
+    "native-contract-r2.log": {
+      "bytes": 505,
+      "path": "artifacts/e038-indexed-taxonomy/local/native-contract-r2.log",
+      "sha256": "640b7c0ab630fb56f5d1c68afd459221f52358c23761b40b0ca99027e61f3f31"
+    },
+    "native-contract.log": {
+      "bytes": 1851,
+      "path": "artifacts/e038-indexed-taxonomy/local/native-contract.log",
+      "sha256": "54f6133692afaea766f40cbaaf0e57627f813f89f850135bc38e9cd225911322"
+    },
+    "package-r1.log": {
+      "bytes": 607,
+      "path": "artifacts/e038-indexed-taxonomy/local/package-r1.log",
+      "sha256": "c77c419ad27ab7edf1d5119cce2da5cf3e266447113ffaca9e04358defda958b"
+    },
+    "second-contract.log": {
+      "bytes": 1852,
+      "path": "artifacts/e038-indexed-taxonomy/local/second-contract.log",
+      "sha256": "e58b3e708c45045a03201726f4bd4a0638da73647d075793ffbda2776ea63264"
+    },
+    "taxonomy-operations-regression.log": {
+      "bytes": 12289,
+      "path": "artifacts/e038-indexed-taxonomy/local/taxonomy-operations-regression.log",
+      "sha256": "aabecdd214dfddb96a5fdf06b9122b07693999699c5a21facf18906c9302c993"
+    },
+    "taxonomy-regression.log": {
+      "bytes": 783,
+      "path": "artifacts/e038-indexed-taxonomy/local/taxonomy-regression.log",
+      "sha256": "289b81392ad85599d53deae242bf94987095258b0c39e063e6c37627624254d1"
+    }
+  },
+  "transport_and_index": {
+    "Linux_binary_sha256": "1380ca2af989b212353fc3ef1e874eea4562c4a8cd680068f3e194bc27cec5d5",
+    "Linux_native_executed": false,
+    "direct_publisher_ranges": "Both large objects returned exact HTTP 206 with expected byte totals. Complete small db.parameters GET returned 200 and locked MD5/SHA256.",
+    "estimated_minimum_two_uncompressed_members_bytes": 107730301852,
+    "full_index_materialized": false,
+    "full_package_compressed_bytes": 73972977965,
+    "linux_ELF_archive_verified": {
+      "bytes": 16346567,
+      "path": "artifacts/e038-indexed-taxonomy/local/metabuli-linux-avx2-1.1.1.tar.gz",
+      "sha256": "7974d75d537c1a61e01534c47e2d1899912bca92340a90bf1a02a33219fd6d67"
+    },
+    "split_member_sha256": "6552b73d1744bc09e895dd65dc4a14550876a78ecaf0114eae20a0fc47885163"
+  },
+  "wheel": {
+    "bytes": 290735,
+    "path": "artifacts/e038-indexed-taxonomy/local/dl_binner-0.1.0.dev11-py3-none-any.whl",
+    "sha256": "294dd02abc147d913df911aac6f74dd87751cdcfe7ca0a6dcb30805728e7a28d"
+  }
+}

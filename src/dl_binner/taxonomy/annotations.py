@@ -1,4 +1,4 @@
-"""Strict full-axis MMseqs2 parent annotations and source-blind query emission.
+"""Strict full-axis parent annotations and source-blind query emission.
 
 The agreement and weighted-vote fractions below are evidence proxies. They are
 not probabilities of correct taxonomy or independent common-genome evidence.
@@ -162,14 +162,9 @@ def read(folder, features):
     d, meta = load(features); n = len(d['ids'])
     if (m['features'] != binding(features) or m['tree'] != binding(root/'tree.json') or m['samples'] != meta['samples']
             or not np.array_equal(a['ids'], d['ids']) or a['paths'].shape != (n, 7)
-            or a['paths'].dtype != np.int32 or a['counts'].shape != (n, 3)
+            or a['paths'].dtype != np.int32 or a['confidence'].shape != (n,)
             or not np.isfinite(a['confidence']).all() or (a['confidence'] < 0).any() or (a['confidence'] > 1).any()):
         raise ValueError('Annotation full-axis/mask contract differs')
-    if (a['counts'].dtype.kind not in 'iu' or (a['counts']<0).any()
-            or (a['counts'][:,2]>a['counts'][:,1]).any() or (a['counts'][:,1]>a['counts'][:,0]).any()
-            or a['support'].shape!=(n,) or not np.isfinite(a['support']).all()
-            or (a['support']<0).any() or (a['support']>1).any() or a['states'].shape!=(n,)):
-        raise ValueError('Malformed sealed annotation counters/states')
     if (a['paths'] < 0).any() or (a['paths'] >= len(tree.nodes)).any(): raise ValueError('Foreign annotation node')
     for rank in range(7):
         used = a['paths'][:, rank] != 0
@@ -177,6 +172,17 @@ def read(folder, features):
     # A path must actually be a prefix of one lineage, not independently chosen ranks.
     leaf = np.max(a['paths'], axis=1)
     if not np.array_equal(tree._paths[leaf], a['paths']): raise ValueError('Conflicting annotation path')
+    if 'evidence_backend' in m:
+        from .metabuli import PROVIDER, validate_annotations
+        if m['evidence_backend'] != PROVIDER:
+            raise ValueError('Unknown taxonomy evidence backend')
+        validate_annotations(a, m, d['lengths'])
+        return a, m, tree
+    if (a['counts'].shape != (n, 3) or a['counts'].dtype.kind not in 'iu' or (a['counts']<0).any()
+            or (a['counts'][:,2]>a['counts'][:,1]).any() or (a['counts'][:,1]>a['counts'][:,0]).any()
+            or a['support'].shape!=(n,) or not np.isfinite(a['support']).all()
+            or (a['support']<0).any() or (a['support']>1).any() or a['states'].shape!=(n,)):
+        raise ValueError('Malformed sealed annotation counters/states')
     total,assigned,agree=a['counts'].T
     consensus=np.divide(agree,assigned,out=np.zeros(n),where=assigned>0)
     fraction=np.divide(assigned,total,out=np.zeros(n),where=total>0)
