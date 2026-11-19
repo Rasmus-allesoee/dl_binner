@@ -1,8 +1,8 @@
 # E038 · Indexed taxonomy for E009
 
-Local and native Linux engineering checks passed. The publisher download
-failed before index admission, and the watchdog stopped the existing VM.
-The complete [failure return](inspection-observed.json) is verified. Native
+The existing VM resumed publisher acquisition under supervised exact byte
+ranges. The earlier publisher download failed before index admission and
+its [failure return](inspection-observed.json) is fully verified. Native
 classification throughput and community recovery remain unassessed.
 
 The [E037 pilot](../E037-native-taxonomy/efficiency-review.md) spent almost

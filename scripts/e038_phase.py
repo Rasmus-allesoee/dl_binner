@@ -30,6 +30,7 @@ BUCKET = 'gs://dl-binner-archive-167650584170/e038/'
 FROZEN = 'ab0ada4f09f7ee68f63d26d8ef08a4460e6f930b'
 RANGE_REVIEW = 'd12dc29'
 RANGE_PROVIDER_SECONDS = 33 * 3600 + 900
+REUSED_PROVIDER_SECONDS = 33 * 3600 + 2700
 
 
 def clock(s):
@@ -64,7 +65,7 @@ def validate(c, now=None):
     seconds = 108900
     if 'range_recovery' in c:
         origin = c['allocation_start_epoch']
-        seconds = RANGE_PROVIDER_SECONDS
+        seconds = REUSED_PROVIDER_SECONDS if 'range_probe' in c else RANGE_PROVIDER_SECONDS
         f = c['financial']
         if (f['allocation_limit_seconds'] != seconds or c['provider_seconds'] != seconds
                 or not c['vm_start_epoch'] < origin
@@ -73,6 +74,8 @@ def validate(c, now=None):
                     (f['prior_allocation_seconds'] + seconds) / 3600 * f['compute_CPU_RAM_IP_per_hour_USD'])
                 or c['range_recovery'] not in c['recovery']['attempts']):
             raise ValueError('E038 revised clock lacks its prior allocation/phase binding')
+        if 'range_probe' in c and c['range_probe'] not in c['recovery']['attempts']:
+            raise ValueError('Reused range probe is not in the stopped phase inventory')
     if (r.parent != MOUNT / 'e038' or not r.name.startswith('indexed-')
             or c['repo'] != str(ROOT) or c['science_source'] != FROZEN
             or c['service_name'] != 'e038-' + r.name
@@ -495,9 +498,21 @@ def run(cfg):
         end_acquire = review - 19 * 3600
         if stopped is not None:
             end_ranges = end_acquire - 7200
+            extra = []
+            if 'range_probe' in c:
+                former = c['range_probe']
+                probe = Path(former['root'])
+                if probe.parent != MOUNT / 'e038':
+                    raise ValueError('Retained range probe is outside the canonical task disk')
+                for name, key in [('completion.json', 'completion'), ('parent-exit.json', 'parent')]:
+                    if binding(probe / name) != former[key]:
+                        raise ValueError('Retained probe exit differs: ' + name)
+                proof = gates / 'retained-probe-binding.json'
+                write(proof, former)
+                extra = ['--probe', proof]
             worker('publisher-exact-range-resume', 'e038_ranges.py', '--stopped',
                    stopped / 'reference/publisher', '--output', references,
-                   '--deadline', str(end_ranges), reserve=21 * 3600)
+                   '--deadline', str(end_ranges), *extra, reserve=21 * 3600)
         else:
             end_acquire = min(time.time() + 36000, end_acquire)
         if end_acquire <= time.time():

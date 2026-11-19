@@ -264,7 +264,37 @@ def guarded_wire(measured):
                      for r in measured.values())
 
 
-def acquire(stopped, root, deadline):
+def restore_probed(probed, publisher, specs, deadline, reserve, expected):
+    """Verify the refused probe and copy its admitted contiguous ranges into a fresh run."""
+    old = probed / 'reference/publisher'
+    schedule = probed / 'reference/range-schedule.json'
+    if binding(schedule) != expected['schedule']:
+        raise ValueError('Preserved native range schedule differs')
+    measured = json.loads(schedule.read_text())['measured']
+    if set(measured) != set(expected['range_receipts']) or set(measured) != set(LARGE):
+        raise ValueError('Retained range objective differs')
+    for name, receipts in expected['range_receipts'].items():
+        spec = specs[name]
+        origin = old / name
+        prior = old / (name + '.ranges')
+        new = publisher / prior.name
+        if (set(receipts) != {p.name for p in prior.glob('*.json')}
+                or any(binding(prior / key) != proof for key, proof in receipts.items())):
+            raise ValueError('Retained probe range journals differ: ' + name)
+        size = resume_position(spec, origin, prior, deadline, reserve)
+        if size != measured[name]['bytes'] or spec['bytes'] - size != measured[name]['remaining']:
+            raise ValueError('Measured probe byte accounting differs: ' + name)
+        new.mkdir()
+        for item in receipts:
+            (new / item).hardlink_to(prior / item)
+        with (publisher / name).open('xb') as stream:
+            copy_exact(origin, stream, size, deadline, reserve)
+        if resume_position(spec, publisher / name, new, deadline, reserve) != size:
+            raise ValueError('Copied admitted range bytes differ: ' + name)
+    return measured
+
+
+def acquire(stopped, root, deadline, probed=None):
     """Reuse sealed small members, measure parallel ranges and finish the compressed bank."""
     from e038_metabuli_reference import fetch
 
@@ -302,14 +332,16 @@ def acquire(stopped, root, deadline):
                 raise
         return output
 
-    measured = pair(PROBE_RANGES)
+    measured = (restore_probed(Path(probed['root']), publisher, specs, deadline, reserve, probed)
+                if probed is not None else pair(PROBE_RANGES))
     forecast = guarded_wire(measured)
     remaining = time_left(deadline)
     # Reserve time for small companions and their closed receipts.
     admissible = forecast + 600 < remaining
     schedule = dict(status='PASS' if admissible else 'REFUSED', measured=measured,
                     forecast_guarded_seconds=forecast, available_seconds=remaining,
-                    small_member_reserve_seconds=600, workers=len(LARGE))
+                    small_member_reserve_seconds=600, workers=len(LARGE),
+                    prior_completed_probe_bytes_reused=probed is not None)
     publish(schedule, root / 'range-schedule.json')
     print('E038_RANGE_SCHEDULE', json.dumps(schedule), flush=True)
     if not admissible:
@@ -325,5 +357,7 @@ if __name__ == '__main__':
     cli.add_argument('--stopped', type=Path, required=True)
     cli.add_argument('--output', type=Path, required=True)
     cli.add_argument('--deadline', type=float, required=True)
+    cli.add_argument('--probe', type=Path)
     args = cli.parse_args()
-    acquire(args.stopped, args.output, args.deadline)
+    acquire(args.stopped, args.output, args.deadline,
+            json.loads(args.probe.read_text()) if args.probe else None)

@@ -1,5 +1,16 @@
 # Google Cloud workspace operations
 
+## E038 resumed publisher acquisition, November 19
+
+The existing VM started at 23:23:13 Copenhagen and the same three disks
+remain attached. Exact attached-device checks found about 354.75 GiB free
+on the task disk and 26.28 GiB on the source disk. Fresh credit and catalog
+checks price the original four allocations, 33.25-hour provider fallback,
+retained task disk, bounded return and operations at $24.83 gross within
+the original $25. These are upper estimates. The active storage review
+remains November 26 at midnight Copenhagen, with the December 3 object tail.
+See [E038 operations](../experiments/E038-indexed-taxonomy/OPERATIONS.md#resumable-native-continuation-and-first-rate-probe-november-19).
+
 ## E038 verified guest shutdown, November 19
 
 GCP confirms the sole VM `dl-binner-cpu` stopped at 19:59:37 Copenhagen

@@ -13,7 +13,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from e021_control_json import publish
-from e038_ranges import download, fetch_range, guarded_wire
+from e038_ranges import LARGE, binding, download, fetch_range, guarded_wire, restore_probed
 
 DATA = bytes(range(110))
 
@@ -138,6 +138,28 @@ class RangedRecovery(unittest.TestCase):
             download(spec, target, journal, deadline, 0, maximum_ranges=0)
             self.assertEqual(target.read_bytes(), DATA[:32])
             self.assertEqual(seen, [(0, 15)])
+
+    def test_verified_probe_copies_both_objects_without_new_requests(self):
+        with (tempfile.TemporaryDirectory() as tmp, publisher() as (spec, seen),
+              patch('e038_ranges.RANGE', 16)):
+            root = Path(tmp)
+            old = root / 'old' / 'reference' / 'publisher'
+            old.mkdir(parents=True)
+            new = root / 'new'
+            new.mkdir()
+            now = time.time() + 10
+            receipts, measured = {}, {}
+            for name in LARGE:
+                journal = old / (name + '.ranges')
+                measured[name] = download(spec, old / name, journal, now, 0, maximum_ranges=2)
+                receipts[name] = {p.name: binding(p) for p in journal.glob('*.json')}
+            schedule = old.parent / 'range-schedule.json'
+            publish(dict(status='REFUSED', measured=measured), schedule)
+            bound = dict(schedule=binding(schedule), range_receipts=receipts)
+            self.assertEqual(restore_probed(old.parents[1], new, dict.fromkeys(LARGE,spec),
+                                           now, 0, bound), measured)
+            self.assertEqual(len(seen), 4)
+            self.assertTrue(all((new / name).read_bytes() == DATA[:32] for name in LARGE))
 
 
 if __name__ == '__main__':

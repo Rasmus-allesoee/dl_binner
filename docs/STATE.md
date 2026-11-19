@@ -1,6 +1,21 @@
 # Current Research State
 
-## E038 stopped at the publisher index download
+## E038 verified exact-range recovery and measured publisher rates
+
+Phase `indexed-20261119T222313Z-aa439a3` ran on the existing VM.
+The tested repair uses bounded publisher ranges and preserves the failed
+prefix and every previous journal. Native runtime, loader, plan and original
+input checks passed again, with the passed Linux tiny result verified for
+reuse. The exact stopped publisher prefix and eight additional ranges
+verified. The guarded rate exceeded the initial remaining window by
+480.83 seconds. The verified-reuse continuation preserves both files and
+the same science. November 26 and December 3 boundaries remain in effect.
+
+The next native stages admit the reference and cold/warm matched pilot, then
+conditionally run the unchanged E009 GLM-on fits. Oral remains separate.
+See [operations and inspection procedure](../experiments/E038-indexed-taxonomy/OPERATIONS.md#exact-following-prompt).
+
+## Historical E038 publisher index download failure
 
 GCP confirms `TERMINATED` for phase `indexed-20261119T175240Z-5384b99`.
 The Linux setup, native tiny, transport preflight, exact plan and input

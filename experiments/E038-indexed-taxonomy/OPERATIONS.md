@@ -1,5 +1,46 @@
 # E038 indexed taxonomy operations
 
+## Resumable native continuation and first rate probe, November 19
+
+Phase `indexed-20261119T222313Z-aa439a3` uses the same VM, attached disks,
+pinned publisher objects and unchanged E009 GLM-on science. The exact
+operational source is `aa439a3`. The range reader copies the verified
+stopped prefix into a fresh destination and journals exact 128 MiB ranges.
+It retains failed transport bytes and can resume an interrupted append
+from a synced, hash-bound staging file. Each complete object must match
+the locked size and publisher MD5 and receive a new SHA256. Index
+materialization and native validation keep their original checks.
+
+The revised 33-hour driver clock ends at 08:23:13 Copenhagen on
+November 21. The independently verified provider STOP is at 08:38:13.
+The current-boot process watcher is active and passed the native normal
+exit, signal and child OOM probes before release. The **$24.83** complete
+quote includes the four previous allocations, the full 33.25-hour fallback,
+the 512 GiB disk through November 26, the bounded export, the December 3
+automatic object tail and the operations reserve. The original $25
+credit-only ceiling and both storage dates remain unchanged.
+
+Two concurrent downloads each measure four 128 MiB responses. The
+slower projected completion time plus 20% headroom, small companions,
+two hours for materialization and native validation, and the original
+19-hour downstream allowance must all fit before the remaining bulk
+transfer proceeds. The unchanged cold/warm pilot and later scientific
+admission still determine whether the E009 comparison runs. Oral remains
+a separate transfer decision.
+
+The first range run verified the exact 5,944,953,244-byte stopped prefix
+against the publisher, copied it without changing the original, and
+committed all eight native probe ranges. The four `diffIdx.gz` responses
+took 407.73 seconds and the four `info.gz` responses took 532.68 seconds.
+The guarded projected wire time was 42,417.82 seconds, versus 42,536.99
+seconds available. With the fixed 600-second companion allowance, the
+rate gate refused by 480.83 seconds. The revised continuation reuses
+the eight completed ranges and their measurements under a 33.5-hour
+driver clock and 33.75-hour fallback, with the actual hourly Iowa disk
+SKU and all elapsed allocation priced under the same $25. The 20% rate
+margin, 19-hour downstream reserve and two hours for index admission
+remain in the schedule.
+
 ## Verified acquisition failure, November 19
 
 Phase `indexed-20261119T175240Z-5384b99` closed with parent exit 1. The
@@ -330,7 +371,7 @@ MAG outcome from the measured annotation and pipeline evidence. Update
 records, run checks and commit with a purpose prefix and the structured
 what changed / why body.
 
-## Exact following prompt
+## Authorized range-recovery prompt
 
 Carry out E038's verified-reuse acquisition repair on the existing VM and
 disks. Start with the [closed failure receipt](inspection-observed.json)
@@ -376,3 +417,28 @@ Collect and verify actual exits and all archive bytes before evaluating.
 Report engineering, acquisition and data-ready science separately and
 include a short copy-ready next prompt in chat. Preserve private
 operational history, check and commit the closure.
+
+## Exact following prompt
+
+Inspect the latest live or closed E038 continuation phase on the original
+VM. Use its exact source, current-boot watchdog and GCP provider STOP,
+and the phase-specific private return prefix.
+Read the actual stage, process and disk progress if it is still running.
+Preserve successful ranges and keep the original $25 credit-only scope
+and November 26 / December 3 boundaries. Diagnose and continue any
+recoverable failure in the same task after verifying its exact reusable
+bytes, full remaining runtime and updated cost. Do not replay accepted
+science or overwrite a failed journal.
+
+After shutdown, independently verify GCP status, actual wrapper and native
+exits, complete delivered generations, archive/member/alias integrity,
+allocation and retention costs. Verify the reference range/admission
+receipts, actual cold/warm pilot, full E009 taxonomic support, scientific
+stage seals and all DNA populations. If the comparison completed, use the
+unchanged conservative E009 v2 truth, partitions, denominator and quarantine
+rules and the frozen E032, E031/E023, E023 and MetaBAT2 references. Report
+taxonomy evidence, pre/post R95 and T90, singleton/fragmented recovery, and
+whether the criteria justify an Oral transfer. A failed or skipped fit has
+no new recovery score. Report that separately from admitted annotation
+evidence and act on any still-recoverable blocker. Update records, check,
+commit and include the short exact following prompt in chat.
