@@ -134,6 +134,7 @@ def load_inputs(features, embeddings, graph, evidence, original, baseline, engin
 
 def stage(features, embeddings, graph, evidence, original, baseline, fasta, out, audit=False, engineering=False):
     """Bind inputs, perform the exact new treatment and verify reload of the full export."""
+    product_scope()
     import numpy as np
     from dl_binner.information.export import export, validate_partition
     from dl_binner.selection.reassignment import reassign, POLICY
@@ -184,20 +185,21 @@ def run(plan, unit, action):
     """Choose exactly one mode/phase using the pre-admitted native input paths."""
     verify_sources()
     p = read(plan)
-    if set(p) != {'root', 'source_lock', 'restore_admission'} or p['source_lock'] != binding(EXP/'source-lock.json'):
+    if set(p) != {'root', 'cache', 'source_lock', 'restore_admission'} or p['source_lock'] != binding(EXP/'source-lock.json'):
         raise ValueError('Frozen E039 plan required')
     root = Path(p['root'])
     from e039_phase import validate
     cfg = read(root/'config.json')
     validate(cfg)
+    cache = Path(cfg.get('recovery', {}).get('root', root))
     r = read(root/'release.json')
-    if (r['config'] != binding(root/'config.json') or cfg['root'] != str(root)
-            or p['restore_admission'] != {k: binding(root / k / 'work/restore-admission.json')
+    if (r['config'] != binding(root/'config.json') or cfg['root'] != str(root) or p['cache'] != str(cache)
+            or p['restore_admission'] != {k: binding(cache / k / 'work/restore-admission.json')
                                          for k in ('bootstrap', 'baseline')}):
         raise ValueError('Held parent has not admitted this plan')
     locations = read(ROOT/'experiments/E032-biological-candidate-selection/runtime-plan.json')['units']
-    old = root/'bootstrap/work'/unit
-    base = root/'baseline/work'/unit/'select/result'
+    old = cache/'bootstrap/work'/unit
+    base = cache/'baseline/work'/unit/'select/result'
     loc = locations[unit]
     out = root/'work'/unit/'selection'
     args = (Path(loc['features']), old/'embed/embeddings.npz', old/'graph/result/graph.npz',
@@ -209,11 +211,26 @@ def run(plan, unit, action):
     return result
 
 
+def probe(source, output):
+    """Exercise this exact isolated worker against a previously serialized tiny fixture."""
+    inputs = source/'input'
+    args = (inputs/'data/features.npz', inputs/'embeddings.npz', inputs/'graph.npz',
+            inputs/'markers.json', source/'work/tiny', source/'new', inputs/'source.fna', output)
+    stage(*args, engineering=True)
+    return stage(*args, engineering=True, audit=True)
+
+
 if __name__ == '__main__':
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument('--action', choices=['bootstrap', 'baseline', 'select', 'audit'], required=True)
+    cli.add_argument('--action', choices=['bootstrap', 'baseline', 'select', 'audit', 'probe'], required=True)
     cli.add_argument('--path', type=Path, required=True)
+    cli.add_argument('--output', type=Path)
     cli.add_argument('--unit', choices=UNITS)
     arg = cli.parse_args()
-    value = restore(arg.action, arg.path) if arg.action in ('bootstrap', 'baseline') else run(arg.path, arg.unit, arg.action)
+    if arg.action in ('bootstrap', 'baseline'):
+        value = restore(arg.action, arg.path)
+    elif arg.action == 'probe':
+        value = probe(arg.path, arg.output)
+    else:
+        value = run(arg.path, arg.unit, arg.action)
     print(json.dumps(value), flush=True)

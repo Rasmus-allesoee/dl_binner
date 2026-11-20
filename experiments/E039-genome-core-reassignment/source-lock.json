@@ -1,6 +1,4 @@
 {
-  "kind": "initialized E039 immutable science and launch sources",
-  "preserved_baseline": "536cf3974e8ec5432d6c6c5b83a5a13730b54db2",
   "files": {
     "AGENTS.md": {
       "bytes": 67149,
@@ -2019,24 +2017,24 @@
       "sha256": "a2cbfd345242a5bec70e6ee82dc6190ef9fba6f933ae3a3273dad0cbe2ffbad9"
     },
     "scripts/e039_cached.py": {
-      "bytes": 11360,
-      "sha256": "8e50afac422fd250f378d15f5606c26adb4c3b758e8cca03c37f12652bdde595"
+      "bytes": 12060,
+      "sha256": "26ef9d7663b0cdd0d61760ffa88ce05c1f4e0dc2608fa4fc1cd66219be5a7bb7"
     },
     "scripts/e039_candidate_trace.py": {
       "bytes": 6211,
       "sha256": "147a879e47390d74f78fa501fb1241a19c2b7ead609a08e002154a3203bf2e49"
     },
     "scripts/e039_inspect.py": {
-      "bytes": 9118,
-      "sha256": "ee59f3cb6504c2e99674804155327f3ef8ccc93b6ce87e1e9a330274a9709174"
+      "bytes": 9221,
+      "sha256": "9642c76ad3c6826aaf12c42b388200dbb8835f7b98d4b0b06546fa74f146da8f"
     },
     "scripts/e039_launch.py": {
-      "bytes": 14338,
-      "sha256": "f8fc9f47d516d47670bb0956edaf268bd3979ce0adc35b8deb5fa0a2915b698a"
+      "bytes": 17003,
+      "sha256": "a664bf9d32fda0023da81aa24403968e40e43b7108af86b4b57de53566aace0e"
     },
     "scripts/e039_phase.py": {
-      "bytes": 15241,
-      "sha256": "b0023d798bd74df0d2bcd4e0a1de818c0f49249af0919285f76f3c6ab30099f2"
+      "bytes": 18392,
+      "sha256": "d4c55b444a51ee60113bc0c5af7ee960bd4edee164786279afc87d099c63a5b3"
     },
     "scripts/e039_review.py": {
       "bytes": 4853,
@@ -2458,5 +2456,8 @@
       "bytes": 3088,
       "sha256": "9e44b06bc83be5c0a724d84497dc251de2fd0bef730f261c68b89c259337c3bb"
     }
-  }
+  },
+  "kind": "initialized E039 immutable science and launch sources",
+  "operations_repair_predecessor": "4a35fffdecf2bc584537914934fcbb203173da80",
+  "preserved_baseline": "536cf3974e8ec5432d6c6c5b83a5a13730b54db2"
 }

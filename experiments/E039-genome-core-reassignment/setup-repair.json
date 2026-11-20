@@ -1,0 +1,60 @@
+{
+  "status": "PASS_REUSE_AUTHORIZED_ORIGINAL_CLOCK",
+  "phase": "reassign-20261120T202726Z-4a35fff",
+  "failure": "Legacy source path overlay took effect before the original standalone stage checked its owned package. The worker now admits the actual installed package before any scientific import.",
+  "prior_gates_exit_zero": 6,
+  "prior_scientific_exits_zero": 0,
+  "unchanged_science_wheel_and_policy": true,
+  "old_archives_verified": true,
+  "original_cumulative_allocation_USD": 0.03968084007182797,
+  "cost": {
+    "status": "PASS",
+    "allocated_seconds": 389.6659998893738,
+    "compute_USD": 0.03968084007182797,
+    "export_bytes": 1914146,
+    "export_USD": 0.00021392248570919036,
+    "storage_USD_to_tail": 1.418990197578313e-05,
+    "operations_reserve_USD": 0.35,
+    "sampled_CPU_not_billed_allocation": true,
+    "accumulated_protected_storage_forecast_USD": 14.677038437923994,
+    "runtime_tar_new_scope_USD": 0.9651575524284676,
+    "no_invoice_claim": true,
+    "new_total_upper_USD": 0.3899089524595129
+  },
+  "archive_verification": {
+    "bytes": 11374,
+    "sha256": "75322bc1fc157b0e184b12290fba9db0772ac498bd8535c5ff8c61604bf3efac"
+  },
+  "recovery_input": {
+    "root": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e039/reassign-20261120T202726Z-4a35fff",
+    "source": "4a35fffdecf2bc584537914934fcbb203173da80",
+    "closed_files": {
+      "gates/runtime.json": {
+        "bytes": 111791,
+        "sha256": "d234ccfcab3fc68b3fa33f71ced87c35101d99731f791c8c031db877d052f6c3"
+      },
+      "gates/before.json": {
+        "bytes": 2250,
+        "sha256": "2e4077dcbcc309c1aa56043c21d5e635e01845b55a4784e53263378b9fd44fbf"
+      },
+      "config.json": {
+        "bytes": 2174,
+        "sha256": "57386d971ca62cadb15a41551bdc1f043de4559c5613e5094581439d2f0696b2"
+      },
+      "completion.json": {
+        "bytes": 9212,
+        "sha256": "7a11be0cccba487b046c7c3477c274bb385b5f2380f53a16472a4e04fdb65787"
+      }
+    },
+    "original_start_epoch": 1795206467.408,
+    "prior_seconds": 389.6659998893738,
+    "inspection": {
+      "bytes": 11374,
+      "sha256": "75322bc1fc157b0e184b12290fba9db0772ac498bd8535c5ff8c61604bf3efac"
+    }
+  },
+  "isolated_real_fixture": {
+    "bytes": 465,
+    "sha256": "0320002cf95330ba7ce2f18dbd406c63fa0a425aea052638574d94babe327cf6"
+  }
+}

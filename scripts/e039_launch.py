@@ -68,12 +68,17 @@ def cost_case(bill, catalog, bucket, archive_upper_GiB, now=None):
     return result
 
 
-def config(source, phase, preflight, start):
+def config(source, phase, preflight, start, recovery=None, provider_seconds=STOP):
     """Supply the actual provider clock and complete held-parent schedule."""
-    return dict(root=str(MOUNT/'e039'/phase),repo=REPO,source_commit=source,operations_source=source,
-                vm_start_epoch=start,review_deadline_epoch=start+LIMIT,provider_deadline_epoch=start+STOP,
+    original=recovery['original_start_epoch'] if recovery else start
+    value=dict(root=str(MOUNT/'e039'/phase),repo=REPO,source_commit=source,operations_source=source,
+                vm_start_epoch=start,review_deadline_epoch=original+LIMIT,provider_deadline_epoch=start+provider_seconds,
+                provider_seconds=provider_seconds,
                 setup_deadline_epoch=start+15*60,user=USER,service_name='e039-'+phase,
                 financial=preflight,archive_prefix=BUCKET+phase+'/')
+    if recovery:
+        value['recovery']=recovery
+    return value
 
 
 def host_code(c, wheel):
@@ -102,14 +107,17 @@ validate(c);verify_sources()
 r.mkdir(parents=True,exist_ok=False)
 for name in ('logs','gates','payload','tmp'):(r/name).mkdir()
 file=r/'payload'/WHEEL
-with file.open('xb') as f:f.write(base64.b64decode(PAYLOAD,validate=True))
+if 'recovery' in c:
+ file=pathlib.Path(c['recovery']['root'])/'payload'/file.name
+else:
+ with file.open('xb') as f:f.write(base64.b64decode(PAYLOAD,validate=True))
 if binding(file)!=BINDING:raise ValueError('Owned wheel transport differs')
 publish(dict(user=c['user'],boot_id=BOOT.read_text().strip(),source=source._asdict(),task=task._asdict(),
              device=str(device),wheel=binding(file)),r/'host.json')
 publish(c,r/'config.json')
 print('E039_NATIVE_HEADROOM',task._asdict(),source._asdict(),flush=True)
 '''.replace('CONFIG',repr(c),1).replace('WHEEL',repr(p.name),1).replace(
-        'PAYLOAD',repr(base64.b64encode(p.read_bytes()).decode()),1).replace('BINDING',repr(binding(p)),1)
+        'PAYLOAD',repr('' if 'recovery' in c else base64.b64encode(p.read_bytes()).decode()),1).replace('BINDING',repr(binding(p)),1)
 
 
 def release_code(c, provider):
@@ -166,7 +174,29 @@ def preflight(cloud, bill, catalog, archive_upper):
     return state,cost_case(bill,catalog,bucket,archive_upper)
 
 
-def start(out, bill, catalog, wheel, archive_upper):
+def repair_inputs(failed, state):
+    """Admit the exact closed launch failure, all passed setup and original clock."""
+    done, closed, v = map(read,[failed/'completion.json',failed/'provider.json',failed/'verification.json'])
+    evidence=failed/'restored/evidence'
+    prior=read(evidence/'config.json')
+    stages=done['stages']
+    expected=['install','runtime','tiny','bootstrap','baseline','inputs','E009-noGLM-select','collection']
+    if (v['status']!='FAILURE_VERIFIED' or done['status']!='FAILED' or done['science_completed']
+            or v['parent']['numeric_exit_code']!=1 or not v['watchdog']['shutdown']
+            or [s['stage'] for s in stages]!=expected
+            or [s['actual_exit']['exit_code'] for s in stages]!=[0]*6+[1,0]
+            or 'Owned independently installed product required' not in done.get('error','')
+            or any(closed[k]!=state[k] for k in ['id','lastStartTimestamp','lastStopTimestamp']) or
+            binding(failed/'completion.json')['sha256']!=v['objects']['completion.json']['sha256']):
+        raise ValueError('Expected closed preassignment failure with complete reuse proof required')
+    numbers={n:binding(evidence/n) for n in ['gates/runtime.json','gates/before.json','config.json']}
+    numbers['completion.json']=binding(failed/'completion.json')
+    return dict(root=prior['root'],source=done['source'],closed_files=numbers,
+                original_start_epoch=prior['vm_start_epoch'],prior_seconds=v['cost']['allocated_seconds'],
+                inspection=binding(failed/'verification.json'))
+
+
+def start(out, bill, catalog, wheel, archive_upper, failed=None):
     """Apply existing-machine STOP, import exact private source, arm and release."""
     work=Path(out).absolute()
     work.mkdir(parents=True,exist_ok=False)
@@ -180,35 +210,46 @@ def start(out, bill, catalog, wheel, archive_upper):
     if binding(wheel)!=read(EXP/'runtime-lock.json')['wheel']:
         raise ValueError('Exact tested wheel is required')
     before,f=preflight(cloud,bill,catalog,archive_upper)
+    recovery=repair_inputs(failed,before) if failed else None
+    seconds=STOP
+    base=PREDECESSOR
+    if recovery:
+        base=recovery['source']
+        original=recovery['original_start_epoch']
+        seconds=min(int(STOP-recovery['prior_seconds']),int(original+STOP-time.time()-120))
+        if original+LIMIT-time.time()<36*60 or seconds<36*60:
+            raise ValueError('Original clock cannot cover verified-reuse recovery and collection')
     save(work/'financial.json',f);save(work/'provider-before.json',before)
     packet=work/'source.bundle'
-    subprocess.run(['git','bundle','create',packet,'refs/heads/'+BRANCH,'^'+PREDECESSOR],cwd=ROOT,check=True)
-    transport=dict(kind='private_exact_Git_bundle',base=PREDECESSOR,path=str(packet),bundle=binding(packet))
+    subprocess.run(['git','bundle','create',packet,'refs/heads/'+BRANCH,'^'+base],cwd=ROOT,check=True)
+    transport=dict(kind='private_exact_Git_bundle',base=base,path=str(packet),bundle=binding(packet))
     s=source_code(dict(source=source,repo=REPO),transport).replace('bootstrap-preserving-learning',BRANCH).replace(
         'experiments/e031/source-transports','experiments/e039/source-transports')
     phase='reassign-'+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')+'-'+source[:7]
-    dry=config(source,phase,f,time.time())
+    dry=config(source,phase,f,time.time(),recovery,seconds)
     for name,code in [('source-sync',s),('host',host_code(dry,wheel)),('release',release_code(dry,dict(status='RUNNING')))]:
         compile(code,name,'exec')
     save(work/'prepared.json',dict(source=source,source_lock=frozen,transport=transport,phase=phase))
     started=False
     try:
         cloud.call(['compute','instances','set-scheduling',CPU,'--no-restart-on-failure',
-                    '--max-run-duration='+str(STOP)+'s','--instance-termination-action=STOP'],CPU_ZONE)
+                    '--max-run-duration='+str(seconds)+'s','--instance-termination-action=STOP'],CPU_ZONE)
         scheduled=cloud.state()
         from e038_launch import provider_stop
-        provider_stop(scheduled,before,STOP)
+        provider_stop(scheduled,before,seconds)
         if scheduled['status']!='TERMINATED':
             raise ValueError('Provider STOP must be set on the examined stopped node')
         started=True
         cloud.call(['compute','instances','start',CPU],CPU_ZONE)
         live=cloud.state()
-        provider_stop(live,before,STOP)
+        provider_stop(live,before,seconds)
         if live['status']!='RUNNING' or live['lastStartTimestamp']==before['lastStartTimestamp']:
             raise ValueError('Fresh current allocated start required')
         epoch=datetime.fromisoformat(live['lastStartTimestamp']).timestamp()
         finance(f,time.time())
-        c=config(source,phase,f,epoch)
+        c=config(source,phase,f,epoch,recovery,seconds)
+        if recovery and not epoch+seconds<=recovery['original_start_epoch']+STOP:
+            raise ValueError('Actual provider STOP would extend the original fallback')
         save(work/'identity.json',c)
         save(work/'provider-start.json',live)
         # Bounded readiness checks are read only; never replay a mutating program.
@@ -222,14 +263,14 @@ def start(out, bill, catalog, wheel, archive_upper):
         arm=shlex.join(['sudo','-n','/usr/bin/python3','-I','-B',REPO+'/scripts/e039_arm.py','--config',c['root']+'/config.json'])
         remote(work,'arm','import subprocess\nsubprocess.run('+repr(shlex.split(arm))+',check=True)\n',seconds=240)
         checked=cloud.state()
-        provider_stop(checked,before,STOP)
+        provider_stop(checked,before,seconds)
         if checked['lastStartTimestamp']!=live['lastStartTimestamp']:
             raise ValueError('Provider start changed before release')
         save(work/'provider-release.json',checked)
         remote(work,'release',release_code(c,dict(status=checked['status'],time=checked['lastStartTimestamp'],
-                                                  seconds=STOP,readback=binding(work/'provider-release.json'))))
+                                                  seconds=seconds,readback=binding(work/'provider-release.json'))))
         save(work/'released.json',dict(status='SUPERVISED_RELEASED',phase=phase,root=c['root'],
-                                       source=source,provider_STOP_seconds=STOP))
+                                       source=source,provider_STOP_seconds=seconds))
         print('E039_SUPERVISED_RELEASED',phase,flush=True)
     except BaseException as exc:
         save(work/'launch-error.json',dict(error=repr(exc)))
@@ -242,5 +283,6 @@ if __name__=='__main__':
     cli=argparse.ArgumentParser(description=__doc__)
     for name in ('out','bill','catalog','wheel'):cli.add_argument('--'+name,type=Path,required=True)
     cli.add_argument('--existing-archive-GiB-upper',type=float,required=True)
+    cli.add_argument('--verified-failed',type=Path)
     a=cli.parse_args()
-    start(a.out,a.bill,a.catalog,a.wheel,a.existing_archive_GiB_upper)
+    start(a.out,a.bill,a.catalog,a.wheel,a.existing_archive_GiB_upper,a.verified_failed)

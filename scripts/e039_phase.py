@@ -69,9 +69,12 @@ def validate(c, now=None):
     now = time.time() if now is None else now
     root = layout(c)
     finance(c['financial'], now)
-    if (not c['vm_start_epoch'] <= now < c['review_deadline_epoch']
-            or c['review_deadline_epoch'] != c['vm_start_epoch'] + LIMIT
-            or c['provider_deadline_epoch'] != c['vm_start_epoch'] + STOP
+    original = c.get('recovery', {}).get('original_start_epoch', c['vm_start_epoch'])
+    if (not original <= c['vm_start_epoch'] <= now < c['review_deadline_epoch']
+            or c['review_deadline_epoch'] != original + LIMIT
+            or c['provider_deadline_epoch'] != c['vm_start_epoch'] + c['provider_seconds']
+            or c['provider_deadline_epoch'] > original + STOP
+            or c['review_deadline_epoch'] >= c['provider_deadline_epoch']
             or c['setup_deadline_epoch'] != c['vm_start_epoch'] + 15*60
             or c['provider_deadline_epoch'] >= REVIEW_END
             or c['user'] != 'rasmus_allesoee_gmail_com'):
@@ -114,6 +117,37 @@ def source_inputs(root):
             raise ValueError('Missing/changed original E031/E032 external bytes: ' + name)
     return dict(source_lock=verify_sources(), external=lock['external_files'], truth_accessed=False,
                 restores={k: verify_restore(k, root/k) for k in ('bootstrap', 'baseline')})
+
+
+def reused_setup(c, current):
+    """Bind the successful stopped setup/runtime and cache receipts to this boot."""
+    repair = c['recovery']
+    previous = Path(repair['root'])
+    root = layout(c)
+    if (previous.parent != root.parent or previous == root
+            or repair['prior_seconds'] + c['provider_seconds'] > STOP):
+        raise ValueError('Foreign E039 recovery root or combined allocation')
+    for name, expected in repair['closed_files'].items():
+        if binding(previous/name) != expected:
+            raise ValueError('Stopped setup member drift: '+name)
+    done = read(previous/'completion.json')
+    if (done['source'] != repair['source'] or done['status'] != 'FAILED' or done['science_completed']
+            or any((previous/'work'/u/'selection/done.json').exists() for u in UNITS)):
+        raise ValueError('Earlier attempt differs or already closed science exists')
+    original_program = read(EXP/'runtime-lock.json')
+    observed = read(previous/'gates/runtime.json')
+    runtime = previous/'env'
+    code = runtime/'lib/python3.10/site-packages/dl_binner'
+    if (observed['prefix'] != str(runtime) or observed['package_files'] != original_program['package_files']
+            or any(binding(code/n) != b for n,b in observed['package_files'].items())):
+        raise ValueError('Previously installed exact runtime package differs')
+    before = read(previous/'gates/before.json')
+    if before['external'] != current['external'] or before['restores'] != current['restores']:
+        raise ValueError('Earlier admitted native input/restore bindings differ')
+    prior = [s for s in done['stages'] if s['stage'] in STAGES[:6]]
+    if [s['stage'] for s in prior] != list(STAGES[:6]) or any(s['actual_exit']['exit_code'] != 0 for s in prior):
+        raise ValueError('Incomplete native setup stages cannot be reused')
+    return runtime/'bin/python', prior
 
 
 def bounded_return(root, outcome, guard):
@@ -206,20 +240,33 @@ def run(path):
         base = Path(runtime['base'])
         pysam = runtime['pysam_wheel_path']
         ref = runtime['reference']
-        python = root/'env/bin/python'
+        cache = Path(c.get('recovery', {}).get('root', root))
+        python = cache/'env/bin/python'
         wheel = root/'payload'/runtime['wheel_name']
         plan = root/'plan.json'
         with PhaseGuard(root, max(.001,deadline-time.time()-600), RESERVE, GROWTH) as disk:
-            command('install', base/'bin/python', 'e033_install.py', '--base',base,'--destination',root/'env',
-                    '--wheel',wheel,'--pysam-wheel',pysam,'--lock',EXP/'runtime-lock.json','--output',gates/'install.json',cap=180)
-            command('runtime', python, 'e035_pool_runtime.py','--base',base,'--reference',ref,
-                    '--candidate-lock',EXP/'runtime-lock.json','--pysam-wheel',pysam,'--output',gates/'runtime.json',cap=300)
-            command('tiny', python, 'e039_tiny.py', root/'tiny',cap=240)
-            for kind in ('bootstrap','baseline'):
-                command(kind,'/usr/bin/python3','e039_cached.py','--action',kind,'--path',root/kind,cap=900)
-            command('inputs','/usr/bin/python3','e039_phase.py','--config',path,'--check-inputs','--output',gates/'before.json',cap=240)
+            if 'recovery' in c:
+                begin = time.monotonic()
+                observed = source_inputs(cache)
+                python, reused = reused_setup(c, observed)
+                write(gates/'before.json', observed)
+                write(gates/'verified-reuse.json',dict(status='PASS',closed_files=c['recovery']['closed_files'],
+                      prior_source=c['recovery']['source'],original_cap=STOP,checked_runtime=str(python),
+                      exact_old_outputs_preserved=True,elapsed_seconds=time.monotonic()-begin))
+                outcome['stages'].extend(dict(s,reused=True) for s in reused)
+                command('isolated-repair-probe',python,'e039_cached.py','--action','probe',
+                        '--path',cache/'tiny/fixture','--output',root/'gates/isolated-tiny',cap=90)
+            else:
+                command('install', base/'bin/python', 'e033_install.py', '--base',base,'--destination',root/'env',
+                        '--wheel',wheel,'--pysam-wheel',pysam,'--lock',EXP/'runtime-lock.json','--output',gates/'install.json',cap=180)
+                command('runtime', python, 'e035_pool_runtime.py','--base',base,'--reference',ref,
+                        '--candidate-lock',EXP/'runtime-lock.json','--pysam-wheel',pysam,'--output',gates/'runtime.json',cap=300)
+                command('tiny', python, 'e039_tiny.py', root/'tiny',cap=240)
+                for kind in ('bootstrap','baseline'):
+                    command(kind,'/usr/bin/python3','e039_cached.py','--action',kind,'--path',root/kind,cap=900)
+                command('inputs','/usr/bin/python3','e039_phase.py','--config',path,'--check-inputs','--output',gates/'before.json',cap=240)
             before = read(gates/'before.json')
-            publish(dict(root=str(root), source_lock=before['source_lock'],
+            publish(dict(root=str(root), cache=str(cache), source_lock=before['source_lock'],
                          restore_admission=before['restores']),plan)
             if deadline-time.time() < 30*60:
                 raise TimeoutError('Less than the guarded 30-minute science and collection window remains')
@@ -290,6 +337,8 @@ if __name__ == '__main__':
     if a.parent_exit:
         finish(a.config)
     elif a.check_inputs:
-        write(a.output,source_inputs(validate(read(a.config))))
+        c=read(a.config)
+        root=validate(c)
+        write(a.output,source_inputs(Path(c.get('recovery', {}).get('root', root))))
     else:
         sys.exit(run(a.config))

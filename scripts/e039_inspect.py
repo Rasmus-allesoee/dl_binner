@@ -126,8 +126,9 @@ def receive(launch, out):
             if v!=binding(source/member) or v!=dict(bytes=len(exact),sha256=hashlib.sha256(exact).hexdigest()):
                 raise ValueError('Executed scientific source member differs: '+member)
         if done['status']=='SUCCESS':
+            stages=STAGES[:6]+('isolated-repair-probe',)+STAGES[6:] if 'recovery' in ident else STAGES
             if (not done['science_completed'] or parent['numeric_exit_code']!=0
-                    or not parent['systemd_reports_success'] or [s['stage'] for s in done['stages']]!=list(STAGES)
+                    or not parent['systemd_reports_success'] or [s['stage'] for s in done['stages']]!=list(stages)
                     or any(s['actual_exit']['exit_code']!=0 or s['actual_exit']['stop_reason'] is not None for s in done['stages'])
                     or adm['every_member_verified'] is not True):
                 raise ValueError('Exact scientific/collection success differs')
