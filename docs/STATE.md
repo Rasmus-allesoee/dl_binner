@@ -1,6 +1,23 @@
 # Current Research State
 
-## E038 full index and paired pilot verified
+## E038 qualification resumed and full E009 annotation active
+
+Phase `indexed-20261120T092502Z-f2fd878` verified 568 native receipt members
+and reuses the complete index and both matched passes. The repaired native
+reader proved all eight omissions against the original MMseqs2 reducer.
+The 113,326-node native shape and exact reload passed. The complete
+remaining scheduling guard passed at 9.73 hours, with 23.96 hours available
+at the gate. The full E009 annotation stage is rehashing the retained index
+under the matched current-boot watchdog and November 21 10:40 Copenhagen provider
+STOP. At 10:32 Copenhagen it had read 42.08 GB of the 48.33 GB `diffIdx`.
+Full-assembly calls and MAG results are pending. The raw pilot rank output
+compared inconsistent prefixes. A separate exact-byte diagnostic found 5,003 same names among
+6,904 comparable calls after removing only matching rank prefixes.
+[Live receipt](../experiments/E038-indexed-taxonomy/qualified-resume-observed.json),
+[corrected pilot review](../experiments/E038-indexed-taxonomy/pilot-rank-review.json),
+and [next inspection](../experiments/E038-indexed-taxonomy/OPERATIONS.md#exact-following-prompt).
+
+## Historical E038 full-index and paired-pilot closure
 
 Phase `indexed-20261119T224034Z-8e20311` is independently confirmed stopped.
 All nine publisher members and the native index passed. Two matched Metabuli

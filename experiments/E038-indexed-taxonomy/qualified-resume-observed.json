@@ -1,0 +1,411 @@
+{
+  "status": "RUNNING_QUALIFIED_E009_CONTINUATION",
+  "phase": "indexed-20261120T092502Z-f2fd878",
+  "observed": "2026-11-20T10:27:50.163314+01:00",
+  "science_source": "ab0ada4f09f7ee68f63d26d8ef08a4460e6f930b",
+  "operations_source": "f2fd8789ad91e04b30aeefd2fb2a74acd1081790",
+  "allocation_start": "2026-11-20T10:25:02.179000+01:00",
+  "driver_deadline": "2026-11-21T10:25:02.179000+01:00",
+  "provider_STOP": "2026-11-21T10:40:02.179000+01:00",
+  "provider_duration_seconds": 87300,
+  "provider": {
+    "bytes": 33532,
+    "sha256": "53abd806835fc89397ff09dc7f217f28abb933fe5309ddfd935794241cbf4844"
+  },
+  "phase_release": {
+    "config": {
+      "bytes": 10580,
+      "sha256": "bab7c089cf02b60b0e71eda3da85ccdaf3149d287721d436af9635121d947bb4"
+    },
+    "boot_id": "4e77b675-c1c1-4163-a6d5-55cff013c20e",
+    "process": {
+      "pid": 2044,
+      "start_ticks": 5384,
+      "command_sha256": "a2841743bddf51d983c3e526c5b3b7586452280eeadae838990a506bc2e20c6b"
+    },
+    "provider_stop_epoch": 1795254002.179,
+    "provider_seconds": 87300,
+    "provider_status": "RUNNING",
+    "provider_action": "STOP",
+    "provider": {
+      "bytes": 33532,
+      "sha256": "53abd806835fc89397ff09dc7f217f28abb933fe5309ddfd935794241cbf4844"
+    },
+    "source": "f2fd8789ad91e04b30aeefd2fb2a74acd1081790",
+    "supervision": {
+      "bytes": 1254,
+      "sha256": "0662cd3a2da8e7d1e9a146c3342c92ed48df27341af928aaab20a122547453aa"
+    },
+    "epoch": 1795166777.3069613
+  },
+  "current_watchdog": {
+    "boot_id": "4e77b675-c1c1-4163-a6d5-55cff013c20e",
+    "checked_utc": "2026-11-20T09:27:42.357764+00:00",
+    "decision": "workflow alive",
+    "expected_process": {
+      "command_sha256": "a2841743bddf51d983c3e526c5b3b7586452280eeadae838990a506bc2e20c6b",
+      "pid": 2044,
+      "start_ticks": 5384
+    },
+    "observed_process": {
+      "command_sha256": "a2841743bddf51d983c3e526c5b3b7586452280eeadae838990a506bc2e20c6b",
+      "pid": 2044,
+      "start_ticks": 5384
+    },
+    "shutdown": false,
+    "workflow_root": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e038/indexed-20261120T092502Z-f2fd878"
+  },
+  "device_free_bytes": {
+    "source": 28218609664,
+    "task": 191709323264
+  },
+  "passed_and_failed_exits": {
+    "retained-inputs-before.exit.json": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "peak_sampled_rss_bytes": 351748096,
+      "wall_seconds": 6.2085143689999995,
+      "sampled_cpu_seconds": 4.790000000000001
+    },
+    "actual-linux-full-hierarchy-shape.exit.json": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "peak_sampled_rss_bytes": 466026496,
+      "wall_seconds": 10.886148563000006,
+      "sampled_cpu_seconds": 23.560000000000002
+    },
+    "native-metabuli-loader.exit.json": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "peak_sampled_rss_bytes": 70836224,
+      "wall_seconds": 0.48087458899999547,
+      "sampled_cpu_seconds": 0.6200000000000001
+    },
+    "native-runtime.exit.json": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "peak_sampled_rss_bytes": 306667520,
+      "wall_seconds": 31.475732479,
+      "sampled_cpu_seconds": 20.880000000000003
+    },
+    "matched-E037-named-rank-diagnostics.exit.json": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "peak_sampled_rss_bytes": 421539840,
+      "wall_seconds": 3.362739214000001,
+      "sampled_cpu_seconds": 3.7699999999999996
+    },
+    "prepare-plan.exit.json": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "peak_sampled_rss_bytes": 72396800,
+      "wall_seconds": 10.148041895999995,
+      "sampled_cpu_seconds": 3.2500000000000004
+    }
+  },
+  "verified_index_and_pilot_reuse": {
+    "status": "PASS_VERIFIED_READONLY_REUSE",
+    "source_root": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e038/indexed-20261119T224034Z-8e20311",
+    "source_commit": "8e20311aa48ae23078793c19dda6c745250ecea1",
+    "closure": {
+      "bytes": 123950,
+      "sha256": "2d98404bb7b65023b972f317dd4443ad3e86f27256961189f1d1590905119e94"
+    },
+    "native_index": {
+      "bytes": 6342,
+      "sha256": "3d6c0ebc174ca16b4971668012f4691ce26c57292235322291017345ee7efd24"
+    },
+    "pilot": {
+      "bytes": 4227,
+      "sha256": "7fe7c4e13d14d52692f96f12492757f80de223b70cd6df11f56ffedefb4a0069"
+    },
+    "receipt_members": 568,
+    "unpacked_index_rehash_required_by_full_annotation": true,
+    "publisher_payloads_retained_without_recopy": true,
+    "no_acquisition_or_pilot_replay": true
+  },
+  "matched_pilot": {
+    "status": "PASS",
+    "rows": 16384,
+    "strata": {
+      "0": {
+        "rows": 6292,
+        "bp": 2447477,
+        "Metabuli_ranked": 3012,
+        "E037_ranked": 2964,
+        "E037_no_retained_ORF": 7,
+        "disagree": 2309,
+        "Metabuli_lacks_E037_terminal_rank": 655
+      },
+      "500": {
+        "rows": 5822,
+        "bp": 4057035,
+        "Metabuli_ranked": 3013,
+        "E037_ranked": 2850,
+        "E037_no_retained_ORF": 1,
+        "Metabuli_lacks_E037_terminal_rank": 659,
+        "disagree": 2191
+      },
+      "1000": {
+        "rows": 1893,
+        "bp": 2298419,
+        "Metabuli_ranked": 1185,
+        "E037_ranked": 1057,
+        "E037_no_retained_ORF": 0,
+        "disagree": 835,
+        "Metabuli_lacks_E037_terminal_rank": 222
+      },
+      "1500": {
+        "rows": 818,
+        "bp": 1407450,
+        "Metabuli_ranked": 582,
+        "E037_ranked": 533,
+        "E037_no_retained_ORF": 0,
+        "disagree": 441,
+        "Metabuli_lacks_E037_terminal_rank": 92
+      },
+      "2000": {
+        "rows": 1097,
+        "bp": 3223286,
+        "Metabuli_ranked": 904,
+        "E037_ranked": 827,
+        "E037_no_retained_ORF": 0,
+        "Metabuli_lacks_E037_terminal_rank": 120,
+        "disagree": 707
+      },
+      "5000": {
+        "rows": 229,
+        "bp": 1570179,
+        "Metabuli_ranked": 223,
+        "E037_ranked": 219,
+        "E037_no_retained_ORF": 0,
+        "disagree": 206,
+        "Metabuli_lacks_E037_terminal_rank": 13
+      },
+      "10000": {
+        "rows": 207,
+        "bp": 6001340,
+        "Metabuli_ranked": 206,
+        "E037_ranked": 202,
+        "E037_no_retained_ORF": 0,
+        "disagree": 189,
+        "Metabuli_lacks_E037_terminal_rank": 13
+      },
+      "100000": {
+        "rows": 26,
+        "bp": 4641147,
+        "Metabuli_ranked": 26,
+        "E037_ranked": 26,
+        "E037_no_retained_ORF": 0,
+        "disagree": 26
+      }
+    },
+    "old_terminal_rank": {
+      "superkingdom": {
+        "disagree": 791
+      },
+      "phylum": {
+        "disagree": 57
+      },
+      "class": {
+        "disagree": 163
+      },
+      "order": {
+        "disagree": 121
+      },
+      "family": {
+        "disagree": 417
+      },
+      "genus": {
+        "disagree": 1639
+      },
+      "species": {
+        "disagree": 3716
+      }
+    },
+    "E037_sample": {
+      "bytes": 3203719,
+      "sha256": "31afd5118bb9b944d19251258a72d77520a727ae8e266c86f45851639317c456"
+    },
+    "E037_raw": {
+      "bytes": 836334,
+      "sha256": "63883de6d66823fb67a03563dd868b8107575faadf0b274001b285b0925d86fa"
+    },
+    "Metabuli_raw": {
+      "bytes": 802347,
+      "sha256": "c3d7bb28e26fe2a12fe271eb7e77e59a6b226fba1b46f9262c06f05a106742bf"
+    },
+    "same_query_ID_length_DNA_hash_population": true,
+    "E037_raw_queries": 16376,
+    "E037_no_retained_ORF_queries": [
+      "q000011863",
+      "q000016292",
+      "q000024344",
+      "q000080744",
+      "q000105575",
+      "q000128888",
+      "q000132390",
+      "q000144054"
+    ],
+    "E037_completion": {
+      "bytes": 1037,
+      "sha256": "9b6cc8cc4c4761845865854769e0835e386291644790eb707aeb5531b7437493"
+    },
+    "cross_classifier_agreement_only": true,
+    "truth_accessed": false
+  },
+  "measured_full_shape": {
+    "tree": {
+      "bytes": 13376087,
+      "sha256": "20e785377ac27f7d6ba551a918265d2d97c1c1ae6123e9c3b3a7b950ba041bf6"
+    },
+    "nodes": 113326,
+    "largest_sibling_group": 948,
+    "mean_update_seconds": 0.27848659814285626,
+    "threads": 4,
+    "model_reload_exact": true
+  },
+  "full_remaining_schedule": {
+    "status": "PASS",
+    "estimate_seconds": 35018.97340495481,
+    "available_seconds": 86258.8106148243,
+    "query_seconds": 4004.1732357319747,
+    "native_shape_guard_seconds": 5814.800169222839,
+    "cache_group_collection_seconds": 25200,
+    "exact_native_platform": "Linux",
+    "prefit_projection_only": true
+  },
+  "stage": "complete-E009-annotation",
+  "live_logs": {
+    "complete-E009-annotation": "",
+    "actual-linux-full-hierarchy-shape": "\nDLBINNER exit_code=0 stop_reason=None\n"
+  },
+  "cgroup": {
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\nsock_throttled 0\n",
+    "memory.peak": "5767618560\n",
+    "cpu.stat": "usage_usec 66204794\nuser_usec 54534462\nsystem_usec 11670331\nnice_usec 0\ncore_sched.force_idle_usec 0\n"
+  },
+  "full_annotation_as_of_observation": null,
+  "released_science": null,
+  "fit_admission": null,
+  "GCS_status": "e038-candidate/status",
+  "private_archive_prefix": "gs://dl-binner-archive-167650584170/e038/indexed-20261120T092502Z-f2fd878/",
+  "native_root": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e038/indexed-20261120T092502Z-f2fd878",
+  "finance": {
+    "status": "PASS_E038_CREDIT_ONLY",
+    "checked_epoch": 1795166512.1487691,
+    "price_catalog": {
+      "bytes": 9154,
+      "sha256": "8a72c088cd23bea584843690e18860373ab92c82f4b6a1c5321fe6e1b408b522"
+    },
+    "credit_checked_epoch": 1795165694.484397,
+    "welcome_remaining_DKK": 1369.91,
+    "credit_expiry_epoch": 1799708400.0,
+    "billing_display": {
+      "checked": "2026-11-20T10:08:14.484341+01:00",
+      "checked_epoch": 1795165694.484397,
+      "status": "Available",
+      "available": 1369.91,
+      "percent": 69,
+      "expiry": "2027-01-12",
+      "account": "Paid",
+      "scope": "Certain usage; see Free Trial terms",
+      "currency": "DKK",
+      "gross_display": 338,
+      "savings_display": 338,
+      "net_display": 0,
+      "usage_not_realtime": true,
+      "period": "November 1\u201320",
+      "remaining_DKK": 1369.91,
+      "net_DKK": 0
+    },
+    "DKK_per_USD": 6.712250000006942,
+    "delayed_usage_reserve_USD": 35,
+    "protected_existing_reserve_USD": 10,
+    "protected_existing_forecast_USD": 6.441370634975856,
+    "existing_archive_bytes": 84520213815,
+    "retention_end_epoch": 1795647600.0,
+    "storage_tail_epoch": 1796252400.0,
+    "rates_USD": {
+      "cpu": 0.021811589854348182,
+      "memory": 0.0029235299638690013,
+      "ip": 0.004999999999994829,
+      "balanced": 0.09999999999989657,
+      "standard": 0.03999999999995863
+    },
+    "compute_CPU_RAM_IP_per_hour_USD": 0.3665986365223964,
+    "compute_upper_USD": 12.754857399300919,
+    "allocation_limit_seconds": 87300,
+    "prior_allocation_seconds": 37952.748,
+    "original_E038_start_epoch": 1795109357.004,
+    "task_disk_GiB_hour_USD": 0.00013698630136972133,
+    "task_disk_to_active_end_USD": 10.486317121451345,
+    "max_export_USD": 0.4875,
+    "new_archive_to_tail_USD": 0.033630969733524294,
+    "ingress_USD": 0,
+    "operations_reserve_USD": 1,
+    "ceiling_USD": 25,
+    "complete_E038_estimate_USD": 24.76230549048579,
+    "real_money_authorized": false,
+    "no_new_resources": true,
+    "scope": "Existing ordinary Linux E2, IP, SSD/standard PD, same-region standard GCS and bounded outbound return.",
+    "credit_terms": "https://docs.cloud.google.com/free/docs/free-cloud-features",
+    "network_prices": "https://cloud.google.com/vpc/network-pricing",
+    "export_prices": "https://cloud.google.com/storage/pricing",
+    "delayed_usage_not_realtime": true,
+    "measured_invoice": false
+  },
+  "local_evidence": "artifacts/e038-indexed-taxonomy/native-qualified-resume-20261120-r2",
+  "observed_snapshot": {
+    "bytes": 10630,
+    "sha256": "eb38718bcf6556a372ec7110e139b66772c6185f8a9fb04d9f180d51bcd7eb0a"
+  },
+  "science_completed": false,
+  "new_MAG_scores_available": false,
+  "oral": "DEFERRED",
+  "latest_progress": {
+    "observed": "2026-11-20T10:32:23.556329+01:00",
+    "provider_state": "RUNNING",
+    "stage": "complete-E009-annotation",
+    "watchdog": {
+      "boot_id": "4e77b675-c1c1-4163-a6d5-55cff013c20e",
+      "checked_utc": "2026-11-20T09:32:21.322447+00:00",
+      "decision": "workflow alive",
+      "expected_process": {
+        "command_sha256": "a2841743bddf51d983c3e526c5b3b7586452280eeadae838990a506bc2e20c6b",
+        "pid": 2044,
+        "start_ticks": 5384
+      },
+      "observed_process": {
+        "command_sha256": "a2841743bddf51d983c3e526c5b3b7586452280eeadae838990a506bc2e20c6b",
+        "pid": 2044,
+        "start_ticks": 5384
+      },
+      "shutdown": false,
+      "workflow_root": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e038/indexed-20261120T092502Z-f2fd878"
+    },
+    "reference_full_rehash_in_progress": [
+      {
+        "pid": 2314,
+        "member": "diffIdx",
+        "position_bytes": 42082500608,
+        "member_bytes": 48326208228
+      }
+    ],
+    "schedule_gate_unchanged": true,
+    "native_classifier_progress_rows_observed": false,
+    "science_released": false,
+    "fit_admitted": false,
+    "no_cgroup_OOM": true,
+    "source_free_bytes": 28218609664,
+    "task_free_bytes": 191709179904,
+    "snapshot": {
+      "bytes": 10790,
+      "sha256": "af545c3d1793757bb199e1b401dffc7359d50b2f61fcb2d74e8fe4c500ed44a3"
+    },
+    "provider": {
+      "bytes": 33532,
+      "sha256": "53abd806835fc89397ff09dc7f217f28abb933fe5309ddfd935794241cbf4844"
+    }
+  }
+}

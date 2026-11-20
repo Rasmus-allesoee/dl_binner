@@ -521,7 +521,7 @@ Fresh live pricing, exact resource inventory, credit coverage, current-boot
 watchdog and independent provider STOP remain required. Active storage
 review stays November 26 at 00:00 Copenhagen with December 3 automatic tail.
 
-## Exact following prompt
+## Historical qualified-index repair prompt
 
 Continue E038 on the existing VM from the verified stopped qualification
 `indexed-20261119T224034Z-8e20311`. Check the locally tested reducer-axis fix
@@ -534,3 +534,69 @@ scope after proving preserved bytes and full remaining cost and schedule.
 After a verified completed return, evaluate only the new E009 partitions under
 the frozen conservative truth and baseline contracts in the historical
 inspection prompt. Report the exact next step and any real blocker.
+
+## Qualified continuation released, November 20
+
+Source `f2fd878` ran on the existing VM. A local pre-start refusal was
+corrected by checking the repair against approved review commit `81a23a3`,
+which already recorded the two earlier range receipts. That refusal made no
+cloud changes. The current boot passed actual watchdog and provider STOP
+verification. The reused index and both pilot outputs passed the 568-member
+receipt check at their original paths. The historical reducer and query
+lookup proved exactly eight no-retained-ORF rows. The corrected diagnostic
+exited 0. The 113,326-node Linux shape probe passed exact reload and measured
+0.2785 seconds per update. Keep its legacy platform string as captured.
+The enclosing native exit, current boot and Linux schedule record identify
+the actual platform. Estimated remaining guarded work was 9.73 hours, with
+23.96 hours available when full E009 annotation started.
+
+The native comparison reported zero exact strings because the E038 names
+carry rank prefixes such as `d__Bacteria` while the old E037 names are bare.
+The [local recount](pilot-rank-review.json) verifies both retained TSVs and
+native dumps and removes only the matching `d__` through `s__` prefix. It
+finds 5,003 agreements among 6,904 rows with names at the same E037 terminal
+rank, including 1,542 of 1,639 at genus and 2,205 of 3,716 at species.
+Another 1,774 named E037 rows lack that rank in Metabuli. The reference
+release and semantic differences remain. This is a pilot label comparison.
+The raw native diagnostic, annotations and candidate remain unchanged.
+[GTDB taxon naming and history](https://gtdb.ecogenomic.org/faq).
+
+[Current phase evidence](qualified-resume-observed.json) gives the exact
+native source, task root, guest status, private prefix and watched process.
+At 10:32 Copenhagen the admitted annotation process had rehashed 42.08 GB
+of the 48.33 GB `diffIdx` with the watchdog active and zero OOM events.
+The new driver cutoff is November 21 at 10:25:02 Copenhagen and the separate
+provider STOP is 10:40:02. The complete estimate is $24.76 including all six
+closed allocations, reserved new allocation, task disk and bounded returns.
+The November 26 / December 3 retention boundaries remain in force.
+
+## Exact following prompt
+
+Inspect E038 phase `indexed-20261120T092502Z-f2fd878`. Read AGENTS, STATE,
+CLOUD, the E038 design, [verified predecessor](qualified-observed.json) and
+[current native handoff](qualified-resume-observed.json). Confirm actual GCP
+state, `e038-candidate/status`, the phase-specific private return and boot-
+bound watchdog. If the healthy long run is active, check its actual stage
+and latest progress and keep supervision in place.
+
+After independent shutdown, verify actual stage exits, complete stored
+generations, parent, watcher, archive/member/alias integrity and costs under
+the original $25 credit-only scope and November 26 / December 3 boundaries.
+Check available local review headroom before staging and verify every byte
+in bounded slices if necessary. Verify the full native annotation exit, raw
+cache, full E009 contig and ordered depth axes, frozen E031 GLM ancestry,
+absence of truth in training, Linux hierarchy/model reload, and the original
+E032 construction and final seals. Reuse all passed acquisition, pilot and
+scientific stages. Diagnose any still-recoverable blocker with existing
+resources, preserved evidence and a fresh full credit and schedule check.
+
+If the completed comparison is admitted, score only its new pre/post
+partitions with conservative E009 v2, all 156 provided reference targets,
+3.3034% N-quarantine and all DNA populations. Use the frozen E032 GLM-on,
+E031 GLM/E023, original E023 and retained MetaBAT2 summaries. Report weighted
+R95, T90, singleton versus fragmented recovery and lineage/length/annotation
+support and errors. Treat the corrected named-rank pilot as a comparison of
+label strings across releases. Apply the predeclared Oral-transfer criterion,
+recommend the strongest recovery-focused follow-up, update records, check
+and commit with structured what changed and why, and give the short next
+prompt in chat.

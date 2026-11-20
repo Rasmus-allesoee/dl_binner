@@ -1,5 +1,17 @@
 # Google Cloud workspace operations
 
+## E038 verified-index continuation, November 20
+
+The unchanged existing VM started at 10:25:02 Copenhagen with its original
+30, 300 and 512 GiB disks. Native headroom at start was 178.59 GiB on the task
+disk and 26.28 GiB on the source filesystem. The full remaining schedule passed.
+The independent provider STOP is November 21 at 10:40:02 Copenhagen. The verified
+current-boot watcher can stop the VM on actual exit before it. The fresh complete
+gross estimate, including prior allocated time, covered retention and bounded
+export, is $24.76. The phase's maximum additional allocation is priced at $8.89.
+The November 26 active storage review and December 3 soft-deletion tail remain.
+[Native controls, observed stage and cost](../experiments/E038-indexed-taxonomy/qualified-resume-observed.json).
+
 ## E038 index-qualified phase shutdown, November 20
 
 GCP confirms the VM stopped at 08:37:12 Copenhagen. It used 32,197.693

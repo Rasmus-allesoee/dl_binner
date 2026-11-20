@@ -1,0 +1,181 @@
+{
+  "status": "PASS_PREFIX_NORMALIZED_PILOT_NAME_REVIEW",
+  "rows": 16384,
+  "prior_raw": {
+    "bytes": 836334,
+    "sha256": "63883de6d66823fb67a03563dd868b8107575faadf0b274001b285b0925d86fa"
+  },
+  "metabuli_raw": {
+    "bytes": 802347,
+    "sha256": "c3d7bb28e26fe2a12fe271eb7e77e59a6b226fba1b46f9262c06f05a106742bf"
+  },
+  "native_reducer_completion": {
+    "bytes": 1037,
+    "sha256": "9b6cc8cc4c4761845865854769e0835e386291644790eb707aeb5531b7437493"
+  },
+  "E037_original_rows_missing": 8,
+  "E037_original_missing_bp": 3289,
+  "by_old_terminal_rank": {
+    "superkingdom": {
+      "E037_named_terminal": 1252,
+      "Metabuli_lacks_rank": 461,
+      "paired": 791,
+      "paired_bp": 3237240,
+      "literal_agree": 0,
+      "normalized_agree": 654,
+      "normalized_differ": 137
+    },
+    "phylum": {
+      "E037_named_terminal": 87,
+      "paired": 57,
+      "paired_bp": 62939,
+      "literal_agree": 0,
+      "normalized_agree": 30,
+      "normalized_differ": 27,
+      "Metabuli_lacks_rank": 30
+    },
+    "class": {
+      "E037_named_terminal": 205,
+      "paired": 163,
+      "paired_bp": 237293,
+      "literal_agree": 0,
+      "normalized_agree": 100,
+      "normalized_differ": 63,
+      "Metabuli_lacks_rank": 42
+    },
+    "order": {
+      "E037_named_terminal": 139,
+      "paired": 121,
+      "paired_bp": 252120,
+      "literal_agree": 0,
+      "normalized_agree": 104,
+      "normalized_differ": 17,
+      "Metabuli_lacks_rank": 18
+    },
+    "family": {
+      "E037_named_terminal": 453,
+      "paired": 417,
+      "paired_bp": 1063083,
+      "literal_agree": 0,
+      "normalized_agree": 368,
+      "normalized_differ": 49,
+      "Metabuli_lacks_rank": 36
+    },
+    "genus": {
+      "E037_named_terminal": 1696,
+      "paired": 1639,
+      "paired_bp": 5176638,
+      "literal_agree": 0,
+      "normalized_agree": 1542,
+      "normalized_differ": 97,
+      "Metabuli_lacks_rank": 57
+    },
+    "species": {
+      "E037_named_terminal": 4846,
+      "paired": 3716,
+      "paired_bp": 7922153,
+      "literal_agree": 0,
+      "normalized_agree": 2205,
+      "normalized_differ": 1511,
+      "Metabuli_lacks_rank": 1130
+    }
+  },
+  "by_length_lower_bp": {
+    "0": {
+      "rows": 6292,
+      "bp": 2447477,
+      "E037_named_terminal": 2964,
+      "paired": 2309,
+      "paired_bp": 896904,
+      "literal_agree": 0,
+      "normalized_agree": 1653,
+      "normalized_differ": 656,
+      "Metabuli_lacks_rank": 655,
+      "E037_no_retained_ORF": 7
+    },
+    "500": {
+      "rows": 5822,
+      "bp": 4057035,
+      "E037_named_terminal": 2850,
+      "Metabuli_lacks_rank": 659,
+      "paired": 2191,
+      "paired_bp": 1534110,
+      "literal_agree": 0,
+      "normalized_agree": 1545,
+      "normalized_differ": 646,
+      "E037_no_retained_ORF": 1
+    },
+    "1000": {
+      "rows": 1893,
+      "bp": 2298419,
+      "E037_named_terminal": 1057,
+      "paired": 835,
+      "paired_bp": 1020939,
+      "literal_agree": 0,
+      "normalized_agree": 595,
+      "normalized_differ": 240,
+      "Metabuli_lacks_rank": 222
+    },
+    "1500": {
+      "rows": 818,
+      "bp": 1407450,
+      "E037_named_terminal": 533,
+      "paired": 441,
+      "paired_bp": 764547,
+      "literal_agree": 0,
+      "normalized_agree": 313,
+      "normalized_differ": 128,
+      "Metabuli_lacks_rank": 92
+    },
+    "2000": {
+      "rows": 1097,
+      "bp": 3223286,
+      "E037_named_terminal": 827,
+      "Metabuli_lacks_rank": 120,
+      "paired": 707,
+      "paired_bp": 2163618,
+      "literal_agree": 0,
+      "normalized_agree": 552,
+      "normalized_differ": 155
+    },
+    "5000": {
+      "rows": 229,
+      "bp": 1570179,
+      "E037_named_terminal": 219,
+      "paired": 206,
+      "paired_bp": 1421748,
+      "literal_agree": 0,
+      "normalized_agree": 177,
+      "normalized_differ": 29,
+      "Metabuli_lacks_rank": 13
+    },
+    "10000": {
+      "rows": 207,
+      "bp": 6001340,
+      "E037_named_terminal": 202,
+      "paired": 189,
+      "paired_bp": 5508453,
+      "literal_agree": 0,
+      "normalized_agree": 153,
+      "normalized_differ": 36,
+      "Metabuli_lacks_rank": 13
+    },
+    "100000": {
+      "rows": 26,
+      "bp": 4641147,
+      "E037_named_terminal": 26,
+      "paired": 26,
+      "paired_bp": 4641147,
+      "literal_agree": 0,
+      "normalized_agree": 15,
+      "normalized_differ": 11
+    }
+  },
+  "scope": "Name agreement at the E037 terminal rank after removing only its matching rank prefix. Distinct releases and no taxon-ID equivalence.",
+  "truth_accessed": false,
+  "training_or_native_execution_changed": false,
+  "diagnostic_source": {
+    "bytes": 5919,
+    "sha256": "2b39a61d041750fa448236032b0ed0e88c77ea1a261afcc80734febfea056a02"
+  }
+}
