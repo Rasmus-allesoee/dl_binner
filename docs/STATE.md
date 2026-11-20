@@ -1,6 +1,33 @@
 # Current Research State
 
-## E038 qualification resumed and full E009 annotation active
+## E038 completed and reviewed
+
+The [E038 full E009 GLM-on phase](../experiments/E038-indexed-taxonomy/completed-observed.json)
+exited 0 and delivered all evidence. GCP confirms shutdown at 11:24:53
+Copenhagen, November 20. All 13 private generations and every archive
+member/alias verify. Metabuli classification took 9 min 46 s on the retained
+index. Total resumed allocation was 59 min 51 s, about $0.37. Complete E038
+estimated gross is $15.77 through the approved storage boundaries. The stopped
+512 GiB disk costs about $1.68/day. November 26 at 00:00 Copenhagen and the
+December 3 automatic tail remain. See [CLOUD](CLOUD.md).
+
+**E038 post 10.3330% weighted R95 and seven multi-contig T90**, versus matched
+E032 10.1760% and six. Stronger E031/E023 remains 10.5684% and nine. Original
+E023 10.4163% and native MetaBAT2 8.5493% are retained. Frozen disposition is
+**MODIFY, optional research**. The practical gain and stronger anchor gates
+both fail. Keep the indexed evidence and defer Oral transfer. Full 156 target
+denominators, 3.3034% N-quarantine and all DNA remain. [Completed analysis](../experiments/E038-indexed-taxonomy/completed-review.md).
+
+**Next block is common genome-core fragment reassignment with E031 learning
+fixed.** Seven of ten unrecovered E038 targets with enough assembled sequence
+for T90 first fall short at purity, two at assignment and one at bin size.
+Trace retained candidate availability, then prepare a source-blind path to
+reassign eligible fragments and handle mixed bins. Keep one shared constructor
+across the three retained modes. Prepare a separately priced native short-read
+SemiBin2 reference on E009 using the ten BAMs. Oral GLM and the unscored skin/
+read-derived confirmation contracts remain separate. [Exact local preparation prompt](../experiments/E038-indexed-taxonomy/OPERATIONS.md#exact-following-prompt).
+
+## Historical E038 full annotation handoff
 
 Phase `indexed-20261120T092502Z-f2fd878` verified 568 native receipt members
 and reuses the complete index and both matched passes. The repaired native
@@ -13,9 +40,9 @@ STOP. At 10:32 Copenhagen it had read 42.08 GB of the 48.33 GB `diffIdx`.
 Full-assembly calls and MAG results are pending. The raw pilot rank output
 compared inconsistent prefixes. A separate exact-byte diagnostic found 5,003 same names among
 6,904 comparable calls after removing only matching rank prefixes.
-[Live receipt](../experiments/E038-indexed-taxonomy/qualified-resume-observed.json),
+[Historical live receipt](../experiments/E038-indexed-taxonomy/qualified-resume-observed.json),
 [corrected pilot review](../experiments/E038-indexed-taxonomy/pilot-rank-review.json),
-and [next inspection](../experiments/E038-indexed-taxonomy/OPERATIONS.md#exact-following-prompt).
+and [inspection scope](../experiments/E038-indexed-taxonomy/OPERATIONS.md#historical-completed-phase-inspection-prompt).
 
 ## Historical E038 full-index and paired-pilot closure
 

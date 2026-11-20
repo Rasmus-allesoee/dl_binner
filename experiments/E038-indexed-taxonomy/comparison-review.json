@@ -1,0 +1,808 @@
+{
+  "status": "COMPLETED_FROZEN_E009_DIAGNOSTICS",
+  "phase": "indexed-20261120T092502Z-f2fd878",
+  "source": "f2fd8789ad91e04b30aeefd2fb2a74acd1081790",
+  "science": "ab0ada4f09f7ee68f63d26d8ef08a4460e6f930b",
+  "review": {
+    "bytes": 408139,
+    "sha256": "b168b4813261d5e35c0262dee48031e1c7565ff49a4f27c23061a2ed87c045fa"
+  },
+  "frozen_baselines": {
+    "experiments/E032-biological-candidate-selection/comparison-review.json": {
+      "bytes": 45318,
+      "sha256": "2d7c5cf352be28b29a34e4db4cba1cea9fa4192df4c300f895410b2037ec6c9e"
+    },
+    "experiments/E031-bootstrap-preserving-learning/learning-review.json": {
+      "bytes": 84711,
+      "sha256": "603abb01e7d10b4602c068d91a4c1d8afb0efaee0e17aa03f7b19d57e58be5c8"
+    },
+    "experiments/E023-adaptive-density-bins/comparison-review.json": {
+      "bytes": 135634,
+      "sha256": "cb387ada3b948e9d2c2e2c17e0892a20988d33d64eae3f778a72a8970d8744eb"
+    }
+  },
+  "matched_E032": {
+    "summary": {
+      "targets": 156,
+      "reference_bp": 554661890,
+      "bp_weighted_R95": 0.10175990097318567,
+      "macro_R95": 0.11148414369635522,
+      "at_least_50_percent": 19,
+      "at_least_90_percent": 6
+    },
+    "multi_contig_T90": 6,
+    "raw": {
+      "bytes": 415975,
+      "sha256": "c4d9b0757d7df6645738f42172102ea6de1e1f821caf36f78d7dc71d9780407a"
+    }
+  },
+  "stronger_E031_E023": {
+    "weighted_R95": 0.10568366072527535,
+    "T90": 9
+  },
+  "original_E023": {
+    "targets": 156,
+    "macro_R95": 0.11549198423927766,
+    "bp_weighted_R95": 0.1041634228737078,
+    "at_least_50_percent": 19,
+    "at_least_90_percent": 9,
+    "targets_with_any_passing_bin": 24
+  },
+  "retained_MetaBAT2": {
+    "at_least_50_percent": 16,
+    "at_least_90_percent": 5,
+    "bp_weighted_R95": 0.08549276749480661
+  },
+  "arms": {
+    "pre": {
+      "primary": {
+        "targets": 156,
+        "reference_bp": 554661890,
+        "bp_weighted_R95": 0.10245769904977607,
+        "macro_R95": 0.11197087628558415,
+        "at_least_50_percent": 19,
+        "at_least_90_percent": 7
+      },
+      "recovered_bp": 56829381,
+      "bins": 125,
+      "represented_confirmed_bp": 102790342,
+      "represented_reference_fraction": 0.18532072214299777,
+      "assembly_conditional_R95": 0.552866931797931,
+      "targets_with_any_R95": 26,
+      "targets_with_90pct_assembly_support": 17,
+      "singleton_T90": 0,
+      "multi_contig_T90": 7,
+      "singleton_recovered_bp": 0,
+      "multi_contig_recovered_bp": 56829381,
+      "full_DNA": {
+        "contigs": 145702,
+        "bp": 231678157,
+        "populations": {
+          "assigned": {
+            "contigs": 48642,
+            "bp": 173047364
+          },
+          "unassigned": {
+            "contigs": 40399,
+            "bp": 36595339
+          },
+          "excluded": {
+            "contigs": 56661,
+            "bp": 22035454
+          }
+        },
+        "full_DNA_manifest": false
+      },
+      "restricted_B3": {
+        "attributable_bp": 165477813,
+        "precision": 0.6602486671678037,
+        "recall": 0.4740909003048107,
+        "f1": 0.5518945014675993
+      },
+      "length": {
+        "1": {
+          "contigs": 56661,
+          "bp": 22035454,
+          "excluded_contigs": 56661,
+          "excluded_bp": 22035454,
+          "attributable_bp": 19436777,
+          "b3_precision": 0.0,
+          "b3_recall": 0.0
+        },
+        "500": {
+          "contigs": 35898,
+          "bp": 22098500,
+          "unassigned_contigs": 24370,
+          "unassigned_bp": 14834926,
+          "attributable_bp": 19733751,
+          "assigned_contigs": 11528,
+          "assigned_bp": 7263574,
+          "b3_precision_sum": 6229036.625774117,
+          "b3_recall_sum": 2669055.630489709,
+          "b3_precision": 0.31565395883297187,
+          "b3_recall": 0.135253334781092
+        },
+        "1000": {
+          "contigs": 27307,
+          "bp": 40505273,
+          "unassigned_contigs": 7217,
+          "unassigned_bp": 9879148,
+          "attributable_bp": 33785626,
+          "assigned_contigs": 20090,
+          "assigned_bp": 30626125,
+          "b3_precision_sum": 25210580.211524423,
+          "b3_recall_sum": 14047418.002218807,
+          "b3_precision": 0.7461924846834102,
+          "b3_recall": 0.4157809004994848
+        },
+        "768": {
+          "contigs": 16024,
+          "bp": 13986706,
+          "unassigned_contigs": 7964,
+          "unassigned_bp": 6903542,
+          "attributable_bp": 12485834,
+          "assigned_contigs": 8060,
+          "assigned_bp": 7083164,
+          "b3_precision_sum": 6105241.175136288,
+          "b3_recall_sum": 2789298.9250332983,
+          "b3_precision": 0.4889734378285253,
+          "b3_recall": 0.22339708545166453
+        },
+        "2500": {
+          "contigs": 7728,
+          "bp": 32866110,
+          "assigned_contigs": 6952,
+          "assigned_bp": 29852188,
+          "attributable_bp": 21968729,
+          "b3_precision_sum": 18132866.86864439,
+          "b3_recall_sum": 14001015.024967786,
+          "unassigned_contigs": 776,
+          "unassigned_bp": 3013922,
+          "b3_precision": 0.8253944444689718,
+          "b3_recall": 0.6373156601352671
+        },
+        "10000": {
+          "contigs": 2084,
+          "bp": 100186114,
+          "assigned_contigs": 2012,
+          "assigned_bp": 98222313,
+          "attributable_bp": 58067096,
+          "b3_precision_sum": 53578780.59801339,
+          "b3_recall_sum": 44944737.762932,
+          "unassigned_contigs": 72,
+          "unassigned_bp": 1963801,
+          "b3_precision": 0.9227046690610013,
+          "b3_recall": 0.7740138711764061
+        }
+      },
+      "origin_by_status": {
+        "excluded": {
+          "all_bp": 22035454,
+          "bacterial_confirmed_bp": 6490495,
+          "ambiguous_query_bp": 1476971,
+          "nn_quarantined_query_bp": 4987,
+          "unsupported_query_bp": 585103,
+          "eukaryotic_confirmed_bp": 13281397,
+          "viral_confirmed_bp": 196083,
+          "other_confirmed_bp": 418
+        },
+        "unassigned": {
+          "all_bp": 36595339,
+          "eukaryotic_confirmed_bp": 18125090,
+          "ambiguous_query_bp": 2942667,
+          "nn_quarantined_query_bp": 25034,
+          "unsupported_query_bp": 992437,
+          "bacterial_confirmed_bp": 12371410,
+          "viral_confirmed_bp": 1938661,
+          "other_confirmed_bp": 200040
+        },
+        "assigned": {
+          "all_bp": 173047364,
+          "eukaryotic_confirmed_bp": 38848248,
+          "ambiguous_query_bp": 37982993,
+          "nn_quarantined_query_bp": 7623184,
+          "unsupported_query_bp": 1908897,
+          "bacterial_confirmed_bp": 84640735,
+          "viral_confirmed_bp": 1955326,
+          "other_confirmed_bp": 87981
+        }
+      },
+      "clean_marker_by_status": {
+        "no_clean_marker": {
+          "excluded_contigs": 56575,
+          "excluded_bp": 22000890,
+          "unassigned_contigs": 40210,
+          "unassigned_bp": 36420244,
+          "assigned_contigs": 47286,
+          "assigned_bp": 127111985
+        },
+        "clean_marker": {
+          "assigned_contigs": 1356,
+          "assigned_bp": 45935379,
+          "unassigned_contigs": 189,
+          "unassigned_bp": 175095,
+          "excluded_contigs": 86,
+          "excluded_bp": 34564
+        }
+      },
+      "secondary": {
+        "counts": {
+          "threshold_based_MQ": 14,
+          "threshold_based_LQ": 36,
+          "threshold_based_HQ": 9,
+          "high_impurity_or_unresolved": 66
+        },
+        "target_counts": {
+          "threshold_based_LQ": 26,
+          "threshold_based_HQ": 7,
+          "high_impurity_or_unresolved": 49,
+          "threshold_based_MQ": 12
+        },
+        "at_least_200kb_counts": {
+          "threshold_based_MQ": 14,
+          "threshold_based_LQ": 23,
+          "threshold_based_HQ": 9,
+          "high_impurity_or_unresolved": 42
+        },
+        "assigned_bp": 173047364,
+        "query_count": 145702,
+        "primary_rule_changed": false,
+        "rRNA_tRNA_screened": false,
+        "numerical_units": "fractions in [0,1], not percentages",
+        "label": "Secondary sequence-truth threshold-based tiers, not formal MIMAG HQ",
+        "semantics": "full-reference union completeness; 1-confirmed/all-bin purity includes unresolved DNA and is a contamination upper bound; origin oracle is not uniqueness",
+        "thresholds": "HQ completeness>90%, impurity<5%; else MQ completeness>=50%, impurity<10%; else LQ completeness<50%, impurity<10%; else unresolved/high impurity"
+      }
+    },
+    "post": {
+      "primary": {
+        "targets": 156,
+        "reference_bp": 554661890,
+        "bp_weighted_R95": 0.1033297023525449,
+        "macro_R95": 0.11258056179873026,
+        "at_least_50_percent": 19,
+        "at_least_90_percent": 7
+      },
+      "recovered_bp": 57313048,
+      "bins": 125,
+      "represented_confirmed_bp": 102790342,
+      "represented_reference_fraction": 0.18532072214299777,
+      "assembly_conditional_R95": 0.5575723057716843,
+      "targets_with_any_R95": 26,
+      "targets_with_90pct_assembly_support": 17,
+      "singleton_T90": 0,
+      "multi_contig_T90": 7,
+      "singleton_recovered_bp": 0,
+      "multi_contig_recovered_bp": 57313048,
+      "full_DNA": {
+        "contigs": 145702,
+        "bp": 231678157,
+        "populations": {
+          "assigned": {
+            "contigs": 50032,
+            "bp": 174475431
+          },
+          "unassigned": {
+            "contigs": 39009,
+            "bp": 35167272
+          },
+          "excluded": {
+            "contigs": 56661,
+            "bp": 22035454
+          }
+        },
+        "full_DNA_manifest": false
+      },
+      "restricted_B3": {
+        "attributable_bp": 165477813,
+        "precision": 0.6638618889964424,
+        "recall": 0.47837733353564216,
+        "f1": 0.5560594909182994
+      },
+      "length": {
+        "1": {
+          "contigs": 56661,
+          "bp": 22035454,
+          "excluded_contigs": 56661,
+          "excluded_bp": 22035454,
+          "attributable_bp": 19436777,
+          "b3_precision": 0.0,
+          "b3_recall": 0.0
+        },
+        "500": {
+          "contigs": 35898,
+          "bp": 22098500,
+          "unassigned_contigs": 23623,
+          "unassigned_bp": 14379427,
+          "attributable_bp": 19733751,
+          "assigned_contigs": 12275,
+          "assigned_bp": 7719073,
+          "b3_precision_sum": 6439174.402866037,
+          "b3_recall_sum": 2815406.8937154734,
+          "b3_precision": 0.32630260728768884,
+          "b3_recall": 0.14266962696121346
+        },
+        "1000": {
+          "contigs": 27307,
+          "bp": 40505273,
+          "unassigned_contigs": 6853,
+          "unassigned_bp": 9359881,
+          "attributable_bp": 33785626,
+          "assigned_contigs": 20454,
+          "assigned_bp": 31145392,
+          "b3_precision_sum": 25440663.935154058,
+          "b3_recall_sum": 14293822.895923827,
+          "b3_precision": 0.7530025915504439,
+          "b3_recall": 0.4230740876585749
+        },
+        "768": {
+          "contigs": 16024,
+          "bp": 13986706,
+          "unassigned_contigs": 7717,
+          "unassigned_bp": 6689609,
+          "attributable_bp": 12485834,
+          "assigned_contigs": 8307,
+          "assigned_bp": 7297097,
+          "b3_precision_sum": 6191248.704973538,
+          "b3_recall_sum": 2867738.5862693256,
+          "b3_precision": 0.49586184671152433,
+          "b3_recall": 0.2296793779469858
+        },
+        "2500": {
+          "contigs": 7728,
+          "bp": 32866110,
+          "assigned_contigs": 6982,
+          "assigned_bp": 29950550,
+          "attributable_bp": 21968729,
+          "b3_precision_sum": 18150777.97378888,
+          "b3_recall_sum": 14082165.241086986,
+          "unassigned_contigs": 746,
+          "unassigned_bp": 2915560,
+          "b3_precision": 0.8262097444867602,
+          "b3_recall": 0.6410095568608901
+        },
+        "10000": {
+          "contigs": 2084,
+          "bp": 100186114,
+          "assigned_contigs": 2014,
+          "assigned_bp": 98363319,
+          "attributable_bp": 58067096,
+          "b3_precision_sum": 53632548.50839714,
+          "b3_recall_sum": 45101701.32525458,
+          "unassigned_contigs": 70,
+          "unassigned_bp": 1822795,
+          "b3_precision": 0.9236306308205449,
+          "b3_recall": 0.776717012423948
+        }
+      },
+      "origin_by_status": {
+        "excluded": {
+          "all_bp": 22035454,
+          "bacterial_confirmed_bp": 6490495,
+          "ambiguous_query_bp": 1476971,
+          "nn_quarantined_query_bp": 4987,
+          "unsupported_query_bp": 585103,
+          "eukaryotic_confirmed_bp": 13281397,
+          "viral_confirmed_bp": 196083,
+          "other_confirmed_bp": 418
+        },
+        "unassigned": {
+          "all_bp": 35167272,
+          "eukaryotic_confirmed_bp": 18096245,
+          "ambiguous_query_bp": 2382540,
+          "nn_quarantined_query_bp": 21819,
+          "unsupported_query_bp": 951944,
+          "bacterial_confirmed_bp": 11726527,
+          "viral_confirmed_bp": 1788157,
+          "other_confirmed_bp": 200040
+        },
+        "assigned": {
+          "all_bp": 174475431,
+          "eukaryotic_confirmed_bp": 38877093,
+          "ambiguous_query_bp": 38543120,
+          "nn_quarantined_query_bp": 7626399,
+          "unsupported_query_bp": 1949390,
+          "bacterial_confirmed_bp": 85285618,
+          "viral_confirmed_bp": 2105830,
+          "other_confirmed_bp": 87981
+        }
+      },
+      "clean_marker_by_status": {
+        "no_clean_marker": {
+          "excluded_contigs": 56575,
+          "excluded_bp": 22000890,
+          "unassigned_contigs": 38846,
+          "unassigned_bp": 35016068,
+          "assigned_contigs": 48650,
+          "assigned_bp": 128516161
+        },
+        "clean_marker": {
+          "assigned_contigs": 1382,
+          "assigned_bp": 45959270,
+          "unassigned_contigs": 163,
+          "unassigned_bp": 151204,
+          "excluded_contigs": 86,
+          "excluded_bp": 34564
+        }
+      },
+      "secondary": {
+        "counts": {
+          "threshold_based_MQ": 14,
+          "threshold_based_LQ": 36,
+          "threshold_based_HQ": 9,
+          "high_impurity_or_unresolved": 66
+        },
+        "target_counts": {
+          "threshold_based_LQ": 26,
+          "threshold_based_HQ": 7,
+          "high_impurity_or_unresolved": 49,
+          "threshold_based_MQ": 12
+        },
+        "at_least_200kb_counts": {
+          "threshold_based_MQ": 14,
+          "threshold_based_LQ": 23,
+          "threshold_based_HQ": 9,
+          "high_impurity_or_unresolved": 42
+        },
+        "assigned_bp": 174475431,
+        "query_count": 145702,
+        "primary_rule_changed": false,
+        "rRNA_tRNA_screened": false,
+        "numerical_units": "fractions in [0,1], not percentages",
+        "label": "Secondary sequence-truth threshold-based tiers, not formal MIMAG HQ",
+        "semantics": "full-reference union completeness; 1-confirmed/all-bin purity includes unresolved DNA and is a contamination upper bound; origin oracle is not uniqueness",
+        "thresholds": "HQ completeness>90%, impurity<5%; else MQ completeness>=50%, impurity<10%; else LQ completeness<50%, impurity<10%; else unresolved/high impurity"
+      }
+    }
+  },
+  "delta_R95_pp": 0.15698013793592341,
+  "delta_multi_contig_T90": 1,
+  "delta_recovered_bp": 870709,
+  "criteria": {
+    "matches_strong_anchor": false,
+    "no_loss_to_matched_E032": true,
+    "practical_gain": false,
+    "qualify_Oral": false
+  },
+  "disposition": "MODIFY_OPTIONAL_RESEARCH",
+  "annotations": {
+    "all_rows": 145702,
+    "all_bp": 231678157,
+    "by_state": {
+      "classified": {
+        "contigs": 68537,
+        "bp": 163766965
+      },
+      "no_hit": {
+        "contigs": 64830,
+        "bp": 44248923
+      },
+      "root_conflict": {
+        "contigs": 478,
+        "bp": 1271351
+      },
+      "ambiguous_partial": {
+        "contigs": 11857,
+        "bp": 22390918
+      }
+    },
+    "by_length_eligibility_state": {
+      "0/short_or_excluded/classified": {
+        "contigs": 23194,
+        "bp": 9022169
+      },
+      "0/short_or_excluded/no_hit": {
+        "contigs": 29743,
+        "bp": 11585133
+      },
+      "500/eligible/no_hit": {
+        "contigs": 25128,
+        "bp": 17252419
+      },
+      "1000/eligible/classified": {
+        "contigs": 8372,
+        "bp": 10197678
+      },
+      "500/eligible/root_conflict": {
+        "contigs": 130,
+        "bp": 93434
+      },
+      "1000/eligible/no_hit": {
+        "contigs": 6285,
+        "bp": 7532420
+      },
+      "500/eligible/classified": {
+        "contigs": 22678,
+        "bp": 15935115
+      },
+      "1500/eligible/no_hit": {
+        "contigs": 2086,
+        "bp": 3560591
+      },
+      "500/eligible/ambiguous_partial": {
+        "contigs": 3986,
+        "bp": 2804238
+      },
+      "2000/eligible/classified": {
+        "contigs": 6632,
+        "bp": 19842859
+      },
+      "2000/eligible/no_hit": {
+        "contigs": 1554,
+        "bp": 4100897
+      },
+      "1000/eligible/root_conflict": {
+        "contigs": 102,
+        "bp": 125987
+      },
+      "1500/eligible/classified": {
+        "contigs": 4224,
+        "bp": 7280536
+      },
+      "1500/eligible/ambiguous_partial": {
+        "contigs": 805,
+        "bp": 1386752
+      },
+      "0/short_or_excluded/ambiguous_partial": {
+        "contigs": 3650,
+        "bp": 1398775
+      },
+      "2000/eligible/ambiguous_partial": {
+        "contigs": 1239,
+        "bp": 3735528
+      },
+      "10000/eligible/classified": {
+        "contigs": 1573,
+        "bp": 48396914
+      },
+      "1000/eligible/ambiguous_partial": {
+        "contigs": 1647,
+        "bp": 2006603
+      },
+      "5000/eligible/root_conflict": {
+        "contigs": 17,
+        "bp": 115954
+      },
+      "5000/eligible/classified": {
+        "contigs": 1619,
+        "bp": 11036966
+      },
+      "5000/eligible/ambiguous_partial": {
+        "contigs": 279,
+        "bp": 1894635
+      },
+      "1500/eligible/root_conflict": {
+        "contigs": 44,
+        "bp": 75199
+      },
+      "0/short_or_excluded/root_conflict": {
+        "contigs": 74,
+        "bp": 29377
+      },
+      "10000/eligible/ambiguous_partial": {
+        "contigs": 233,
+        "bp": 6436533
+      },
+      "100000/eligible/classified": {
+        "contigs": 245,
+        "bp": 42054728
+      },
+      "5000/eligible/no_hit": {
+        "contigs": 33,
+        "bp": 200169
+      },
+      "100000/eligible/ambiguous_partial": {
+        "contigs": 18,
+        "bp": 2727854
+      },
+      "2000/eligible/root_conflict": {
+        "contigs": 97,
+        "bp": 278609
+      },
+      "10000/eligible/root_conflict": {
+        "contigs": 13,
+        "bp": 435390
+      },
+      "10000/eligible/no_hit": {
+        "contigs": 1,
+        "bp": 17294
+      },
+      "100000/eligible/root_conflict": {
+        "contigs": 1,
+        "bp": 117401
+      }
+    },
+    "by_state_marker_status": {
+      "classified/no_clean_marker/excluded": {
+        "contigs": 23133,
+        "bp": 8998035
+      },
+      "no_hit/no_clean_marker/excluded": {
+        "contigs": 29740,
+        "bp": 11584155
+      },
+      "no_hit/no_clean_marker/unassigned": {
+        "contigs": 18587,
+        "bp": 13574531
+      },
+      "classified/no_clean_marker/unassigned": {
+        "contigs": 16675,
+        "bp": 17570754
+      },
+      "no_hit/no_clean_marker/assigned": {
+        "contigs": 16488,
+        "bp": 19069520
+      },
+      "root_conflict/no_clean_marker/unassigned": {
+        "contigs": 99,
+        "bp": 85728
+      },
+      "ambiguous_partial/no_clean_marker/unassigned": {
+        "contigs": 3485,
+        "bp": 3785055
+      },
+      "classified/no_clean_marker/assigned": {
+        "contigs": 27361,
+        "bp": 95180078
+      },
+      "root_conflict/no_clean_marker/assigned": {
+        "contigs": 300,
+        "bp": 1091718
+      },
+      "ambiguous_partial/no_clean_marker/assigned": {
+        "contigs": 4501,
+        "bp": 13174845
+      },
+      "classified/clean_marker/assigned": {
+        "contigs": 1202,
+        "bp": 41900175
+      },
+      "ambiguous_partial/no_clean_marker/excluded": {
+        "contigs": 3628,
+        "bp": 1389323
+      },
+      "classified/clean_marker/unassigned": {
+        "contigs": 105,
+        "bp": 93789
+      },
+      "ambiguous_partial/clean_marker/assigned": {
+        "contigs": 166,
+        "bp": 3977022
+      },
+      "ambiguous_partial/clean_marker/unassigned": {
+        "contigs": 55,
+        "bp": 55221
+      },
+      "root_conflict/no_clean_marker/excluded": {
+        "contigs": 74,
+        "bp": 29377
+      },
+      "classified/clean_marker/excluded": {
+        "contigs": 61,
+        "bp": 24134
+      },
+      "no_hit/clean_marker/assigned": {
+        "contigs": 10,
+        "bp": 18280
+      },
+      "root_conflict/clean_marker/assigned": {
+        "contigs": 4,
+        "bp": 63793
+      },
+      "ambiguous_partial/clean_marker/excluded": {
+        "contigs": 22,
+        "bp": 9452
+      },
+      "no_hit/clean_marker/unassigned": {
+        "contigs": 2,
+        "bp": 1459
+      },
+      "no_hit/clean_marker/excluded": {
+        "contigs": 3,
+        "bp": 978
+      },
+      "root_conflict/clean_marker/unassigned": {
+        "contigs": 1,
+        "bp": 735
+      }
+    },
+    "deepest_rank_contigs": {
+      "species": 68537,
+      "unresolved": 65308,
+      "genus": 6199,
+      "superkingdom": 2411,
+      "family": 1398,
+      "order": 484,
+      "class": 1041,
+      "phylum": 324
+    },
+    "deepest_rank_bp": {
+      "species": 163766965,
+      "unresolved": 45520274,
+      "genus": 12523252,
+      "superkingdom": 3783874,
+      "family": 2831889,
+      "order": 863458,
+      "class": 1976166,
+      "phylum": 412279
+    },
+    "usable_rows": 53550,
+    "usable_bp": 175736939,
+    "eligible_bp": 209642703,
+    "whole_contig_domain_vs_confirmed_lineage": {
+      "d__Bacteria": {
+        "contigs": 74706,
+        "all_bp": 159802090,
+        "ambiguous_bp": 28266773,
+        "nn_quarantined_bp": 2340080,
+        "unsupported_bp": 2237287,
+        "bacterial_confirmed_bp": 102581559,
+        "eukaryotic_confirmed_bp": 20807909,
+        "viral_confirmed_bp": 3280043,
+        "other_confirmed_bp": 288439
+      },
+      "unresolved": {
+        "contigs": 65308,
+        "all_bp": 45520274,
+        "ambiguous_bp": 670968,
+        "nn_quarantined_bp": 17092,
+        "unsupported_bp": 566155,
+        "eukaryotic_confirmed_bp": 42822777,
+        "bacterial_confirmed_bp": 885929,
+        "viral_confirmed_bp": 557353
+      },
+      "d__Eukaryota": {
+        "contigs": 4860,
+        "all_bp": 24961073,
+        "ambiguous_bp": 13385918,
+        "nn_quarantined_bp": 5161170,
+        "unsupported_bp": 674822,
+        "eukaryotic_confirmed_bp": 5505722,
+        "bacterial_confirmed_bp": 20562,
+        "viral_confirmed_bp": 212879
+      },
+      "d__Archaea": {
+        "contigs": 828,
+        "all_bp": 1394720,
+        "ambiguous_bp": 78972,
+        "nn_quarantined_bp": 134863,
+        "unsupported_bp": 8173,
+        "eukaryotic_confirmed_bp": 1118327,
+        "bacterial_confirmed_bp": 14590,
+        "viral_confirmed_bp": 39795
+      }
+    },
+    "broad_domain_discordant_bp": {
+      "d__Bacteria/eukaryotic": 20807909,
+      "d__Bacteria/viral": 3280043,
+      "d__Archaea/eukaryotic": 1118327,
+      "d__Bacteria/other": 288439,
+      "d__Eukaryota/bacterial": 20562,
+      "d__Eukaryota/viral": 212879,
+      "d__Archaea/bacterial": 14590,
+      "d__Archaea/viral": 39795
+    },
+    "called_genera_with_labelled_target_contigs": 686,
+    "genera_shared_across_multiple_target_origins": 267,
+    "confidence_semantics": "Native best-species DNA score; half for tie-LCA. Not calibrated accuracy.",
+    "scope": "Broad-domain consistency of whole-contig calls against confirmed query bases. No species crosswalk or exhaustive taxonomic accuracy claim. Shared rank is not genome identity."
+  },
+  "targets": {
+    "bytes": 31599,
+    "sha256": "e25a746ac6f5956d68182fe035974e45d7381a19f8b09e1bcd20eb3be7003843"
+  },
+  "T90_support_localization": {
+    "counts": {
+      "assembly_support": 139,
+      "T90": 7,
+      "passes_current_purity": 7,
+      "assigned_support": 2,
+      "passes_current_purity_and_size": 1
+    },
+    "scope": "Reference unions across partitions of the same admitted post assignment. No new bins or scores, and no recovery guarantee for hypothetical clean unions."
+  },
+  "N_quarantine_percent": 3.3034,
+  "denominators_unchanged": true,
+  "truth_used_only_after_native_completion": true,
+  "baseline_fits_or_scores_replayed": false
+}

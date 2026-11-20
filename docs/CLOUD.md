@@ -1,6 +1,31 @@
 # Google Cloud workspace operations
 
-## E038 verified-index continuation, November 20
+## E038 completed and stopped, November 20
+
+The existing VM is `TERMINATED` as of 11:24:53 Copenhagen. The same-boot
+watcher requested shutdown following actual systemd exit 0. Every phase
+exit, scientific stage seal, private generation, regular archive member,
+exact alias and executed source file verifies. Inspection used the delivered
+archive and local files.
+[Completed native closure](../experiments/E038-indexed-taxonomy/completed-observed.json).
+
+The resumed 3,590.858-second allocation prices at $0.37 CPU/RAM/IPv4. All
+E038 VM allocations total 41,543.606 seconds and $4.23. The 325.15 MiB return
+costs up to $0.0382 in export. Including the existing task disk, old-return and
+operations reserves, and archive storage through the approved tail, E038's
+gross upper estimate is **$15.77 of $25**. Available Welcome credit at the
+readback check was DKK 1,361.53 through January 12, 2027. November net displayed
+DKK 0 and can reflect delayed usage. The SKU estimates are separate from billing
+displays. [Verified cost case](../experiments/E038-indexed-taxonomy/completed-cost.json).
+
+The unchanged 30, 300 and 512 GiB disks remain attached. The 512 GiB disk
+costs about **$1.68/day**, about $9.30 from shutdown through the active review.
+The active November 26 00:00 Copenhagen boundary and December 3 automatic
+object tail stand. The local return preserves the compact accepted science.
+Review dependency and recoverability of the task disk's public bulk indices
+and any unique retained work before a separate release decision.
+
+## Historical E038 verified-index continuation, November 20
 
 The unchanged existing VM started at 10:25:02 Copenhagen with its original
 30, 300 and 512 GiB disks. Native headroom at start was 178.59 GiB on the task

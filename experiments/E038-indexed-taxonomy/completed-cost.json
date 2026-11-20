@@ -1,0 +1,53 @@
+{
+  "status": "PASS_ORIGINAL_E038_CREDIT_ONLY",
+  "checked_epoch": 1795177793.287874,
+  "price_catalog": {
+    "bytes": 9154,
+    "sha256": "9fbcaa082a817ee7b0c4eb76eadd51639f093664def04b614d6a7d868e9578b1"
+  },
+  "phase_seconds": 3590.858,
+  "phase_VM_USD": 0.3656676796515387,
+  "total_seconds": 41543.606,
+  "all_E038_VM_USD": 4.230508143284346,
+  "VM_USD_per_hour": 0.3665986365223964,
+  "new_export_bytes": 340944755,
+  "other_E038_live_return_bytes": 23370756,
+  "new_export_USD_upper": 0.038103545643389226,
+  "all_E038_export_USD_with_old_reserve": 0.045603545643389226,
+  "all_E038_archive_to_tail_USD_upper": 0.0031907576098095143,
+  "task_disk_USD_per_day": 1.6832876712311355,
+  "task_disk_through_active_review_USD": 10.486317121451345,
+  "remaining_task_disk_after_stop_USD": 9.299131090402492,
+  "active_review_epoch": 1795647600.0,
+  "automatic_tail_epoch": 1796252400.0,
+  "operations_USD_reserve": 1,
+  "entire_E038_gross_upper_USD": 15.765619567988889,
+  "protected_original_reserve_USD": 10,
+  "delayed_usage_reserve_USD": 35,
+  "local_free_before_bytes": 7238877184,
+  "billing": {
+    "checked": "2026-11-20T13:27:18.392778+01:00",
+    "checked_epoch": 1795177638.392859,
+    "status": "Available",
+    "account": "Paid",
+    "scope": "Certain usage; see Free Trial terms",
+    "available": 1361.53,
+    "percent": 69,
+    "expiry": "2027-01-12",
+    "currency": "DKK",
+    "gross_display": 347,
+    "savings_display": 347,
+    "net_display": 0,
+    "usage_not_realtime": true,
+    "period": "November 1\u201320, 2026"
+  },
+  "rates_USD": {
+    "cpu": 0.021811589854348182,
+    "memory": 0.0029235299638690013,
+    "ip": 0.004999999999994829,
+    "balanced": 0.09999999999989657,
+    "standard": 0.03999999999995863
+  },
+  "no_real_money": true,
+  "invoice": false
+}

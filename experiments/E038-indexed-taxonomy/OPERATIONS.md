@@ -570,7 +570,7 @@ provider STOP is 10:40:02. The complete estimate is $24.76 including all six
 closed allocations, reserved new allocation, task disk and bounded returns.
 The November 26 / December 3 retention boundaries remain in force.
 
-## Exact following prompt
+## Historical completed-phase inspection prompt
 
 Inspect E038 phase `indexed-20261120T092502Z-f2fd878`. Read AGENTS, STATE,
 CLOUD, the E038 design, [verified predecessor](qualified-observed.json) and
@@ -600,3 +600,64 @@ label strings across releases. Apply the predeclared Oral-transfer criterion,
 recommend the strongest recovery-focused follow-up, update records, check
 and commit with structured what changed and why, and give the short next
 prompt in chat.
+
+## Completed phase and next block
+
+Phase `indexed-20261120T092502Z-f2fd878` completed the one frozen E009 GLM-on
+fit and both exports. The numeric parent exit and all 14 actual recorded stages
+are zero. The current-boot watcher requested shutdown, and GCP reports
+`TERMINATED`. The exact 13 GCS generations, 1,625 regular archive members,
+48 aliases and 575 source members verify. Native scientific seals and the
+unchanged E031 ancestry verify before the local evaluation.
+[Closure](completed-observed.json) and [review](completed-review.md).
+
+The resumed allocation costs about $0.37. The complete gross estimate is
+**$15.77** including preexisting E038 allocations, conservative export,
+the $1 operations reserve and the task disk through November 26. The three
+original disks remain attached. Keep the November 26 at 00:00 Copenhagen
+active review and December 3 automatic object tail. The local verified
+return includes the annotation cache, student, graph and partitions.
+Inventory the retained large indices and other original work before
+deciding on the exact 512 GiB disk at the review boundary.
+[Cost receipt](completed-cost.json).
+
+The local review returns **MODIFY, optional research**, with 10.3330% R95 and
+seven multi-contig T90 against E032 10.1760% and six. Strong E031/E023 scored
+10.5684% and nine. Both the stronger-anchor and practical-gain parts of the
+Oral transfer rule fail. Keep the classifier and complete cached calls.
+The next recovery block targets contested fragments in current bins.
+
+## Exact following prompt
+
+Read AGENTS, STATE, CLOUD, D013/D015, the E038 completed review and the
+source-bound E032 standalone-candidate audits. Preserve all E038 evidence
+and frozen stronger baselines. Work on a new descriptive research branch
+without a `codex/` prefix.
+
+Prepare and locally test one common genome-core fragment reassignment
+constructor with E031 learning fixed. First trace the remaining recoverable
+sequence through existing candidates and selected bins to distinguish
+missing candidates, mixed assignments and retention of small pure pieces.
+Use admitted truth for diagnostic attribution only. Freeze a label-free
+proposal based on supported bin cores, reproducible learned/composition
+context, measured depth and reliable cached marker evidence. Let existing
+bins release and competitively reclaim eligible fragments with an explicit
+abstention option. Preserve all DNA, intact bins, original alternatives,
+unknown/non-target populations and whole-parent choices. Test the actual
+reader, assignment, cache/reload and export paths on tiny fixtures,
+including mixed bins, no new evidence and conflicting support.
+
+Prepare one prospective cached comparison under the same E031 modes
+on E009 GLM on/off and Oral measured-depth no-GLM. Reuse E032,
+E031/E023, E023, E038 and MetaBAT2 as retained evidence. Report paired
+multi-contig recovery, full provided denominators, assembly-conditional
+recovery, all length/origin populations and unresolved impurity. Include
+the admission, input/eligibility and cost plan for one native SemiBin2
+reference on the exact E009 assembly and retained ten BAMs. Use the
+source-supported short-read native self-supervised mode and preserve both
+pre/final exports if feasible. Give the separate credit-only execution
+case with actual cache/runtime and disk requirements. Keep skin and
+read-derived confirmation dependencies visible. Scope is local engineering
+and planning. Keep the VM stopped and the November 26 / December 3 storage
+boundaries. Update records, run checks, commit with structured what changed
+and why, and give the short next prompt.

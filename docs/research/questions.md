@@ -1,5 +1,13 @@
 # Questions and Hypotheses
 
+November 20 E038 completes and independently verifies the indexed classifier
+and matched E009 GLM-on test. The optional hierarchy adapter gains 0.1570
+percentage points weighted R95 and one multi-contig T90 to E032. It misses
+the stronger E031/E023 anchor and practical-gain transfer gate. Keep cached
+taxonomy and leave transfer open. Q001 and Q006 now prioritize localizing
+the available E009 genome fragments among mixed, unassigned and small bins,
+then a common fixed-learning reassignment test. [E038 recovery evidence and next decision](../../experiments/E038-indexed-taxonomy/completed-review.md).
+
 November 19 E038 implements and locally tests the indexed taxonomy provider.
 The shared adapter and one matched E009 GLM-on arm are prepared. The taxonomy
 recovery hypothesis remains open pending full-index native feasibility and
@@ -230,8 +238,12 @@ Needed to resolve: connect the target biological use to accessible inputs, recor
 **Which source-informed candidate-generation and biological bin-selection policy
 best converts a common learned representation into reliable fragmented-genome recovery?**
 
-Status: deferred. Opened: 2026-11-04. Owner explicitly requests that this remain
-visible after E032. Related: Q001/Q004; [standalone source audit](../evidence/2026-11-03-depth-and-standalone-candidate-audit.md).
+Status: open. Opened: 2026-11-04. The owner requested this remain visible after
+E032. Related: Q001/Q004. [Standalone source audit](../evidence/2026-11-03-depth-and-standalone-candidate-audit.md).
+
+November 20: [E038](../../experiments/E038-indexed-taxonomy/completed-review.md#next-recovery-decision)
+reopens this as the next block. Restore the candidate and assignment evidence
+and prepare one common genome-core reassignment policy with E031 fixed.
 
 E032's common marker/profile candidate pool is a plausible general standalone
 component, not evidence that its greedy score, candidate set or selection is

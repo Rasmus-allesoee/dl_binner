@@ -1,5 +1,27 @@
 # D015: a coherent prototype upgrade with selective ablations
 
+## November 20 E038 completed and the fragment-recovery priority
+
+Indexed taxonomy is feasible on E009 and has a small measured contribution.
+E038 post weighted R95 is 10.3330% and T90 is seven against matched E032's
+10.1760% and six. It misses the stronger E031/E023 anchor of 10.5684% and nine
+and the practical improvement clause. Keep the optional research path and
+qualified calls. Oral transfer stays deferred. Native MetaBAT2 and original
+E023 benchmarks remain frozen. [Completed review](../../experiments/E038-indexed-taxonomy/completed-review.md).
+
+The next coherent block addresses assignment of fragments already claimed by
+mixed bins. Of 17 targets with sufficient represented sequence, seven recover
+to T90. Seven other targets first lose sufficient support at purity, two at
+assignment and one at bin size. Existing E032 recruitment only adds unassigned
+rows. The next block traces candidate availability and prepares competitive
+reassignment around supported cores, fixed E031 learning and one common
+constructor policy. It includes a plan for one source-pinned native SemiBin2
+reference to help measure extra attainable fragmented recovery. The work
+keeps conservative v2 and separate assembly-conditional recovery, frozen
+Oral truth limitations and unscored confirmation dependencies. This
+mechanism hypothesis needs a prospective comparison.
+[Exact next scope](../../experiments/E038-indexed-taxonomy/OPERATIONS.md#exact-following-prompt).
+
 ## November 20: finish the E009 test from the admitted Metabuli index and pilot
 
 E038's exact-range recovery and native reference validation passed. Metabuli

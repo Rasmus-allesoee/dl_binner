@@ -1,5 +1,17 @@
 # D013: reusable assembly data and comparisons that inform improvements
 
+## November 20 E038 and a stronger same-assembly reference
+
+The E009 comparison now measures the taxonomy contribution and localizes
+recoverable fragments across the actual bin outputs. Preserve the original
+full-reference denominator and report the represented assembly beside it.
+The planned native short-read SemiBin2 reference uses the unchanged E009
+assembly and ten retained BAMs. Its decision value is which fragmented
+targets it can recover at the same conservative purity rule, with native
+eligibility preserved. Keep the new reference's execution separately scoped
+from cached fixed-learning constructor engineering.
+[Results and next comparison plan](../../experiments/E038-indexed-taxonomy/completed-review.md#next-recovery-decision).
+
 ## November 18 supervised continuation
 
 [Native evidence](../../experiments/E037-native-taxonomy/compiler-observed.json)
