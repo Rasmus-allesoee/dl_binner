@@ -10,3 +10,8 @@ fixed. Original candidate/selection/benchmark outputs remain available.
 Native scoring requires independently verified delivery and runs only on the
 new post outputs. Candidate membership and quantitative truth meet only in
 local diagnostics.
+
+[Completed comparison](completed-review.md) · [Verified native completion](completed-native.json) ·
+[Retained entry-point repair and verified reuse](setup-repair.json) ·
+[Native SemiBin2 preparation](semibin-plan.json) and
+[actual BAM availability](semibin-input-observed.json).

@@ -1,5 +1,11 @@
 # Questions and Hypotheses
 
+November 20 E039 tests common fixed-learning genome-core reassignment. Q006
+stays open: recovery improves slightly with unchanged multi-contig T90, and
+a bound on suitable whole candidates locates only part of the missing support.
+Q001 retains a concrete indexed Oral taxonomy transfer and a separate pinned
+SemiBin2 E009 recovery reference. [Results and next decision](../../experiments/E039-genome-core-reassignment/completed-review.md).
+
 November 20 E038 completes and independently verifies the indexed classifier
 and matched E009 GLM-on test. The optional hierarchy adapter gains 0.1570
 percentage points weighted R95 and one multi-contig T90 to E032. It misses

@@ -1,5 +1,25 @@
 # D015: a coherent prototype upgrade with selective ablations
 
+## November 20 E039 tested and one targeted Oral transfer prioritized
+
+The [verified paired review](../../experiments/E039-genome-core-reassignment/completed-review.md)
+keeps the predeclared MODIFY result. Across modes weighted R95 improves only
+0.0127 to 0.0713 percentage points and no multi-contig T90 target is gained.
+Many E009 moves are between bins with the same dominant origin. Releases
+include confirmed sequence of the donor's old dominant origin, so discordant
+profile evidence alone cannot justify claiming that it cleaned contamination.
+Keep E032, E031/E023 and E038 evidence distinct. A grid around the policy has
+lower incremental value than an independent information test or a native
+reference to show attainable recovery on the same assembly.
+
+Qualify the matched indexed Oral transfer next using the retained classifier
+and the fixed existing no-GLM stage. This makes E038 MODIFY a concrete
+research choice. Use actual query/binning shapes and the complete schedule.
+One distinct alternative if taxonomy supplies reliable context yet misses
+recovery is a soft high-confidence incompatibility signal in the common
+constructor. Reference or classifier changes need independent evidence.
+[Prospective execution](../../experiments/E039-genome-core-reassignment/OPERATIONS.md#exact-following-prompt).
+
 ## November 20 E039 construction and a concrete taxonomy-transfer comparison
 
 [E039](../../experiments/E039-genome-core-reassignment/design.md) admits one

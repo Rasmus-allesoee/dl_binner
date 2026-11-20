@@ -44,7 +44,7 @@ same authorization if continued credit/schedule/headroom fit. Verify and reuse
 passed bytes and stages. An interrupted child or incomplete delivery does not
 establish zero recovery or a completed binner comparison.
 
-## Exact following prompt
+## Historical cached inspection prompt
 
 Read the E039 design, protocol, local evidence and operations. Inspect the
 authorized cached E039 phase using its recorded launch and evidence. Verify
@@ -56,3 +56,64 @@ contracts and full denominators. Preserve all older results and journals.
 Report the paired primary and conditional recovery and moved populations.
 Use the prepared SemiBin2 and Oral taxonomy cost cases to choose the next
 development comparison under its own scope.
+
+
+## Verified cached result and scope close
+
+The cached comparison is complete and the existing VM is independently
+`TERMINATED`. The [native closure](completed-native.json),
+[review](completed-review.md) and [failed first attempt](setup-repair.json)
+preserve both allocations, every initial/continued status, original clock
+and archive identities. The 30, 300 and 512 GiB disks remain in their existing
+scope. All three comparison modes passed and the frozen result is MODIFY.
+
+## Exact following prompt
+
+Carry out one source-bound Oral indexed-taxonomy transfer through the existing
+E031 measured-ten-depth/no-GLM mode and matched E032 constructor. Read AGENTS,
+STATE, CLOUD, D013/D015, E037/E038 qualification and completed evidence, and
+the E039 [review and follow-up plans](completed-review.md). Preserve all
+original scientific source snapshots, accepted E009 and Oral artifacts and
+failed journals. Treat this as new development evidence. Keep the original
+E038 E009 criterion and its result.
+
+Prepare and test the unchanged E038 Metabuli annotation and hierarchy adapter
+on the larger native path. Bind the retained publisher index, binary/libraries,
+full opaque Oral FASTA and sample axes, exact real view/crop cache, E031
+checkpoint/pair lineage and E032 matched downstream contract. Use the same
+normalization, confidence semantics and adapter schedule. Keep GLM absent
+throughout the existing Oral mode. Require exact before/after cache evidence,
+all DNA, direct no-call fallback, actual complete stage and delivery proofs.
+Use source-blind native shape/throughput, RSS, disk and return projections
+before releasing a full fit. Preserve raw and normalized annotation outputs
+for a later reliability-led analysis. Reuse all admitted reference bytes and
+the existing VM/disks. Keep reference/benchmark truth out of native science.
+Freeze the Oral paired recovery and practical-effect criteria before outcomes.
+Report the transfer in its measured-depth, no-GLM mode and keep the E009
+main-mode interpretation separate.
+
+If the new phase is authorized and the live Free Trial coverage, complete
+schedule/headroom and retirement check pass, run that one matched transfer on
+the existing E2. The initial scope is $7 incremental gross, 12 hours including
+setup, recovery and delivery, and an independent STOP after 12 hours 15
+minutes, with fresh measurable resource limits. Record a practical complete
+schedule before release. Preserve the November 26 at 00:00 Copenhagen
+active-storage review and December 3 automatic tail. Use verified current-boot
+held-parent supervision, an independent provider STOP and bounded verified
+reuse on recoverable failures. Retain actual usage, both exit signals and
+all bytes, validate the stopped phase before any score. Evaluate only new
+outputs under the admitted Oral provided-origin and known-shared sensitivity
+contracts, all 799 provided denominators and all bin/length/status populations.
+Compare to the retained E032 no-taxonomy output without refitting or scoring
+it again. No new GLM bank or external dataset.
+
+The independently [prepared SemiBin2 E009 reference](semibin-plan.json)
+has its own prospective $3 scope. It can be qualified separately when given
+that scope, with the same verified E009 FASTA and ten native BAMs. Complete
+SHA256 and sorted/decode gates, pinned CPU runtime, actual tiny pre/final
+output checks and native eligibility are required. Keep the relevant
+reference outputs and all-DNA accounting. Do not fold its result into
+the taxonomy treatment or change E039. Reassess 512 GiB disk reuse/closure
+after the next block and before the deadline. Update the exact verified
+outcome, check and commit with structured what changed and why, and provide
+the short following prompt.

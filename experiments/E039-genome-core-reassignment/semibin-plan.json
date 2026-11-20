@@ -1,0 +1,115 @@
+{
+  "status": "PREPARED_PENDING_SEPARATE_NATIVE_QUALIFICATION",
+  "source_commit": "bfce0e6000795bca61e442431e332928d6dae4df",
+  "version": "2.6.1",
+  "release": "https://github.com/BigDataBiology/SemiBin/releases/tag/v2.6.1",
+  "source_members": {
+    "generate_coverage.py": {
+      "bytes": 14432,
+      "sha256": "4c772c36884ec97981282ef708156c4c671be117c0d0c19d3afdc7985563176c"
+    },
+    "cluster.py": {
+      "bytes": 18749,
+      "sha256": "e1e5690d23f23c0ce5fb5875ca5c8d2d1374df1116e7bcc280b2bd4735e95ee0"
+    },
+    "semibin_version.py": {
+      "bytes": 22,
+      "sha256": "23129c2d446d57e9c79446381c284d5eed272c57aebecbf2a259ab0abd53e3be"
+    },
+    "main.py": {
+      "bytes": 82763,
+      "sha256": "6f4d7480ee10f0817a48f72cbac8c9b31b10275227a55e4b8149289feae9ccc7"
+    },
+    "utils.py": {
+      "bytes": 32723,
+      "sha256": "5535bae2c0a3566a896d64bd01ca5732b1862ccd9bca6825b25bc6271fdebf42"
+    }
+  },
+  "official_wheel": {
+    "url": "https://files.pythonhosted.org/packages/ea/4d/3228db417aa2299c5775eb797ebabe61e0c03a2d43ced57c3b54e8d4646c/semibin-2.6.1-py3-none-any.whl",
+    "bytes": 37726923,
+    "sha256": "b6b31a2ab2609209a2b2886c405490487fb054ef60076578f92b48dc8df70dd8"
+  },
+  "python_requirements": [
+    "numpy",
+    "tqdm",
+    "torch>=2.4",
+    "python-igraph",
+    "pandas>=3",
+    "scikit-learn",
+    "requests",
+    "numexpr",
+    "argcomplete",
+    "pytest; extra == \"dev\"",
+    "hypothesis; extra == \"dev\""
+  ],
+  "source_assembly": {
+    "path": "/srv/dl_binner/experiments/e009/data-stage-v1/parts/assembly/megahit/final.contigs.fa",
+    "bytes": 237732361,
+    "sha256": "d8ea66f546d9ae74078fb0db59a96b0521be1c3612dc3923ec16a9d245442f33"
+  },
+  "bam_manifest": {
+    "bytes": 8125,
+    "sha256": "a2bab95e5c0f828f2454f8573309d5c24a8541972db737b8b3d9597795d3d55c"
+  },
+  "ordered_BAM_sample_count": 10,
+  "BAM_bytes": 41105302048,
+  "argv_template": [
+    "/separate-owned-env/bin/SemiBin2",
+    "single_easy_bin",
+    "--input-fasta",
+    "/srv/dl_binner/experiments/e009/data-stage-v1/parts/assembly/megahit/final.contigs.fa",
+    "--input-bam",
+    "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0000/mapping/sample_0000.sorted.bam",
+    "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0002/mapping/sample_0002.sorted.bam",
+    "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0003/mapping/sample_0003.sorted.bam",
+    "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0004/mapping/sample_0004.sorted.bam",
+    "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0006/mapping/sample_0006.sorted.bam",
+    "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0009/mapping/sample_0009.sorted.bam",
+    "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0010/mapping/sample_0010.sorted.bam",
+    "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0011/mapping/sample_0011.sorted.bam",
+    "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0014/mapping/sample_0014.sorted.bam",
+    "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0017/mapping/sample_0017.sorted.bam",
+    "--output",
+    "/fresh-native-output",
+    "--engine",
+    "cpu",
+    "--sequencing-type",
+    "short_read",
+    "--self-supervised",
+    "--processes",
+    "4",
+    "--random-seed",
+    "11",
+    "--write-pre-reclustering-bins",
+    "--orf-finder",
+    "fast-naive"
+  ],
+  "environment_gate": "Linux x86_64 CPU with exact owned Python >=3.11, matching package/dependencies, bedtools, samtools and hmmsearch, isolated freeze, tiny native sorted-BAM and actual pre/final export.",
+  "native_eligibility_scenario": {
+    "length_ratio_1000_to_2500_over_total": 0.17488818766803294,
+    "default_ratio": 0.05,
+    "expected_min_bp": 2500,
+    "expected_length_eligible_contigs": 9812,
+    "expected_length_eligible_bp": 133052224,
+    "actual_emitted_eligibility_pending": true,
+    "native_default_min_bin_bp": 200000
+  },
+  "coverages": "Bedtools -bga, 75 bp trimming of each end, ten parent and supported split-half means; no substitutions.",
+  "complete_full_BAM_rehash_and_decode_before_execution": true,
+  "planned_new_gross_USD": 3,
+  "new_ceiling_requires_own_credit_gate": true,
+  "provider_STOP_seconds": 15300,
+  "scientific_seconds": 14400,
+  "task_scratch_GiB": 20,
+  "reserve_GiB": 25,
+  "new_disks": 0,
+  "compressed_return_GiB": 1,
+  "threads": 4,
+  "sampled_RSS_bytes": 26000000000,
+  "output_dirs": [
+    "output_prerecluster_bins",
+    "output_recluster_bins"
+  ],
+  "remote_setup_and_native_reference_not_executed": true
+}

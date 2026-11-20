@@ -1,0 +1,189 @@
+{
+  "status": "PASS_NATIVE_COMPLETE_ARCHIVE_VERIFIED",
+  "phase": "reassign-20261120T203708Z-302bf7b",
+  "source": "302bf7bec77fcd5c698f770a60ca357ed7d4427d",
+  "original_scientific_source": "4a35fffdecf2bc584537914934fcbb203173da80",
+  "actual_stages": [
+    {
+      "name": "install",
+      "exit": 0,
+      "reused": true,
+      "wall_seconds": 4.247551284000004,
+      "sampled_RSS_bytes": 100159488
+    },
+    {
+      "name": "runtime",
+      "exit": 0,
+      "reused": true,
+      "wall_seconds": 26.443263935000004,
+      "sampled_RSS_bytes": 311185408
+    },
+    {
+      "name": "tiny",
+      "exit": 0,
+      "reused": true,
+      "wall_seconds": 5.706152263999996,
+      "sampled_RSS_bytes": 215126016
+    },
+    {
+      "name": "bootstrap",
+      "exit": 0,
+      "reused": true,
+      "wall_seconds": 30.821843853000004,
+      "sampled_RSS_bytes": 71249920
+    },
+    {
+      "name": "baseline",
+      "exit": 0,
+      "reused": true,
+      "wall_seconds": 5.927805421000002,
+      "sampled_RSS_bytes": 66543616
+    },
+    {
+      "name": "inputs",
+      "exit": 0,
+      "reused": true,
+      "wall_seconds": 22.596167906999995,
+      "sampled_RSS_bytes": 62521344
+    },
+    {
+      "name": "isolated-repair-probe",
+      "exit": 0,
+      "reused": false,
+      "wall_seconds": 8.102747322999988,
+      "sampled_RSS_bytes": 203571200
+    },
+    {
+      "name": "E009-noGLM-select",
+      "exit": 0,
+      "reused": false,
+      "wall_seconds": 13.931598014999992,
+      "sampled_RSS_bytes": 696492032
+    },
+    {
+      "name": "E009-noGLM-audit",
+      "exit": 0,
+      "reused": false,
+      "wall_seconds": 8.288102827000003,
+      "sampled_RSS_bytes": 788660224
+    },
+    {
+      "name": "E009-GLM-select",
+      "exit": 0,
+      "reused": false,
+      "wall_seconds": 13.491324470999984,
+      "sampled_RSS_bytes": 677830656
+    },
+    {
+      "name": "E009-GLM-audit",
+      "exit": 0,
+      "reused": false,
+      "wall_seconds": 8.088292713999977,
+      "sampled_RSS_bytes": 677851136
+    },
+    {
+      "name": "oral-noGLM-select",
+      "exit": 0,
+      "reused": false,
+      "wall_seconds": 107.93437229099999,
+      "sampled_RSS_bytes": 5685194752
+    },
+    {
+      "name": "oral-noGLM-audit",
+      "exit": 0,
+      "reused": false,
+      "wall_seconds": 66.81519498200004,
+      "sampled_RSS_bytes": 5638840320
+    },
+    {
+      "name": "reuse-after",
+      "exit": 0,
+      "reused": false,
+      "wall_seconds": 4.379138019000038,
+      "sampled_RSS_bytes": 63320064
+    },
+    {
+      "name": "collection",
+      "exit": 0,
+      "reused": false,
+      "wall_seconds": null,
+      "sampled_RSS_bytes": null
+    }
+  ],
+  "parent_exit": 0,
+  "watchdog": "2026-11-20T20:44:43.671238+00:00",
+  "provider_status": "TERMINATED",
+  "provider_timestamp_start": "2026-11-20T12:37:29.956-08:00",
+  "provider_timestamp_stop": "2026-11-20T12:46:38.849-08:00",
+  "stop_Copenhagen": "2026-11-20T21:46:38.849000+01:00",
+  "allocated_seconds_by_attempt": [
+    389.6659998893738,
+    548.8929998874664
+  ],
+  "combined_allocated_seconds": 938.5589997768402,
+  "actual_science_wall_seconds": 218.5488853,
+  "actual_science_sampled_cpu_seconds": 238.82,
+  "actual_science_peak_sampled_RSS_bytes": 5685194752,
+  "verified_objects": 9,
+  "regular_members": 698,
+  "exact_aliases": 1,
+  "logical_member_bytes": 346685154,
+  "source_members": 615,
+  "returned_bytes": 111473259,
+  "archive": {
+    "bytes": 111322384,
+    "sha256": "c7aab75fd83ab86c527cc5f1eb7a20239aa934e282450d0ab8d56f08dcd352db"
+  },
+  "native_reuse_proof": {
+    "bytes": 901,
+    "sha256": "63b43c031e3ebdc34c1ef80ee5484549b477dc2713ede0aebd43fe9956d55ae4"
+  },
+  "exact_before_after": {
+    "bytes": 2250,
+    "sha256": "f478271468ec3e6c6b1855afced2a86da2ed49e1a85e0890ba6b8dc79c94069c"
+  },
+  "archives": {
+    "bootstrap": {
+      "bytes": 16069,
+      "sha256": "8c1dc4ef30a151d8a6f7c91efc8f5b7664f742c206cf80bca358c364b312f57f"
+    },
+    "baseline": {
+      "bytes": 2125,
+      "sha256": "49ba413a166746885a357ed0ef2a0d01b378f94798721b63a826467fbf8331f6"
+    }
+  },
+  "mount_samples": {
+    "min_free": 187246104576,
+    "peak_growth": 341372928,
+    "observations": 134
+  },
+  "archive_prefix": "gs://dl-binner-archive-167650584170/e039/reassign-20261120T203708Z-302bf7b/",
+  "stop_verification": {
+    "bytes": 11861,
+    "sha256": "7507b13435246d34a1866de6f3f8e3e77ee4ba4f0d74eb19a52d4e9638b82884"
+  },
+  "failed_attempt_verification": {
+    "bytes": 11374,
+    "sha256": "75322bc1fc157b0e184b12290fba9db0772ac498bd8535c5ff8c61604bf3efac"
+  },
+  "prior_and_recovery_compute_USD_estimate": 0.0955762360038927,
+  "both_exports_USD_estimate": 0.012672029994428157,
+  "both_archive_storage_to_tail_USD_estimate": 0.0008401005763228328,
+  "operations_reserve_USD": 0.35,
+  "protected_storage_USD_estimate": 14.65816623038808,
+  "preflight_incremental_USD_upper": 0.9651552926881521,
+  "actual_incremental_USD_upper_with_allowance": 0.4590883665746437,
+  "forecast_not_invoice": true,
+  "truth_accessed": false,
+  "new_fits": 0,
+  "native_semiBin2_run": false,
+  "Oral_taxonomy_run": false,
+  "retrospective_local_archive_path": "artifacts/e039-fragment-reassignment/native-20261120-r2-closed",
+  "existing_disks_GiB": [
+    30,
+    300,
+    512
+  ],
+  "active_storage": "2026-11-26 00:00 Copenhagen",
+  "automatic_tail": "2026-12-03 00:00 Copenhagen"
+}

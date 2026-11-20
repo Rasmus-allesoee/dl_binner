@@ -1,15 +1,32 @@
 # Google Cloud workspace operations
 
-## E039 cached execution envelope
+## E039 completed and stopped, November 20
 
-One authorized run uses the stopped E2 and existing 30 / 300 / 512 GiB disks,
-with 75 minutes and a 90-minute provider STOP. It reuses same-region admitted
-E031/E032 caches without refitting or copying the input archives onto disk.
-The prospective cost is under $2 incremental, separate from retained storage.
-Fresh Welcome-credit, applicable catalog, storage/headroom and native source
-gates apply. No disk increase or deletion. See the [E039 operations](../experiments/E039-genome-core-reassignment/OPERATIONS.md)
-and the separately priced [reference/transfer plan](../experiments/E039-genome-core-reassignment/separate-comparisons.md).
-November 26 and December 3 remain in effect.
+GCP independently reports `TERMINATED` at 21:46:38.849 Copenhagen. The
+resumed parent exited 0 after all six selection/audit steps, collection,
+readback and the actual watcher stop request. Both archived attempts verify
+against their unique object generations. Success has 698 regular members and
+one exact alias, including 615 executed source files. The first attempt exited
+before reassignment because the standalone worker resolved the checkout
+package. The repair verified the cached runtime and both inputs and retained
+that failure archive. The original schedule covered both allocations.
+
+The two allocations totaled 938.559 seconds, at $0.0956 for CPU/RAM/IPv4.
+Estimated export is $0.0127 for 113.39 MB, with $0.00084 in new archive
+storage through the automatic tail. About **$0.109** in total estimated
+incremental charges, or **$0.459** with the retained operations allowance.
+The observed billed-account display was DKK 0 November net at preflight.
+These allocations and estimated charges are separate from sampled CPU and
+the 21:46 shutdown is independent of the display. New work used no new disk.
+Protected existing storage remains separate at about $14.66 through the
+applicable boundaries. The 512 GiB disk alone is about $1.68/day.
+[Native closure](../experiments/E039-genome-core-reassignment/completed-native.json).
+
+The November 26 at 00:00 Copenhagen active-storage review and December 3
+automatic tail remain. Inventory the unique evidence and decide on the
+retained classifier index before a separate disk release. A possible Oral
+transfer and the E009 native SemiBin2 reference have distinct
+[scopes and prices](../experiments/E039-genome-core-reassignment/separate-comparisons.md).
 
 ## E038 completed and stopped, November 20
 

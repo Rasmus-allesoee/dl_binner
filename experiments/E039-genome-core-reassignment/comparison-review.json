@@ -1,0 +1,344 @@
+{
+  "status": "COMPLETED_REVIEWS",
+  "modes": {
+    "E009-noGLM": {
+      "E032": {
+        "targets": 156,
+        "reference_bp": 554661890,
+        "bp_weighted_R95": 0.10284660444221254,
+        "macro_R95": 0.11241530733811551,
+        "at_least_50_percent": 19,
+        "at_least_90_percent": 7
+      },
+      "E039": {
+        "targets": 156,
+        "reference_bp": 554661890,
+        "bp_weighted_R95": 0.10316952008366755,
+        "macro_R95": 0.11281544727969987,
+        "at_least_50_percent": 19,
+        "at_least_90_percent": 7
+      },
+      "delta_R95_fraction": 0.0003229156414550072,
+      "E032_multi_contig_T90": 7,
+      "E039_multi_contig_T90": 7,
+      "delta_multi_contig_T90": 0,
+      "E039_singleton_T90": 0,
+      "E039_conditional_R95": 0.5567079541383373,
+      "E039_represented_bp": 102790342,
+      "E039_known_shared": null,
+      "DNA_accounting": {
+        "contigs": 145702,
+        "bp": 231678157,
+        "populations": {
+          "assigned": {
+            "contigs": 47673,
+            "bp": 168230138
+          },
+          "unassigned": {
+            "contigs": 41368,
+            "bp": 41412565
+          },
+          "excluded": {
+            "contigs": 56661,
+            "bp": 22035454
+          }
+        },
+        "full_DNA_manifest": false
+      },
+      "protected_anchors": 30177,
+      "proposal_reasons": {
+        "profile_abstention": 3395,
+        "released": 485,
+        "donor_size_or_marker_abstention": 1313,
+        "reassigned": 325,
+        "recruited": 314
+      },
+      "paired_targets": {
+        "gained": 7,
+        "lost": 0,
+        "unchanged": 149,
+        "bp_gained": 179109,
+        "bp_lost": 0
+      },
+      "move_diagnostics": {
+        "moved_population": {
+          "released": {
+            "rows": 485,
+            "bp": 487625,
+            "old_source_only_bp": 463025,
+            "old_destination_only_bp": 0,
+            "same_dominant_origin_bp": 0,
+            "other_confirmed_bp": 8719,
+            "unresolved_bp": 15881,
+            "short_lt_1000_bp": 215608
+          },
+          "reassigned": {
+            "rows": 325,
+            "bp": 473294,
+            "old_source_only_bp": 0,
+            "old_destination_only_bp": 27737,
+            "same_dominant_origin_bp": 416104,
+            "other_confirmed_bp": 4020,
+            "unresolved_bp": 25433,
+            "short_lt_1000_bp": 42048
+          },
+          "recruited": {
+            "rows": 314,
+            "bp": 442025,
+            "old_source_only_bp": 0,
+            "old_destination_only_bp": 409463,
+            "same_dominant_origin_bp": 0,
+            "other_confirmed_bp": 573,
+            "unresolved_bp": 31989,
+            "short_lt_1000_bp": 156698
+          }
+        },
+        "truth_role": "Diagnostic confirmed query bp for E009; provided-origin minus quarantined bp for Oral.",
+        "exact_row_move_accounting": true,
+        "dominant_origins_are_not_genome_membership_truth": true
+      },
+      "complete_review": {
+        "bytes": 209546,
+        "sha256": "14c1d5384deed914986da5a0c6c5e70a14be9a183c2ddc8ed8e527932ee4bdc5"
+      }
+    },
+    "E009-GLM": {
+      "E032": {
+        "targets": 156,
+        "reference_bp": 554661890,
+        "bp_weighted_R95": 0.10175990097318567,
+        "macro_R95": 0.11148414369635522,
+        "at_least_50_percent": 19,
+        "at_least_90_percent": 6
+      },
+      "E039": {
+        "targets": 156,
+        "reference_bp": 554661890,
+        "bp_weighted_R95": 0.10188698379836408,
+        "macro_R95": 0.11158123831754874,
+        "at_least_50_percent": 19,
+        "at_least_90_percent": 6
+      },
+      "delta_R95_fraction": 0.0001270828251784123,
+      "E032_multi_contig_T90": 6,
+      "E039_multi_contig_T90": 6,
+      "delta_multi_contig_T90": 0,
+      "E039_singleton_T90": 0,
+      "E039_conditional_R95": 0.549787323404372,
+      "E039_represented_bp": 102790342,
+      "E039_known_shared": null,
+      "DNA_accounting": {
+        "contigs": 145702,
+        "bp": 231678157,
+        "populations": {
+          "assigned": {
+            "contigs": 53230,
+            "bp": 173241798
+          },
+          "unassigned": {
+            "contigs": 35811,
+            "bp": 36400905
+          },
+          "excluded": {
+            "contigs": 56661,
+            "bp": 22035454
+          }
+        },
+        "full_DNA_manifest": false
+      },
+      "protected_anchors": 37045,
+      "proposal_reasons": {
+        "profile_abstention": 4225,
+        "recruited": 373,
+        "released": 88,
+        "reassigned": 61,
+        "donor_size_or_marker_abstention": 2
+      },
+      "paired_targets": {
+        "gained": 7,
+        "lost": 0,
+        "unchanged": 149,
+        "bp_gained": 70488,
+        "bp_lost": 0
+      },
+      "move_diagnostics": {
+        "moved_population": {
+          "recruited": {
+            "rows": 373,
+            "bp": 424130,
+            "old_source_only_bp": 0,
+            "old_destination_only_bp": 364421,
+            "same_dominant_origin_bp": 0,
+            "other_confirmed_bp": 1286,
+            "unresolved_bp": 58423,
+            "short_lt_1000_bp": 177179
+          },
+          "released": {
+            "rows": 88,
+            "bp": 146616,
+            "old_source_only_bp": 67034,
+            "old_destination_only_bp": 0,
+            "same_dominant_origin_bp": 0,
+            "other_confirmed_bp": 71285,
+            "unresolved_bp": 8297,
+            "short_lt_1000_bp": 46606
+          },
+          "reassigned": {
+            "rows": 61,
+            "bp": 73731,
+            "old_source_only_bp": 0,
+            "old_destination_only_bp": 9542,
+            "same_dominant_origin_bp": 45633,
+            "other_confirmed_bp": 5944,
+            "unresolved_bp": 12612,
+            "short_lt_1000_bp": 24588
+          }
+        },
+        "truth_role": "Diagnostic confirmed query bp for E009; provided-origin minus quarantined bp for Oral.",
+        "exact_row_move_accounting": true,
+        "dominant_origins_are_not_genome_membership_truth": true
+      },
+      "complete_review": {
+        "bytes": 206980,
+        "sha256": "aa4179d9c4e880c6bed6c294feffa701c3184db688337e0ea41f29e1b9d43b69"
+      }
+    },
+    "oral-noGLM": {
+      "E032": {
+        "targets": 799,
+        "reference_bp": 2083072211,
+        "bp_weighted_R95": 0.3437864497535655,
+        "macro_R95": 0.35342722362177414,
+        "at_least_50_percent": 291,
+        "at_least_90_percent": 219
+      },
+      "E039": {
+        "at_least_50_percent": 291,
+        "at_least_90_percent": 219,
+        "bp_weighted_R95": 0.34449934150650524,
+        "macro_R95": 0.3541423714345256,
+        "reference_bp": 2083072211,
+        "targets": 799
+      },
+      "delta_R95_fraction": 0.0007128917529397594,
+      "E032_multi_contig_T90": 57,
+      "E039_multi_contig_T90": 57,
+      "delta_multi_contig_T90": 0,
+      "E039_singleton_T90": 162,
+      "E039_conditional_R95": 0.4297160849570222,
+      "E039_represented_bp": 1669979389,
+      "E039_known_shared": {
+        "at_least_50_percent": 291,
+        "at_least_90_percent": 219,
+        "bp_weighted_R95": 0.34449934150650524,
+        "macro_R95": 0.3541423714345256,
+        "reference_bp": 2083072211,
+        "targets": 799
+      },
+      "DNA_accounting": {
+        "contigs": 1286547,
+        "bp": 1669981123,
+        "populations": {
+          "assigned": {
+            "contigs": 110063,
+            "bp": 1014823757
+          },
+          "unassigned": {
+            "contigs": 398700,
+            "bp": 429003907
+          },
+          "excluded": {
+            "contigs": 777784,
+            "bp": 226153459
+          }
+        },
+        "full_DNA_manifest": false
+      },
+      "protected_anchors": 66229,
+      "proposal_reasons": {
+        "recruited": 1329,
+        "donor_size_or_marker_abstention": 240,
+        "profile_abstention": 5303,
+        "receiver_duplicate_marker_abstention": 188,
+        "reassigned": 33
+      },
+      "paired_targets": {
+        "gained": 34,
+        "lost": 0,
+        "unchanged": 765,
+        "bp_gained": 1485005,
+        "bp_lost": 0
+      },
+      "move_diagnostics": {
+        "moved_population": {
+          "recruited": {
+            "rows": 1329,
+            "bp": 2035882,
+            "old_source_only_bp": 0,
+            "old_destination_only_bp": 1807035,
+            "same_dominant_origin_bp": 0,
+            "other_confirmed_bp": 228847,
+            "unresolved_bp": 0,
+            "short_lt_1000_bp": 233834
+          },
+          "reassigned": {
+            "rows": 33,
+            "bp": 86548,
+            "old_source_only_bp": 0,
+            "old_destination_only_bp": 77903,
+            "same_dominant_origin_bp": 0,
+            "other_confirmed_bp": 8645,
+            "unresolved_bp": 0,
+            "short_lt_1000_bp": 4479
+          }
+        },
+        "truth_role": "Diagnostic confirmed query bp for E009; provided-origin minus quarantined bp for Oral.",
+        "exact_row_move_accounting": true,
+        "dominant_origins_are_not_genome_membership_truth": true
+      },
+      "complete_review": {
+        "bytes": 5408244,
+        "sha256": "b3d63d19575ac210c80259ad2803d7107ecd9d1ec13e32b9e4daab3fd7bd8faa"
+      }
+    }
+  },
+  "frozen_disposition": "MODIFY",
+  "keep_checks": {
+    "no_matched_loss": true,
+    "meets_strong_GLM_anchor": false,
+    "practical_gain": false
+  },
+  "E031_E023_GLM": {
+    "recovered_bp": 58618699,
+    "reference_bp": 554661890,
+    "target_90": 9
+  },
+  "E038_GLM": {
+    "targets": 156,
+    "reference_bp": 554661890,
+    "bp_weighted_R95": 0.1033297023525449,
+    "macro_R95": 0.11258056179873026,
+    "at_least_50_percent": 19,
+    "at_least_90_percent": 7
+  },
+  "E023": {
+    "targets": 156,
+    "macro_R95": 0.11549198423927766,
+    "bp_weighted_R95": 0.1041634228737078,
+    "at_least_50_percent": 19,
+    "at_least_90_percent": 9,
+    "targets_with_any_passing_bin": 24
+  },
+  "MetaBAT2_E009": {
+    "at_least_50_percent": 16,
+    "at_least_90_percent": 5,
+    "bp_weighted_R95": 0.08549276749480661
+  },
+  "targets": {
+    "bytes": 54747,
+    "sha256": "05c5339b97b1b8795998351f66a65cb902075b3a9654654263192a30c4dcbf9e"
+  },
+  "denominators_preserved": true,
+  "E009_N_quarantine_percent": 3.3034,
+  "all_baselines_reused_never_rescored": true
+}

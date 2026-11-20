@@ -1,0 +1,109 @@
+{
+  "status": "PASS",
+  "fasta": {
+    "bytes": 237732361,
+    "sha256": "d8ea66f546d9ae74078fb0db59a96b0521be1c3612dc3923ec16a9d245442f33"
+  },
+  "ordered_bams": [
+    {
+      "sample": "cami3_toy_human_gut_short_read_sample_0",
+      "path": "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0000/mapping/sample_0000.sorted.bam",
+      "bytes": 3781565849,
+      "retained_SHA256": "11bc0c875cbdff23a0a3909a6b4478998dd610c98b45dbe7c6fd135f580fc4a9",
+      "actual_complete_SHA256_checked": false,
+      "quickcheck": 0,
+      "reference_axis_verified": true
+    },
+    {
+      "sample": "cami3_toy_human_gut_short_read_sample_2",
+      "path": "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0002/mapping/sample_0002.sorted.bam",
+      "bytes": 4139872212,
+      "retained_SHA256": "782de3bf3b7b61d6e96d08f4e4cebd1c405f43e1eefdeeb0fb1a2c136e9ad03f",
+      "actual_complete_SHA256_checked": false,
+      "quickcheck": 0,
+      "reference_axis_verified": true
+    },
+    {
+      "sample": "cami3_toy_human_gut_short_read_sample_3",
+      "path": "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0003/mapping/sample_0003.sorted.bam",
+      "bytes": 4096193878,
+      "retained_SHA256": "57238109a0c1920b15c48954bd98c51bf4bae6d28d021baab3857d4c59e887ab",
+      "actual_complete_SHA256_checked": false,
+      "quickcheck": 0,
+      "reference_axis_verified": true
+    },
+    {
+      "sample": "cami3_toy_human_gut_short_read_sample_4",
+      "path": "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0004/mapping/sample_0004.sorted.bam",
+      "bytes": 4233074143,
+      "retained_SHA256": "d1ff473dcc0d047acc81ce16bb0844da0b41d69f9b4f050340f33159b0f5cb88",
+      "actual_complete_SHA256_checked": false,
+      "quickcheck": 0,
+      "reference_axis_verified": true
+    },
+    {
+      "sample": "cami3_toy_human_gut_short_read_sample_6",
+      "path": "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0006/mapping/sample_0006.sorted.bam",
+      "bytes": 4081898122,
+      "retained_SHA256": "66ed3a4c50aff0b3e7b49340747296ada7506f1d89a2fb17d6d3c00804e4f3b3",
+      "actual_complete_SHA256_checked": false,
+      "quickcheck": 0,
+      "reference_axis_verified": true
+    },
+    {
+      "sample": "cami3_toy_human_gut_short_read_sample_9",
+      "path": "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0009/mapping/sample_0009.sorted.bam",
+      "bytes": 4189258550,
+      "retained_SHA256": "e1477de062386c7aa3d6b1fd4900ed8f0d536ae4eba03ab751aeb2fdfb7fc368",
+      "actual_complete_SHA256_checked": false,
+      "quickcheck": 0,
+      "reference_axis_verified": true
+    },
+    {
+      "sample": "cami3_toy_human_gut_short_read_sample_10",
+      "path": "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0010/mapping/sample_0010.sorted.bam",
+      "bytes": 4136949462,
+      "retained_SHA256": "750ea876c0f32a1c704ba0ae21a4404c1d1d4d9e35e9db09a13be12e7408d3d9",
+      "actual_complete_SHA256_checked": false,
+      "quickcheck": 0,
+      "reference_axis_verified": true
+    },
+    {
+      "sample": "cami3_toy_human_gut_short_read_sample_11",
+      "path": "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0011/mapping/sample_0011.sorted.bam",
+      "bytes": 4099177939,
+      "retained_SHA256": "a3164903ce48512727bc1afb6f1e26fb1f87dc2b8ca9f322bd9561c94b2f8f39",
+      "actual_complete_SHA256_checked": false,
+      "quickcheck": 0,
+      "reference_axis_verified": true
+    },
+    {
+      "sample": "cami3_toy_human_gut_short_read_sample_14",
+      "path": "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0014/mapping/sample_0014.sorted.bam",
+      "bytes": 4161072973,
+      "retained_SHA256": "dc52f3a03a935f5dcf2931ec53447ba0412e6990d38cfb849e1e9dd41d585d0e",
+      "actual_complete_SHA256_checked": false,
+      "quickcheck": 0,
+      "reference_axis_verified": true
+    },
+    {
+      "sample": "cami3_toy_human_gut_short_read_sample_17",
+      "path": "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0017/mapping/sample_0017.sorted.bam",
+      "bytes": 4186238920,
+      "retained_SHA256": "0861589ca06c90c7e92148f4c1d475b3c1b45f389c634124e05743e6bd6bd386",
+      "actual_complete_SHA256_checked": false,
+      "quickcheck": 0,
+      "reference_axis_verified": true
+    }
+  ],
+  "contigs": 145702,
+  "sequence_bp": 231678157,
+  "bam_bytes": 41105302048,
+  "samtools": {
+    "bytes": 895984,
+    "sha256": "aa484d95148f4c8ddb6e2031ee2eaec94c69ffff8c13e5f1630c15f5c656cbe2"
+  },
+  "fresh_header_and_size_checks": true,
+  "complete_BAM_rehash": false,
+  "truth_or_binner_run": false
+}

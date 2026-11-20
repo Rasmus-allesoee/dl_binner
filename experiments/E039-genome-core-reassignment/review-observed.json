@@ -1,0 +1,83 @@
+{
+  "status": "PASS_LOCAL_THREE_MODE_EVALUATION",
+  "verified_native": {
+    "bytes": 5343,
+    "sha256": "1724c32a089f079e3bf5426baabae8c3ada400954d963e1ada0461518b6d239c"
+  },
+  "review_outputs": {
+    "E009-noGLM": {
+      "primary": {
+        "bytes": 209546,
+        "sha256": "14c1d5384deed914986da5a0c6c5e70a14be9a183c2ddc8ed8e527932ee4bdc5"
+      },
+      "bin_quality": {
+        "bin-quality-post-conservative_sequence.tsv": {
+          "bytes": 21821,
+          "sha256": "897d0e00a15ff985159f1c720970987952ac25cbc84c25276cdee2617150c476"
+        }
+      }
+    },
+    "E009-GLM": {
+      "primary": {
+        "bytes": 206980,
+        "sha256": "aa4179d9c4e880c6bed6c294feffa701c3184db688337e0ea41f29e1b9d43b69"
+      },
+      "bin_quality": {
+        "bin-quality-post-conservative_sequence.tsv": {
+          "bytes": 20954,
+          "sha256": "48d4806268547a2eea02dddbef84e59290cf46fcdc4a778ffe3b1b9535a8cb4e"
+        }
+      }
+    },
+    "oral-noGLM": {
+      "primary": {
+        "bytes": 5408244,
+        "sha256": "b3d63d19575ac210c80259ad2803d7107ecd9d1ec13e32b9e4daab3fd7bd8faa"
+      },
+      "bin_quality": {
+        "bin-quality-post-known_shared_sensitivity.tsv": {
+          "bytes": 398029,
+          "sha256": "b77132bf9c10f84c18383ae1b67c7e7c3b7edda651c0fccab2add985b064e3c1"
+        },
+        "bin-quality-post-provided_origin.tsv": {
+          "bytes": 398029,
+          "sha256": "b77132bf9c10f84c18383ae1b67c7e7c3b7edda651c0fccab2add985b064e3c1"
+        }
+      }
+    }
+  },
+  "comparison": {
+    "bytes": 10271,
+    "sha256": "101c0258b8fd20a77b3d44f42c23f716ace5c31c6a78bb81f4571c2d628655ce"
+  },
+  "target_rows": {
+    "bytes": 54747,
+    "sha256": "05c5339b97b1b8795998351f66a65cb902075b3a9654654263192a30c4dcbf9e"
+  },
+  "resources": {
+    "bytes": 3292,
+    "sha256": "79cd607a4bfb1ffb878b28ba718cf66fb6a6ebe247ebf3b2fc7417e7219e8e99"
+  },
+  "failed_local_attempts": {
+    "E009-GLM.review.exit.json": {
+      "bytes": 1499,
+      "sha256": "6dbf3c9d48384da218ba9652b8cf898102b080db33b17dbf9a07c2ea999c025f"
+    },
+    "oral-noGLM.review-r2.exit.json": {
+      "bytes": 1471,
+      "sha256": "8fc35bdad03517e5111030f2237d54782b7752ae18a329928965c75806cf1269"
+    }
+  },
+  "retained_oral_primary_exact": {
+    "bytes": 625833,
+    "sha256": "5361ccbc0e342f2eedf8e0c0eebc34c1d65fe9cf1ee76de77c636b04211aaeb3"
+  },
+  "compact_oral_sampled_peak_GB": 1.526878208,
+  "compact_oral_wall_seconds": 72.24566008104011,
+  "minimum_local_available_bytes": 4055216128,
+  "read_scope": "Final E009 and Oral diagnostics. Original E031 evaluator math and complete full-DNA accounting. Only Oral local input/resource adapter changed.",
+  "baselines_rescored": false,
+  "no_fit": true,
+  "native_source_tolerance_unchanged": true,
+  "root": "artifacts/e039-fragment-reassignment/native-20261120-r2-closed"
+}

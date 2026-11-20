@@ -1,22 +1,29 @@
 # Current Research State
 
-## E039 genome-core fragment reassignment
+## E039 completed and reviewed, November 20
 
-The [E039 candidate](../experiments/E039-genome-core-reassignment/design.md)
-uses the same E031 learning, E023/E030 neighborhoods, measured ten-depth and
-physical marker cache in three modes. It starts from E032 post and allows
-a supported change to already claimed DNA. The local trace finds that four
-of 11 E009 GLM-on misses with T90 representation have a suitable individual
-retained candidate before selection. The other seven need evidence beyond any
-single old candidate. Installed-wheel, tiny readers, guard and return checks
-pass. Native comparisons are pending the live admission and held process
-controls in [E039 operations](../experiments/E039-genome-core-reassignment/OPERATIONS.md).
+One common fixed-E031 reassignment policy slightly improves matched E032
+R95 in all modes. E009 GLM off 10.2847% to 10.3170%, GLM on 10.1760% to
+10.1887%, and Oral measured-depth/no-GLM 34.3786% to 34.4499%. Multi-contig
+T90 remains 7, 6 and 57. The original practical-gain and stronger-GLM
+anchor conditions fail. Disposition MODIFY, with the old constructor
+retained for comparison. [Completed diagnostics](../experiments/E039-genome-core-reassignment/completed-review.md).
 
-The separate [comparison plan](../experiments/E039-genome-core-reassignment/separate-comparisons.md)
-prepares native SemiBin2 E009 and a concrete retained-index Oral taxonomy
-transfer. E038 remains MODIFY on its frozen E009 evidence. Oral is an
-exploratory transfer question, with a different mode and a full-schedule
-qualification before a paid run. Keep the November 26 / December 3 boundaries.
+The original standalone launch refused an incorrect module origin before
+assignment. Verified cache/runtime reuse and the corrected entry path complete
+all stages under the original budget. GCP confirms `TERMINATED` at 21:46:38.849
+Copenhagen. Both attempts and exact generations/members verify. New estimated
+cost is $0.109 gross plus optional operations allowance. Existing storage is
+separate. November 26 and December 3 remain. See [CLOUD](CLOUD.md).
+
+Prioritize one source-bound Oral indexed-taxonomy transfer before the 512 GiB
+retention decision. E038's original E009 MODIFY stands independently. Use
+the actual larger view/backend shape to qualify the serial schedule. One
+separately priced SemiBin2 E009 reference is source-pinned and the ten
+sorted BAM headers and sizes passed. The next operation defines cost,
+execution authorization and both scopes.
+[Exact next prompt](../experiments/E039-genome-core-reassignment/OPERATIONS.md#exact-following-prompt),
+[reference and transfer cases](../experiments/E039-genome-core-reassignment/separate-comparisons.md).
 
 ## E038 completed and reviewed
 
