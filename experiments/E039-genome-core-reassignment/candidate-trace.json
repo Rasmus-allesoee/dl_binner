@@ -1,0 +1,377 @@
+{
+  "status": "PASS_DIAGNOSTIC_ONLY",
+  "unit": "E009-GLM",
+  "original_whole_candidates": 4813,
+  "selected_whole": 70,
+  "selected_residual": 59,
+  "truth_for_diagnosis_only": true,
+  "full_targets": 156,
+  "full_reference_bp": 554661890,
+  "size_bp": 200000,
+  "purity": 0.95,
+  "member_bindings": {
+    "membership.npz": {
+      "bytes": 1259330,
+      "sha256": "b6fddd695894ccec46d8dbec47f4544e0f8d08016c804d883e12c44e06787d16"
+    },
+    "candidates.json": {
+      "bytes": 1525493,
+      "sha256": "d84ae8f0aa6fdfa676bf288a4d32816e9d6dc60f527547a9997fc99e7f28cb1e"
+    },
+    "choices.json": {
+      "bytes": 1086609,
+      "sha256": "453e37b278ea52100709cd3ad27fabe83587aace163560632c7b38a0177af047"
+    },
+    "pre-partition.json": {
+      "bytes": 9111428,
+      "sha256": "714530574b45a25703101a256f822b06407df43bca62f3791e30b6da5c3314df"
+    },
+    "post-partition.json": {
+      "bytes": 9088580,
+      "sha256": "2684c6c39e990bd97c457fa9839d2024e3e35a52f083e980e11e4d03ce5e37c8"
+    }
+  },
+  "note": "Best retained complete candidate is a diagnostic upper bound on this pool; never used to pick bins.",
+  "represented_T90": [
+    {
+      "genome": "ASV150.14",
+      "full_reference_bp": 6474050,
+      "represented_bp": 6143984,
+      "best_whole": {
+        "bp": 5522960,
+        "key": "E023:95295",
+        "purity": 0.9895709153572839
+      },
+      "selected_pre": {
+        "bp": 5522960,
+        "key": "bin_000047",
+        "purity": 0.9895709153572839
+      },
+      "selected_post": {
+        "bp": 5522960,
+        "key": "bin_000047",
+        "purity": 0.9895709153572839
+      }
+    },
+    {
+      "genome": "ASV266.11",
+      "full_reference_bp": 2042984,
+      "represented_bp": 2028438,
+      "best_whole": {
+        "bp": 2014522,
+        "key": "E023:96553",
+        "purity": 0.9963887853645468
+      },
+      "selected_pre": {
+        "bp": 1843091,
+        "key": "bin_000097",
+        "purity": 0.9962161388190225
+      },
+      "selected_post": {
+        "bp": 1843091,
+        "key": "bin_000097",
+        "purity": 0.9962161388190225
+      }
+    },
+    {
+      "genome": "ASV284.4",
+      "full_reference_bp": 2262214,
+      "represented_bp": 2139914,
+      "best_whole": {
+        "bp": 2044864,
+        "key": "E030-post:bin:12",
+        "purity": 0.9539897183936669
+      },
+      "selected_pre": {
+        "bp": 1986839,
+        "key": "bin_000026",
+        "purity": 0.9551835993252887
+      },
+      "selected_post": {
+        "bp": 1986839,
+        "key": "bin_000026",
+        "purity": 0.9551835993252887
+      }
+    },
+    {
+      "genome": "ASV300.2",
+      "full_reference_bp": 3107801,
+      "represented_bp": 3007225,
+      "best_whole": {
+        "bp": 2854655,
+        "key": "E023:102370",
+        "purity": 0.9819806599588016
+      },
+      "selected_pre": {
+        "bp": 2854655,
+        "key": "bin_000029",
+        "purity": 0.9819806599588016
+      },
+      "selected_post": {
+        "bp": 2854655,
+        "key": "bin_000029",
+        "purity": 0.9819806599588016
+      }
+    },
+    {
+      "genome": "ASV300.8",
+      "full_reference_bp": 3460293,
+      "represented_bp": 3361302,
+      "best_whole": {
+        "bp": 3305159,
+        "key": "E030-post:bin:9",
+        "purity": 0.9655056047081231
+      },
+      "selected_pre": {
+        "bp": 3278130,
+        "key": "bin_000019",
+        "purity": 0.9758784524308745
+      },
+      "selected_post": {
+        "bp": 3278130,
+        "key": "bin_000019",
+        "purity": 0.9758784524308745
+      }
+    },
+    {
+      "genome": "ASV337.1",
+      "full_reference_bp": 3164285,
+      "represented_bp": 2911965,
+      "best_whole": {
+        "bp": 2527627,
+        "key": "E023:132289",
+        "purity": 0.9911217160644856
+      },
+      "selected_pre": {
+        "bp": 2527627,
+        "key": "bin_000036",
+        "purity": 0.9911217160644856
+      },
+      "selected_post": {
+        "bp": 2563080,
+        "key": "bin_000036",
+        "purity": 0.9893661407739456
+      }
+    },
+    {
+      "genome": "ASV387.0",
+      "full_reference_bp": 3067081,
+      "represented_bp": 3023435,
+      "best_whole": {
+        "bp": 2748385,
+        "key": "E023:132002",
+        "purity": 0.9984197766118951
+      },
+      "selected_pre": {
+        "bp": 2190669,
+        "key": "bin_000086",
+        "purity": 0.9997655166184394
+      },
+      "selected_post": {
+        "bp": 2190669,
+        "key": "bin_000086",
+        "purity": 0.9997655166184394
+      }
+    },
+    {
+      "genome": "ASV399.6",
+      "full_reference_bp": 3159004,
+      "represented_bp": 3106904,
+      "best_whole": {
+        "bp": 2933566,
+        "key": "E023:162345",
+        "purity": 0.9974476007344985
+      },
+      "selected_pre": {
+        "bp": 2251927,
+        "key": "bin_000043",
+        "purity": 0.9991167761976506
+      },
+      "selected_post": {
+        "bp": 2251927,
+        "key": "bin_000043",
+        "purity": 0.9991167761976506
+      }
+    },
+    {
+      "genome": "ASV406.4",
+      "full_reference_bp": 3405233,
+      "represented_bp": 3244813,
+      "best_whole": {
+        "bp": 3084609,
+        "key": "E023:128990",
+        "purity": 0.9883195746449132
+      },
+      "selected_pre": {
+        "bp": 2560448,
+        "key": "bin_000075",
+        "purity": 0.9989401709535067
+      },
+      "selected_post": {
+        "bp": 2560448,
+        "key": "bin_000075",
+        "purity": 0.9989401709535067
+      }
+    },
+    {
+      "genome": "ASV426.8",
+      "full_reference_bp": 2846531,
+      "represented_bp": 2778749,
+      "best_whole": {
+        "bp": 2317928,
+        "key": "E023:108338",
+        "purity": 0.9979844026754742
+      },
+      "selected_pre": {
+        "bp": 2006728,
+        "key": "bin_000087",
+        "purity": 0.9979120061139164
+      },
+      "selected_post": {
+        "bp": 2006728,
+        "key": "bin_000087",
+        "purity": 0.9979120061139164
+      }
+    },
+    {
+      "genome": "ASV436.0",
+      "full_reference_bp": 3794810,
+      "represented_bp": 3785853,
+      "best_whole": {
+        "bp": 3683814,
+        "key": "E023:140837",
+        "purity": 0.9999557666214383
+      },
+      "selected_pre": {
+        "bp": 3683814,
+        "key": "bin_000071",
+        "purity": 0.9999557666214383
+      },
+      "selected_post": {
+        "bp": 3683814,
+        "key": "bin_000071",
+        "purity": 0.9999557666214383
+      }
+    },
+    {
+      "genome": "ASV456.0",
+      "full_reference_bp": 3549767,
+      "represented_bp": 3322985,
+      "best_whole": {
+        "bp": 3109449,
+        "key": "E023:105413",
+        "purity": 0.9813014531411524
+      },
+      "selected_pre": {
+        "bp": 3109449,
+        "key": "bin_000044",
+        "purity": 0.9813014531411524
+      },
+      "selected_post": {
+        "bp": 3109449,
+        "key": "bin_000044",
+        "purity": 0.9813014531411524
+      }
+    },
+    {
+      "genome": "ASV470.1",
+      "full_reference_bp": 3320462,
+      "represented_bp": 3154135,
+      "best_whole": {
+        "bp": 2878804,
+        "key": "E023:131457",
+        "purity": 0.9833293327177145
+      },
+      "selected_pre": {
+        "bp": 2750876,
+        "key": "bin_000034",
+        "purity": 0.9818915725795706
+      },
+      "selected_post": {
+        "bp": 2750876,
+        "key": "bin_000034",
+        "purity": 0.9818915725795706
+      }
+    },
+    {
+      "genome": "ASV484.0",
+      "full_reference_bp": 2957579,
+      "represented_bp": 2880692,
+      "best_whole": {
+        "bp": 2785868,
+        "key": "E023:119707",
+        "purity": 0.9912123277594208
+      },
+      "selected_pre": {
+        "bp": 2785868,
+        "key": "bin_000010",
+        "purity": 0.9912123277594208
+      },
+      "selected_post": {
+        "bp": 2785868,
+        "key": "bin_000010",
+        "purity": 0.9912123277594208
+      }
+    },
+    {
+      "genome": "ASV551.0",
+      "full_reference_bp": 2318719,
+      "represented_bp": 2286329,
+      "best_whole": {
+        "bp": 2177993,
+        "key": "E023:100212",
+        "purity": 0.9901823033669621
+      },
+      "selected_pre": {
+        "bp": 2008738,
+        "key": "bin_000054",
+        "purity": 0.9998817013924441
+      },
+      "selected_post": {
+        "bp": 2008738,
+        "key": "bin_000054",
+        "purity": 0.9998817013924441
+      }
+    },
+    {
+      "genome": "ASV579.0",
+      "full_reference_bp": 2345971,
+      "represented_bp": 2126793,
+      "best_whole": {
+        "bp": 2079526,
+        "key": "E023:170947",
+        "purity": 0.9743423322037739
+      },
+      "selected_pre": {
+        "bp": 1986691,
+        "key": "bin_000045",
+        "purity": 0.9877350340067088
+      },
+      "selected_post": {
+        "bp": 1986691,
+        "key": "bin_000045",
+        "purity": 0.9877350340067088
+      }
+    },
+    {
+      "genome": "ASV73.2",
+      "full_reference_bp": 2527722,
+      "represented_bp": 2521728,
+      "best_whole": {
+        "bp": 2520287,
+        "key": "E023:160685",
+        "purity": 0.9998945332541408
+      },
+      "selected_pre": {
+        "bp": 2366632,
+        "key": "bin_000085",
+        "purity": 1.0
+      },
+      "selected_post": {
+        "bp": 2366632,
+        "key": "bin_000085",
+        "purity": 1.0
+      }
+    }
+  ]
+}

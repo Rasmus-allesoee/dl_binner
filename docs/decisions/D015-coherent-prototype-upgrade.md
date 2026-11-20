@@ -1,5 +1,28 @@
 # D015: a coherent prototype upgrade with selective ablations
 
+## November 20 E039 construction and a concrete taxonomy-transfer comparison
+
+[E039](../../experiments/E039-genome-core-reassignment/design.md) admits one
+competitive reassignment pass using the exact E031/E032 data. Fixed bin cores
+depend on supported shared neighborhoods. Each eligible row can stay, move,
+join or abstain using composition and measured mean-depth profiles and a
+physical marker guard. Original bins and alternative partitions remain. Four
+of 11 E009 GLM-on T90 misses with adequate representation have an existing
+strong candidate. Seven require more than any individual old candidate. The
+same rule is prospectively frozen in all three modes with no truth-selected
+routing. SemiBin2 is prepared separately on the same E009 BAMs.
+
+The owner's Oral concern changes the follow-up. E038's scoped E009 conclusion
+is preserved, and one unchanged matched Oral transfer remains a concrete
+experiment before the index-disk decision. Measured E009 throughput gives a
+70–86 minute Oral classification scenario. The view adapter and exact
+discovery may take longer than classification. Qualify the complete Oral
+shape and schedule separately; a successful run could justify a shared
+optional modality even though E038 missed the stronger E009 anchor. If
+transfer suggests the labels are informative but hard to use, prioritize one
+reliability-led conflict policy over a classifier/rank grid.
+[Separate proposals and bounds](../../experiments/E039-genome-core-reassignment/separate-comparisons.md).
+
 ## November 20 E038 completed and the fragment-recovery priority
 
 Indexed taxonomy is feasible on E009 and has a small measured contribution.

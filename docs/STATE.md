@@ -1,5 +1,23 @@
 # Current Research State
 
+## E039 genome-core fragment reassignment
+
+The [E039 candidate](../experiments/E039-genome-core-reassignment/design.md)
+uses the same E031 learning, E023/E030 neighborhoods, measured ten-depth and
+physical marker cache in three modes. It starts from E032 post and allows
+a supported change to already claimed DNA. The local trace finds that four
+of 11 E009 GLM-on misses with T90 representation have a suitable individual
+retained candidate before selection. The other seven need evidence beyond any
+single old candidate. Installed-wheel, tiny readers, guard and return checks
+pass. Native comparisons are pending the live admission and held process
+controls in [E039 operations](../experiments/E039-genome-core-reassignment/OPERATIONS.md).
+
+The separate [comparison plan](../experiments/E039-genome-core-reassignment/separate-comparisons.md)
+prepares native SemiBin2 E009 and a concrete retained-index Oral taxonomy
+transfer. E038 remains MODIFY on its frozen E009 evidence. Oral is an
+exploratory transfer question, with a different mode and a full-schedule
+qualification before a paid run. Keep the November 26 / December 3 boundaries.
+
 ## E038 completed and reviewed
 
 The [E038 full E009 GLM-on phase](../experiments/E038-indexed-taxonomy/completed-observed.json)

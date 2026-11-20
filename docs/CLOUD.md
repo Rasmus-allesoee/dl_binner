@@ -1,5 +1,16 @@
 # Google Cloud workspace operations
 
+## E039 cached execution envelope
+
+One authorized run uses the stopped E2 and existing 30 / 300 / 512 GiB disks,
+with 75 minutes and a 90-minute provider STOP. It reuses same-region admitted
+E031/E032 caches without refitting or copying the input archives onto disk.
+The prospective cost is under $2 incremental, separate from retained storage.
+Fresh Welcome-credit, applicable catalog, storage/headroom and native source
+gates apply. No disk increase or deletion. See the [E039 operations](../experiments/E039-genome-core-reassignment/OPERATIONS.md)
+and the separately priced [reference/transfer plan](../experiments/E039-genome-core-reassignment/separate-comparisons.md).
+November 26 and December 3 remain in effect.
+
 ## E038 completed and stopped, November 20
 
 The existing VM is `TERMINATED` as of 11:24:53 Copenhagen. The same-boot

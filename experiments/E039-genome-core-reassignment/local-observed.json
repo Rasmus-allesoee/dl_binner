@@ -1,0 +1,79 @@
+{
+  "status": "PASS_LOCAL_PREPARED_LINUX_PENDING",
+  "wheel": {
+    "bytes": 294910,
+    "sha256": "d8ccbf3785f4703f9c5543d7ace8f8b9748d692f73e733f564692a00cea1743d"
+  },
+  "tiny_native_readers": {
+    "rows": 66,
+    "bp": 128640,
+    "eligible": 64,
+    "samples": [
+      "sample-0",
+      "sample-1",
+      "sample-2",
+      "sample-3",
+      "sample-4",
+      "sample-5",
+      "sample-6",
+      "sample-7",
+      "sample-8",
+      "sample-9"
+    ]
+  },
+  "tiny_alias_count": 1,
+  "tiny_archive": {
+    "bytes": 5831,
+    "sha256": "7f8371a3abc2a3c60b3dce3a03b4561791f61a7a9b7525f42e52aa7e36027dfd"
+  },
+  "exact_materialization_projection": {
+    "bootstrap": {
+      "physical_members": 85,
+      "bytes": 2754535940,
+      "inventory": {
+        "bytes": 432412,
+        "sha256": "4938fa080d1e5be90e59ce1068a5a5a3f580369fa672e4d186cc573a4ee80eef"
+      }
+    },
+    "baseline": {
+      "physical_members": 9,
+      "bytes": 359311961,
+      "inventory": {
+        "bytes": 98445,
+        "sha256": "4ddf7ce1ee3e2f22cf91c9871b403273bf37ecb0d2d17f726f72ed47cb090635"
+      }
+    }
+  },
+  "new_community_outputs": false,
+  "passed_logs": {
+    "unit-third.log": {
+      "bytes": 583,
+      "sha256": "a7103e4d18b49ef8a92b940c81cfd08f4c4b7baedf8bb9bf99c53ba734de124e"
+    },
+    "tiny-final.log": {
+      "bytes": 3434,
+      "sha256": "e782e812cfdd95929f0fa2a9fde6c136f962eda2de5550217c9da9b222bb1e59"
+    },
+    "launcher-tests.log": {
+      "bytes": 336,
+      "sha256": "6d4159caf77ac01ce2764a4ffb409fd86a28ba83f92ea648f58d3a21b65b79bc"
+    }
+  },
+  "retained_failure_logs": {
+    "unit-first.log": {
+      "bytes": 1390,
+      "sha256": "7a0cff3052bfdc5027d2258005aafe328921e13797d41a778633dd0a5b987c52"
+    },
+    "unit-second.log": {
+      "bytes": 1390,
+      "sha256": "faf08289eed03d7a5ffb9ef24fff2760f6a250a92d6480ee9b8df94f11411f3f"
+    },
+    "tiny-first.log": {
+      "bytes": 497,
+      "sha256": "66ef165fde9855d25b4d9915d3d7b785a5419b070e8d225e1d99ecc932c12ace"
+    }
+  },
+  "local_failures": "Initial test fixture landed on calibration boundary; original policy stayed fixed. Tiny preimport now owns the installed wheel despite legacy source path insertion.",
+  "paths": "artifacts/e039-fragment-reassignment/preparation",
+  "native_reference_availability": "Ten historical native BAM bindings; fresh native header/EOF gate can run separately within the cached boot. No SemiBin2 runtime or fit executed."
+}

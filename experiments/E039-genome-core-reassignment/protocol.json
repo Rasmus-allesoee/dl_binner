@@ -1,0 +1,16 @@
+{
+  "scientific_parent": "536cf3974e8ec5432d6c6c5b83a5a13730b54db2",
+  "modes": ["E009-noGLM", "E009-GLM", "oral-noGLM"],
+  "treatment": "one source-blind genome-core reassignment pass from the respective E032 post partition",
+  "original_learning": "E031 exact native embeddings",
+  "native_threads": 4,
+  "primary": ["full_reference_weighted_R95", "multi_contig_T90"],
+  "baseline": "E032 post per mode",
+  "strongest_E009_GLM_anchor": "E031 with E023 construction",
+  "keep_practical_gain": {"R95_absolute_fraction": 0.005, "multi_contig_T90": 2},
+  "keep_requires_no_matched_loss_and_GLM_anchor": true,
+  "truth_and_new_binner_execution_disjoint": true,
+  "new_fits": 0,
+  "new_neighbor_searches": 0,
+  "independent_taxonomy_or_external_fit": false
+}
