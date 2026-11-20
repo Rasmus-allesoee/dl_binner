@@ -6,6 +6,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shlex
 import subprocess
 import sys
 import time
@@ -95,7 +96,57 @@ def linker(binary, payload, output, retained=None):
           no_system_or_numerical_prefix_modification=True))
 
 
-def compare_pilot(pilot, previous, database, output):
+def complete_prior_pilot(previous, rows, locked, destination):
+    """Prove absent historical calls from the reducer that actually fed the TSV."""
+    from dl_binner.taxonomy.classifier import VERSION
+    from dl_binner.taxonomy.normalization import complete
+
+    for name, expected in locked['files'].items():
+        if binding(previous / name) != expected:
+            raise ValueError('Closed E037 pilot member differs: ' + name)
+    lookup = previous / 'queryDB.lookup'
+    if binding(lookup) != locked['lookup']:
+        raise ValueError('Retained E037 native query lookup differs')
+    log = (previous / 'taxonomy.log').read_text()
+    commands = [shlex.split(line) for line in log.splitlines()
+                if line.startswith('aggregatetaxweights ')]
+    if len(commands) != 1 or len(commands[0]) < 6:
+        raise ValueError('Expected exactly one executed E037 reducer invocation')
+    reducer = Path(commands[0][2]).with_suffix('.index')
+    if (reducer.name != 'orfs_h_swapped.index' or reducer.parent.parent != previous / 'tmp'
+            or not reducer.parent.name.isdecimal() or reducer.resolve(strict=True) != reducer
+            or Path(commands[0][5]) != previous / 'taxa'):
+        raise ValueError('E037 reducer is outside its exact native command path')
+    for name, argv in [
+        ('taxonomy', ['taxonomy', str(previous / 'queryDB'), commands[0][1],
+                      str(previous / 'taxa'), str(previous / 'tmp')]),
+        ('createtsv', ['createtsv', str(previous / 'queryDB'), str(previous / 'taxa'),
+                       str(previous / 'taxonomy.tsv')]),
+    ]:
+        receipt = json.loads((previous / (name + '.exit.json')).read_text())
+        program_log = (previous / (name + '.log')).read_text()
+        if (receipt['exit_code'] != 0 or receipt['argv'][1:1 + len(argv)] != argv
+                or VERSION not in program_log):
+            raise ValueError('E037 native producer provenance differs: ' + name)
+
+    destination.mkdir()
+    for member, target in [(lookup, 'queryDB.lookup'), (reducer, reducer.name)]:
+        (destination / target).hardlink_to(member)
+    index = destination / 'sample-index.json'
+    write(index, dict(rows=rows))
+    full = destination / 'E037-complete.tsv'
+    proof = complete(previous / 'taxonomy.tsv', index, destination / lookup.name,
+                     destination / reducer.name, full)
+    absent = set(proof['zero_ORF_queries'])
+    if [row for row in rows if row['query'] in absent] != locked['raw_absent']:
+        raise ValueError('Proven reducer complement differs from inspected E037 omissions')
+    write(destination / 'producer.json', dict(reducer=str(reducer), actual_native_source=VERSION,
+          old_pilot=locked['files'], complete_record=binding(full.with_suffix('.completion.json')),
+          no_retained_ORF_bp=sum(r['length'] for r in rows if r['query'] in absent)))
+    return full, proof
+
+
+def compare_pilot(pilot, previous, database, output, qualified=None):
     """Compare matching old/new classifications by names and ranks, outside truth."""
     from dl_binner.taxonomy.metabuli import parse
     from dl_binner.taxonomy.metabuli_tree import read_dump
@@ -113,8 +164,13 @@ def compare_pilot(pilot, previous, database, output):
     old_axis = {r['query']: r for r in old['rows']}
     if len(old_axis) != len(rows) or any(old_axis.get(r['query']) != r for r in rows):
         raise ValueError('Metabuli and E037 pilot DNA populations differ')
+    raw_old = previous / 'taxonomy.tsv'
+    completion = None
+    if qualified is not None:
+        raw_old, completion = complete_prior_pilot(previous, rows, qualified['E037_closed_pilot'],
+                                                   output.with_suffix(''))
     old_calls = {}
-    with (previous / 'taxonomy.tsv').open() as stream:
+    with raw_old.open() as stream:
         for line in stream:
             query, node, rank, name, *_ = line.rstrip('\n').split('\t')
             if query in old_calls or query not in old_axis:
@@ -122,6 +178,7 @@ def compare_pilot(pilot, previous, database, output):
             old_calls[query] = (rank, name) if int(node) > 1 and rank in RANKS else None
     if set(old_calls) != set(old_axis):
         raise ValueError('Incomplete E037 pilot output axis')
+    no_retained_orf = set() if completion is None else set(completion['zero_ORF_queries'])
     hierarchy = read_dump(database / 'taxonomyDB')
     tree = hierarchy[0]
     raw = pilot / 'warm/native/parent_classifications.tsv'
@@ -136,6 +193,7 @@ def compare_pilot(pilot, previous, database, output):
         counts['bp'] += row['length']
         counts['Metabuli_ranked'] += bool(confidence > 0)
         counts['E037_ranked'] += bool(call)
+        counts['E037_no_retained_ORF'] += row['query'] in no_retained_orf
         if call:
             rank, name = call
             node = path[RANKS.index(rank)]
@@ -148,6 +206,9 @@ def compare_pilot(pilot, previous, database, output):
     write(output, dict(status='PASS', rows=len(rows), strata=strata, old_terminal_rank=ranks,
           E037_sample=binding(previous / 'sample.json'), E037_raw=binding(previous / 'taxonomy.tsv'),
           Metabuli_raw=binding(raw), same_query_ID_length_DNA_hash_population=True,
+          E037_raw_queries=len(rows) if completion is None else completion['raw_queries'],
+          E037_no_retained_ORF_queries=[] if completion is None else completion['zero_ORF_queries'],
+          E037_completion=None if completion is None else binding(raw_old.with_suffix('.completion.json')),
           cross_classifier_agreement_only=True, truth_accessed=False))
 
 
@@ -214,11 +275,13 @@ def main():
     for name in ['pilot', 'previous', 'database', 'plan', 'binary', 'payload', 'retained']:
         p.add_argument('--' + name, type=Path)
     p.add_argument('--deadline', type=float)
+    p.add_argument('--qualified-closure', type=Path)
     a = p.parse_args()
     if a.action == 'transport':
         transport(a.output, a.deadline)
     elif a.action == 'pilot':
-        compare_pilot(a.pilot, a.previous, a.database, a.output)
+        qualified = json.loads(a.qualified_closure.read_text()) if a.qualified_closure else None
+        compare_pilot(a.pilot, a.previous, a.database, a.output, qualified)
     elif a.action == 'original':
         original(a.plan, a.output)
     elif a.action == 'annotation':

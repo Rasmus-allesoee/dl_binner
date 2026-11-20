@@ -1,6 +1,21 @@
 # Google Cloud workspace operations
 
-## E038 verified-probe continuation, November 19
+## E038 index-qualified phase shutdown, November 20
+
+GCP confirms the VM stopped at 08:37:12 Copenhagen. It used 32,197.693
+allocated seconds and about $3.28 for CPU, RAM and IP. The six E038
+allocations total 37,952.748 seconds and about $3.86. The 14.83 MiB verified
+return adds at most $0.0018 in export. The 512 GiB disk costs about $1.68 per
+day, with $10.49 budgeted from the first E038 start through November 26.
+The separate December 3 automatic object tail remains. Those figures are
+SKU estimates. The fresh billing display has DKK 1,369.91 available and
+DKK 0 net, with delayed charges possible.
+
+The original VM/disks retain the index, publisher bytes and pilot. The
+closed native comparison reader exited 1 after those stages passed.
+[Complete checks and allocation](../experiments/E038-indexed-taxonomy/qualified-observed.json).
+
+## Historical E038 verified-probe continuation, November 19
 
 The same VM started at 23:40:34 Copenhagen with its same attached
 30, 300 and 512 GiB disks. Fresh quota, credit, price and device checks

@@ -31,6 +31,8 @@ FROZEN = 'ab0ada4f09f7ee68f63d26d8ef08a4460e6f930b'
 RANGE_REVIEW = 'd12dc29'
 RANGE_PROVIDER_SECONDS = 33 * 3600 + 900
 REUSED_PROVIDER_SECONDS = 33 * 3600 + 2700
+QUALIFIED_PROVIDER_SECONDS = 24 * 3600 + 900
+QUALIFIED_CLOSURE = EXP / 'qualified-observed.json'
 
 
 def clock(s):
@@ -63,6 +65,21 @@ def validate(c, now=None):
     financial(c['financial'], now)
     origin = c['vm_start_epoch']
     seconds = 108900
+    if 'qualified_recovery' in c:
+        origin = c['allocation_start_epoch']
+        seconds = QUALIFIED_PROVIDER_SECONDS
+        observed = json.loads(QUALIFIED_CLOSURE.read_text())
+        prior = observed['native_reuse']
+        f = c['financial']
+        if ('range_recovery' in c or 'range_probe' in c
+                or c['qualified_recovery'] != binding(QUALIFIED_CLOSURE)
+                or f['allocation_limit_seconds'] != seconds or c['provider_seconds'] != seconds
+                or not c['vm_start_epoch'] < origin or c['vm_start_epoch'] != prior['original_start_epoch']
+                or prior['root'] not in {v['root'] for v in c['recovery']['attempts']}
+                or not math.isclose(f['prior_allocation_seconds'], observed['cost']['historical_VM_seconds'])
+                or not math.isclose(f['compute_upper_USD'],
+                    (f['prior_allocation_seconds'] + seconds) / 3600 * f['compute_CPU_RAM_IP_per_hour_USD'])):
+            raise ValueError('E038 qualification continuation lacks its closed phase and complete priced clock')
     if 'range_recovery' in c:
         origin = c['allocation_start_epoch']
         seconds = REUSED_PROVIDER_SECONDS if 'range_probe' in c else RANGE_PROVIDER_SECONDS
@@ -234,8 +251,15 @@ def collect(c, outcome):
         f = r / name
         if f.is_file():
             (evidence / name).hardlink_to(f)
+    native_root = r
+    admitted = r / 'gates/verified-index-and-pilot.json'
+    if 'qualified_recovery' in c and admitted.is_file():
+        native_root = Path(json.loads(admitted.read_text())['source_root'])
+        closure = json.loads(QUALIFIED_CLOSURE.read_text())
+        if native_root != Path(closure['native_reuse']['root']) or native_root.parent != MOUNT / 'e038':
+            raise ValueError('Closed native qualification cannot be located for return')
     for name in ['range-schedule.json', 'compressed-complete.json']:
-        f = r / 'reference' / name
+        f = native_root / 'reference' / name
         if f.is_file():
             (evidence / name).hardlink_to(f)
     for name in ['gates', 'logs']:
@@ -261,13 +285,18 @@ def collect(c, outcome):
         f = r / 'comparison' / name
         if f.is_file():
             (evidence / name).hardlink_to(f)
+    shape = r / 'full-tree/completed.json'
+    if shape.is_file():
+        (evidence / 'native-tree-probe.json').hardlink_to(shape)
     # The active collection logs and parent terminal are delivered after closure.
     for relative in ['reference/publisher', 'reference/admission', 'raw-cache', 'metabuli-libs', 'tiny']:
-        for f in (r / relative).rglob('*'):
+        origin = native_root if relative.startswith('reference/') else r
+        for f in (origin / relative).rglob('*'):
             if (not f.is_file() or f.is_symlink() or '.snakemake' in f.parts
-                    or f.suffix not in ['.log', '.json', '.jsonl']):
+                    or not (f.suffix in ['.log', '.json', '.jsonl']
+                            or relative == 'reference/admission' and f.suffix == '.dmp')):
                 continue
-            dest = evidence / f.relative_to(r)
+            dest = evidence / f.relative_to(origin)
             dest.parent.mkdir(parents=True, exist_ok=True)
             dest.hardlink_to(f)
     members = source_members(c)
@@ -281,7 +310,7 @@ def collect(c, outcome):
     work = r / 'return-work'
     work.mkdir()
     skips = linked_files(r / 'comparison/work', work, skip_scheduler=True)
-    linked_files(r / 'pilot', work / 'native-admissions/pilot')
+    linked_files(native_root / 'pilot', work / 'native-admissions/pilot')
     write(work / 'return-scope.json', dict(science_completed=outcome['science_completed'],
           omitted_snakemake_scheduler_metadata=skips,
           external_reference='Acquisition, materialization and native member identities retained; public bulk bytes stay on the task disk.',
@@ -371,6 +400,52 @@ def verify_stopped_transfer(c):
             or json.loads((old / 'tiny/completed.json').read_text())['status'] != 'PASS'):
         raise ValueError('Retained stopped index attempt has a different execution history')
     return old
+
+
+def verify_prior_qualification(c, before):
+    """Bind the exact closed full-index and paired-pilot receipts without replay."""
+    observed = json.loads(QUALIFIED_CLOSURE.read_text())
+    proof = observed['native_reuse']
+    old = Path(proof['root'])
+    if old.parent != MOUNT / 'e038' or old.name != observed['phase']:
+        raise ValueError('Qualified source is outside the original task disk')
+    for name, expected in (proof['files'] | {'completion.json': proof['completion'],
+                                           'parent-exit.json': proof['parent']}).items():
+        f = old / name
+        if f.is_symlink() or binding(f) != expected:
+            raise ValueError('Closed native qualification member differs: ' + name)
+    done = json.loads((old / 'completion.json').read_text())
+    parent = json.loads((old / 'parent-exit.json').read_text())
+    q = json.loads((old / 'pilot/qualification.json').read_text())
+    index = old / 'reference/admission/database.json'
+    admission = json.loads(index.read_text())
+    expected_stages = [(name, 0) for name in proof['passed_stages']] + [
+        (proof['failed_stage'], 1), ('collect-and-private-readback', 0)]
+    if (done['source'] != proof['source'] or done['science_source'] != FROZEN
+            or done['phase'] != old.name or done['status'] != 'FAILED' or done['science_completed']
+            or done['comparisons'] != 0 or done['original_start_epoch'] != c['vm_start_epoch']
+            or parent['numeric_exit_code'] != 1 or parent['config'] != done['config']
+            or done['config'] != proof['files']['config.json']
+            or [(s['stage'], s['actual_exit']['exit_code']) for s in done['stages']] != expected_stages
+            or binding(before) != proof['files']['gates/before.json']
+            or any((old / n).exists() for n in ['science-release.json', 'raw-cache', 'comparison/work'])
+            or q['status'] != 'PASS' or q != observed['matched_Metabuli_pilot']
+            or q['database'] != binding(index) or admission['synthetic_reference']
+            or admission['publisher']['lock'] != binding(EXP / 'reference-lock.json')
+            or q['cold']['raw'] != q['warm']['raw']):
+        raise ValueError('Closed qualification, input and no-science proof differs')
+    for subdir, inventory in [('index', admission['files']), ('publisher', {
+            k: v['file'] for k, v in admission['publisher']['downloads'].items()})]:
+        for name, expected in inventory.items():
+            f = old / 'reference' / subdir / name
+            if f.is_symlink() or not f.is_file() or f.stat().st_size != expected['bytes']:
+                raise ValueError('Retained native reference is incomplete: ' + name)
+    return old, dict(status='PASS_VERIFIED_READONLY_REUSE', source_root=str(old),
+                     source_commit=proof['source'], closure=binding(QUALIFIED_CLOSURE),
+                     native_index=binding(index), pilot=binding(old / 'pilot/qualification.json'),
+                     receipt_members=len(proof['files']),
+                     unpacked_index_rehash_required_by_full_annotation=True,
+                     publisher_payloads_retained_without_recopy=True, no_acquisition_or_pilot_replay=True)
 
 
 def run(cfg):
@@ -477,10 +552,18 @@ def run(cfg):
         write(gates / 'native-metabuli-loader.json', linked)
         provider = dict(provider_lib=linked['library_path'])
         stopped = None
+        prior_qualified = 'qualified_recovery' in c
         if 'range_recovery' in c:
             stopped = verify_stopped_transfer(c)
             write(gates / 'retained-linux-tiny.json', dict(status='PASS_VERIFIED_REUSE',
                   previous=c['range_recovery'], no_replay=True))
+        elif prior_qualified:
+            closed = json.loads(QUALIFIED_CLOSURE.read_text())['native_reuse']
+            old_tiny = Path(closed['root']) / 'gates/retained-linux-tiny.json'
+            if binding(old_tiny) != closed['files']['gates/retained-linux-tiny.json']:
+                raise ValueError('Prior admitted Linux tiny receipt differs')
+            write(gates / 'retained-linux-tiny.json', dict(status='PASS_VERIFIED_REUSE',
+                  prior_closed_binding=binding(old_tiny), previous=closed['root'], no_replay=True))
         else:
             worker('actual-linux-tiny', 'e038_tiny.py', '--binary', binary, '--retained-tiny',
                    MOUNT / 'tiny/candidate/plan.json', '--workflow-python', installed,
@@ -495,41 +578,51 @@ def run(cfg):
                '--output', gates / 'before.json', seconds=600)
         if time.time() >= c['setup_deadline_epoch']:
             raise TimeoutError('Native setup consumed more than its hour')
-        end_acquire = review - 19 * 3600
-        if stopped is not None:
-            end_ranges = end_acquire - 7200
-            extra = []
-            if 'range_probe' in c:
-                former = c['range_probe']
-                probe = Path(former['root'])
-                if probe.parent != MOUNT / 'e038':
-                    raise ValueError('Retained range probe is outside the canonical task disk')
-                for name, key in [('completion.json', 'completion'), ('parent-exit.json', 'parent')]:
-                    if binding(probe / name) != former[key]:
-                        raise ValueError('Retained probe exit differs: ' + name)
-                proof = gates / 'retained-probe-binding.json'
-                write(proof, former)
-                extra = ['--probe', proof]
-            worker('publisher-exact-range-resume', 'e038_ranges.py', '--stopped',
-                   stopped / 'reference/publisher', '--output', references,
-                   '--deadline', str(end_ranges), *extra, reserve=21 * 3600)
+        pilot = r / 'pilot'
+        if prior_qualified:
+            status(c, 'verify-retained-index-and-pilot')
+            old, proof = verify_prior_qualification(c, gates / 'before.json')
+            references, pilot = old / 'reference', old / 'pilot'
+            data = references / 'admission/database.json'
+            write(gates / 'verified-index-and-pilot.json', proof)
         else:
-            end_acquire = min(time.time() + 36000, end_acquire)
-        if end_acquire <= time.time():
-            raise TimeoutError('No admitted acquisition and full remaining schedule')
-        worker('publisher-index-acquire-and-validate', 'e038_metabuli_reference.py', 'acquire',
-               '--binary', binary, '--output', references, '--deadline', str(end_acquire),
-               reserve=19 * 3600, seconds=end_acquire - time.time(), **provider)
+            end_acquire = review - 19 * 3600
+            if stopped is not None:
+                end_ranges = end_acquire - 7200
+                extra = []
+                if 'range_probe' in c:
+                    former = c['range_probe']
+                    probe = Path(former['root'])
+                    if probe.parent != MOUNT / 'e038':
+                        raise ValueError('Retained range probe is outside the canonical task disk')
+                    for name, key in [('completion.json', 'completion'), ('parent-exit.json', 'parent')]:
+                        if binding(probe / name) != former[key]:
+                            raise ValueError('Retained probe exit differs: ' + name)
+                    proof = gates / 'retained-probe-binding.json'
+                    write(proof, former)
+                    extra = ['--probe', proof]
+                worker('publisher-exact-range-resume', 'e038_ranges.py', '--stopped',
+                       stopped / 'reference/publisher', '--output', references,
+                       '--deadline', str(end_ranges), *extra, reserve=21 * 3600)
+            else:
+                end_acquire = min(time.time() + 36000, end_acquire)
+            if end_acquire <= time.time():
+                raise TimeoutError('No admitted acquisition and full remaining schedule')
+            worker('publisher-index-acquire-and-validate', 'e038_metabuli_reference.py', 'acquire',
+                   '--binary', binary, '--output', references, '--deadline', str(end_acquire),
+                   reserve=19 * 3600, seconds=end_acquire - time.time(), **provider)
         classifier = ['--binary', binary, '--db', references / 'index', '--admission', data,
                       '--query-index', original['query_index'], '--features', original['unit']['features']]
-        worker('matched-cold-warm-E009', 'e038_metabuli.py', '--action', 'qualify', *classifier,
-               '--output', r / 'pilot', '--deadline', str(min(time.time() + 7200, review - 17 * 3600)),
-               reserve=17 * 3600, seconds=7200, **provider)
+        if not prior_qualified:
+            worker('matched-cold-warm-E009', 'e038_metabuli.py', '--action', 'qualify', *classifier,
+                   '--output', pilot, '--deadline', str(min(time.time() + 7200, review - 17 * 3600)),
+                   reserve=17 * 3600, seconds=7200, **provider)
         previous = Path(original['query_index']).parents[2] / 'pilot/E009'
+        diagnostic = ['--qualified-closure', QUALIFIED_CLOSURE] if prior_qualified else []
         worker('matched-E037-named-rank-diagnostics', 'e038_native.py', '--action', 'pilot',
-               '--pilot', r / 'pilot', '--previous', previous, '--database', data.parent,
-               '--output', gates / 'matched-pilot.json', seconds=300)
-        qualification = r / 'pilot/qualification.json'
+               '--pilot', pilot, '--previous', previous, '--database', data.parent,
+               '--output', gates / 'matched-pilot.json', *diagnostic, seconds=300)
+        qualification = pilot / 'qualification.json'
         q = json.loads(qualification.read_text())
         if q['status'] != 'PASS':
             raise ValueError('Measured E009 native annotation schedule requires review')

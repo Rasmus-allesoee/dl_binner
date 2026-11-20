@@ -1,9 +1,12 @@
 # E038 · Indexed taxonomy for E009
 
-The existing VM resumed publisher acquisition under supervised exact byte
-ranges. The earlier publisher download failed before index admission and
-its [failure return](inspection-observed.json) is fully verified. Native
-classification throughput and community recovery remain unassessed.
+The existing VM completed exact-range acquisition, native index validation,
+and the paired 16,384-contig Metabuli qualification. The stopped phase failed
+reading the earlier MMseqs2 pilot TSV, which has eight fewer rows than its
+input axis. The [verified return](qualified-observed.json) binds the passed
+stages and failure. The continuation uses the native reducer index to prove
+which E037 queries lacked retained ORFs. Full-assembly annotation and MAG
+recovery remain pending.
 
 The [E037 pilot](../E037-native-taxonomy/efficiency-review.md) spent almost
 12 hours rebuilding target indexes before its 14.52-hour E009 query finished.
@@ -20,6 +23,7 @@ Oral transfer test.
 - [Native handoff and observed resources](native-observed.json)
 - [Closed native inspection and actual costs](inspection-observed.json)
 - [Verified stopped range probe](range-probe-observed.json)
-- [Active exact-range continuation](range-native-observed.json)
+- [Historical exact-range handoff](range-native-observed.json)
+- [Verified full index, paired pilot and stopped reader failure](qualified-observed.json)
 - [Frozen resource and clock limits](native-plan.json)
 - [Native qualification, price and next prompt](OPERATIONS.md)

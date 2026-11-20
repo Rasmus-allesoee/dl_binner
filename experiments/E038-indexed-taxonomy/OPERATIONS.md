@@ -441,7 +441,7 @@ Report engineering, acquisition and data-ready science separately and
 include a short copy-ready next prompt in chat. Preserve private
 operational history, check and commit the closure.
 
-## Exact following prompt
+## Historical exact-range inspection prompt
 
 Inspect E038 phase `indexed-20261119T224034Z-8e20311` on the original VM.
 Use [the native handoff](range-native-observed.json), exact source
@@ -466,3 +466,71 @@ whether the criteria justify an Oral transfer. A failed or skipped fit has
 no new recovery score. Report that separately from admitted annotation
 evidence and act on any still-recoverable blocker. Update records, check,
 commit and include the short exact following prompt in chat.
+
+## Verified full-index and pilot reuse, November 20
+
+The [closed return](qualified-observed.json) verifies 13 private generations,
+1,412 physical members, three aliases and 573 executed source members.
+The 506 closed HTTP ranges cover both compressed objects. Their final sizes,
+published MD5s and fresh SHA256s match the native receipt. The nine-member
+download is 73.97 GB, and the materialized index is 107.92 GB. Native
+`validatedb` confirms 14,851,023,406 matched k-mer/ID entries. Native hierarchy
+dumps match the previously verified local Mac dumps byte for byte. Local
+review joined every sampled query to its actual ID, DNA length and SHA256 and
+parsed both native passes independently. The full index stays on the task disk.
+
+| Stage | Native exit | Elapsed |
+| --- | ---: | ---: |
+| Runtime, loader, plan, retained inputs | 0 each | 43.2 s total |
+| Exact ranges and small companions | 0 | 7 h 55 min |
+| Materialization, `validatedb`, hierarchy | 0 | 39.14 min |
+| Two-pass qualification with input verification | 0 | 17.29 min |
+| Historical MMseqs2 rank diagnostic | 1 | 0.90 s |
+| Complete private collection and readback | 0 | 26.04 s |
+
+The failing reader matched the query universes but expected every E037
+aggregate row to exist. The fixed hash sample has 16,384 queries and 16,376
+old raw rows. The missing rows cover 3,289 bp, all below 1,000 bp. MMseqs2's
+retained `aggregatetaxweights` log names its `orfs_h_swapped` input. The repair
+requires that exact native reducer index, the checksum-bound query lookup and
+the actual successful `taxonomy` and `createtsv` producers. Reuse the existing
+full-axis normalizer to verify that raw TSV keys equal reducer keys. Only
+the reducer-proven complement may be recorded as lacking a retained ORF. A
+missing index, missing indexed call, extra row or modified producer remains
+a hard failure. Keep any rank agreement as a diagnostic between database
+releases. Neither classifier supplies evaluator truth.
+
+The continuation reads the completed index and paired Metabuli qualification
+directly at their original paths.
+The fresh phase verifies the retained receipts and existing member sizes.
+The frozen full classifier independently rehashes the unpacked index and
+hierarchy before consuming them. Its first remaining operation is the label-free
+rank diagnostic, then the actual Linux full-tree shape probe and same complete
+schedule gate. If those pass, run only the original E009 GLM-on annotation and
+fit. Preserve the prior completion with `science_completed=false` and all
+scientific source bytes at `ab0ada4`.
+
+Cumulative closed VM allocation is 37,952.748 seconds. Reserve up to 24
+hours in the new driver and 24.25 hours at the provider, within the previous
+bound on total allocations and the original $25 gross credit-only budget.
+Keep the original three disks, at least 25 GiB free on each filesystem,
+the 52 GiB nonreference growth bound and 4 GiB compressed export cap. The
+reuse path needs 77 GiB free on the task disk because the admitted index
+already occupies its final path. It needs no new reference coexistence.
+Fresh live pricing, exact resource inventory, credit coverage, current-boot
+watchdog and independent provider STOP remain required. Active storage
+review stays November 26 at 00:00 Copenhagen with December 3 automatic tail.
+
+## Exact following prompt
+
+Continue E038 on the existing VM from the verified stopped qualification
+`indexed-20261119T224034Z-8e20311`. Check the locally tested reducer-axis fix
+against the retained native E037 files and the exact publisher/index/Metabuli
+pilot bytes. Do not replay passed acquisition or pilots. Use the frozen E009
+GLM-on schedule, runtime, release and delivery gates. Record a fresh complete
+$25 credit-only case, preserve the November 26 / December 3 boundaries and
+leave Oral deferred. Fix any remaining recoverable operational blocker in
+scope after proving preserved bytes and full remaining cost and schedule.
+After a verified completed return, evaluate only the new E009 partitions under
+the frozen conservative truth and baseline contracts in the historical
+inspection prompt. Report the exact next step and any real blocker.

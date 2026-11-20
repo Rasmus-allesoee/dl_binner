@@ -3,6 +3,7 @@
 import argparse
 from datetime import datetime, timezone
 import json
+import math
 import os
 from pathlib import Path
 import shlex
@@ -15,7 +16,8 @@ from e021_portable_cloud import Cloud, CPU, CPU_ZONE
 from e024_coverage import binding
 from e031_launch import save, source_code
 from e033_launch import SSH, remote
-from e038_phase import (BUCKET, EXP, FROZEN, GIB, MOUNT, RANGE_PROVIDER_SECONDS,
+from e038_phase import (BUCKET, EXP, FROZEN, GIB, MOUNT, QUALIFIED_CLOSURE,
+                        QUALIFIED_PROVIDER_SECONDS, RANGE_PROVIDER_SECONDS,
                         RANGE_REVIEW, REUSED_PROVIDER_SECONDS, ROOT, clock, financial, source_members)
 
 BRANCH = 'indexed-taxonomy-e009'
@@ -30,7 +32,7 @@ SKUS = {'cpu': 'CF4E-A0C7-E3BF', 'memory': 'F449-33EC-A5EF', 'ip': 'C054-7F72-A0
 
 
 def credit_case(browser, price_catalog, existing_archive_bytes, now, prior_seconds=0,
-                original_start=None, reused_probe=False):
+                original_start=None, reused_probe=False, qualified=False):
     """Price actual existing resources and record delayed-usage and export reserves."""
     data = json.loads(price_catalog.read_text())
     if not 0 <= now - data['checked_epoch'] <= 7200:
@@ -54,18 +56,19 @@ def credit_case(browser, price_catalog, existing_archive_bytes, now, prior_secon
     # Use a 30-day denominator as a conservative bound over the exact month.
     hours = (end - now) / 3600
     compute_hourly = rates['cpu'] * 8 + rates['memory'] * 64 + rates['ip']
-    allocation = (REUSED_PROVIDER_SECONDS if reused_probe else
+    allocation = (QUALIFIED_PROVIDER_SECONDS if qualified else REUSED_PROVIDER_SECONDS if reused_probe else
                   RANGE_PROVIDER_SECONDS if prior_seconds else 108900)
     if prior_seconds and (original_start is None or not 0 < original_start < now):
         raise ValueError('Revised price needs prior allocation and original retention start')
     compute = (allocation + prior_seconds) / 3600 * compute_hourly
     # For the verified-probe continuation, use the public hourly Iowa PD SKU
     # ($0.000136986/GiB/hour); the first preflight intentionally rounded up.
-    task_month_hours = 730 if reused_probe else 720
+    task_month_hours = 730 if reused_probe or qualified else 720
     task = 512 * rates['balanced'] * (end - (original_start or now)) / 3600 / task_month_hours
     store_hourly = .000027397
-    export = .12 * 4
-    archive = 4 * (tail - now) / 3600 * store_hourly
+    # Prior E038 compact returns and their older tails fit inside an extra 64 MiB.
+    export = .12 * (4 + (1 / 16 if qualified else 0))
+    archive = (4 * (tail - now) / 3600 + (14 * 24 / 16 if qualified else 0)) * store_hourly
     protected = ((300 * rates['balanced'] + 30 * rates['standard']) * hours / 720
                  + existing_archive_bytes / GIB * (tail - now) / 3600 * store_hourly)
     if not 0 < protected <= 10:
@@ -122,8 +125,9 @@ where=pathlib.Path(subprocess.check_output(['findmnt','-n','-o','SOURCE','--targ
 if where.resolve()!=device.resolve() or os.stat(task).st_dev==os.stat('/srv/dl_binner').st_dev:
     raise ValueError('The exact attached task disk is required')
 target=shutil.disk_usage(task);source=shutil.disk_usage('/srv/dl_binner')
-if target.free<274*1024**3 or source.free<25*1024**3:
-    raise ValueError('Separate native 274 GiB task and 25 GiB source headroom required')
+required=(25+52 if 'qualified_recovery' in c else 274)*1024**3
+if target.free<required or source.free<25*1024**3:
+    raise ValueError('Separate native task headroom and 25 GiB source reserve required')
 c.update(initial_filesystem_device=os.stat(task).st_dev,initial_filesystem_used_bytes=target.used)
 r.mkdir(parents=True,exist_ok=False)
 for name in ['logs','gates','payload','tmp']:
@@ -261,8 +265,38 @@ def verified_probe(folder, stopped, f):
                                      'schedule','range_receipts','seconds')}
 
 
+def stopped_qualified(folder, stopped, f):
+    """Bind the locally verified shutdown and native receipts to the next reuse."""
+    inspection = json.loads(QUALIFIED_CLOSURE.read_text())
+    proof = inspection['native_reuse']
+    provider = folder / 'control/provider.json'
+    closed = json.loads(provider.read_text())
+    archived = folder / 'restored/evidence/config.json'
+    old = json.loads(archived.read_text())
+    for name, path in [('closed', provider), ('completion', folder / 'objects/completion.json'),
+                       ('parent', folder / 'objects/parent-exit.json'),
+                       ('watcher', folder / 'objects/watchdog-exit.json')]:
+        if binding(path) != proof[name]:
+            raise ValueError('Verified E038 closure differs: ' + name)
+    if (inspection['status'] != 'VERIFIED_INDEX_AND_PAIRED_PILOT_MATCHED_READER_FAILED'
+            or inspection['complete_comparison'] or closed['status'] != 'TERMINATED'
+            or any(stopped[k] != closed[k] for k in ['id', 'lastStartTimestamp', 'lastStopTimestamp'])
+            or binding(archived) != proof['files']['config.json']
+            or inspection['matched_Metabuli_pilot']['status'] != 'PASS'
+            or f['allocation_limit_seconds'] != QUALIFIED_PROVIDER_SECONDS
+            or f['original_E038_start_epoch'] != old['vm_start_epoch']
+            or old['vm_start_epoch'] != proof['original_start_epoch']
+            or not math.isclose(f['prior_allocation_seconds'], inspection['cost']['historical_VM_seconds'])
+            or not math.isclose(f['prior_allocation_seconds'], old['financial']['prior_allocation_seconds']
+                               + clock(closed['lastStopTimestamp']) - clock(closed['lastStartTimestamp']))):
+        raise ValueError('Qualified continuation scope, stopped VM or actual allocation differs')
+    last = {k: proof[k] for k in ('root', 'source', 'completion', 'parent', 'watcher', 'closed')}
+    recovery = dict(old['recovery'], attempts=[*old['recovery']['attempts'], last])
+    return old, recovery
+
+
 def start(out, financial_file, prior=None, setup_source=None, reuse_loader=False, range_folder=None,
-          probe_folder=None):
+          probe_folder=None, qualified_folder=None):
     """Launch one new phase and stop deterministically if pre-release setup fails."""
     f = json.loads(financial_file.read_text())
     financial(f, time.time())
@@ -270,9 +304,14 @@ def start(out, financial_file, prior=None, setup_source=None, reuse_loader=False
     lock_path = EXP / 'native-operations-lock.json'
     lock = json.loads(lock_path.read_text())
     source_members(dict(operations_lock=binding(lock_path)))
-    diff_base = RANGE_REVIEW if range_folder else FROZEN
+    diff_base = RANGE_REVIEW if range_folder or qualified_folder else FROZEN
     docs = {'docs/STATE.md', 'docs/CLOUD.md', str((EXP/'OPERATIONS.md').relative_to(ROOT)),
             str((EXP/'README.md').relative_to(ROOT))} if probe_folder else set()
+    if qualified_folder:
+        if any((prior, setup_source, range_folder, probe_folder)) or not reuse_loader:
+            raise ValueError('Qualified restart uses the closed installed runtime and loader only')
+        docs.update({'docs/STATE.md', 'docs/CLOUD.md', 'docs/decisions/D015-coherent-prototype-upgrade.md',
+                     str((EXP/'OPERATIONS.md').relative_to(ROOT)), str((EXP/'README.md').relative_to(ROOT))})
     if (subprocess.check_output(['git', 'status', '--porcelain', '--untracked-files=no'],
                                 text=True, cwd=ROOT).strip()
             or subprocess.check_output(['git', 'branch', '--show-current'], text=True, cwd=ROOT).strip() != BRANCH
@@ -317,7 +356,11 @@ def start(out, financial_file, prior=None, setup_source=None, reuse_loader=False
     range_recovery = None
     probe = None
     seconds = 108900
-    if range_folder is not None:
+    if qualified_folder is not None:
+        old, recovery = stopped_qualified(qualified_folder, before, f)
+        original_start = old['vm_start_epoch']
+        seconds = QUALIFIED_PROVIDER_SECONDS
+    elif range_folder is not None:
         if prior is not None or not setup_source or not reuse_loader:
             raise ValueError('Range recovery requires the inspected phase and retained setup/loader')
         seconds = REUSED_PROVIDER_SECONDS if probe_folder else RANGE_PROVIDER_SECONDS
@@ -368,9 +411,10 @@ def start(out, financial_file, prior=None, setup_source=None, reuse_loader=False
         began = clock(live['lastStartTimestamp'])
         start_epoch = original_start if recovery else began
         stop_epoch = began + seconds
-        if not range_recovery and not (start_epoch + 100000 < stop_epoch <= start_epoch + 108900):
+        new_allocation = bool(range_recovery or qualified_folder)
+        if not new_allocation and not (start_epoch + 100000 < stop_epoch <= start_epoch + 108900):
             raise ValueError('Recovery provider STOP cannot extend the original start clock')
-        if range_recovery and stop_epoch >= f['retention_end_epoch']:
+        if new_allocation and stop_epoch >= f['retention_end_epoch']:
             raise ValueError('Actual revised provider STOP would cross the approved retention review')
         phase = 'indexed-' + datetime.fromtimestamp(began, timezone.utc).strftime('%Y%m%dT%H%M%SZ') + '-' + head[:7]
         root = MOUNT / 'e038' / phase
@@ -378,9 +422,9 @@ def start(out, financial_file, prior=None, setup_source=None, reuse_loader=False
                  setup_timer='e038-setup-' + str(int(began)), source_commit=head, science_source=FROZEN,
                  operations_lock=binding(lock_path), source_transport=transport, financial=f,
                  vm_start_epoch=start_epoch, allocation_start_epoch=began,
-                 review_deadline_epoch=(stop_epoch - 900 if range_recovery
+                 review_deadline_epoch=(stop_epoch - 900 if new_allocation
                                         else min(start_epoch + 108000, stop_epoch - 900)),
-                 setup_deadline_epoch=(began if range_recovery else start_epoch) + 3600,
+                 setup_deadline_epoch=(began if new_allocation else start_epoch) + 3600,
                  provider_deadline_epoch=stop_epoch,
                  provider_seconds=seconds,
                  archive_prefix=BUCKET + phase + '/', source_filesystem='/srv/dl_binner',
@@ -391,6 +435,8 @@ def start(out, financial_file, prior=None, setup_source=None, reuse_loader=False
             c['range_recovery'] = range_recovery
         if probe:
             c['range_probe'] = probe
+        if qualified_folder:
+            c['qualified_recovery'] = binding(QUALIFIED_CLOSURE)
         if reuse_loader:
             if not recovery:
                 raise ValueError('Loader reuse requires a closed same-phase predecessor')
@@ -460,9 +506,10 @@ def main():
     p.add_argument('--reuse-loader', action='store_true')
     p.add_argument('--range-recover', type=Path)
     p.add_argument('--reuse-probe', type=Path)
+    p.add_argument('--resume-qualified', type=Path)
     a = p.parse_args()
     start(a.out.absolute(), a.financial, a.recover, a.setup_source, a.reuse_loader,
-          a.range_recover, a.reuse_probe)
+          a.range_recover, a.reuse_probe, a.resume_qualified)
 
 
 if __name__ == '__main__':

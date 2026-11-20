@@ -7,20 +7,20 @@
   },
   "files": {
     "scripts/e038_phase.py": {
-      "bytes": 36456,
-      "sha256": "568316b0083cdc3a029fab128ecc809ee9e695f23a4eff32305a7257f3a2b886"
+      "bytes": 42844,
+      "sha256": "9a397c0ed42a31fd4709bb3a569ad703fcd584c4a6448c6f3ad2d1234baba0ce"
     },
     "scripts/e038_arm.py": {
       "bytes": 7384,
       "sha256": "80338d5909078e7a8704ce2aa6e3511374da7e24bb966383c6b3e745f3826b1b"
     },
     "scripts/e038_launch.py": {
-      "bytes": 29049,
-      "sha256": "31da2279a84b70507b01f3e6a93aee1ae4227257f1a2b097daae451a4382bcc2"
+      "bytes": 32366,
+      "sha256": "fc6977d72867999636ace52a6681db0f455730cc90037a0ed856a8f5ee499149"
     },
     "scripts/e038_native.py": {
-      "bytes": 12525,
-      "sha256": "98725212d7343009ed93d244a7d832183818cc2359d9dfdface71f6f75f98743"
+      "bytes": 16323,
+      "sha256": "bd8ef00bda6334a83f3af6e566cd3fece3f995d7860abd0da5b5cb1a53cf8b25"
     },
     "tests/test_e038_operations.py": {
       "bytes": 5207,
@@ -105,6 +105,14 @@
     "tests/test_e038_ranges.py": {
       "bytes": 8587,
       "sha256": "48ba1d25f7f824f9f510f8fae61dd85ae5b869667fad7fd0e54d7f6228c924e8"
+    },
+    "tests/test_e038_qualified.py": {
+      "bytes": 7576,
+      "sha256": "aa177193f942fe389f8cbb7dd5d87c6cb0537ff0cdb2f39828e41f2f7b9042a0"
+    },
+    "experiments/E038-indexed-taxonomy/qualified-observed.json": {
+      "bytes": 123950,
+      "sha256": "2d98404bb7b65023b972f317dd4443ad3e86f27256961189f1d1590905119e94"
     }
   },
   "payload": {

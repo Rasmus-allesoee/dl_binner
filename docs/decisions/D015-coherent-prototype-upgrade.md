@@ -1,5 +1,24 @@
 # D015: a coherent prototype upgrade with selective ablations
 
+## November 20: finish the E009 test from the admitted Metabuli index and pilot
+
+E038's exact-range recovery and native reference validation passed. Metabuli
+processed the same 16,384 E009 queries in 4.93 minutes after per-file cache
+eviction advice and 4.75 minutes on the repeat. E037 needed 14.52 hours on
+these queries with a different reference, search algorithm and thread count.
+This measures each pipeline's native classification on the matching DNA.
+Reference acquisition, downstream fit time and MAG recovery need separate
+measurements. Usable Metabuli paths cover 9,151
+pilot contigs and 20,598,962 of 25,646,333 bp. The frozen full-assembly guard
+estimates 66.7 minutes for annotation. The historical pilot reader stopped on
+eight absent MMseqs2 aggregate rows. Match every emitted row to the actual
+native retained-ORF reducer before treating the exact complement as lacking
+that evidence. Preserve the original TSV and keep rank agreement separate
+from truth. Resume only from the verified index and paired pilot. The matched
+E009 GLM-on recovery result remains the most direct decision for this
+taxonomy branch. Oral transfer and any further architectural change remain
+separate. [Verified phase](../../experiments/E038-indexed-taxonomy/qualified-observed.json).
+
 ## November 19: retain the E038 question and repair reference transport
 
 The indexed run passed actual Linux engineering and then failed during

@@ -1,6 +1,19 @@
 # Current Research State
 
-## E038 running with verified probe reuse
+## E038 full index and paired pilot verified
+
+Phase `indexed-20261119T224034Z-8e20311` is independently confirmed stopped.
+All nine publisher members and the native index passed. Two matched Metabuli
+passes returned byte-identical calls for 16,384 E009 contigs in 295.5 and
+285.2 seconds. The 4,004-second full-annotation scheduling guard passed.
+The next reader incorrectly expected the archived MMseqs2 TSV to include every
+query. It contains 16,376 rows. The repair requires the exact native reducer
+complement before admitting the eight missing rows as no-retained-ORF.
+No full annotation, fit, R95 or T90 occurred in this stopped phase.
+[Verified inspection](../experiments/E038-indexed-taxonomy/qualified-observed.json)
+and [continuation](../experiments/E038-indexed-taxonomy/OPERATIONS.md#exact-following-prompt).
+
+## Historical E038 running with verified probe reuse
 
 Phase `indexed-20261119T224034Z-8e20311` reverified and reused the
 original prefix and all eight accepted ranges. The complete rate gate
