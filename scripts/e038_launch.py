@@ -22,6 +22,7 @@ from e038_phase import (BUCKET, EXP, FROZEN, GIB, MOUNT, QUALIFIED_CLOSURE,
 
 BRANCH = 'indexed-taxonomy-e009'
 BASE = '8f05d0f183fbdd103968d9fb7ff11e727068e6fc'
+QUALIFIED_REVIEW = '81a23a31aa22980d4e2dc308add2cff8ce70e4bb'
 NATIVE_REPO = '/srv/dl_binner/repo'
 USER = 'rasmus_allesoee_gmail_com'
 DISKS = {'dl-binner-cpu': ('6401360260466153002', 30, 'pd-standard'),
@@ -304,7 +305,7 @@ def start(out, financial_file, prior=None, setup_source=None, reuse_loader=False
     lock_path = EXP / 'native-operations-lock.json'
     lock = json.loads(lock_path.read_text())
     source_members(dict(operations_lock=binding(lock_path)))
-    diff_base = RANGE_REVIEW if range_folder or qualified_folder else FROZEN
+    diff_base = QUALIFIED_REVIEW if qualified_folder else RANGE_REVIEW if range_folder else FROZEN
     docs = {'docs/STATE.md', 'docs/CLOUD.md', str((EXP/'OPERATIONS.md').relative_to(ROOT)),
             str((EXP/'README.md').relative_to(ROOT))} if probe_folder else set()
     if qualified_folder:

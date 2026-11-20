@@ -15,8 +15,8 @@
       "sha256": "80338d5909078e7a8704ce2aa6e3511374da7e24bb966383c6b3e745f3826b1b"
     },
     "scripts/e038_launch.py": {
-      "bytes": 32366,
-      "sha256": "fc6977d72867999636ace52a6681db0f455730cc90037a0ed856a8f5ee499149"
+      "bytes": 32450,
+      "sha256": "1f4fe8e043c3f7484b879dc4004e37dda382e220c6d5e7923ca8df9e2d3a5f22"
     },
     "scripts/e038_native.py": {
       "bytes": 16323,
