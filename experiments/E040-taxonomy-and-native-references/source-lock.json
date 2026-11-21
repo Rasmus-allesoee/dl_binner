@@ -1,0 +1,70 @@
+{
+  "kind": "E040 frozen operational source and reference comparison protocol",
+  "predecessor": "88e6b6d",
+  "files": {
+    "experiments/E032-biological-candidate-selection/comparison-review.json": {
+      "bytes": 45318,
+      "sha256": "2d7c5cf352be28b29a34e4db4cba1cea9fa4192df4c300f895410b2037ec6c9e"
+    },
+    "experiments/E033-multiscale-bam/BAM-manifest.json": {
+      "bytes": 8125,
+      "sha256": "a2bab95e5c0f828f2454f8573309d5c24a8541972db737b8b3d9597795d3d55c"
+    },
+    "experiments/E035-confidence-taxonomy/reuse-lock.json": {
+      "bytes": 13716,
+      "sha256": "9df7744ca8fbde7a90cfc342924c9fef927d9be5367536a1010a25c301cd87c1"
+    },
+    "experiments/E038-indexed-taxonomy/completed-observed.json": {
+      "bytes": 16768,
+      "sha256": "eecd50b52a2a5ec2f3565d97ca10e76d0b2addf36bfbe788164ec80da6e49b7a"
+    },
+    "experiments/E038-indexed-taxonomy/qualified-observed.json": {
+      "bytes": 123950,
+      "sha256": "2d98404bb7b65023b972f317dd4443ad3e86f27256961189f1d1590905119e94"
+    },
+    "experiments/E038-indexed-taxonomy/source-lock.json": {
+      "bytes": 3321,
+      "sha256": "840556cd6b43762fac9993f293f44c3459c916d7159876d15c8c3635168f08ed"
+    },
+    "experiments/E039-genome-core-reassignment/semibin-plan.json": {
+      "bytes": 4529,
+      "sha256": "e19210d43618a56cfc6117129530202fa6ae53a526ac7dad459106404473ef4d"
+    },
+    "experiments/E040-taxonomy-and-native-references/OPERATIONS.md": {
+      "bytes": 7299,
+      "sha256": "7cd43e47d66e27bba5f842974773f558bb4de4c937f75c805fca7fd785cc188d"
+    },
+    "experiments/E040-taxonomy-and-native-references/semibin-linux-py312.txt": {
+      "bytes": 59270,
+      "sha256": "2727a9977f66ddae1811102943dca85cdf08edcabd3145738ef63db3b4a9c488"
+    },
+    "scripts/e040_arm.py": {
+      "bytes": 5142,
+      "sha256": "81c7cfe2d27d46c17f80a19b400c2cbe22e1f0283e3a90d078928d9b8c5e6bc9"
+    },
+    "scripts/e040_launch.py": {
+      "bytes": 15212,
+      "sha256": "1cc574677a732b23be7c8085b00a7200f0c7930634dae10c2f5dd9c274b552ef"
+    },
+    "scripts/e040_phase.py": {
+      "bytes": 15373,
+      "sha256": "77633c8ce23ee1451f87e237f34047514aaec9e840d8a1aba8d2824fa9d2b221"
+    },
+    "scripts/e040_scope.py": {
+      "bytes": 4416,
+      "sha256": "0c976acd09011f07534e1151d937d02dbc4f16983f6c05afd3a94c94a75d3705"
+    },
+    "scripts/e040_semibin.py": {
+      "bytes": 23211,
+      "sha256": "40bedf367668243c6ee2f3dd991da5a6b55167c113a97902ca2b124931ec01ff"
+    },
+    "scripts/e040_taxonomy.py": {
+      "bytes": 16574,
+      "sha256": "15dc08cd4ae67396357a6a33f28ce4e51033ed059d3158ca44d6d61b8fe1a28c"
+    },
+    "tests/test_e040_native_references.py": {
+      "bytes": 3583,
+      "sha256": "63880fd6707829103a9934b1855b12a3b8da926219322ea9beafb42d409e2da1"
+    }
+  }
+}
