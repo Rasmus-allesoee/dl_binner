@@ -119,7 +119,11 @@ def run_block(c, unit, deadline):
                 stage(name, SYSTEM, 'e040_semibin.py', *args, '--shared', shared, **kwargs)
 
             if not shared.exists():
-                native('runtime-setup', 'setup', cap=1800)
+                if c.get('recovery'):
+                    native('runtime-reuse-qualification', 'reuse-setup',
+                           '--earlier', c['recovery']['earlier_root'], cap=1800)
+                else:
+                    native('runtime-setup', 'setup', cap=1800)
             if not (shared / 'tiny').exists():
                 native('actual-ten-BAM-tiny', 'tiny', '--out', shared / 'tiny', cap=1200)
             for i in range(10):
@@ -188,7 +192,10 @@ def collection(c, unit):
                  'watchdog-native-tests.log'):
         f = root / 'logs' / name
         if f.is_file():
-            (evidence / name).hardlink_to(f)
+            destination = evidence / name
+            shutil.copyfile(f, destination)
+            if binding(f) != binding(destination):
+                raise ValueError('Closed supervision copy differs')
     sources = lock_sources()
     for name in sources:
         dest = evidence / 'source' / name
@@ -197,6 +204,19 @@ def collection(c, unit):
         if binding(dest) != sources[name]:
             raise ValueError('Executed source copy differs')
     (evidence / 'source-lock.json').hardlink_to(EXP / 'source-lock.json')
+    if c.get('recovery'):
+        previous = Path(c['recovery']['earlier_root'])
+        for name in ('completion.json', 'parent-exit.json', 'semibin-e009/completion.json',
+                     'semibin-e009/logs/runtime-setup.log', 'semibin-e009/logs/runtime-setup.exit.json',
+                     'semibin-e009/logs/collect-verify-private-readback.log',
+                     'oral-taxonomy/operational-pause.json', 'oral-taxonomy/completion.json'):
+            p = previous / name
+            if p.is_file():
+                dest = evidence / 'prior' / name
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(p, dest)
+                if binding(dest) != binding(p):
+                    raise ValueError('Prior actual journal copy differs')
     allow_runtime = {'runtime.json', 'tiny/completed.json', 'tiny/audit.json'}
 
     def stage_file(p, rel):

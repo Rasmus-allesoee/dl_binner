@@ -85,6 +85,8 @@ def arm(path):
         subprocess.run(['/usr/bin/python3','-I','-B','-m','unittest','discover','-s',str(ROOT/'tests'),
                         '-p','test_e009_exit_watchdog.py','-v'],cwd=ROOT,stdout=out,stderr=subprocess.STDOUT,
                        check=True,timeout=30)
+    for closed in ('actual-child-oom.log','watchdog-native-tests.log'):
+        os.chown(root/'logs'/closed, account.pw_uid, account.pw_gid)
     s=dict(status='ARMED_AND_TESTED',boot_id=boot,process=process,parent=parent,watchdog=watch+'.timer',
            watcher_sources={p.name:binding(p) for p in wd.glob('*.py')},systemd_limits=limits,
            provider_deadline_epoch=c['provider_deadline_epoch'])

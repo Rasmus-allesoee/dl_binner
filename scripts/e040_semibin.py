@@ -124,20 +124,32 @@ def setup(root):
     py = prefix / 'bin/python'
     subprocess.run([uv, 'pip', 'sync', '--python', py, '--require-hashes', '--only-binary=:all:',
                     '--torch-backend', 'cpu', LOCK], check=True, env=env)
+    return qualify_runtime(root, versions)
+
+
+def qualify_runtime(root, versions, reuse=None):
+    """Check actual runtime imports for both regular and namespace packages."""
+    env = isolated(root)
+    prefix = root / 'env'
+    py = prefix / 'bin/python'
+    uv = root / 'tools/uv'
     subprocess.run([uv, 'pip', 'check', '--python', py], check=True, env=env)
     source = read(PREPARED)
     command = [py, '-I', '-B', '-c', '''import importlib.metadata, json, os, sys
 from pathlib import Path
 import numpy, pandas, sklearn, torch, igraph, numexpr, SemiBin
+import SemiBin.main as semibin_main
 from threadpoolctl import threadpool_info
 root=Path(sys.prefix).resolve()
 assert sys.version_info[:2]==(3,12) and torch.version.cuda is None
 assert importlib.metadata.version('semibin')=='2.6.1'
-origins={x.__name__:str(Path(x.__file__).resolve()) for x in [numpy,pandas,sklearn,torch,igraph,numexpr,SemiBin]}
+origins={x.__name__:str(Path(x.__file__).resolve()) for x in [numpy,pandas,sklearn,torch,igraph,numexpr,semibin_main]}
+locations=tuple(Path(p).resolve() for p in SemiBin.__spec__.submodule_search_locations)
+assert locations==(Path(semibin_main.__file__).resolve().parent,)
 assert all(Path(p).is_relative_to(root) for p in origins.values())
 assert torch.get_num_threads()==1 and all(p['num_threads']<=1 for p in threadpool_info())
 print(json.dumps(dict(python=sys.version,interpreter=str(Path(sys.executable).resolve()),origins=origins,
-                      package_root=SemiBin.__path__[0],argv_prefix=str(root),pools=threadpool_info(),
+                      package_root=str(locations[0]),argv_prefix=str(root),pools=threadpool_info(),
                       distributions={d.metadata['Name'].lower().replace('_','-'):d.version for d in importlib.metadata.distributions()})))
 ''']
     inventory = json.loads(subprocess.check_output(command, env=env, text=True, timeout=90))
@@ -153,9 +165,68 @@ print(json.dumps(dict(python=sys.version,interpreter=str(Path(sys.executable).re
     subprocess.run([binary, 'single_easy_bin', '--help'], env=env, check=True, timeout=60)
     value = dict(status='PASS', inventory=inventory, lock=binding(LOCK), release=members,
                  executable=binding(binary), tools=versions, uv=binding(uv),
-                 host_python=binding(Path(inventory['interpreter'])))
+                 host_python=binding(Path(inventory['interpreter'])), verified_reuse=reuse)
     write(root / 'runtime.json', value)
     return value
+
+
+def reuse_setup(root, earlier):
+    """Qualify the installed bytes of the exact failed namespace probe in place."""
+    earlier = earlier.absolute()
+    if root.exists() or earlier.parent != root.parent.parent:
+        raise ValueError('Only the bound prior task root can supply the installed runtime')
+    failure = earlier / 'semibin-e009/logs/runtime-setup.log'
+    exit_file = failure.with_suffix('.exit.json')
+    reason = "not 'NoneType'"
+    text = failure.read_text()
+    if ('Checked 32 packages' not in text or 'All installed packages are compatible' not in text
+            or reason not in text or read(exit_file)['exit_code'] != 1):
+        raise ValueError('Retained exact namespace failure and passed installation are missing')
+    old = earlier / 'semibin-runtime'
+    if (old / 'runtime.json').exists() or (earlier / 'semibin-e009/native').exists():
+        raise ValueError('Recovery cannot replay accepted runtime or native results')
+    uvwheel = old / 'uv.whl'
+    if binding(uvwheel) != {k: UV[k] for k in ('bytes', 'sha256')}:
+        raise ValueError('Retained official uv wheel differs')
+    with zipfile.ZipFile(uvwheel) as z:
+        member, = [n for n in z.namelist() if n.endswith('/scripts/uv')]
+        expected_uv = z.read(member)
+    actual_uv = (old / 'tools/uv').read_bytes()
+    if actual_uv != expected_uv:
+        raise ValueError('Retained actual uv executable differs from official wheel')
+    root.mkdir()
+    (root / 'env').symlink_to(old / 'env', target_is_directory=True)
+    (root / 'tools').mkdir()
+    (root / 'tmp').mkdir()
+    (root / 'tools/uv').hardlink_to(old / 'tools/uv')
+    env = isolated(root)
+    versions = {}
+    for name in NATIVE_TOOLS:
+        path = (old / 'tools' / name).resolve(strict=True)
+        (root / 'tools' / name).symlink_to(path)
+        versions[name] = binary_record(name, path, env)
+    py = root / 'env/bin/python'
+    subprocess.run([py, '-I', '-B', '-c', """import base64, hashlib, importlib.metadata
+from pathlib import Path
+checked=0
+for dist in importlib.metadata.distributions():
+    for member in dist.files:
+        b=member.hash
+        if b is None: continue
+        path=Path(member.locate())
+        h=hashlib.new(b.mode)
+        with path.open('rb') as f:
+            for part in iter(lambda:f.read(1024*1024),b''):h.update(part)
+        if base64.urlsafe_b64encode(h.digest()).decode().rstrip('=') != b.value:
+            raise ValueError('Installed wheel RECORD content differs: '+str(path))
+        checked+=1
+if checked<1000:raise ValueError('Incomplete retained wheel member check')
+print('verified retained wheel members', checked, flush=True)
+"""], env=env, check=True, timeout=600)
+    reuse = dict(status='PASS_VERIFIED_INSTALL_REUSE', original_failure=binding(failure),
+                 original_exit=binding(exit_file), uv_wheel=binding(uvwheel),
+                 prefix=str(old/'env'), wheel_records_rehashed=True, no_reinstall=True)
+    return qualify_runtime(root, versions, reuse)
 
 
 def runtime(root):
@@ -414,15 +485,18 @@ def fit(unit, shared, out, deadline):
 
 if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('action', choices=['setup', 'tiny', 'bam', 'fit'])
+    p.add_argument('action', choices=['setup', 'reuse-setup', 'tiny', 'bam', 'fit'])
     p.add_argument('--shared', type=Path, required=True)
     p.add_argument('--out', type=Path)
+    p.add_argument('--earlier', type=Path)
     p.add_argument('--unit', choices=['semibin-e009', 'semibin-oral'])
     p.add_argument('--index', type=int)
     p.add_argument('--deadline', type=float)
     a = p.parse_args()
     if a.action == 'setup':
         setup(a.shared)
+    elif a.action == 'reuse-setup':
+        reuse_setup(a.shared, a.earlier)
     elif a.action == 'tiny':
         tiny(a.shared, a.out)
     elif a.action == 'bam':

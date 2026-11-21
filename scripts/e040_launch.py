@@ -24,7 +24,7 @@ BASE_COMMIT = '302bf7b'
 REPO = str(BASE / 'repo')
 
 
-def financial(preflight, bucket, units, now):
+def financial(preflight, bucket, units, now, prior=None):
     """Calculate live full credit and scoped gross gates before cost-bearing work."""
     b = read(preflight / 'browser.json')
     q = read(preflight / 'catalog.json')
@@ -71,6 +71,7 @@ def financial(preflight, bucket, units, now):
         export_gib = spec['export'] / GIB + .02
         fields = dict(compute=hours * hourly, outbound=export_gib * export_rate,
                       archive_to_tail=export_gib * tail_hours * storage_hour,
+                      prior_allocated_compute=(prior or {}).get('seconds_by_unit', {}).get(unit, 0)/3600*hourly,
                       bounded_operations=.5 if unit != 'oral-taxonomy' else .75)
         total = sum(fields.values())
         if total > spec['ceiling']:
@@ -90,10 +91,11 @@ def financial(preflight, bucket, units, now):
                 total_reserved_USD=required, hourly_USD=hourly, storage_USD_per_GiB_hour=storage_hour,
                 export_USD_per_GiB=export_rate, real_money_authorized=False, active=ACTIVE, tail=TAIL,
                 projected_same_region_BAM_transfer_USD=0, new_disks=0, invoice=False,
-                pricing_catalog=binding(preflight / 'catalog.json'), credit_readback=binding(preflight / 'browser.json'))
+                prior_recovery=prior, pricing_catalog=binding(preflight / 'catalog.json'),
+                credit_readback=binding(preflight / 'browser.json'))
 
 
-def provider(cloud, preflight, units):
+def provider(cloud, preflight, units, prior=None):
     """Verify unchanged protected VM, exact disks, quota and object generations."""
     state = cloud.state()
     if (state['status'] != 'TERMINATED' or state['id'] != '8482831850264532522'
@@ -122,17 +124,20 @@ def provider(cloud, preflight, units):
             if (int(match['size']) != record['bytes'] or match['crc32c'] != record['crc32c']
                     or match['storageClass'] != 'STANDARD' or match.get('timeDeleted')):
                 raise ValueError('An immutable Oral BAM generation is missing or unsuitable')
-    return state, financial(preflight, bucket, units, time.time())
+    if prior and (state['lastStartTimestamp'] != prior['lastStartTimestamp']
+                  or state['lastStopTimestamp'] != prior['lastStopTimestamp']):
+        raise ValueError('Exact stopped earlier allocation changed')
+    return state, financial(preflight, bucket, units, time.time(), prior)
 
 
-def configuration(commit, phase, start, units, f):
+def configuration(commit, phase, start, units, f, prior=None):
     """Use provider allocation time and prospectively priced consecutive clocks."""
     seconds = sum(SCOPE[u]['seconds'] for u in units)
     return dict(source_commit=commit, root=str(MOUNT/'e040'/phase), repo=REPO, units=units,
                 service_name='e040-'+phase, archive_prefix=BUCKET+phase+'/', user=USER,
                 vm_start_epoch=start, provider_seconds=seconds+STOP_MARGIN, financial=f,
                 setup_deadline_epoch=start+SETUP_SECONDS, review_deadline_epoch=start+seconds,
-                provider_deadline_epoch=start+seconds+STOP_MARGIN)
+                provider_deadline_epoch=start+seconds+STOP_MARGIN, recovery=prior)
 
 
 def host_code(c):
@@ -170,7 +175,49 @@ print('E040_EXACT_HEADROOM',json.dumps(dict(task=task._asdict(),source=source._a
 '''.replace('CONFIG', repr(c), 1)
 
 
-def start(out, preflight, units):
+def recovery(path, cloud):
+    """Admit only the independently closed attempt preceding any accepted science."""
+    from e039_inspect import small
+    previous = read(path/'identity.json')
+    earlier = read(path/'provider-start.json')
+    state = cloud.state()
+    provider_stop(state, earlier, previous['provider_seconds'])
+    if state['status'] != 'TERMINATED' or state['lastStartTimestamp'] != earlier['lastStartTimestamp']:
+        raise ValueError('Prior exact E040 allocation must be independently stopped')
+    token = subprocess.check_output([cloud.sdk, 'auth', 'print-access-token'],
+                                    env=cloud.env, text=True).strip()
+    closed = cloud.root / 'previous'
+    closed.mkdir()
+    p = previous['archive_prefix']
+    terminals = {name: small(cloud, token, p, name, closed) for name in [
+        'completion.json', 'parent-exit.json', 'watchdog-exit.json', 'parent-exit-delivery.json']}
+    done, main, watch = (read(closed / n) for n in ['completion.json', 'parent-exit.json', 'watchdog-exit.json'])
+    if (done['source'] != previous['source_commit'] or done['status'] != 'PARTIAL_OR_FAILED'
+            or main['numeric_exit_code'] != 1 or main['config'] != done['config']
+            or main['boot_id'] != watch['boot_id'] or watch['expected_process'] != main['started']['identity']
+            or not watch['shutdown'] or watch['workflow_root'] != previous['root']
+            or list(done['runs']) != previous['units']
+            or any(r['science_completed'] for r in done['runs'].values())):
+        raise ValueError('Earlier attempt carries accepted science or lacks actual closure')
+    for name, row in done['runs'].items():
+        if 'output' not in row:
+            raise ValueError('Earlier independent block lacks completion found on disk')
+        q = closed / name
+        q.mkdir()
+        small(cloud, token, p + name + '/', 'completion.json', q)
+        if binding(q/'completion.json') != row['output']:
+            raise ValueError('Earlier block completion bytes differ')
+    per_unit = {u: r['end_epoch']-r['start_epoch'] for u, r in done['runs'].items()}
+    began, ended = [datetime.fromisoformat(state[k]).timestamp()
+                    for k in ('lastStartTimestamp', 'lastStopTimestamp')]
+    per_unit[previous['units'][0]] += max(0, ended-began-sum(per_unit.values()))
+    return dict(earlier_root=previous['root'], earlier_source=previous['source_commit'],
+                lastStartTimestamp=state['lastStartTimestamp'], lastStopTimestamp=state['lastStopTimestamp'],
+                earlier_seconds=ended-began, seconds_by_unit=per_unit, terminal_objects=terminals,
+                original_scope_preserved=True, no_science_accepted=True)
+
+
+def start(out, preflight, units, prior_launch=None):
     """Recheck credit, arm the hard STOP and release a tested current-boot parent."""
     out.mkdir(parents=True, exist_ok=False)
     cloud = Cloud(out / 'control')
@@ -180,11 +227,12 @@ def start(out, preflight, units):
         raise ValueError('A clean prepared private branch is required')
     lock_sources()
     base = git('rev-parse', BASE_COMMIT+'^{commit}')
-    before, f = provider(cloud, preflight, units)
+    prior = recovery(prior_launch, cloud) if prior_launch else None
+    before, f = provider(cloud, preflight, units, prior)
     save(out / 'financial.json', f)
     save(out / 'provider-before.json', before)
     phase = 'references-' + datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ') + '-' + commit[:7]
-    dry = configuration(commit, phase, time.time(), units, f)
+    dry = configuration(commit, phase, time.time(), units, f, prior)
     packet = out / 'source.bundle'
     subprocess.run(['git', 'bundle', 'create', packet, 'refs/heads/'+BRANCH, '^'+base], cwd=ROOT, check=True)
     transport = dict(kind='private_exact_Git_bundle', base=base, path=str(packet), bundle=binding(packet))
@@ -212,7 +260,7 @@ def start(out, preflight, units):
         if live['status'] != 'RUNNING' or live['lastStartTimestamp'] == before['lastStartTimestamp']:
             raise ValueError('Fresh VM allocation unconfirmed')
         epoch = datetime.fromisoformat(live['lastStartTimestamp']).timestamp()
-        c = configuration(commit, phase, epoch, units, f)
+        c = configuration(commit, phase, epoch, units, f, prior)
         save(out / 'identity.json', c)
         save(out / 'provider-start.json', live)
         if c['provider_deadline_epoch'] >= ACTIVE:
@@ -254,5 +302,6 @@ if __name__ == '__main__':
     p.add_argument('--out', type=Path, required=True)
     p.add_argument('--preflight', type=Path, required=True)
     p.add_argument('--units', nargs='+', choices=tuple(SCOPE), default=list(SCOPE))
+    p.add_argument('--recover', type=Path)
     a = p.parse_args()
-    start(a.out.absolute(), a.preflight.absolute(), a.units)
+    start(a.out.absolute(), a.preflight.absolute(), a.units, a.recover)
