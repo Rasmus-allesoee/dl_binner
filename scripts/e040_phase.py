@@ -126,6 +126,8 @@ def run_block(c, unit, deadline):
                     native('runtime-setup', 'setup', cap=1800)
             if not (shared / 'tiny').exists():
                 native('actual-ten-BAM-tiny', 'tiny', '--out', shared / 'tiny', cap=1200)
+            if not (shared / 'tiny/completed.json').is_file():
+                raise ValueError('Native ten-BAM writer and reader gate required before community BAM work')
             for i in range(10):
                 native(f'verify-BAM-{i:02}', 'bam', '--unit', unit,
                        '--index', str(i), '--out', here / f'bam-{i:02}', cap=2700)
@@ -214,6 +216,9 @@ def collection(c, unit):
         previous = Path(c['recovery']['earlier_root'])
         for name in ('completion.json', 'parent-exit.json', 'semibin-e009/completion.json',
                      'semibin-e009/logs/runtime-setup.log', 'semibin-e009/logs/runtime-setup.exit.json',
+                     'semibin-e009/logs/runtime-reuse-qualification.exit.json',
+                     'semibin-e009/logs/actual-ten-BAM-tiny.log',
+                     'semibin-e009/logs/actual-ten-BAM-tiny.exit.json',
                      'semibin-e009/logs/collect-verify-private-readback.log',
                      'oral-taxonomy/operational-pause.json', 'oral-taxonomy/completion.json'):
             p = previous / name

@@ -43,29 +43,30 @@
       "sha256": "47c37221af48e22f00017560d59cf4d062f7c97ffc0867ab2f53c0ba50309010"
     },
     "scripts/e040_launch.py": {
-      "bytes": 19813,
-      "sha256": "d581968d3e84c156c3b89b66c25ea82e743969259f313a338069a05390dd9968"
+      "bytes": 20092,
+      "sha256": "43477148d7a6ec7863217411da82bd1d0b1c5b712027f59d4e20f2fcdc914a18"
     },
     "scripts/e040_phase.py": {
-      "bytes": 16661,
-      "sha256": "92110b52f6fc07342555e100c6b7d2908a75b647a9dbe4bc8c90bc3cd1e369bb"
+      "bytes": 17051,
+      "sha256": "ba815cbc8f9118d32d5cd1e27766423795c8353ad436d5370438bdc847559d84"
     },
     "scripts/e040_scope.py": {
       "bytes": 4416,
       "sha256": "0c976acd09011f07534e1151d937d02dbc4f16983f6c05afd3a94c94a75d3705"
     },
     "scripts/e040_semibin.py": {
-      "bytes": 26836,
-      "sha256": "6b300b90fcb3774897cffc7657c93686f786c5ff5fc89f2356506c99b2f19d87"
+      "bytes": 29451,
+      "sha256": "b07c00ffd9b33337020fac5d66f63a76680f0d2edda59eda816222bb6d6e0994"
     },
     "scripts/e040_taxonomy.py": {
       "bytes": 16574,
       "sha256": "15dc08cd4ae67396357a6a33f28ce4e51033ed059d3158ca44d6d61b8fe1a28c"
     },
     "tests/test_e040_native_references.py": {
-      "bytes": 5316,
-      "sha256": "f800ebc22af44222f0b8b1477278278d0401e7134fbbce595b046b480ad331e6"
+      "bytes": 5324,
+      "sha256": "13e7133eadfa1a87b76cbd16d4dcdd70609789adbea5fb77bc4bd02c1f540b55"
     }
   },
-  "operational_repair_of": "74c24db"
+  "operational_repair_of": "74c24db",
+  "actual_writer_readback": "cb6176e647a82ef365be01087299343148914cef33f5705cb1c057560ad04ebe"
 }

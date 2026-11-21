@@ -175,6 +175,8 @@ def reuse_setup(root, earlier):
     earlier = earlier.absolute()
     if root.exists() or earlier.parent != root.parent.parent:
         raise ValueError('Only the bound prior task root can supply the installed runtime')
+    if (earlier / 'semibin-runtime/runtime.json').is_file():
+        return reuse_qualified_setup(root, earlier)
     failure = earlier / 'semibin-e009/logs/runtime-setup.log'
     exit_file = failure.with_suffix('.exit.json')
     reason = "not 'NoneType'"
@@ -227,6 +229,45 @@ print('verified retained wheel members', checked, flush=True)
                  original_exit=binding(exit_file), uv_wheel=binding(uvwheel),
                  prefix=str(old/'env'), wheel_records_rehashed=True, no_reinstall=True)
     return qualify_runtime(root, versions, reuse)
+
+
+def reuse_qualified_setup(root, earlier):
+    """Reuse the passed CPU environment and validate the actual tiny exports anew."""
+    old = earlier / 'semibin-runtime'
+    failed = earlier / 'semibin-e009/logs/actual-ten-BAM-tiny'
+    log = failed.with_suffix('.log').read_text()
+    if ((earlier / 'semibin-e009/native').exists()
+            or read(failed.with_suffix('.exit.json'))['exit_code'] != 1
+            or 'Binning finished' not in log or 'Unexpected native bin FASTA filename' not in log
+            or read(earlier / 'semibin-e009/logs/runtime-reuse-qualification.exit.json')['exit_code'] != 0):
+        raise ValueError('Previous tiny native producer and precise reader refusal required')
+    runtime(old)
+    for name in ('runtime.json', 'tiny/bins/data.csv', 'tiny/bins/contig_bins.tsv'):
+        if not (old / name).is_file():
+            raise ValueError('Incomplete original qualified environment or native fixture')
+    root.mkdir()
+    (root / 'env').symlink_to(old / 'env', target_is_directory=True)
+    (root / 'tools').symlink_to(old / 'tools', target_is_directory=True)
+    for n in ('tmp', 'tiny'):
+        (root / n).mkdir()
+    shutil.copyfile(old / 'runtime.json', root / 'runtime.json')
+    if binding(old / 'runtime.json') != binding(root / 'runtime.json'):
+        raise ValueError('Exact passed runtime receipt copy differs')
+    runtime(root)
+    actual = old / 'tiny'
+    paths = [actual / f'sample-{i:02}.bam' for i in range(10)]
+    cmd = argv(old / 'env/bin/SemiBin2', actual / 'fixture.fna', paths, actual / 'bins', tiny=True)
+    result = audit(actual / 'fixture.fna', actual / 'bins', root / 'tiny',
+                   min_bin=1_000, bam_paths=paths)
+    if (len(result['pre']['bins']), len(result['post']['bins']), result['full_rows'], result['full_bp']) != (
+            96, 96, 96, 599760):
+        raise ValueError('Unexpected exact previous actual ten-BAM fixture shape')
+    write(root / 'tiny/completed.json', dict(status='PASS_TINY_REAL_NATIVE', audit=binding(root / 'tiny/audit.json'),
+          runtime=binding(root / 'runtime.json'), argv=cmd, earlier_native_log=binding(failed.with_suffix('.log')),
+          earlier_audit_failure=binding(failed.with_suffix('.exit.json')),
+          exact_native_fixture_read_only=True, no_tiny_replay_or_reinstall=True))
+    print('E040_PASSED_RUNTIME_AND_ACTUAL_TINY_REUSED', len(result['post']['bins']), flush=True)
+    return result
 
 
 def runtime(root):
@@ -370,7 +411,8 @@ def audit(assembly, work, output, min_bin=200_000, bam_paths=None):
         partition = {}
         by_bin = {}
         for file in sorted(directory.iterdir()):
-            match = re.fullmatch(r'bin\.(\d+)\.fa\.gz', file.name)
+            # single_easy_bin resolves its default output tag to SemiBin.
+            match = re.fullmatch(r'SemiBin_(\d+)\.fa\.gz', file.name)
             if not match or file.is_symlink():
                 raise ValueError('Unexpected native bin FASTA filename')
             label, = match.groups()

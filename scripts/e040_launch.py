@@ -227,9 +227,14 @@ def recovery(path, cloud, pre_release_abort=None):
     began, ended = [datetime.fromisoformat(stop[k]).timestamp()
                     for k in ('lastStartTimestamp', 'lastStopTimestamp')]
     per_unit[previous['units'][0]] += max(0, ended-began-sum(per_unit.values())) + extra
+    history = previous.get('recovery') or {}
+    for u, duration in history.get('seconds_by_unit', {}).items():
+        per_unit[u] += duration
     return dict(earlier_root=previous['root'], earlier_source=previous['source_commit'],
                 lastStartTimestamp=state['lastStartTimestamp'], lastStopTimestamp=state['lastStopTimestamp'],
-                earlier_seconds=ended-began+extra, pre_release_abort_seconds=extra,
+                earlier_seconds=sum(per_unit.values()), last_closed_seconds=ended-began,
+                earlier_failure_budget_seconds=history.get('earlier_seconds',0),
+                pre_release_abort_seconds=extra,
                 seconds_by_unit=per_unit, terminal_objects=terminals,
                 original_scope_preserved=True, no_science_accepted=True)
 

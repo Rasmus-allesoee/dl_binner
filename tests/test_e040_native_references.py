@@ -49,13 +49,13 @@ class NativeReferences(unittest.TestCase):
             for name in ['output_prerecluster_bins','output_recluster_bins']:
                 d = r/name
                 d.mkdir()
-                with gzip.open(d/'bin.0.fa.gz','wt') as g:
+                with gzip.open(d/'SemiBin_0.fa.gz','wt') as g:
                     g.write('>a\n'+fragments['a']+'\n')
             x = audit(assembly, r, r, min_bin=1000)
             self.assertEqual(x['post']['assigned_bp'], 1200)
             self.assertEqual(x['post']['unassigned_bp'], 1600)
             self.assertEqual(x['post']['excluded_bp'], 100)
-            with gzip.open(r/'output_recluster_bins/bin.1.fa.gz','wt') as g:
+            with gzip.open(r/'output_recluster_bins/SemiBin_1.fa.gz','wt') as g:
                 g.write('>c\n'+fragments['c']+'\n')
             (r/'invalid').mkdir()
             with self.assertRaises(ValueError):
