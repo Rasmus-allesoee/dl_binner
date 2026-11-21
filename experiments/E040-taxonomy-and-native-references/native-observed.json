@@ -4,7 +4,7 @@
   "source": "c7fddd6bc79415e0de23fc35dae997896e71dfbc",
   "current_VM_start_Copenhagen": "2026-11-21T12:54:20.878+01:00",
   "provider_STOP_Copenhagen": "2026-11-22T18:09:20.878+01:00",
-  "observed_Copenhagen": "2026-11-21T13:02:49.467+01:00",
+  "observed_Copenhagen": "2026-11-21T13:05:09.852+01:00",
   "stage": "native-fit-and-independent-export-audit",
   "unit": "semibin-e009",
   "archive_prefix": "gs://dl-binner-archive-167650584170/e040/references-20261121T115403Z-c7fddd6/",
@@ -54,7 +54,8 @@
     "[2026-11-21 12:01:39,896] INFO: Binning for short_read",
     "[2026-11-21 12:01:46,529] INFO: Running with CPU.",
     "[2026-11-21 12:01:47,131] INFO: Generating training data...",
-    "[2026-11-21 12:01:49,402] DEBUG: Start generating kmer features from fasta file."
+    "[2026-11-21 12:01:49,402] DEBUG: Start generating kmer features from fasta file.",
+    "[2026-11-21 12:02:50,865] INFO: Calculating coverage for every sample."
   ],
   "remaining_serial_blocks": [
     "oral-taxonomy",
@@ -98,5 +99,18 @@
   "private_exact_sync": true,
   "verified_local_real_tiny_transport_SHA256": "cb6176e647a82ef365be01087299343148914cef33f5705cb1c057560ad04ebe",
   "exact_source_and_native_tiny_reuse_without_reinstall_or_new_tiny_fit": true,
-  "controls_and_logs_local": "artifacts/e040-taxonomy-and-native-reference/native-20261121-r4"
+  "controls_and_logs_local": "artifacts/e040-taxonomy-and-native-reference/native-20261121-r4",
+  "fresh_health_recheck": {
+    "bytes": 2993,
+    "sha256": "8b86fa3abae0a7b31936e3c4d4404fe2280fb5c236ceade0bf64590797af2959"
+  },
+  "native_coverage_files_written_at_check": 1,
+  "latest_sampled_native_fit": {
+    "seconds": 210.16288858599995,
+    "rss_bytes": 1198276608,
+    "sampled_cpu_seconds": 630.6
+  },
+  "current_observed_allocation_seconds": 648.9740469455719,
+  "estimated_total_observed_allocation_USD_lower_bound": 0.16244423944072744,
+  "estimated_allocation_including_aborted_timestamp_reserve_USD": 0.1879532927324563
 }

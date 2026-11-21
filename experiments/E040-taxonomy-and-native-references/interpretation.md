@@ -48,7 +48,12 @@ complementary failures, then compare it against the strongest unchanged
 pipeline on identical inputs. Use a single component removal only when its
 interaction would change the decision. Per-target losses, conditional
 recovery and DNA movements reveal effects hidden by a community average.
-This approach leaves E039's original criterion and result unchanged.
+For future comparisons, state the practical gain in both full-reference and
+assembly-conditional units. On E009, 0.5 percentage points of full-reference
+R95 is about 2.7 percentage points of represented recovery. The E039 GLM-on
+gain is about 0.069 percentage points on the latter scale. This still supports
+component retention more directly than promotion. This approach leaves E039's
+original criterion and result unchanged.
 [D015 development policy](../../docs/decisions/D015-coherent-prototype-upgrade.md).
 
 The [retained per-bin context](retained-quality-context.json) indexes 15

@@ -6,8 +6,9 @@ The existing E2 is running phase `references-20261121T115403Z-c7fddd6`
 from exact private commit `c7fddd6`. It has three serial blocks with distinct
 outcomes and ceilings. E009 SemiBin2 has passed the owned CPU runtime and
 real tiny producer/reader gates. Its full ordered ten-BAM SHA256 and coordinate-decode verification
-passed on all 41.11 GB, and native feature generation is underway. The
-parent then runs one Oral taxonomy
+passed on all 41.11 GB. At 13:05 Copenhagen, the first native coverage
+file was written and sampled CPU time was increasing. The parent then
+runs one Oral taxonomy
 qualification and conditional transfer, followed by the conditional Oral
 SemiBin2 restore, sort and reference. The two Oral blocks answer different
 questions. [Frozen protocol and price scope](OPERATIONS.md), [verified live record](native-observed.json).

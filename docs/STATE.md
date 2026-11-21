@@ -5,7 +5,8 @@
 The supervised phase `references-20261121T115403Z-c7fddd6` has the
 qualified SemiBin2 CPU environment and real tiny reader/writer evidence.
 All ten original E009 BAMs passed. E009 SemiBin2 has started computing
-its native training features. The same parent is set to
+its native training features and has reached measured BAM coverage. The same
+parent is set to
 qualify the matched Oral taxonomy transfer on the existing Metabuli index,
 then restore and verify the ten Oral BAMs for an independent SemiBin2
 reference. All three retain separate clocks, gates, outputs and prices.
