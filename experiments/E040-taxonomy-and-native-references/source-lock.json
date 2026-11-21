@@ -43,12 +43,12 @@
       "sha256": "47c37221af48e22f00017560d59cf4d062f7c97ffc0867ab2f53c0ba50309010"
     },
     "scripts/e040_launch.py": {
-      "bytes": 18527,
-      "sha256": "850e633b7ad7be362a0e08305b1d1d63566f8bf2106620643f2a01968829e503"
+      "bytes": 19813,
+      "sha256": "d581968d3e84c156c3b89b66c25ea82e743969259f313a338069a05390dd9968"
     },
     "scripts/e040_phase.py": {
-      "bytes": 16537,
-      "sha256": "1f44b84333083942cbabdc3dc8134db6c4cf3c5cf02c5f3a1963456a01fc3bbc"
+      "bytes": 16661,
+      "sha256": "92110b52f6fc07342555e100c6b7d2908a75b647a9dbe4bc8c90bc3cd1e369bb"
     },
     "scripts/e040_scope.py": {
       "bytes": 4416,
@@ -63,8 +63,8 @@
       "sha256": "15dc08cd4ae67396357a6a33f28ce4e51033ed059d3158ca44d6d61b8fe1a28c"
     },
     "tests/test_e040_native_references.py": {
-      "bytes": 3583,
-      "sha256": "63880fd6707829103a9934b1855b12a3b8da926219322ea9beafb42d409e2da1"
+      "bytes": 5316,
+      "sha256": "f800ebc22af44222f0b8b1477278278d0401e7134fbbce595b046b480ad331e6"
     }
   },
   "operational_repair_of": "74c24db"

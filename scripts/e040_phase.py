@@ -185,6 +185,15 @@ def collection(c, unit):
     work.mkdir(parents=True)
     evidence.mkdir()
     skipped = {}
+
+    def copy_closed(source, destination):
+        """Copy closed controls across the source/task mount boundary."""
+        if source.is_symlink() or source.stat().st_size > 4 * 1024 ** 2:
+            raise ValueError('Unbounded or linked source control')
+        shutil.copyfile(source, destination)
+        if binding(source) != binding(destination):
+            raise ValueError('Closed evidence copy differs')
+
     for name in ('config.json', 'host.json', 'started.json', 'release.json'):
         f = root / name
         (evidence / name).hardlink_to(f)
@@ -192,18 +201,15 @@ def collection(c, unit):
                  'watchdog-native-tests.log'):
         f = root / 'logs' / name
         if f.is_file():
-            destination = evidence / name
-            shutil.copyfile(f, destination)
-            if binding(f) != binding(destination):
-                raise ValueError('Closed supervision copy differs')
+            copy_closed(f, evidence / name)
     sources = lock_sources()
     for name in sources:
         dest = evidence / 'source' / name
         dest.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(ROOT / name, dest)
+        copy_closed(ROOT / name, dest)
         if binding(dest) != sources[name]:
             raise ValueError('Executed source copy differs')
-    (evidence / 'source-lock.json').hardlink_to(EXP / 'source-lock.json')
+    copy_closed(EXP / 'source-lock.json', evidence / 'source-lock.json')
     if c.get('recovery'):
         previous = Path(c['recovery']['earlier_root'])
         for name in ('completion.json', 'parent-exit.json', 'semibin-e009/completion.json',
@@ -214,9 +220,7 @@ def collection(c, unit):
             if p.is_file():
                 dest = evidence / 'prior' / name
                 dest.parent.mkdir(parents=True, exist_ok=True)
-                shutil.copyfile(p, dest)
-                if binding(dest) != binding(p):
-                    raise ValueError('Prior actual journal copy differs')
+                copy_closed(p, dest)
     allow_runtime = {'runtime.json', 'tiny/completed.json', 'tiny/audit.json'}
 
     def stage_file(p, rel):

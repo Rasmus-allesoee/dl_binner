@@ -7,12 +7,15 @@ import sys
 import tempfile
 import time
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'scripts'))
 from e040_launch import configuration, host_code
 from e040_scope import SCOPE, scope, STOP_MARGIN
 from e040_semibin import audit, argv
+from e040_phase import collection
+from e024_coverage import binding
 
 
 class NativeReferences(unittest.TestCase):
@@ -69,6 +72,35 @@ class NativeReferences(unittest.TestCase):
         self.assertNotIn('--epochs', cmd)
         self.assertNotIn('--environment', cmd)
         self.assertIn('--write-pre-reclustering-bins', cmd)
+
+    def test_actual_closed_collection_with_read_only_supervision_logs(self):
+        """Pack and re-read real closure bytes with only remote transport substituted."""
+        with tempfile.TemporaryDirectory() as temp:
+            r = Path(temp)
+            (r/'logs').mkdir()
+            for name in ('config.json', 'host.json', 'started.json', 'release.json'):
+                (r/name).write_text('{}\n')
+            log = r/'logs/actual-child-oom.log'
+            log.write_text('CLOSED NATIVE LOG FIXTURE\n')
+            log.chmod(0o444)
+            target = r/'semibin-e009'
+            target.mkdir()
+            (target/'science.json').write_text('{"science_completed":false}\n')
+            receipts = {}
+
+            def upload(path, uri):
+                receipts[uri] = binding(path)
+                return dict(uri=uri, binding=receipts[uri], readback_verified=True)
+
+            source = ROOT/'scripts/e040_scope.py'
+            with patch('e040_phase.lock_sources', return_value={
+                    'scripts/e040_scope.py': binding(source)}), patch('e040_phase.storage_upload', upload):
+                collection(dict(root=str(r), archive_prefix='gs://fixture/'), 'semibin-e009')
+            closure = json.loads((target/'collection-delivery.json').read_text())
+            self.assertTrue(closure['all_members_and_aliases_verified'])
+            self.assertEqual(binding(log), binding(target/'collection-input/evidence/actual-child-oom.log'))
+            self.assertNotEqual(log.stat().st_ino, (target/'collection-input/evidence/actual-child-oom.log').stat().st_ino)
+            self.assertEqual(len(receipts), 7)
 
 
 if __name__ == '__main__':

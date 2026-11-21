@@ -175,15 +175,31 @@ print('E040_EXACT_HEADROOM',json.dumps(dict(task=task._asdict(),source=source._a
 '''.replace('CONFIG', repr(c), 1)
 
 
-def recovery(path, cloud):
+def recovery(path, cloud, pre_release_abort=None):
     """Admit only the independently closed attempt preceding any accepted science."""
     from e039_inspect import small
     previous = read(path/'identity.json')
     earlier = read(path/'provider-start.json')
     state = cloud.state()
     provider_stop(state, earlier, previous['provider_seconds'])
-    if state['status'] != 'TERMINATED' or state['lastStartTimestamp'] != earlier['lastStartTimestamp']:
+    if state['status'] != 'TERMINATED':
         raise ValueError('Prior exact E040 allocation must be independently stopped')
+    stop = state
+    extra = 0.
+    if state['lastStartTimestamp'] != earlier['lastStartTimestamp']:
+        if pre_release_abort is None or any((pre_release_abort / f).exists() for f in (
+                'identity.json', 'released.json', 'provider-release.json')):
+            raise ValueError('Unexpected intermediate allocation or exposed release')
+        stop = read(path / 'recovery-control/stopped.json')
+        aborted = read(pre_release_abort / 'abort-control/independent-stopped.json')
+        if (stop['status'] != 'TERMINATED' or stop['lastStartTimestamp'] != earlier['lastStartTimestamp']
+                or any(aborted[k] != state[k] for k in ('id', 'lastStartTimestamp', 'lastStopTimestamp', 'status'))
+                or not read(pre_release_abort/'prepared.json')['phase'].endswith('-1b58a2f')):
+            raise ValueError('Materially different pre-release abort')
+        extra = (datetime.fromisoformat(state['lastStopTimestamp'])
+                 - datetime.fromisoformat(state['lastStartTimestamp'])).total_seconds()
+        if not 0 < extra < SETUP_SECONDS:
+            raise ValueError('Pre-release abort clock differs')
     token = subprocess.check_output([cloud.sdk, 'auth', 'print-access-token'],
                                     env=cloud.env, text=True).strip()
     closed = cloud.root / 'previous'
@@ -208,16 +224,17 @@ def recovery(path, cloud):
         if binding(q/'completion.json') != row['output']:
             raise ValueError('Earlier block completion bytes differ')
     per_unit = {u: r['end_epoch']-r['start_epoch'] for u, r in done['runs'].items()}
-    began, ended = [datetime.fromisoformat(state[k]).timestamp()
+    began, ended = [datetime.fromisoformat(stop[k]).timestamp()
                     for k in ('lastStartTimestamp', 'lastStopTimestamp')]
-    per_unit[previous['units'][0]] += max(0, ended-began-sum(per_unit.values()))
+    per_unit[previous['units'][0]] += max(0, ended-began-sum(per_unit.values())) + extra
     return dict(earlier_root=previous['root'], earlier_source=previous['source_commit'],
                 lastStartTimestamp=state['lastStartTimestamp'], lastStopTimestamp=state['lastStopTimestamp'],
-                earlier_seconds=ended-began, seconds_by_unit=per_unit, terminal_objects=terminals,
+                earlier_seconds=ended-began+extra, pre_release_abort_seconds=extra,
+                seconds_by_unit=per_unit, terminal_objects=terminals,
                 original_scope_preserved=True, no_science_accepted=True)
 
 
-def start(out, preflight, units, prior_launch=None):
+def start(out, preflight, units, prior_launch=None, pre_release_abort=None):
     """Recheck credit, arm the hard STOP and release a tested current-boot parent."""
     out.mkdir(parents=True, exist_ok=False)
     cloud = Cloud(out / 'control')
@@ -227,7 +244,7 @@ def start(out, preflight, units, prior_launch=None):
         raise ValueError('A clean prepared private branch is required')
     lock_sources()
     base = git('rev-parse', BASE_COMMIT+'^{commit}')
-    prior = recovery(prior_launch, cloud) if prior_launch else None
+    prior = recovery(prior_launch, cloud, pre_release_abort) if prior_launch else None
     before, f = provider(cloud, preflight, units, prior)
     save(out / 'financial.json', f)
     save(out / 'provider-before.json', before)
@@ -303,5 +320,6 @@ if __name__ == '__main__':
     p.add_argument('--preflight', type=Path, required=True)
     p.add_argument('--units', nargs='+', choices=tuple(SCOPE), default=list(SCOPE))
     p.add_argument('--recover', type=Path)
+    p.add_argument('--pre-release-abort', type=Path)
     a = p.parse_args()
-    start(a.out.absolute(), a.preflight.absolute(), a.units, a.recover)
+    start(a.out.absolute(), a.preflight.absolute(), a.units, a.recover, a.pre_release_abort)
