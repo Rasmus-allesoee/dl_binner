@@ -1,5 +1,17 @@
 # Current Research State
 
+## E040 supervised native comparisons, November 21
+
+The supervised phase `references-20261121T115403Z-c7fddd6` has the
+qualified SemiBin2 CPU environment and real tiny reader/writer evidence.
+All ten original E009 BAMs passed. E009 SemiBin2 has started computing
+its native training features. The same parent is set to
+qualify the matched Oral taxonomy transfer on the existing Metabuli index,
+then restore and verify the ten Oral BAMs for an independent SemiBin2
+reference. All three retain separate clocks, gates, outputs and prices.
+[Current handoff and exact inspection prompt](../experiments/E040-taxonomy-and-native-references/HANDOFF.md),
+[retained headroom and quality context](../experiments/E040-taxonomy-and-native-references/interpretation.md).
+
 ## E039 completed and reviewed, November 20
 
 One common fixed-E031 reassignment policy slightly improves matched E032

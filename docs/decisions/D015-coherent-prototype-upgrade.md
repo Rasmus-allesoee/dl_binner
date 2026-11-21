@@ -1,5 +1,21 @@
 # D015: a coherent prototype upgrade with selective ablations
 
+## November 21 E040 separates recoverable inputs from method headroom
+
+E009's conservative full-reference representation ceiling is 18.5321%.
+The strong retained E031/E023 GLM-on output recovers about 57% of the
+confirmed represented bases. This leaves a method opportunity alongside
+a substantial assembly and truth limit. E040 prioritizes the same-assembly
+SemiBin2 native comparison and a paired Oral taxonomy transfer before
+choosing a broader upgrade. The two native references preserve actual
+contig eligibility and split intact from fragmented recovery.
+
+Retain E039 as a possible component without promoting its default or
+changing the frozen MODIFY result. Small gains belong in a prospective
+matched combination when the components address complementary failure
+mechanisms and the combination can improve on the best unchanged version.
+[Headroom and decision criteria](../../experiments/E040-taxonomy-and-native-references/interpretation.md).
+
 ## November 20 E039 tested and one targeted Oral transfer prioritized
 
 The [verified paired review](../../experiments/E039-genome-core-reassignment/completed-review.md)

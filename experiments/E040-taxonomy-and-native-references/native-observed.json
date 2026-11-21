@@ -1,0 +1,102 @@
+{
+  "status": "RUNNING_CURRENT_BOOT_SUPERVISED",
+  "phase": "references-20261121T115403Z-c7fddd6",
+  "source": "c7fddd6bc79415e0de23fc35dae997896e71dfbc",
+  "current_VM_start_Copenhagen": "2026-11-21T12:54:20.878+01:00",
+  "provider_STOP_Copenhagen": "2026-11-22T18:09:20.878+01:00",
+  "observed_Copenhagen": "2026-11-21T13:02:49.467+01:00",
+  "stage": "native-fit-and-independent-export-audit",
+  "unit": "semibin-e009",
+  "archive_prefix": "gs://dl-binner-archive-167650584170/e040/references-20261121T115403Z-c7fddd6/",
+  "latest_log": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e040/references-20261121T115403Z-c7fddd6/semibin-e009/logs/native-fit-and-independent-export-audit.log",
+  "watch": {
+    "boot_id": "47cd4540-476f-46a4-8ccf-f73ba96ce690",
+    "checked_utc": "2026-11-21T12:02:36.759969+00:00",
+    "decision": "workflow alive",
+    "expected_process": {
+      "command_sha256": "12508865215eb306222f5fb2cc48864ea8816a286f1a685ad32c334567d53c7b",
+      "pid": 1967,
+      "start_ticks": 4829
+    },
+    "observed_process": {
+      "command_sha256": "12508865215eb306222f5fb2cc48864ea8816a286f1a685ad32c334567d53c7b",
+      "pid": 1967,
+      "start_ticks": 4829
+    },
+    "shutdown": false,
+    "workflow_root": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e040/references-20261121T115403Z-c7fddd6"
+  },
+  "provider_readback": {
+    "bytes": 33533,
+    "sha256": "017f3e7b8099bbe9627f08ea5f730e6a78df9ef65f31b7cb9800d9630efea8c1"
+  },
+  "verified_release": {
+    "bytes": 340,
+    "sha256": "7c4559041ee0d01c7c3968dee60fbad18910b810a1e1d02580e53f8c3292e712"
+  },
+  "exact_current_progress": {
+    "bytes": 3452,
+    "sha256": "e782068378c089499983cddc62ed460b685021e736dbb0ee36e97238324c9042"
+  },
+  "native_ten_BAM_runtime": "PASS_TINY_REAL_NATIVE",
+  "fully_verified_E009_BAMs": 10,
+  "E009_BAM_bytes": 41105302048,
+  "E009_fit_admission": {
+    "status": "PASS",
+    "fit_and_audit_guard_seconds": 2100,
+    "delivery_seconds": 1200,
+    "available_seconds": 13961.12771821022,
+    "actual_serial_input_seconds": 364.5337287959999,
+    "source_BAM_bytes": 41105302048,
+    "truth_accessed": false
+  },
+  "actual_native_progress_last_lines": [
+    "[2026-11-21 12:01:39,896] INFO: Binning for short_read",
+    "[2026-11-21 12:01:46,529] INFO: Running with CPU.",
+    "[2026-11-21 12:01:47,131] INFO: Generating training data...",
+    "[2026-11-21 12:01:49,402] DEBUG: Start generating kmer features from fasta file."
+  ],
+  "remaining_serial_blocks": [
+    "oral-taxonomy",
+    "semibin-oral"
+  ],
+  "complete_community_results": {},
+  "final_quality_assessed": false,
+  "organization": "existing high-memory E2, original attached 30/300/512 GiB disks",
+  "observed_earlier_provider_allocation_seconds": {
+    "initial": 412.068,
+    "verified_runtime_tiny": 534.161
+  },
+  "conservative_interrupted_start_timestamp_reserve_seconds": 250.499,
+  "prior_compact_archive_verification": {
+    "bytes": 3728,
+    "sha256": "5c8cd504b1899ec0298333d31ab6a9b96158c9812b88c724f4d3a27dbf9606ed"
+  },
+  "current_run_upper_USD": 13.495286906499238,
+  "new_scope_USD_by_unit": {
+    "semibin-e009": 2.1770254573055166,
+    "oral-taxonomy": 6.797818494062365,
+    "semibin-oral": 4.520442955131357
+  },
+  "protected_storage_USD": 12.85335461970911,
+  "live_financial_case": {
+    "bytes": 4312,
+    "sha256": "594d6f90a54c3ef47cd936c675ce02a08e1834ce3682752fd38ffb684c056b69"
+  },
+  "estimated_catalog_USD_per_VM_hour": 0.3665986365223964,
+  "start_headroom_GiB": {
+    "task": 173.15257263183594,
+    "source": 26.277667999267578,
+    "required_combined_task": 169
+  },
+  "stored_Oral_BAM_bytes": 53744784551,
+  "ordered_Oral_generation_count": 10,
+  "active_storage_end_Copenhagen": "2026-11-26T00:00:00.000+01:00",
+  "automatic_tail_end_Copenhagen": "2026-12-03T00:00:00.000+01:00",
+  "new_resources": false,
+  "retention_extended": false,
+  "private_exact_sync": true,
+  "verified_local_real_tiny_transport_SHA256": "cb6176e647a82ef365be01087299343148914cef33f5705cb1c057560ad04ebe",
+  "exact_source_and_native_tiny_reuse_without_reinstall_or_new_tiny_fit": true,
+  "controls_and_logs_local": "artifacts/e040-taxonomy-and-native-reference/native-20261121-r4"
+}
