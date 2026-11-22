@@ -1,5 +1,18 @@
 # Google Cloud workspace operations
 
+## E042 verified stopped, November 22
+
+E042 used the original 8-vCPU / 64 GiB Iowa VM and 30 / 300 / 512 GiB
+disks. Control plane confirms `TERMINATED` at 21:51:57.099 Copenhagen
+after 562.597 seconds allocated. Ten actual exits and the parent exit
+pass, with nine private generations and 91 regular archive payload
+members checksum-verified. The watcher saw the matching parent exit.
+Measured allocation/IP plus export and new archival storage price to
+$0.07041 gross before operations. Existing November 26 / December 3
+storage is separate, forecast at $9.06 at launch. Billing coverage was
+freshly read for the task. The retained dates and resources stay fixed.
+[Native evidence and pricing](../experiments/E042-whole-anchor-completion/completed-observed.json).
+
 ## E041 verified stopped, November 22
 
 The three cached modes and native audits completed on the existing

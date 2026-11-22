@@ -269,6 +269,10 @@ later short-contig recruitment, coverage filters and actual emitted eligibility.
 A native whole-tool comparison may have different eligibility from our learner;
 keep full-community recovery denominators and length/status strata, and do not
 call it a matched-cutoff ablation. Any common-input control must be prospective.
+When eligibility is the comparison question, a shared cutoff and verified
+eligible input pool improve comparability. Keep that control beside the native
+defaults and report actual preprocessing, assignment and emitted-bin eligibility.
+Changing a cutoff can also change training examples, coverage and grouping work.
 When diagnosing a recovery plateau, count the duplicate-safe reference loci
 outside accepted best bins by contig length, actual method eligibility and
 assignment. Use disjoint length strata with a declared rule for loci carried

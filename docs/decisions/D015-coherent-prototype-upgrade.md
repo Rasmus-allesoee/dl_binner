@@ -1,5 +1,28 @@
 # D015: a coherent prototype upgrade with selective ablations
 
+## November 22 E042 fragmented gains and an architecture reassessment
+
+[E042](../../experiments/E042-whole-anchor-completion/completed-review.md)
+opens all Oral long anchors and gains nine fragment-required T90 targets,
+with one loss. R95 falls in each mode and the stronger E009 anchors remain
+ahead. The entire old E032 membership is preserved. Additions push old
+parents below confirmed-purity requirements. Retain whole-anchor
+candidate generation as a research option under frozen MODIFY. Treat
+E040's taxonomy result and a possible cross-lineage guard as separate
+from a prospective E042 combination.
+
+Accept the owner's request to pause small reconstruction/selection
+variants while a comprehensive source-bound architecture and benchmark
+audit identifies a substantial route to better recovery. Reuse prior
+source audits against current releases, add newer credible methods, and
+localize assembly, evidence, retrieval, candidate and selector limits.
+A joint probabilistic assignment and a genuinely new evidence/assembly
+route are strong alternatives to weigh against new learned features.
+The audit also needs an attainable verified read-derived comparison
+with usable fragmented-genome opportunity. Keep confirmation data
+untouched while choosing the new design.
+[Initial evidence and exact task](../../experiments/E042-whole-anchor-completion/OPERATIONS.md#exact-following-prompt).
+
 ## November 22 whole anchors before another cross-bin selector
 
 [E041](../../experiments/E041-marker-seeded-cross-bin/completed-review.md)

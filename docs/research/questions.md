@@ -1,5 +1,13 @@
 # Questions and Hypotheses
 
+November 22 E042 raises Oral fragment-required T90 from 57 to 65 while
+lowering matched R95 in all three modes. The parent audit localizes the
+losses to impurity after whole-bin additions. Q006 retains whole anchors
+as an experimental mechanism. Q001/Q003/Q006 prioritize a comprehensive
+source and benchmark reassessment before the next redesign, with a credible
+read-derived case and measured independent recovery opportunity.
+[E042 review](../../experiments/E042-whole-anchor-completion/completed-review.md).
+
 November 22 E041's marker-seeded addition lowered R95 in all three paired
 modes. The key availability finding is that 25 of 32 focal Oral genomes
 need loci in protected long singleton bins to reach T90. Retain the

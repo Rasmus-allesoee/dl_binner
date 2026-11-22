@@ -1,5 +1,26 @@
 # D013: reusable assembly data and comparisons that inform improvements
 
+## November 22 input fairness and a read-derived development case
+
+A common contig cutoff can materially narrow an eligibility imbalance.
+The native Oral SemiBin2 2,500 bp input is 60,211 contigs / 1.009 Gb.
+A 1,000 bp run would use up to about 215,970 / 1.241 Gb. Our 500 bp
+path admits 508,763 / 1.444 Gb. Preserve the native reference and
+define a separate shared-input comparison if eligibility is the
+decision. Report actual preprocessed, assigned and emitted DNA and
+both full-reference and represented-reference recovery. Shared cutoff
+alone still allows native coverage, training and size-floor differences.
+
+The fixed-input [E042 loss review](../../experiments/E042-whole-anchor-completion/completed-review.md)
+establishes real Oral fragmented gains alongside purity losses. E009
+and pooled-GSA Oral answer different development questions. Prioritize
+one practical read-derived dataset with fragmented recovery opportunity
+before using a new architecture's score to claim transfer. Admit exact
+contig lineage, reads and measured depth, genome/replicon truth, shared
+sequence and overlap. The independent audit identifies the metadata
+and terms to resolve and keeps the existing Skin choice prospective.
+[Initial dataset checks](../evidence/2026-11-22-recovery-architecture-audit-entry.md#dataset-and-access-checks).
+
 ## November 22 distinguish bins with fragments from recovery requiring fragments
 
 The [E041 Oral locus audit](../../experiments/E041-marker-seeded-cross-bin/oral-fragment-audit.json)

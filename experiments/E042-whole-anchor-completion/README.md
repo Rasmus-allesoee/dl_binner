@@ -10,3 +10,7 @@ owns preparation, execution and handoff. The [policy](policy.json) and
 [source freeze](source-lock.json) bind the treatment. E041 remains a
 reviewed negative comparison with a different anchored population.
 [E041 failure localization](../E041-marker-seeded-cross-bin/completed-review.md).
+
+The comparison completed in all three modes. Oral gained genuine fragmented
+recovery and all modes lost weighted R95. See the [completed review](completed-review.md),
+[native evidence](completed-observed.json) and [next research step](OPERATIONS.md#exact-following-prompt).

@@ -1,0 +1,112 @@
+{
+  "status": "PASS_LOCAL_EVALUATION",
+  "native_admission": {
+    "bytes": 16447,
+    "sha256": "ca894d2cd8ed124d8a698d401eb01877c608e4282ee735decefdeb4c8ea609d2"
+  },
+  "measured": {
+    "E009-noGLM": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 8.012570591992699,
+      "peak_sampled_process_RSS_bytes": 662274048,
+      "peak_RSS_bytes": 663003136,
+      "CPU_user_seconds": 6.96572,
+      "CPU_system_seconds": 1.051569,
+      "free_bytes_minimum": 3928395776,
+      "numerical_threads": 4,
+      "exit_receipt": {
+        "bytes": 823,
+        "sha256": "c4b4ac644afea685b087e0d47e191ea896f974186d58770f20d0d8a894bea8b6"
+      }
+    },
+    "E009-GLM": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 7.747649773999001,
+      "peak_sampled_process_RSS_bytes": 662355968,
+      "peak_RSS_bytes": 662446080,
+      "CPU_user_seconds": 7.010453,
+      "CPU_system_seconds": 0.9226129999999999,
+      "free_bytes_minimum": 3927568384,
+      "numerical_threads": 4,
+      "exit_receipt": {
+        "bytes": 832,
+        "sha256": "d30f62fc1dbd7768b84c4f6db35a1190b0a8bb982786ec0d546124059968d1a6"
+      }
+    },
+    "oral-noGLM": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 149.14565770499757,
+      "peak_sampled_process_RSS_bytes": 1933254656,
+      "peak_RSS_bytes": 1934450688,
+      "CPU_user_seconds": 132.973446,
+      "CPU_system_seconds": 6.822345,
+      "free_bytes_minimum": 2837164032,
+      "numerical_threads": 4,
+      "exit_receipt": {
+        "bytes": 829,
+        "sha256": "f39f4d747941d8b42264339f0ce1735cf8ab53e8bac543a7f3e00326cffb696e"
+      }
+    },
+    "comparison": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 22.73272984799405,
+      "peak_sampled_process_RSS_bytes": 1500278784,
+      "peak_RSS_bytes": 1539203072,
+      "CPU_user_seconds": 18.684902,
+      "CPU_system_seconds": 3.491754,
+      "free_bytes_minimum": 2834636800,
+      "numerical_threads": 4,
+      "exit_receipt": {
+        "bytes": 763,
+        "sha256": "9cdcb20dd0544121aa9885f7d4273ce3d1da15146608ba7b6185f9045ce8baca"
+      }
+    },
+    "parent-loss": {
+      "exit_code": 0,
+      "stop_reason": null,
+      "wall_seconds": 3.6179691459983587,
+      "peak_sampled_process_RSS_bytes": 794509312,
+      "peak_RSS_bytes": 842612736,
+      "CPU_user_seconds": 2.227329,
+      "CPU_system_seconds": 1.026404,
+      "free_bytes_minimum": 2830295040,
+      "numerical_threads": 4,
+      "exit_receipt": {
+        "bytes": 908,
+        "sha256": "ed115c0b5392b651299659841dad5dac283c4fecf7be5e22bd3d89d122efda15"
+      }
+    }
+  },
+  "original_Mac_tolerance_unchanged": true,
+  "retained_baselines_rescored": false,
+  "source_bound_parent_loss_check": {
+    "bytes": 4861,
+    "sha256": "b806e787035899288bfa27857fcc632ae04b9a10ff52f5657cc92391f46f906c"
+  },
+  "records": {
+    "comparison-review.json": {
+      "bytes": 129459,
+      "sha256": "8abaafeb959a409a716c030d31b1986f561ebf5a2c27be3a2e0cda5959d6a454"
+    },
+    "oral-fragment-audit.json": {
+      "bytes": 167801,
+      "sha256": "ea39af8274b585fbef1c68cd1f91c86e0e34cf450126199a2844bb7810a90949"
+    },
+    "parent-loss-audit.json": {
+      "bytes": 37259,
+      "sha256": "9428f556252938a4a353f61a820e05505c39d3d3ce0ec6c62e7b15f6f451bced"
+    },
+    "bin-quality.tsv": {
+      "bytes": 897668,
+      "sha256": "096c15f86a1f11796b26661858d489e90a1e3ce294463ddacb8617948ee0992b"
+    },
+    "targets.tsv": {
+      "bytes": 61786,
+      "sha256": "e4d0f5e1106b5073525147c2f4b4010570a24bb1e8085554e45f7263382b62c1"
+    }
+  }
+}

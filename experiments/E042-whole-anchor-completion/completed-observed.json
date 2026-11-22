@@ -1,0 +1,257 @@
+{
+  "status": "PASS_NATIVE_COMPLETE_ARCHIVE_VERIFIED",
+  "phase": "anchors-20261122T204216Z-6ba6a6b",
+  "executed_commit": "6ba6a6befe75966cd57f4df31f409c4a5e9531b2",
+  "provider_status": "TERMINATED",
+  "VM_start_Copenhagen": "2026-11-22T21:42:34.502000+01:00",
+  "VM_stop_Copenhagen": "2026-11-22T21:51:57.099000+01:00",
+  "VM_machine": "e2-highmem-8",
+  "vCPU": 8,
+  "allocated_RAM_GiB": 64,
+  "original_disks_GiB": [
+    30,
+    300,
+    512
+  ],
+  "protected_disks_unchanged": true,
+  "provider_STOP_seconds": 8100,
+  "provider_STOP_Copenhagen": "2026-11-22T23:57:34.502000+01:00",
+  "driver_limit_seconds": 7200,
+  "actual_stages": {
+    "reuse-before": {
+      "exit_code": 0,
+      "wall_seconds": 19.634586860999995,
+      "peak_sampled_rss_bytes": 62525440,
+      "sampled_cpu_seconds": 8.28,
+      "stop_reason": null
+    },
+    "runtime-tiny": {
+      "exit_code": 0,
+      "wall_seconds": 6.380934965999998,
+      "peak_sampled_rss_bytes": 207216640,
+      "sampled_cpu_seconds": 5.959999999999999,
+      "stop_reason": null
+    },
+    "E009-noGLM-select": {
+      "exit_code": 0,
+      "wall_seconds": 17.893140344999992,
+      "peak_sampled_rss_bytes": 758575104,
+      "sampled_cpu_seconds": 19.810000000000002,
+      "stop_reason": null
+    },
+    "E009-noGLM-audit": {
+      "exit_code": 0,
+      "wall_seconds": 13.54565737,
+      "peak_sampled_rss_bytes": 694534144,
+      "sampled_cpu_seconds": 15.240000000000002,
+      "stop_reason": null
+    },
+    "E009-GLM-select": {
+      "exit_code": 0,
+      "wall_seconds": 17.678131623,
+      "peak_sampled_rss_bytes": 693538816,
+      "sampled_cpu_seconds": 19.729999999999997,
+      "stop_reason": null
+    },
+    "E009-GLM-audit": {
+      "exit_code": 0,
+      "wall_seconds": 12.897899460000005,
+      "peak_sampled_rss_bytes": 698941440,
+      "sampled_cpu_seconds": 14.47,
+      "stop_reason": null
+    },
+    "oral-noGLM-select": {
+      "exit_code": 0,
+      "wall_seconds": 125.63456516899998,
+      "peak_sampled_rss_bytes": 5648977920,
+      "sampled_cpu_seconds": 136.44,
+      "stop_reason": null
+    },
+    "oral-noGLM-audit": {
+      "exit_code": 0,
+      "wall_seconds": 85.94976869499999,
+      "peak_sampled_rss_bytes": 5647589376,
+      "sampled_cpu_seconds": 93.47000000000001,
+      "stop_reason": null
+    },
+    "reuse-after": {
+      "exit_code": 0,
+      "wall_seconds": 4.366377795999995,
+      "peak_sampled_rss_bytes": 62459904,
+      "sampled_cpu_seconds": 4.559999999999999,
+      "stop_reason": null
+    },
+    "collection": {
+      "exit_code": 0
+    }
+  },
+  "env_threads": 4,
+  "sampled_child_wall_seconds": 303.98106228499995,
+  "sampled_cpu_seconds": 317.96000000000004,
+  "max_sampled_tree_RSS_bytes": 5648977920,
+  "parent_actual_exit": 0,
+  "watchdog": {
+    "boot_id": "656fe675-c8b9-4ba6-85a3-cb13a10352bc",
+    "expected_process": {
+      "command_sha256": "6b05038cf4f77b87a96fdc7e428dd416dcd1fcd40a5d94a29b08ad67d7b437e3",
+      "pid": 1936,
+      "start_ticks": 4315
+    },
+    "checked_utc": "2026-11-22T20:50:47.926872+00:00",
+    "decision": "workflow exited",
+    "shutdown": true
+  },
+  "science_replayed": false,
+  "checked_generation_objects": {
+    "completion.json": {
+      "generation": "1795380542702440",
+      "crc32c": "kkPVyA==",
+      "bytes": 8982,
+      "sha256": "d90e223cd645aff946fc127fcf054526cbb47a41765f7ade19b47903c62149d4"
+    },
+    "parent-exit.json": {
+      "generation": "1795380543154810",
+      "crc32c": "9baUig==",
+      "bytes": 783,
+      "sha256": "f2dd85e96e318e12595d6d93baa2e4d02e1f9d81f20628b6b45eacb8b9b36a60"
+    },
+    "parent-exit-delivery.json": {
+      "generation": "1795380543543276",
+      "crc32c": "ggm6kQ==",
+      "bytes": 563,
+      "sha256": "735e87a0868e266a7839e557d5b8dc14728109ff4505d984343914b31d0c5c79"
+    },
+    "parent-terminal.log": {
+      "generation": "1795380543363212",
+      "crc32c": "Vm5D3A==",
+      "bytes": 8529,
+      "sha256": "c8eda478fb6aaaa17fdb28af91338dc44ebb8dd3a2b41572b0415f8eb30f9bcc"
+    },
+    "watchdog-exit.json": {
+      "generation": "1795380648149421",
+      "crc32c": "uyLZ0A==",
+      "bytes": 6252,
+      "sha256": "f2ac1a68504ddc1f3bcf5c51164bbbcd729c3c71b84d9e2de451b105be15a923"
+    },
+    "inventory.json": {
+      "generation": "1795380542440965",
+      "crc32c": "W946Cg==",
+      "bytes": 18802,
+      "sha256": "5162a4fe5353f6f81b01116bacac18609631acaeb6b04e50be0b371116988503"
+    },
+    "collection.json": {
+      "generation": "1795380540323889",
+      "crc32c": "rQAbiA==",
+      "bytes": 297,
+      "sha256": "016310d52a4972eeb100328cd42c3c3627cd94c3c7961b8645320557c4fae9c0"
+    },
+    "e033-evidence.tar.gz.sha256": {
+      "generation": "1795380542236271",
+      "crc32c": "um2KoA==",
+      "bytes": 87,
+      "sha256": "8188cc6422b03430beaa74eee8e7b264454132f3c8b59f925aa6154ff66bb3f7"
+    },
+    "e033-evidence.tar.gz": {
+      "generation": "1795380541566614",
+      "crc32c": "n1X5iw==",
+      "bytes": 111211557,
+      "sha256": "6b7821e83205ab2e39147777da56e5d17dfdce8b9ae79bec8c1b5a138013ebf7"
+    }
+  },
+  "verified_regular_members": 91,
+  "embedded_inventory_verified": true,
+  "exact_aliases": 0,
+  "scientific_and_operations_source_members": 21,
+  "file_verification": {
+    "bytes": 16447,
+    "sha256": "ca894d2cd8ed124d8a698d401eb01877c608e4282ee735decefdeb4c8ea609d2"
+  },
+  "local_stream_restored_bytes": 334122658,
+  "archive_logical_bytes": 334122658,
+  "new_priced_gross": {
+    "allocated_seconds": 562.5969998836517,
+    "compute_USD": 0.05729091474137153,
+    "export_bytes": 111255852,
+    "export_USD": 0.012433810383081436,
+    "new_archive_storage_USD": 0.000687356477738428,
+    "existing_storage_forecast_USD": 9.05573886943024,
+    "preflight_ceiling_USD": 3.0,
+    "operations_allowance_USD": 0.35,
+    "measured_invoice": false,
+    "priced_total_USD": 0.0704120816021914
+  },
+  "delayed_usage_reserve_USD": 35.0,
+  "prospective_new_upper_USD": 1.3679701374678195,
+  "signed_in_credit_observation": {
+    "remaining_DKK": 1280.83,
+    "remaining_percent": 65,
+    "expiry": "2027-01-12",
+    "scope": "Certain usage; see Free Trial terms",
+    "account": "Paid",
+    "net_DKK": 0,
+    "gross_DKK": 434,
+    "savings_DKK": 434,
+    "usage_delay_possible": true,
+    "checked_epoch": 1795379727.510774
+  },
+  "existing_GCS_active_bytes": 89456016521,
+  "existing_GCS_soft_deleted_bytes": 0,
+  "active_through": "2026-11-26T00:00:00+01:00",
+  "soft_delete_tail_through": "2026-12-03T00:00:00+01:00",
+  "filesystem_science": {
+    "peak_growth": 335413248,
+    "min_task_free": 126714490880,
+    "final": {
+      "task": {
+        "total": 539978293248,
+        "used": 413247037440,
+        "free": 126714478592
+      },
+      "source": {
+        "total": 316733652992,
+        "used": 288506339328,
+        "free": 28210536448
+      },
+      "growth": 335425536
+    }
+  },
+  "source_cache_reverified_after": true,
+  "native_science_accessed_truth": false,
+  "archived_raw_controls": {
+    "verification.json": {
+      "bytes": 9700,
+      "sha256": "946bd1cdf5762beb5af1eb766c41732745f213d90a7c677dd4fe5e16eb0b7e09"
+    },
+    "provider.json": {
+      "bytes": 33509,
+      "sha256": "e2f7dbccd34e3c80e0e11e7cee5a2491ef840a6751daca61ba1fedd585e0c37d"
+    },
+    "completion.json": {
+      "bytes": 8982,
+      "sha256": "d90e223cd645aff946fc127fcf054526cbb47a41765f7ade19b47903c62149d4"
+    },
+    "parent-exit.json": {
+      "bytes": 783,
+      "sha256": "f2dd85e96e318e12595d6d93baa2e4d02e1f9d81f20628b6b45eacb8b9b36a60"
+    },
+    "watchdog-exit.json": {
+      "bytes": 6252,
+      "sha256": "f2ac1a68504ddc1f3bcf5c51164bbbcd729c3c71b84d9e2de451b105be15a923"
+    },
+    "inventory.json": {
+      "bytes": 18802,
+      "sha256": "5162a4fe5353f6f81b01116bacac18609631acaeb6b04e50be0b371116988503"
+    },
+    "cost.json": {
+      "bytes": 393,
+      "sha256": "d104881bb5d198bc6a8ae4680605decb496b9b47ed5153fb0c167b2f1b5e42f2"
+    }
+  },
+  "first_readonly_link_field_refusal": {
+    "bytes": 851,
+    "sha256": "7455f820cbfc9ae10c0571d07e5b25550b685c7cecc165f5151a096931eb9451"
+  },
+  "local_admitted_path": "artifacts/e042-whole-anchor-completion/inspection",
+  "archive_prefix": "gs://dl-binner-archive-167650584170/e042/anchors-20261122T204216Z-6ba6a6b/",
+  "existing_storage_retention_changed": false
+}

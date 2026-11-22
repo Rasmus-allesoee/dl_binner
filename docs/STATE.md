@@ -1,5 +1,26 @@
 # Current Research State
 
+## E042 completed and reviewed, November 22
+
+Whole-anchor completion with E031 fixed raises Oral fragment-required T90
+from 57 to 65, with nine gains and one loss. All nine new targets are in
+adequate candidates and selected. E009 T90 stays at seven / six. Matched
+R95 falls in all modes to 10.2152% / 10.0629% / 32.7016%. The actual
+whole parents stay together, while additions lower purity and lose old
+recovery. Only the new fragmented-target criterion passes. Disposition
+MODIFY. Keep this as experimental candidate-generation evidence.
+GCP is independently `TERMINATED`, and all exits and return bytes verify.
+[E042 completed review](../experiments/E042-whole-anchor-completion/completed-review.md).
+
+**Next is a comprehensive architecture and benchmark audit, before any
+more isolated grouping tweaks.** Distinguish biology in the input and
+retrieval from candidate and selection limits, using current evidence
+from strong tools. Resolve a source-bound read-derived benchmark with
+enough fragmented targets and fair native eligibility comparisons. Then
+choose one substantial redesign with a falsifiable comparison.
+[Audit entry](evidence/2026-11-22-recovery-architecture-audit-entry.md),
+[Exact following prompt](../experiments/E042-whole-anchor-completion/OPERATIONS.md#exact-following-prompt).
+
 ## E041 completed and reviewed, November 22
 
 E041's fixed-E031 marker-seeded alternatives lower matched R95 in every
@@ -11,10 +32,9 @@ SemiBin2 2,500 bp reference has 119 nominal multi-contig T90, of which 73
 require multiple contigs. E032 and E041 each have 57 of the latter.
 [Result and failure localization](../experiments/E041-marker-seeded-cross-bin/completed-review.md).
 
-**Next is whole-anchor bin completion.** Retain whole parents and
-long singletons as alternatives and use them as completion anchors with
-unchanged E031. Test protected donors and supported cross-boundary additions.
-[Exact next prompt](../experiments/E041-marker-seeded-cross-bin/OPERATIONS.md#exact-following-prompt).
+E042 subsequently tests whole-anchor completion with unchanged E031,
+retaining whole parents and long singletons as anchors and alternatives.
+[Historical preparation prompt](../experiments/E041-marker-seeded-cross-bin/OPERATIONS.md#exact-following-prompt).
 
 ## E040 completed and reviewed, November 22
 

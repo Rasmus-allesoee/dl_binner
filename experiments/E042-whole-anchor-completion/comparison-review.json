@@ -1,0 +1,4289 @@
+{
+  "status": "COMPLETE",
+  "modes": {
+    "E009-noGLM": {
+      "before": {
+        "weighted_R95": 0.10284660444221254,
+        "assembly_conditional_R95": 0.5549654849869067,
+        "provided_reference_bp": 554661890,
+        "represented_bp": 102790342,
+        "represented_fraction": 0.18532072214299777,
+        "recovered_bp": 57045092,
+        "targets": 156,
+        "target_T90": 7,
+        "multi_contig_T90": 7,
+        "singleton_T90": 0,
+        "at_least_90pct_represented": 17
+      },
+      "after": {
+        "weighted_R95": 0.10215237791080256,
+        "assembly_conditional_R95": 0.5512194034727503,
+        "provided_reference_bp": 554661890,
+        "represented_bp": 102790342,
+        "represented_fraction": 0.18532072214299777,
+        "recovered_bp": 56660031,
+        "targets": 156,
+        "target_T90": 7,
+        "multi_contig_T90": 7,
+        "singleton_T90": 0,
+        "at_least_90pct_represented": 17
+      },
+      "paired": {
+        "delta_reference_bp": -385061,
+        "provided_reference_bp": 554661890,
+        "represented_bp": 102790342,
+        "delta_R95_pp": -0.0694226531409973,
+        "delta_assembly_conditional_R95_pp": -0.3746081514156262,
+        "gains": 13,
+        "losses": 1,
+        "unchanged": 142,
+        "largest_gains": [
+          {
+            "genome": "ASV73.2",
+            "bp": 149286
+          },
+          {
+            "genome": "ASV337.1",
+            "bp": 22281
+          },
+          {
+            "genome": "ASV579.0",
+            "bp": 19740
+          },
+          {
+            "genome": "ASV436.0",
+            "bp": 9373
+          },
+          {
+            "genome": "ASV431.3",
+            "bp": 9049
+          },
+          {
+            "genome": "ASV456.0",
+            "bp": 8935
+          },
+          {
+            "genome": "ASV329.2",
+            "bp": 5911
+          },
+          {
+            "genome": "ASV300.2",
+            "bp": 1556
+          },
+          {
+            "genome": "ASV150.14",
+            "bp": 1482
+          },
+          {
+            "genome": "ASV714.0",
+            "bp": 1251
+          }
+        ],
+        "largest_losses": [
+          {
+            "genome": "ASV729.15",
+            "bp": -616731
+          }
+        ],
+        "gained_T90": [],
+        "lost_T90": [],
+        "old_multi_T90": 7,
+        "new_multi_T90": 7,
+        "gained_multi_T90": [],
+        "lost_multi_T90": []
+      },
+      "newly_recovered_multi_T90": [],
+      "old_intact_now_multicontig": [],
+      "lost_old_singleton_T90": [],
+      "quality": {
+        "conservative_sequence": {
+          "bin_count": 130,
+          "counts": {
+            "high_impurity_or_unresolved": 72,
+            "threshold_based_MQ": 14,
+            "threshold_based_LQ": 35,
+            "threshold_based_HQ": 9
+          },
+          "medians": {
+            "completeness": {
+              "median": 0.04003844333600765,
+              "bins": 128
+            },
+            "impurity_upper_bound": {
+              "median": 0.1521606144472029,
+              "bins": 130
+            },
+            "confirmed_other_origin_fraction": {
+              "median": 0.0020145871258109467,
+              "bins": 130
+            }
+          },
+          "table": {
+            "bytes": 21761,
+            "sha256": "64b6a21b7452c3120ea3a18bb57f5c0bce99cc691f36e7951d9a340cd2b1ceac"
+          }
+        }
+      },
+      "full_DNA": {
+        "contigs": 145702,
+        "bp": 231678157,
+        "populations": {
+          "assigned": {
+            "contigs": 68389,
+            "bp": 186316843
+          },
+          "unassigned": {
+            "contigs": 20652,
+            "bp": 23325860
+          },
+          "excluded": {
+            "contigs": 56661,
+            "bp": 22035454
+          }
+        },
+        "full_DNA_manifest": false
+      },
+      "generation": {
+        "bytes": 3915297,
+        "sha256": "6d14c937041ea2be4434ca587891f22a088fcba172e6d9cc39380c190801517f"
+      },
+      "raw_review": {
+        "bytes": 208003,
+        "sha256": "f043e9b85df949a800590d00af1964d8b38614e5674a91c019dd337aa5807844"
+      },
+      "fragment_dependence": {
+        "E032": {
+          "counts": {
+            "multi_contig_required": 7
+          },
+          "targets": {
+            "ASV150.14": {
+              "bin": 51,
+              "full": 6474050,
+              "rows": 88,
+              "maximum_single_bp": 294323,
+              "class": "multi_contig_required"
+            },
+            "ASV266.11": {
+              "bin": 106,
+              "full": 2042984,
+              "rows": 11,
+              "maximum_single_bp": 466010,
+              "class": "multi_contig_required"
+            },
+            "ASV300.2": {
+              "bin": 32,
+              "full": 3107801,
+              "rows": 52,
+              "maximum_single_bp": 298070,
+              "class": "multi_contig_required"
+            },
+            "ASV300.8": {
+              "bin": 19,
+              "full": 3460293,
+              "rows": 78,
+              "maximum_single_bp": 216769,
+              "class": "multi_contig_required"
+            },
+            "ASV436.0": {
+              "bin": 74,
+              "full": 3794810,
+              "rows": 45,
+              "maximum_single_bp": 382846,
+              "class": "multi_contig_required"
+            },
+            "ASV484.0": {
+              "bin": 12,
+              "full": 2957579,
+              "rows": 495,
+              "maximum_single_bp": 33527,
+              "class": "multi_contig_required"
+            },
+            "ASV73.2": {
+              "bin": 90,
+              "full": 2527722,
+              "rows": 34,
+              "maximum_single_bp": 215332,
+              "class": "multi_contig_required"
+            }
+          }
+        },
+        "E042": {
+          "counts": {
+            "multi_contig_required": 7
+          },
+          "targets": {
+            "ASV150.14": {
+              "bin": 53,
+              "full": 6474050,
+              "rows": 89,
+              "maximum_single_bp": 294323,
+              "class": "multi_contig_required"
+            },
+            "ASV266.11": {
+              "bin": 106,
+              "full": 2042984,
+              "rows": 12,
+              "maximum_single_bp": 466010,
+              "class": "multi_contig_required"
+            },
+            "ASV300.2": {
+              "bin": 34,
+              "full": 3107801,
+              "rows": 64,
+              "maximum_single_bp": 298070,
+              "class": "multi_contig_required"
+            },
+            "ASV300.8": {
+              "bin": 20,
+              "full": 3460293,
+              "rows": 78,
+              "maximum_single_bp": 216769,
+              "class": "multi_contig_required"
+            },
+            "ASV436.0": {
+              "bin": 74,
+              "full": 3794810,
+              "rows": 50,
+              "maximum_single_bp": 382846,
+              "class": "multi_contig_required"
+            },
+            "ASV484.0": {
+              "bin": 13,
+              "full": 2957579,
+              "rows": 496,
+              "maximum_single_bp": 33527,
+              "class": "multi_contig_required"
+            },
+            "ASV73.2": {
+              "bin": 91,
+              "full": 2527722,
+              "rows": 56,
+              "maximum_single_bp": 215332,
+              "class": "multi_contig_required"
+            }
+          }
+        }
+      },
+      "fragment_required_gains": [],
+      "fragment_required_losses": [],
+      "construction": {
+        "graph": {
+          "supported_directed_edges": 2655700,
+          "no_new_retrieval": true,
+          "neighbor_widths": [
+            30,
+            30
+          ]
+        },
+        "generation": {
+          "discarded": {
+            "member_profile_abstention": 6075,
+            "combined_scatter_abstention": 1382,
+            "new_reliable_marker_conflict": 17,
+            "unchanged_contacted_anchor": 10
+          },
+          "stored_memberships": 47148
+        },
+        "packets": {
+          "assigned_without_supermajority": 82,
+          "unreciprocated_large_anchor": 4
+        },
+        "original_parents": 131,
+        "anchors": 59,
+        "long_singleton_anchors": 2,
+        "rows_voting": 42611,
+        "decisions": {
+          "selected": 40
+        },
+        "unchanged_parent_alternative": true,
+        "all_old_parents_atomic": true,
+        "use_heldout_truth": false,
+        "selected_added_bp": 18051944
+      }
+    },
+    "E009-GLM": {
+      "before": {
+        "weighted_R95": 0.10175990097318567,
+        "assembly_conditional_R95": 0.5491015780451436,
+        "provided_reference_bp": 554661890,
+        "represented_bp": 102790342,
+        "represented_fraction": 0.18532072214299777,
+        "recovered_bp": 56442339,
+        "targets": 156,
+        "target_T90": 6,
+        "multi_contig_T90": 6,
+        "singleton_T90": 0,
+        "at_least_90pct_represented": 17
+      },
+      "after": {
+        "weighted_R95": 0.10062874159246817,
+        "assembly_conditional_R95": 0.5429977847529683,
+        "provided_reference_bp": 554661890,
+        "represented_bp": 102790342,
+        "represented_fraction": 0.18532072214299777,
+        "recovered_bp": 55814928,
+        "targets": 156,
+        "target_T90": 6,
+        "multi_contig_T90": 6,
+        "singleton_T90": 0,
+        "at_least_90pct_represented": 17
+      },
+      "paired": {
+        "delta_reference_bp": -627411,
+        "provided_reference_bp": 554661890,
+        "represented_bp": 102790342,
+        "delta_R95_pp": -0.11311593807175034,
+        "delta_assembly_conditional_R95_pp": -0.6103793292175251,
+        "gains": 10,
+        "losses": 1,
+        "unchanged": 145,
+        "largest_gains": [
+          {
+            "genome": "ASV337.1",
+            "bp": 42312
+          },
+          {
+            "genome": "ASV456.0",
+            "bp": 21758
+          },
+          {
+            "genome": "ASV579.0",
+            "bp": 9108
+          },
+          {
+            "genome": "ASV431.3",
+            "bp": 8135
+          },
+          {
+            "genome": "ASV300.2",
+            "bp": 7836
+          },
+          {
+            "genome": "ASV329.2",
+            "bp": 5074
+          },
+          {
+            "genome": "ASV436.0",
+            "bp": 3589
+          },
+          {
+            "genome": "ASV150.14",
+            "bp": 1482
+          },
+          {
+            "genome": "ASV406.4",
+            "bp": 1165
+          },
+          {
+            "genome": "ASV284.4",
+            "bp": 584
+          }
+        ],
+        "largest_losses": [
+          {
+            "genome": "ASV729.15",
+            "bp": -728454
+          }
+        ],
+        "gained_T90": [],
+        "lost_T90": [],
+        "old_multi_T90": 6,
+        "new_multi_T90": 6,
+        "gained_multi_T90": [],
+        "lost_multi_T90": []
+      },
+      "newly_recovered_multi_T90": [],
+      "old_intact_now_multicontig": [],
+      "lost_old_singleton_T90": [],
+      "quality": {
+        "conservative_sequence": {
+          "bin_count": 128,
+          "counts": {
+            "threshold_based_MQ": 16,
+            "high_impurity_or_unresolved": 66,
+            "threshold_based_LQ": 38,
+            "threshold_based_HQ": 8
+          },
+          "medians": {
+            "completeness": {
+              "median": 0.052976664963210504,
+              "bins": 124
+            },
+            "impurity_upper_bound": {
+              "median": 0.13206353406685462,
+              "bins": 128
+            },
+            "confirmed_other_origin_fraction": {
+              "median": 0.001083368627150312,
+              "bins": 128
+            }
+          },
+          "table": {
+            "bytes": 20886,
+            "sha256": "d7e673a20072d08b3a600df5dcae3641deaaa5a0853c4fa328270821534a32fe"
+          }
+        }
+      },
+      "full_DNA": {
+        "contigs": 145702,
+        "bp": 231678157,
+        "populations": {
+          "assigned": {
+            "contigs": 68160,
+            "bp": 185000631
+          },
+          "unassigned": {
+            "contigs": 20881,
+            "bp": 24642072
+          },
+          "excluded": {
+            "contigs": 56661,
+            "bp": 22035454
+          }
+        },
+        "full_DNA_manifest": false
+      },
+      "generation": {
+        "bytes": 3915290,
+        "sha256": "6f62522e5a4618e38a0a49edafad099e0d6bfce058563f0cba3c132c3f6c01e7"
+      },
+      "raw_review": {
+        "bytes": 205770,
+        "sha256": "001f654efa976b1b2db0d0e386d67f91d24617192ed085fa47139edb9f3a4ee0"
+      },
+      "fragment_dependence": {
+        "E032": {
+          "counts": {
+            "multi_contig_required": 6
+          },
+          "targets": {
+            "ASV266.11": {
+              "bin": 96,
+              "full": 2042984,
+              "rows": 11,
+              "maximum_single_bp": 466010,
+              "class": "multi_contig_required"
+            },
+            "ASV300.2": {
+              "bin": 28,
+              "full": 3107801,
+              "rows": 49,
+              "maximum_single_bp": 298070,
+              "class": "multi_contig_required"
+            },
+            "ASV300.8": {
+              "bin": 18,
+              "full": 3460293,
+              "rows": 75,
+              "maximum_single_bp": 216769,
+              "class": "multi_contig_required"
+            },
+            "ASV436.0": {
+              "bin": 70,
+              "full": 3794810,
+              "rows": 52,
+              "maximum_single_bp": 382846,
+              "class": "multi_contig_required"
+            },
+            "ASV484.0": {
+              "bin": 9,
+              "full": 2957579,
+              "rows": 508,
+              "maximum_single_bp": 33527,
+              "class": "multi_contig_required"
+            },
+            "ASV73.2": {
+              "bin": 84,
+              "full": 2527722,
+              "rows": 34,
+              "maximum_single_bp": 215332,
+              "class": "multi_contig_required"
+            }
+          }
+        },
+        "E042": {
+          "counts": {
+            "multi_contig_required": 6
+          },
+          "targets": {
+            "ASV266.11": {
+              "bin": 96,
+              "full": 2042984,
+              "rows": 13,
+              "maximum_single_bp": 466010,
+              "class": "multi_contig_required"
+            },
+            "ASV300.2": {
+              "bin": 29,
+              "full": 3107801,
+              "rows": 60,
+              "maximum_single_bp": 298070,
+              "class": "multi_contig_required"
+            },
+            "ASV300.8": {
+              "bin": 19,
+              "full": 3460293,
+              "rows": 75,
+              "maximum_single_bp": 216769,
+              "class": "multi_contig_required"
+            },
+            "ASV436.0": {
+              "bin": 70,
+              "full": 3794810,
+              "rows": 53,
+              "maximum_single_bp": 382846,
+              "class": "multi_contig_required"
+            },
+            "ASV484.0": {
+              "bin": 9,
+              "full": 2957579,
+              "rows": 508,
+              "maximum_single_bp": 33527,
+              "class": "multi_contig_required"
+            },
+            "ASV73.2": {
+              "bin": 84,
+              "full": 2527722,
+              "rows": 34,
+              "maximum_single_bp": 215332,
+              "class": "multi_contig_required"
+            }
+          }
+        }
+      },
+      "fragment_required_gains": [],
+      "fragment_required_losses": [],
+      "construction": {
+        "graph": {
+          "supported_directed_edges": 2682506,
+          "no_new_retrieval": true,
+          "neighbor_widths": [
+            30,
+            30
+          ]
+        },
+        "generation": {
+          "discarded": {
+            "member_profile_abstention": 6802,
+            "combined_scatter_abstention": 1375,
+            "unchanged_contacted_anchor": 13,
+            "new_reliable_marker_conflict": 21
+          },
+          "stored_memberships": 51487
+        },
+        "packets": {
+          "assigned_without_supermajority": 76,
+          "unreciprocated_large_anchor": 3
+        },
+        "original_parents": 129,
+        "anchors": 56,
+        "long_singleton_anchors": 2,
+        "rows_voting": 41474,
+        "decisions": {
+          "selected": 34
+        },
+        "unchanged_parent_alternative": true,
+        "all_old_parents_atomic": true,
+        "use_heldout_truth": false,
+        "selected_added_bp": 12246966
+      }
+    },
+    "oral-noGLM": {
+      "before": {
+        "weighted_R95": 0.3437864497535655,
+        "assembly_conditional_R95": 0.42882684943125365,
+        "provided_reference_bp": 2083072211,
+        "represented_bp": 1669979389,
+        "represented_fraction": 0.8016905895923355,
+        "recovered_bp": 716132000,
+        "targets": 799,
+        "target_T90": 219,
+        "multi_contig_T90": 57,
+        "singleton_T90": 162,
+        "at_least_90pct_represented": 478
+      },
+      "after": {
+        "weighted_R95": 0.3270164987093671,
+        "assembly_conditional_R95": 0.40790861581106613,
+        "provided_reference_bp": 2083072211,
+        "represented_bp": 1669979389,
+        "represented_fraction": 0.8016905895923355,
+        "recovered_bp": 681198981,
+        "targets": 799,
+        "target_T90": 223,
+        "multi_contig_T90": 115,
+        "singleton_T90": 108,
+        "at_least_90pct_represented": 478
+      },
+      "paired": {
+        "delta_reference_bp": -34933019,
+        "provided_reference_bp": 2083072211,
+        "represented_bp": 1669979389,
+        "delta_R95_pp": -1.6769951044198343,
+        "delta_assembly_conditional_R95_pp": -2.091823362018751,
+        "gains": 82,
+        "losses": 43,
+        "unchanged": 674,
+        "largest_gains": [
+          {
+            "genome": "OTU_97.39522.0",
+            "bp": 1433551
+          },
+          {
+            "genome": "OTU_97.27897.0",
+            "bp": 1098156
+          },
+          {
+            "genome": "OTU_97.5735.0",
+            "bp": 972377
+          },
+          {
+            "genome": "OTU_97.38269.0",
+            "bp": 962109
+          },
+          {
+            "genome": "OTU_97.3210.0",
+            "bp": 897779
+          },
+          {
+            "genome": "OTU_97.3838.0",
+            "bp": 780889
+          },
+          {
+            "genome": "OTU_97.44160.0",
+            "bp": 760818
+          },
+          {
+            "genome": "OTU_97.30394.0",
+            "bp": 737870
+          },
+          {
+            "genome": "OTU_97.27573.0",
+            "bp": 708202
+          },
+          {
+            "genome": "OTU_97.42515.0",
+            "bp": 642195
+          }
+        ],
+        "largest_losses": [
+          {
+            "genome": "OTU_97.196.0",
+            "bp": -4842052
+          },
+          {
+            "genome": "OTU_97.37901.0",
+            "bp": -4055051
+          },
+          {
+            "genome": "OTU_97.11308.0",
+            "bp": -3623281
+          },
+          {
+            "genome": "OTU_97.40084.0",
+            "bp": -3421053
+          },
+          {
+            "genome": "OTU_97.36605.0",
+            "bp": -2919023
+          },
+          {
+            "genome": "OTU_97.35846.0",
+            "bp": -2173187
+          },
+          {
+            "genome": "OTU_97.20752.0",
+            "bp": -2142106
+          },
+          {
+            "genome": "OTU_97.22166.0",
+            "bp": -2066304
+          },
+          {
+            "genome": "OTU_97.479.0",
+            "bp": -2060882
+          },
+          {
+            "genome": "OTU_97.21322.0",
+            "bp": -2046064
+          }
+        ],
+        "gained_T90": [
+          "OTU_97.27573.0",
+          "OTU_97.30394.0",
+          "OTU_97.360.1",
+          "OTU_97.38269.0",
+          "OTU_97.3838.0",
+          "OTU_97.39522.0",
+          "OTU_97.39679.0",
+          "OTU_97.40838.0",
+          "OTU_97.44160.0"
+        ],
+        "lost_T90": [
+          "OTU_97.11308.0",
+          "OTU_97.20752.0",
+          "OTU_97.21322.0",
+          "OTU_97.28595.0",
+          "OTU_97.35846.0"
+        ],
+        "old_multi_T90": 57,
+        "new_multi_T90": 115,
+        "gained_multi_T90": [
+          "OTU_97.13658.0",
+          "OTU_97.1704.0",
+          "OTU_97.1886.0",
+          "OTU_97.1906.0",
+          "OTU_97.20226.0",
+          "OTU_97.20733.0",
+          "OTU_97.2213.0",
+          "OTU_97.23748.0",
+          "OTU_97.25254.0",
+          "OTU_97.25442.0",
+          "OTU_97.2653.0",
+          "OTU_97.27573.0",
+          "OTU_97.281.0",
+          "OTU_97.28342.0",
+          "OTU_97.29545.0",
+          "OTU_97.29547.1",
+          "OTU_97.30394.0",
+          "OTU_97.329.0",
+          "OTU_97.329.1",
+          "OTU_97.33907.0",
+          "OTU_97.34527.0",
+          "OTU_97.34565.0",
+          "OTU_97.34747.0",
+          "OTU_97.34944.0",
+          "OTU_97.35311.1",
+          "OTU_97.360.1",
+          "OTU_97.37402.0",
+          "OTU_97.37776.0",
+          "OTU_97.38092.0",
+          "OTU_97.38269.0",
+          "OTU_97.3838.0",
+          "OTU_97.39112.0",
+          "OTU_97.39153.1",
+          "OTU_97.39273.0",
+          "OTU_97.39522.0",
+          "OTU_97.39679.0",
+          "OTU_97.40059.0",
+          "OTU_97.40838.0",
+          "OTU_97.41224.0",
+          "OTU_97.41395.0",
+          "OTU_97.42200.0",
+          "OTU_97.42543.1",
+          "OTU_97.429.0",
+          "OTU_97.43450.0",
+          "OTU_97.43848.0",
+          "OTU_97.44160.0",
+          "OTU_97.44550.0",
+          "OTU_97.44565.0",
+          "OTU_97.44769.0",
+          "OTU_97.44958.0",
+          "OTU_97.45058.0",
+          "OTU_97.4925.1",
+          "OTU_97.56.0",
+          "OTU_97.6073.0",
+          "OTU_97.7158.0",
+          "OTU_97.741.0",
+          "OTU_97.837.0",
+          "OTU_97.971.0",
+          "OTU_97.9740.0"
+        ],
+        "lost_multi_T90": [
+          "OTU_97.11308.0"
+        ]
+      },
+      "newly_recovered_multi_T90": [
+        "OTU_97.27573.0",
+        "OTU_97.30394.0",
+        "OTU_97.360.1",
+        "OTU_97.38269.0",
+        "OTU_97.3838.0",
+        "OTU_97.39522.0",
+        "OTU_97.39679.0",
+        "OTU_97.40838.0",
+        "OTU_97.44160.0"
+      ],
+      "old_intact_now_multicontig": [
+        "OTU_97.13658.0",
+        "OTU_97.1704.0",
+        "OTU_97.1886.0",
+        "OTU_97.1906.0",
+        "OTU_97.20226.0",
+        "OTU_97.20733.0",
+        "OTU_97.2213.0",
+        "OTU_97.23748.0",
+        "OTU_97.25254.0",
+        "OTU_97.25442.0",
+        "OTU_97.2653.0",
+        "OTU_97.281.0",
+        "OTU_97.28342.0",
+        "OTU_97.29545.0",
+        "OTU_97.29547.1",
+        "OTU_97.329.0",
+        "OTU_97.329.1",
+        "OTU_97.33907.0",
+        "OTU_97.34527.0",
+        "OTU_97.34565.0",
+        "OTU_97.34747.0",
+        "OTU_97.34944.0",
+        "OTU_97.35311.1",
+        "OTU_97.37402.0",
+        "OTU_97.37776.0",
+        "OTU_97.38092.0",
+        "OTU_97.39112.0",
+        "OTU_97.39153.1",
+        "OTU_97.39273.0",
+        "OTU_97.40059.0",
+        "OTU_97.41224.0",
+        "OTU_97.41395.0",
+        "OTU_97.42200.0",
+        "OTU_97.42543.1",
+        "OTU_97.429.0",
+        "OTU_97.43450.0",
+        "OTU_97.43848.0",
+        "OTU_97.44550.0",
+        "OTU_97.44565.0",
+        "OTU_97.44769.0",
+        "OTU_97.44958.0",
+        "OTU_97.45058.0",
+        "OTU_97.4925.1",
+        "OTU_97.56.0",
+        "OTU_97.6073.0",
+        "OTU_97.7158.0",
+        "OTU_97.741.0",
+        "OTU_97.837.0",
+        "OTU_97.971.0",
+        "OTU_97.9740.0"
+      ],
+      "lost_old_singleton_T90": [
+        "OTU_97.20752.0",
+        "OTU_97.21322.0",
+        "OTU_97.28595.0",
+        "OTU_97.35846.0"
+      ],
+      "quality": {
+        "provided_origin": {
+          "bin_count": 2671,
+          "counts": {
+            "high_impurity_or_unresolved": 849,
+            "threshold_based_MQ": 66,
+            "threshold_based_LQ": 1533,
+            "threshold_based_HQ": 223
+          },
+          "medians": {
+            "completeness": {
+              "median": 0.013812435353003675,
+              "bins": 2671
+            },
+            "impurity_upper_bound": {
+              "median": 0.0,
+              "bins": 2671
+            },
+            "confirmed_other_origin_fraction": {
+              "median": 0.0,
+              "bins": 2671
+            }
+          },
+          "table": {
+            "bytes": 339553,
+            "sha256": "dc640e4a6eaabd43efed1c6f539b1dd8eeda61031b37a15efafc0ac987689c21"
+          }
+        },
+        "known_shared_sensitivity": {
+          "bin_count": 2671,
+          "counts": {
+            "high_impurity_or_unresolved": 849,
+            "threshold_based_MQ": 66,
+            "threshold_based_LQ": 1533,
+            "threshold_based_HQ": 223
+          },
+          "medians": {
+            "completeness": {
+              "median": 0.013812435353003675,
+              "bins": 2671
+            },
+            "impurity_upper_bound": {
+              "median": 0.0,
+              "bins": 2671
+            },
+            "confirmed_other_origin_fraction": {
+              "median": 0.0,
+              "bins": 2671
+            }
+          },
+          "table": {
+            "bytes": 339574,
+            "sha256": "786d169cdc8c054121582bda884953f04169683001ee3b4a4a5ccfc8083953ce"
+          }
+        }
+      },
+      "full_DNA": {
+        "contigs": 1286547,
+        "bp": 1669981123,
+        "populations": {
+          "assigned": {
+            "contigs": 165507,
+            "bp": 1095424449
+          },
+          "unassigned": {
+            "contigs": 343256,
+            "bp": 348403215
+          },
+          "excluded": {
+            "contigs": 777784,
+            "bp": 226153459
+          }
+        },
+        "full_DNA_manifest": false
+      },
+      "generation": {
+        "bytes": 4511721,
+        "sha256": "b0d3be213da18a5fdfc349839f8a6907f7241c4df66008880c05dfe1a4032dd0"
+      },
+      "raw_review": {
+        "bytes": 4535446,
+        "sha256": "8d7cdfb4bc695f37e5647e54ed115362bbf31d309a2a0ad80648329029528e63"
+      },
+      "known_shared": {
+        "before": {
+          "weighted_R95": 0.3437864497535655,
+          "assembly_conditional_R95": 0.42882994705969474,
+          "provided_reference_bp": 2083072211,
+          "represented_bp": 1669967326,
+          "represented_fraction": 0.8016847986265033,
+          "recovered_bp": 716132000,
+          "targets": 799,
+          "target_T90": 219,
+          "multi_contig_T90": 57,
+          "singleton_T90": 162,
+          "at_least_90pct_represented": 478
+        },
+        "after": {
+          "weighted_R95": 0.3270164987093671,
+          "assembly_conditional_R95": 0.4079115623367592,
+          "provided_reference_bp": 2083072211,
+          "represented_bp": 1669967326,
+          "represented_fraction": 0.8016847986265033,
+          "recovered_bp": 681198981,
+          "targets": 799,
+          "target_T90": 223,
+          "multi_contig_T90": 115,
+          "singleton_T90": 108,
+          "at_least_90pct_represented": 478
+        },
+        "paired": {
+          "delta_reference_bp": -34933019,
+          "provided_reference_bp": 2083072211,
+          "represented_bp": 1669967326,
+          "delta_R95_pp": -1.6769951044198343,
+          "delta_assembly_conditional_R95_pp": -2.091838472293559,
+          "gains": 82,
+          "losses": 43,
+          "unchanged": 674,
+          "largest_gains": [
+            {
+              "genome": "OTU_97.39522.0",
+              "bp": 1433551
+            },
+            {
+              "genome": "OTU_97.27897.0",
+              "bp": 1098156
+            },
+            {
+              "genome": "OTU_97.5735.0",
+              "bp": 972377
+            },
+            {
+              "genome": "OTU_97.38269.0",
+              "bp": 962109
+            },
+            {
+              "genome": "OTU_97.3210.0",
+              "bp": 897779
+            },
+            {
+              "genome": "OTU_97.3838.0",
+              "bp": 780889
+            },
+            {
+              "genome": "OTU_97.44160.0",
+              "bp": 760818
+            },
+            {
+              "genome": "OTU_97.30394.0",
+              "bp": 737870
+            },
+            {
+              "genome": "OTU_97.27573.0",
+              "bp": 708202
+            },
+            {
+              "genome": "OTU_97.42515.0",
+              "bp": 642195
+            }
+          ],
+          "largest_losses": [
+            {
+              "genome": "OTU_97.196.0",
+              "bp": -4842052
+            },
+            {
+              "genome": "OTU_97.37901.0",
+              "bp": -4055051
+            },
+            {
+              "genome": "OTU_97.11308.0",
+              "bp": -3623281
+            },
+            {
+              "genome": "OTU_97.40084.0",
+              "bp": -3421053
+            },
+            {
+              "genome": "OTU_97.36605.0",
+              "bp": -2919023
+            },
+            {
+              "genome": "OTU_97.35846.0",
+              "bp": -2173187
+            },
+            {
+              "genome": "OTU_97.20752.0",
+              "bp": -2142106
+            },
+            {
+              "genome": "OTU_97.22166.0",
+              "bp": -2066304
+            },
+            {
+              "genome": "OTU_97.479.0",
+              "bp": -2060882
+            },
+            {
+              "genome": "OTU_97.21322.0",
+              "bp": -2046064
+            }
+          ],
+          "gained_T90": [
+            "OTU_97.27573.0",
+            "OTU_97.30394.0",
+            "OTU_97.360.1",
+            "OTU_97.38269.0",
+            "OTU_97.3838.0",
+            "OTU_97.39522.0",
+            "OTU_97.39679.0",
+            "OTU_97.40838.0",
+            "OTU_97.44160.0"
+          ],
+          "lost_T90": [
+            "OTU_97.11308.0",
+            "OTU_97.20752.0",
+            "OTU_97.21322.0",
+            "OTU_97.28595.0",
+            "OTU_97.35846.0"
+          ]
+        }
+      },
+      "fragment_dependence": {
+        "E032": {
+          "counts": {
+            "multi_contig_required": 57,
+            "single_contig_bin": 162
+          },
+          "targets": {
+            "OTU_97.10732.0": {
+              "bin": 139,
+              "rows": 699,
+              "full": 1892549,
+              "maximum_single_bp": 16855,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.11180.0": {
+              "bin": 333,
+              "rows": 62,
+              "full": 7424240,
+              "maximum_single_bp": 800220,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.11308.0": {
+              "bin": 44,
+              "rows": 491,
+              "full": 3750138,
+              "maximum_single_bp": 42422,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.1148.0": {
+              "bin": 1607,
+              "rows": 1,
+              "full": 2431533,
+              "maximum_single_bp": 2431497,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.11895.0": {
+              "bin": 251,
+              "rows": 268,
+              "full": 3055580,
+              "maximum_single_bp": 55224,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.1193.0": {
+              "bin": 2043,
+              "rows": 1,
+              "full": 3782798,
+              "maximum_single_bp": 3782791,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.12103.0": {
+              "bin": 1768,
+              "rows": 1,
+              "full": 5503743,
+              "maximum_single_bp": 5503671,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.1270.0": {
+              "bin": 287,
+              "rows": 23,
+              "full": 2279118,
+              "maximum_single_bp": 312847,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.13074.0": {
+              "bin": 305,
+              "rows": 341,
+              "full": 3032078,
+              "maximum_single_bp": 34777,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.13253.0": {
+              "bin": 3228,
+              "rows": 1,
+              "full": 2561645,
+              "maximum_single_bp": 2561598,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.13257.0": {
+              "bin": 226,
+              "rows": 216,
+              "full": 2194935,
+              "maximum_single_bp": 42574,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.13391.1": {
+              "bin": 2716,
+              "rows": 1,
+              "full": 2268272,
+              "maximum_single_bp": 2268253,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.1358.0": {
+              "bin": 3253,
+              "rows": 1,
+              "full": 4064534,
+              "maximum_single_bp": 4064505,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.13658.0": {
+              "bin": 2724,
+              "rows": 1,
+              "full": 1762793,
+              "maximum_single_bp": 1711328,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.13959.0": {
+              "bin": 165,
+              "rows": 11,
+              "full": 2170619,
+              "maximum_single_bp": 399588,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.142.0": {
+              "bin": 54,
+              "rows": 772,
+              "full": 3765936,
+              "maximum_single_bp": 26328,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.143.0": {
+              "bin": 2848,
+              "rows": 1,
+              "full": 3296168,
+              "maximum_single_bp": 3296153,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.14837.0": {
+              "bin": 2239,
+              "rows": 1,
+              "full": 1805673,
+              "maximum_single_bp": 1762595,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.15358.0": {
+              "bin": 173,
+              "rows": 529,
+              "full": 2024171,
+              "maximum_single_bp": 21706,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.15438.0": {
+              "bin": 3046,
+              "rows": 1,
+              "full": 3752836,
+              "maximum_single_bp": 3752829,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.16209.0": {
+              "bin": 2297,
+              "rows": 1,
+              "full": 2177656,
+              "maximum_single_bp": 2177648,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.16301.0": {
+              "bin": 1392,
+              "rows": 1,
+              "full": 1766434,
+              "maximum_single_bp": 1719514,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.16811.0": {
+              "bin": 76,
+              "rows": 451,
+              "full": 4065010,
+              "maximum_single_bp": 51019,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.16860.0": {
+              "bin": 2339,
+              "rows": 1,
+              "full": 1791401,
+              "maximum_single_bp": 1791396,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.1704.0": {
+              "bin": 1926,
+              "rows": 1,
+              "full": 2497115,
+              "maximum_single_bp": 2347805,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.17325.0": {
+              "bin": 2750,
+              "rows": 1,
+              "full": 2145295,
+              "maximum_single_bp": 2145271,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.17726.0": {
+              "bin": 3169,
+              "rows": 1,
+              "full": 1786874,
+              "maximum_single_bp": 1786856,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.17727.0": {
+              "bin": 1677,
+              "rows": 1,
+              "full": 2013587,
+              "maximum_single_bp": 2013574,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.18522.0": {
+              "bin": 156,
+              "rows": 63,
+              "full": 2289036,
+              "maximum_single_bp": 119584,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.1886.0": {
+              "bin": 1808,
+              "rows": 1,
+              "full": 2458072,
+              "maximum_single_bp": 2442430,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.1906.0": {
+              "bin": 2042,
+              "rows": 1,
+              "full": 1636490,
+              "maximum_single_bp": 1636489,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.19857.0": {
+              "bin": 3033,
+              "rows": 1,
+              "full": 4110554,
+              "maximum_single_bp": 4110516,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.20.0": {
+              "bin": 2071,
+              "rows": 1,
+              "full": 2300992,
+              "maximum_single_bp": 2300992,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.20226.0": {
+              "bin": 2639,
+              "rows": 1,
+              "full": 2367029,
+              "maximum_single_bp": 2367011,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.20271.0": {
+              "bin": 1605,
+              "rows": 1,
+              "full": 1971270,
+              "maximum_single_bp": 1971265,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.20364.0": {
+              "bin": 3247,
+              "rows": 1,
+              "full": 2527978,
+              "maximum_single_bp": 2527961,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.20733.0": {
+              "bin": 2033,
+              "rows": 1,
+              "full": 2079123,
+              "maximum_single_bp": 2074142,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.20752.0": {
+              "bin": 1960,
+              "rows": 1,
+              "full": 2142122,
+              "maximum_single_bp": 2142106,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.2083.0": {
+              "bin": 316,
+              "rows": 177,
+              "full": 2207832,
+              "maximum_single_bp": 109570,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.2092.0": {
+              "bin": 418,
+              "rows": 91,
+              "full": 6964487,
+              "maximum_single_bp": 457375,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.21322.0": {
+              "bin": 1694,
+              "rows": 1,
+              "full": 2046115,
+              "maximum_single_bp": 2046064,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.22007.0": {
+              "bin": 832,
+              "rows": 15,
+              "full": 2013339,
+              "maximum_single_bp": 495433,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.2213.0": {
+              "bin": 1014,
+              "rows": 1,
+              "full": 1838126,
+              "maximum_single_bp": 1838115,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.22593.0": {
+              "bin": 2691,
+              "rows": 1,
+              "full": 1818293,
+              "maximum_single_bp": 1818274,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.22835.0": {
+              "bin": 118,
+              "rows": 352,
+              "full": 2131927,
+              "maximum_single_bp": 25489,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.23.1": {
+              "bin": 2829,
+              "rows": 1,
+              "full": 2130580,
+              "maximum_single_bp": 2130563,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.23272.0": {
+              "bin": 948,
+              "rows": 1,
+              "full": 2029198,
+              "maximum_single_bp": 2029162,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.23363.0": {
+              "bin": 555,
+              "rows": 61,
+              "full": 2265927,
+              "maximum_single_bp": 139153,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.23667.0": {
+              "bin": 221,
+              "rows": 1,
+              "full": 2146151,
+              "maximum_single_bp": 2146142,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.23667.1": {
+              "bin": 1481,
+              "rows": 1,
+              "full": 2167922,
+              "maximum_single_bp": 2167920,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.237.0": {
+              "bin": 2947,
+              "rows": 1,
+              "full": 3176073,
+              "maximum_single_bp": 3176067,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.2373.0": {
+              "bin": 196,
+              "rows": 167,
+              "full": 4044777,
+              "maximum_single_bp": 96585,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.23748.0": {
+              "bin": 3024,
+              "rows": 1,
+              "full": 1643038,
+              "maximum_single_bp": 1643019,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.24314.0": {
+              "bin": 1252,
+              "rows": 1,
+              "full": 1665175,
+              "maximum_single_bp": 1665125,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.25225.0": {
+              "bin": 115,
+              "rows": 208,
+              "full": 2414427,
+              "maximum_single_bp": 59144,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.25254.0": {
+              "bin": 1489,
+              "rows": 1,
+              "full": 1750482,
+              "maximum_single_bp": 1695315,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.25442.0": {
+              "bin": 2011,
+              "rows": 1,
+              "full": 2095698,
+              "maximum_single_bp": 2095671,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.25556.0": {
+              "bin": 21,
+              "rows": 279,
+              "full": 2675045,
+              "maximum_single_bp": 47546,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.25956.0": {
+              "bin": 341,
+              "rows": 64,
+              "full": 2149868,
+              "maximum_single_bp": 143853,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.2652.0": {
+              "bin": 62,
+              "rows": 221,
+              "full": 1330224,
+              "maximum_single_bp": 31779,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.2653.0": {
+              "bin": 1188,
+              "rows": 1,
+              "full": 2160267,
+              "maximum_single_bp": 2160238,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.26542.0": {
+              "bin": 2257,
+              "rows": 1,
+              "full": 4286205,
+              "maximum_single_bp": 4109678,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.26568.1": {
+              "bin": 2136,
+              "rows": 1,
+              "full": 1931012,
+              "maximum_single_bp": 1930970,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.26707.0": {
+              "bin": 121,
+              "rows": 371,
+              "full": 3132314,
+              "maximum_single_bp": 58140,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.26897.0": {
+              "bin": 65,
+              "rows": 311,
+              "full": 2514029,
+              "maximum_single_bp": 54468,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.27245.0": {
+              "bin": 554,
+              "rows": 28,
+              "full": 2052496,
+              "maximum_single_bp": 284179,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.2727.0": {
+              "bin": 2772,
+              "rows": 1,
+              "full": 1775480,
+              "maximum_single_bp": 1775449,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.27797.0": {
+              "bin": 2495,
+              "rows": 1,
+              "full": 2264278,
+              "maximum_single_bp": 2264278,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.27895.0": {
+              "bin": 2941,
+              "rows": 1,
+              "full": 1612378,
+              "maximum_single_bp": 1612336,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.27900.0": {
+              "bin": 1197,
+              "rows": 1,
+              "full": 4159517,
+              "maximum_single_bp": 4159480,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.281.0": {
+              "bin": 1101,
+              "rows": 1,
+              "full": 2337451,
+              "maximum_single_bp": 2337416,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.28342.0": {
+              "bin": 1763,
+              "rows": 1,
+              "full": 2160281,
+              "maximum_single_bp": 2160159,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.28595.0": {
+              "bin": 2446,
+              "rows": 1,
+              "full": 2028815,
+              "maximum_single_bp": 2028810,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.28688.0": {
+              "bin": 154,
+              "rows": 23,
+              "full": 1969659,
+              "maximum_single_bp": 342087,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.2889.1": {
+              "bin": 1455,
+              "rows": 1,
+              "full": 2292360,
+              "maximum_single_bp": 2292349,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.29264.1": {
+              "bin": 2459,
+              "rows": 1,
+              "full": 1633831,
+              "maximum_single_bp": 1633790,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.29545.0": {
+              "bin": 2608,
+              "rows": 1,
+              "full": 2131882,
+              "maximum_single_bp": 2131875,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.29547.0": {
+              "bin": 392,
+              "rows": 122,
+              "full": 2100077,
+              "maximum_single_bp": 77581,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.29547.1": {
+              "bin": 2697,
+              "rows": 1,
+              "full": 1861792,
+              "maximum_single_bp": 1861775,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.29722.0": {
+              "bin": 1298,
+              "rows": 13,
+              "full": 1958690,
+              "maximum_single_bp": 350584,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.30399.0": {
+              "bin": 1853,
+              "rows": 4,
+              "full": 2430523,
+              "maximum_single_bp": 1200713,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.30560.0": {
+              "bin": 294,
+              "rows": 1,
+              "full": 2227255,
+              "maximum_single_bp": 2227249,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.30766.0": {
+              "bin": 3185,
+              "rows": 1,
+              "full": 2767908,
+              "maximum_single_bp": 2767904,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.3084.0": {
+              "bin": 3004,
+              "rows": 1,
+              "full": 1892124,
+              "maximum_single_bp": 1892102,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.31176.1": {
+              "bin": 3134,
+              "rows": 1,
+              "full": 2281652,
+              "maximum_single_bp": 2281600,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.31370.0": {
+              "bin": 895,
+              "rows": 1,
+              "full": 3042917,
+              "maximum_single_bp": 3042912,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.3142.0": {
+              "bin": 1499,
+              "rows": 1,
+              "full": 1669964,
+              "maximum_single_bp": 1669951,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.32295.1": {
+              "bin": 705,
+              "rows": 13,
+              "full": 2952962,
+              "maximum_single_bp": 495345,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.32420.0": {
+              "bin": 820,
+              "rows": 9,
+              "full": 2241302,
+              "maximum_single_bp": 528985,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.32705.0": {
+              "bin": 1159,
+              "rows": 1,
+              "full": 2162199,
+              "maximum_single_bp": 2162192,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.329.0": {
+              "bin": 1001,
+              "rows": 1,
+              "full": 2127266,
+              "maximum_single_bp": 2033851,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.329.1": {
+              "bin": 2602,
+              "rows": 1,
+              "full": 1667602,
+              "maximum_single_bp": 1667593,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.33033.0": {
+              "bin": 141,
+              "rows": 432,
+              "full": 2319663,
+              "maximum_single_bp": 28247,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.33727.0": {
+              "bin": 1662,
+              "rows": 1,
+              "full": 2577104,
+              "maximum_single_bp": 2452582,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.33907.0": {
+              "bin": 1359,
+              "rows": 1,
+              "full": 1838989,
+              "maximum_single_bp": 1838964,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.3393.1": {
+              "bin": 64,
+              "rows": 47,
+              "full": 2378127,
+              "maximum_single_bp": 350105,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.34194.0": {
+              "bin": 2202,
+              "rows": 1,
+              "full": 1642794,
+              "maximum_single_bp": 1642768,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.34522.0": {
+              "bin": 2619,
+              "rows": 2,
+              "full": 2026239,
+              "maximum_single_bp": 1618484,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.34527.0": {
+              "bin": 2804,
+              "rows": 1,
+              "full": 2149844,
+              "maximum_single_bp": 2149838,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.34565.0": {
+              "bin": 543,
+              "rows": 1,
+              "full": 2165968,
+              "maximum_single_bp": 2165960,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.34726.0": {
+              "bin": 883,
+              "rows": 1,
+              "full": 2529478,
+              "maximum_single_bp": 2529466,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.34747.0": {
+              "bin": 3086,
+              "rows": 1,
+              "full": 1878699,
+              "maximum_single_bp": 1878677,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.34782.1": {
+              "bin": 3098,
+              "rows": 1,
+              "full": 1950469,
+              "maximum_single_bp": 1950440,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.34836.0": {
+              "bin": 2921,
+              "rows": 1,
+              "full": 2170808,
+              "maximum_single_bp": 2146192,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.34865.0": {
+              "bin": 2842,
+              "rows": 1,
+              "full": 4059867,
+              "maximum_single_bp": 4059847,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.34944.0": {
+              "bin": 3023,
+              "rows": 1,
+              "full": 1670781,
+              "maximum_single_bp": 1670743,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.35088.0": {
+              "bin": 1744,
+              "rows": 1,
+              "full": 1672219,
+              "maximum_single_bp": 1635038,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.35197.0": {
+              "bin": 1443,
+              "rows": 1,
+              "full": 1776391,
+              "maximum_single_bp": 1776390,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.35311.1": {
+              "bin": 1869,
+              "rows": 1,
+              "full": 1831128,
+              "maximum_single_bp": 1831117,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.35376.0": {
+              "bin": 2768,
+              "rows": 1,
+              "full": 2129934,
+              "maximum_single_bp": 2129928,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.35846.0": {
+              "bin": 811,
+              "rows": 1,
+              "full": 2173191,
+              "maximum_single_bp": 2173187,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.35864.0": {
+              "bin": 2739,
+              "rows": 1,
+              "full": 2221207,
+              "maximum_single_bp": 2221204,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.36305.0": {
+              "bin": 1913,
+              "rows": 1,
+              "full": 1643938,
+              "maximum_single_bp": 1643920,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.36412.0": {
+              "bin": 1315,
+              "rows": 1,
+              "full": 1935414,
+              "maximum_single_bp": 1935367,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.36692.0": {
+              "bin": 2917,
+              "rows": 1,
+              "full": 2378872,
+              "maximum_single_bp": 2378843,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.37108.0": {
+              "bin": 362,
+              "rows": 71,
+              "full": 2339898,
+              "maximum_single_bp": 132062,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.37109.0": {
+              "bin": 3238,
+              "rows": 1,
+              "full": 2249024,
+              "maximum_single_bp": 2248988,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.37245.0": {
+              "bin": 1669,
+              "rows": 1,
+              "full": 2173723,
+              "maximum_single_bp": 2173667,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.37402.0": {
+              "bin": 724,
+              "rows": 1,
+              "full": 1950135,
+              "maximum_single_bp": 1950078,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.37560.0": {
+              "bin": 3006,
+              "rows": 1,
+              "full": 1634189,
+              "maximum_single_bp": 1634143,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.37772.0": {
+              "bin": 1353,
+              "rows": 28,
+              "full": 1759887,
+              "maximum_single_bp": 193175,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.37776.0": {
+              "bin": 2302,
+              "rows": 1,
+              "full": 2172875,
+              "maximum_single_bp": 2172863,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.37887.0": {
+              "bin": 1639,
+              "rows": 1,
+              "full": 2154341,
+              "maximum_single_bp": 2154341,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.38092.0": {
+              "bin": 2380,
+              "rows": 1,
+              "full": 2207932,
+              "maximum_single_bp": 2194181,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.38106.0": {
+              "bin": 2811,
+              "rows": 1,
+              "full": 2172899,
+              "maximum_single_bp": 2172895,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.38169.0": {
+              "bin": 396,
+              "rows": 74,
+              "full": 7189071,
+              "maximum_single_bp": 379881,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.38313.0": {
+              "bin": 98,
+              "rows": 173,
+              "full": 3851214,
+              "maximum_single_bp": 96106,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.38344.0": {
+              "bin": 1919,
+              "rows": 1,
+              "full": 2186370,
+              "maximum_single_bp": 2186356,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.38628.0": {
+              "bin": 1285,
+              "rows": 1,
+              "full": 2309519,
+              "maximum_single_bp": 2309502,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.38777.0": {
+              "bin": 67,
+              "rows": 889,
+              "full": 8605945,
+              "maximum_single_bp": 43512,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.38908.1": {
+              "bin": 2767,
+              "rows": 1,
+              "full": 4142224,
+              "maximum_single_bp": 4142145,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.39112.0": {
+              "bin": 3243,
+              "rows": 1,
+              "full": 1827308,
+              "maximum_single_bp": 1827304,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.39115.0": {
+              "bin": 2195,
+              "rows": 1,
+              "full": 2143887,
+              "maximum_single_bp": 2143885,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.39153.0": {
+              "bin": 2492,
+              "rows": 1,
+              "full": 2188020,
+              "maximum_single_bp": 2188013,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.39153.1": {
+              "bin": 3222,
+              "rows": 1,
+              "full": 2175832,
+              "maximum_single_bp": 2175734,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.39273.0": {
+              "bin": 1951,
+              "rows": 1,
+              "full": 1636029,
+              "maximum_single_bp": 1636025,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.39365.0": {
+              "bin": 2505,
+              "rows": 1,
+              "full": 4271158,
+              "maximum_single_bp": 4271128,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.39365.1": {
+              "bin": 2854,
+              "rows": 1,
+              "full": 2399175,
+              "maximum_single_bp": 2399088,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.39998.0": {
+              "bin": 2718,
+              "rows": 1,
+              "full": 2109759,
+              "maximum_single_bp": 2109759,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.40059.0": {
+              "bin": 402,
+              "rows": 1,
+              "full": 2184862,
+              "maximum_single_bp": 2184842,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.40548.0": {
+              "bin": 2419,
+              "rows": 1,
+              "full": 2175362,
+              "maximum_single_bp": 2175319,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.40587.1": {
+              "bin": 2050,
+              "rows": 1,
+              "full": 2162376,
+              "maximum_single_bp": 2162353,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.40667.0": {
+              "bin": 2987,
+              "rows": 1,
+              "full": 2444904,
+              "maximum_single_bp": 2444896,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.4075.0": {
+              "bin": 1331,
+              "rows": 1,
+              "full": 2843201,
+              "maximum_single_bp": 2843149,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.41189.0": {
+              "bin": 1380,
+              "rows": 1,
+              "full": 2325026,
+              "maximum_single_bp": 2324988,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.41224.0": {
+              "bin": 1092,
+              "rows": 1,
+              "full": 1876516,
+              "maximum_single_bp": 1876479,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.41395.0": {
+              "bin": 890,
+              "rows": 1,
+              "full": 1634109,
+              "maximum_single_bp": 1634086,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.41395.1": {
+              "bin": 2282,
+              "rows": 1,
+              "full": 1629484,
+              "maximum_single_bp": 1629477,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.41452.1": {
+              "bin": 2337,
+              "rows": 1,
+              "full": 1565009,
+              "maximum_single_bp": 1564988,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.41539.0": {
+              "bin": 3271,
+              "rows": 1,
+              "full": 1928252,
+              "maximum_single_bp": 1928229,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.41969.0": {
+              "bin": 1115,
+              "rows": 1,
+              "full": 2518737,
+              "maximum_single_bp": 2399430,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.42200.0": {
+              "bin": 3053,
+              "rows": 1,
+              "full": 2694139,
+              "maximum_single_bp": 2687260,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.42206.0": {
+              "bin": 446,
+              "rows": 63,
+              "full": 1830138,
+              "maximum_single_bp": 186606,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.42261.0": {
+              "bin": 241,
+              "rows": 47,
+              "full": 1819370,
+              "maximum_single_bp": 122671,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.42422.0": {
+              "bin": 2637,
+              "rows": 1,
+              "full": 2137435,
+              "maximum_single_bp": 2137435,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.42502.0": {
+              "bin": 2631,
+              "rows": 1,
+              "full": 1996214,
+              "maximum_single_bp": 1996211,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.42543.1": {
+              "bin": 2373,
+              "rows": 1,
+              "full": 2362241,
+              "maximum_single_bp": 2362232,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.42865.0": {
+              "bin": 391,
+              "rows": 135,
+              "full": 2242062,
+              "maximum_single_bp": 64679,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.42878.0": {
+              "bin": 1728,
+              "rows": 1,
+              "full": 2349518,
+              "maximum_single_bp": 2349513,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.429.0": {
+              "bin": 2963,
+              "rows": 1,
+              "full": 2800562,
+              "maximum_single_bp": 2796908,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.42948.0": {
+              "bin": 2946,
+              "rows": 1,
+              "full": 2382853,
+              "maximum_single_bp": 2382848,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.42987.0": {
+              "bin": 1743,
+              "rows": 1,
+              "full": 2524796,
+              "maximum_single_bp": 2524788,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.42989.0": {
+              "bin": 1420,
+              "rows": 1,
+              "full": 1829217,
+              "maximum_single_bp": 1829208,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.43108.0": {
+              "bin": 70,
+              "rows": 318,
+              "full": 2649207,
+              "maximum_single_bp": 45248,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.43152.1": {
+              "bin": 178,
+              "rows": 64,
+              "full": 3842422,
+              "maximum_single_bp": 244368,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.43450.0": {
+              "bin": 1849,
+              "rows": 1,
+              "full": 1738559,
+              "maximum_single_bp": 1738544,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.43518.0": {
+              "bin": 846,
+              "rows": 25,
+              "full": 4191506,
+              "maximum_single_bp": 461206,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.43673.1": {
+              "bin": 2890,
+              "rows": 1,
+              "full": 2372492,
+              "maximum_single_bp": 2372462,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.43676.0": {
+              "bin": 2265,
+              "rows": 1,
+              "full": 2571406,
+              "maximum_single_bp": 2571386,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.43848.0": {
+              "bin": 2081,
+              "rows": 1,
+              "full": 1787436,
+              "maximum_single_bp": 1787423,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44036.0": {
+              "bin": 1319,
+              "rows": 1,
+              "full": 2688484,
+              "maximum_single_bp": 2688474,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44061.0": {
+              "bin": 425,
+              "rows": 66,
+              "full": 1993967,
+              "maximum_single_bp": 139379,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.44129.0": {
+              "bin": 1038,
+              "rows": 1,
+              "full": 2031692,
+              "maximum_single_bp": 2031689,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44228.0": {
+              "bin": 2441,
+              "rows": 1,
+              "full": 2211485,
+              "maximum_single_bp": 2211482,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44265.0": {
+              "bin": 3000,
+              "rows": 1,
+              "full": 1996151,
+              "maximum_single_bp": 1996145,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44265.1": {
+              "bin": 3158,
+              "rows": 1,
+              "full": 2503066,
+              "maximum_single_bp": 2394124,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44294.0": {
+              "bin": 942,
+              "rows": 1,
+              "full": 1924513,
+              "maximum_single_bp": 1924512,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44484.0": {
+              "bin": 3035,
+              "rows": 1,
+              "full": 1766442,
+              "maximum_single_bp": 1766437,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44550.0": {
+              "bin": 1925,
+              "rows": 1,
+              "full": 2064154,
+              "maximum_single_bp": 2064138,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44565.0": {
+              "bin": 1644,
+              "rows": 1,
+              "full": 1709394,
+              "maximum_single_bp": 1709393,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44769.0": {
+              "bin": 1904,
+              "rows": 1,
+              "full": 1669766,
+              "maximum_single_bp": 1669764,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44935.0": {
+              "bin": 2791,
+              "rows": 1,
+              "full": 1890645,
+              "maximum_single_bp": 1890645,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44957.0": {
+              "bin": 129,
+              "rows": 150,
+              "full": 2146480,
+              "maximum_single_bp": 75798,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.44957.1": {
+              "bin": 1164,
+              "rows": 1,
+              "full": 2272494,
+              "maximum_single_bp": 2272479,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44958.0": {
+              "bin": 2006,
+              "rows": 1,
+              "full": 1769925,
+              "maximum_single_bp": 1769924,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.45053.0": {
+              "bin": 1998,
+              "rows": 1,
+              "full": 1914490,
+              "maximum_single_bp": 1914488,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.45057.0": {
+              "bin": 22,
+              "rows": 556,
+              "full": 2049088,
+              "maximum_single_bp": 21776,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.45058.0": {
+              "bin": 2368,
+              "rows": 1,
+              "full": 1673048,
+              "maximum_single_bp": 1673047,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.45322.0": {
+              "bin": 749,
+              "rows": 1,
+              "full": 1829516,
+              "maximum_single_bp": 1829495,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.45324.0": {
+              "bin": 2983,
+              "rows": 1,
+              "full": 2088772,
+              "maximum_single_bp": 2088759,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.45365.0": {
+              "bin": 2465,
+              "rows": 1,
+              "full": 2096866,
+              "maximum_single_bp": 2096866,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.45366.0": {
+              "bin": 198,
+              "rows": 29,
+              "full": 2023580,
+              "maximum_single_bp": 240105,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.4793.0": {
+              "bin": 151,
+              "rows": 266,
+              "full": 2264603,
+              "maximum_single_bp": 43720,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.485.1": {
+              "bin": 1075,
+              "rows": 1,
+              "full": 2622031,
+              "maximum_single_bp": 2622008,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.4925.0": {
+              "bin": 999,
+              "rows": 1,
+              "full": 1641482,
+              "maximum_single_bp": 1641425,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.4925.1": {
+              "bin": 2855,
+              "rows": 1,
+              "full": 1767110,
+              "maximum_single_bp": 1695596,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.5254.0": {
+              "bin": 2377,
+              "rows": 1,
+              "full": 2407846,
+              "maximum_single_bp": 2407815,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.5278.0": {
+              "bin": 1465,
+              "rows": 1,
+              "full": 2272954,
+              "maximum_single_bp": 2272950,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.5301.0": {
+              "bin": 1280,
+              "rows": 1,
+              "full": 1675330,
+              "maximum_single_bp": 1675314,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.5441.1": {
+              "bin": 348,
+              "rows": 15,
+              "full": 3855671,
+              "maximum_single_bp": 560340,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.56.0": {
+              "bin": 1938,
+              "rows": 1,
+              "full": 1754638,
+              "maximum_single_bp": 1684601,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.57.0": {
+              "bin": 2115,
+              "rows": 1,
+              "full": 2835130,
+              "maximum_single_bp": 2835104,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.5757.1": {
+              "bin": 148,
+              "rows": 150,
+              "full": 2012878,
+              "maximum_single_bp": 64680,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.5805.0": {
+              "bin": 962,
+              "rows": 1,
+              "full": 2488699,
+              "maximum_single_bp": 2488681,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.5809.0": {
+              "bin": 461,
+              "rows": 70,
+              "full": 3836419,
+              "maximum_single_bp": 345765,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.6073.0": {
+              "bin": 2451,
+              "rows": 1,
+              "full": 2043655,
+              "maximum_single_bp": 2043210,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.7158.0": {
+              "bin": 3044,
+              "rows": 1,
+              "full": 3350939,
+              "maximum_single_bp": 3047621,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.741.0": {
+              "bin": 2390,
+              "rows": 1,
+              "full": 2195458,
+              "maximum_single_bp": 2190677,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.7659.0": {
+              "bin": 216,
+              "rows": 327,
+              "full": 2284135,
+              "maximum_single_bp": 32674,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.8334.0": {
+              "bin": 2362,
+              "rows": 1,
+              "full": 1974262,
+              "maximum_single_bp": 1974259,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.837.0": {
+              "bin": 1415,
+              "rows": 1,
+              "full": 1831949,
+              "maximum_single_bp": 1831866,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.8581.0": {
+              "bin": 125,
+              "rows": 257,
+              "full": 2426551,
+              "maximum_single_bp": 37325,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.9305.0": {
+              "bin": 130,
+              "rows": 285,
+              "full": 1673280,
+              "maximum_single_bp": 38267,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.940.0": {
+              "bin": 55,
+              "rows": 494,
+              "full": 2947662,
+              "maximum_single_bp": 32874,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.9670.0": {
+              "bin": 470,
+              "rows": 1,
+              "full": 2549353,
+              "maximum_single_bp": 2549338,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.9672.0": {
+              "bin": 2529,
+              "rows": 1,
+              "full": 1986154,
+              "maximum_single_bp": 1986143,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.971.0": {
+              "bin": 2872,
+              "rows": 1,
+              "full": 2367880,
+              "maximum_single_bp": 2367878,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.9740.0": {
+              "bin": 2406,
+              "rows": 1,
+              "full": 1669148,
+              "maximum_single_bp": 1669142,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.9740.1": {
+              "bin": 2875,
+              "rows": 1,
+              "full": 1628115,
+              "maximum_single_bp": 1628115,
+              "class": "single_contig_bin"
+            }
+          }
+        },
+        "E042": {
+          "counts": {
+            "multi_contig_required": 65,
+            "single_contig_bin": 108,
+            "multi_contig_but_one_suffices": 50
+          },
+          "targets": {
+            "OTU_97.10732.0": {
+              "bin": 181,
+              "rows": 699,
+              "full": 1892549,
+              "maximum_single_bp": 16855,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.11180.0": {
+              "bin": 391,
+              "rows": 62,
+              "full": 7424240,
+              "maximum_single_bp": 800220,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.1148.0": {
+              "bin": 1480,
+              "rows": 1,
+              "full": 2431533,
+              "maximum_single_bp": 2431497,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.11895.0": {
+              "bin": 303,
+              "rows": 268,
+              "full": 3055580,
+              "maximum_single_bp": 55224,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.1193.0": {
+              "bin": 1803,
+              "rows": 1,
+              "full": 3782798,
+              "maximum_single_bp": 3782791,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.12103.0": {
+              "bin": 1607,
+              "rows": 1,
+              "full": 5503743,
+              "maximum_single_bp": 5503671,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.1270.0": {
+              "bin": 344,
+              "rows": 25,
+              "full": 2279118,
+              "maximum_single_bp": 312847,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.13074.0": {
+              "bin": 363,
+              "rows": 399,
+              "full": 3032078,
+              "maximum_single_bp": 34777,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.13253.0": {
+              "bin": 2626,
+              "rows": 1,
+              "full": 2561645,
+              "maximum_single_bp": 2561598,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.13257.0": {
+              "bin": 232,
+              "rows": 224,
+              "full": 2194935,
+              "maximum_single_bp": 42574,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.13391.1": {
+              "bin": 2277,
+              "rows": 1,
+              "full": 2268272,
+              "maximum_single_bp": 2268253,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.1358.0": {
+              "bin": 2643,
+              "rows": 1,
+              "full": 4064534,
+              "maximum_single_bp": 4064505,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.13658.0": {
+              "bin": 1432,
+              "rows": 3,
+              "full": 1762793,
+              "maximum_single_bp": 1711328,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.13959.0": {
+              "bin": 211,
+              "rows": 14,
+              "full": 2170619,
+              "maximum_single_bp": 399588,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.142.0": {
+              "bin": 77,
+              "rows": 780,
+              "full": 3765936,
+              "maximum_single_bp": 26328,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.143.0": {
+              "bin": 2357,
+              "rows": 1,
+              "full": 3296168,
+              "maximum_single_bp": 3296153,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.14837.0": {
+              "bin": 1944,
+              "rows": 1,
+              "full": 1805673,
+              "maximum_single_bp": 1762595,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.15358.0": {
+              "bin": 219,
+              "rows": 531,
+              "full": 2024171,
+              "maximum_single_bp": 21706,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.15438.0": {
+              "bin": 2498,
+              "rows": 1,
+              "full": 3752836,
+              "maximum_single_bp": 3752829,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.16209.0": {
+              "bin": 1985,
+              "rows": 1,
+              "full": 2177656,
+              "maximum_single_bp": 2177648,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.16301.0": {
+              "bin": 1308,
+              "rows": 1,
+              "full": 1766434,
+              "maximum_single_bp": 1719514,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.16811.0": {
+              "bin": 108,
+              "rows": 451,
+              "full": 4065010,
+              "maximum_single_bp": 51019,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.16860.0": {
+              "bin": 2020,
+              "rows": 1,
+              "full": 1791401,
+              "maximum_single_bp": 1791396,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.1704.0": {
+              "bin": 1515,
+              "rows": 5,
+              "full": 2497115,
+              "maximum_single_bp": 2347805,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.17325.0": {
+              "bin": 2294,
+              "rows": 1,
+              "full": 2145295,
+              "maximum_single_bp": 2145271,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.17726.0": {
+              "bin": 2584,
+              "rows": 1,
+              "full": 1786874,
+              "maximum_single_bp": 1786856,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.17727.0": {
+              "bin": 1535,
+              "rows": 1,
+              "full": 2013587,
+              "maximum_single_bp": 2013574,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.18522.0": {
+              "bin": 202,
+              "rows": 63,
+              "full": 2289036,
+              "maximum_single_bp": 119584,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.1886.0": {
+              "bin": 1636,
+              "rows": 2,
+              "full": 2458072,
+              "maximum_single_bp": 2442430,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.1906.0": {
+              "bin": 1026,
+              "rows": 2,
+              "full": 1636490,
+              "maximum_single_bp": 1636489,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.19857.0": {
+              "bin": 2489,
+              "rows": 1,
+              "full": 4110554,
+              "maximum_single_bp": 4110516,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.20.0": {
+              "bin": 1826,
+              "rows": 1,
+              "full": 2300992,
+              "maximum_single_bp": 2300992,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.20226.0": {
+              "bin": 1484,
+              "rows": 5,
+              "full": 2367029,
+              "maximum_single_bp": 2367011,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.20271.0": {
+              "bin": 1478,
+              "rows": 1,
+              "full": 1971270,
+              "maximum_single_bp": 1971265,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.20364.0": {
+              "bin": 2639,
+              "rows": 1,
+              "full": 2527978,
+              "maximum_single_bp": 2527961,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.20733.0": {
+              "bin": 1796,
+              "rows": 4,
+              "full": 2079123,
+              "maximum_single_bp": 2074142,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.2083.0": {
+              "bin": 371,
+              "rows": 187,
+              "full": 2207832,
+              "maximum_single_bp": 109570,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.2092.0": {
+              "bin": 478,
+              "rows": 97,
+              "full": 6964487,
+              "maximum_single_bp": 457375,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.22007.0": {
+              "bin": 847,
+              "rows": 15,
+              "full": 2013339,
+              "maximum_single_bp": 495433,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.2213.0": {
+              "bin": 331,
+              "rows": 9,
+              "full": 1838126,
+              "maximum_single_bp": 1838115,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.22593.0": {
+              "bin": 2260,
+              "rows": 1,
+              "full": 1818293,
+              "maximum_single_bp": 1818274,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.22835.0": {
+              "bin": 157,
+              "rows": 352,
+              "full": 2131927,
+              "maximum_single_bp": 25489,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.23.1": {
+              "bin": 2344,
+              "rows": 1,
+              "full": 2130580,
+              "maximum_single_bp": 2130563,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.23272.0": {
+              "bin": 949,
+              "rows": 1,
+              "full": 2029198,
+              "maximum_single_bp": 2029162,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.23363.0": {
+              "bin": 604,
+              "rows": 61,
+              "full": 2265927,
+              "maximum_single_bp": 139153,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.23667.0": {
+              "bin": 270,
+              "rows": 1,
+              "full": 2146151,
+              "maximum_single_bp": 2146142,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.23667.1": {
+              "bin": 1376,
+              "rows": 1,
+              "full": 2167922,
+              "maximum_single_bp": 2167920,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.237.0": {
+              "bin": 2429,
+              "rows": 1,
+              "full": 3176073,
+              "maximum_single_bp": 3176067,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.2373.0": {
+              "bin": 244,
+              "rows": 167,
+              "full": 4044777,
+              "maximum_single_bp": 96585,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.23748.0": {
+              "bin": 314,
+              "rows": 11,
+              "full": 1643038,
+              "maximum_single_bp": 1643019,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.24314.0": {
+              "bin": 1195,
+              "rows": 1,
+              "full": 1665175,
+              "maximum_single_bp": 1665125,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.25225.0": {
+              "bin": 154,
+              "rows": 220,
+              "full": 2414427,
+              "maximum_single_bp": 59144,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.25254.0": {
+              "bin": 1381,
+              "rows": 5,
+              "full": 1750482,
+              "maximum_single_bp": 1695315,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.25442.0": {
+              "bin": 803,
+              "rows": 11,
+              "full": 2095698,
+              "maximum_single_bp": 2095671,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.25556.0": {
+              "bin": 30,
+              "rows": 279,
+              "full": 2675045,
+              "maximum_single_bp": 47546,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.25956.0": {
+              "bin": 402,
+              "rows": 64,
+              "full": 2149868,
+              "maximum_single_bp": 143853,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.2652.0": {
+              "bin": 89,
+              "rows": 223,
+              "full": 1330224,
+              "maximum_single_bp": 31779,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.2653.0": {
+              "bin": 1079,
+              "rows": 6,
+              "full": 2160267,
+              "maximum_single_bp": 2160238,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.26542.0": {
+              "bin": 1956,
+              "rows": 1,
+              "full": 4286205,
+              "maximum_single_bp": 4109678,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.26568.1": {
+              "bin": 1873,
+              "rows": 1,
+              "full": 1931012,
+              "maximum_single_bp": 1930970,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.26707.0": {
+              "bin": 160,
+              "rows": 375,
+              "full": 3132314,
+              "maximum_single_bp": 58140,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.26897.0": {
+              "bin": 92,
+              "rows": 311,
+              "full": 2514029,
+              "maximum_single_bp": 54468,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.27245.0": {
+              "bin": 603,
+              "rows": 28,
+              "full": 2052496,
+              "maximum_single_bp": 284179,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.2727.0": {
+              "bin": 2309,
+              "rows": 1,
+              "full": 1775480,
+              "maximum_single_bp": 1775449,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.27573.0": {
+              "bin": 2261,
+              "rows": 2,
+              "full": 2674170,
+              "maximum_single_bp": 1965878,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.27797.0": {
+              "bin": 2124,
+              "rows": 1,
+              "full": 2264278,
+              "maximum_single_bp": 2264278,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.27895.0": {
+              "bin": 2423,
+              "rows": 1,
+              "full": 1612378,
+              "maximum_single_bp": 1612336,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.27900.0": {
+              "bin": 1154,
+              "rows": 1,
+              "full": 4159517,
+              "maximum_single_bp": 4159480,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.281.0": {
+              "bin": 1081,
+              "rows": 2,
+              "full": 2337451,
+              "maximum_single_bp": 2337416,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.28342.0": {
+              "bin": 1602,
+              "rows": 2,
+              "full": 2160281,
+              "maximum_single_bp": 2160159,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.28688.0": {
+              "bin": 199,
+              "rows": 25,
+              "full": 1969659,
+              "maximum_single_bp": 342087,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.2889.1": {
+              "bin": 1356,
+              "rows": 1,
+              "full": 2292360,
+              "maximum_single_bp": 2292349,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.29264.1": {
+              "bin": 2098,
+              "rows": 1,
+              "full": 1633831,
+              "maximum_single_bp": 1633790,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.29545.0": {
+              "bin": 1005,
+              "rows": 12,
+              "full": 2131882,
+              "maximum_single_bp": 2131875,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.29547.0": {
+              "bin": 453,
+              "rows": 122,
+              "full": 2100077,
+              "maximum_single_bp": 77581,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.29547.1": {
+              "bin": 1294,
+              "rows": 6,
+              "full": 1861792,
+              "maximum_single_bp": 1861775,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.29722.0": {
+              "bin": 1237,
+              "rows": 15,
+              "full": 1958690,
+              "maximum_single_bp": 350584,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.30394.0": {
+              "bin": 1067,
+              "rows": 2,
+              "full": 2142100,
+              "maximum_single_bp": 1404180,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.30399.0": {
+              "bin": 1668,
+              "rows": 4,
+              "full": 2430523,
+              "maximum_single_bp": 1200713,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.30560.0": {
+              "bin": 351,
+              "rows": 1,
+              "full": 2227255,
+              "maximum_single_bp": 2227249,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.30766.0": {
+              "bin": 2598,
+              "rows": 1,
+              "full": 2767908,
+              "maximum_single_bp": 2767904,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.3084.0": {
+              "bin": 2468,
+              "rows": 1,
+              "full": 1892124,
+              "maximum_single_bp": 1892102,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.31176.1": {
+              "bin": 2558,
+              "rows": 1,
+              "full": 2281652,
+              "maximum_single_bp": 2281600,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.31370.0": {
+              "bin": 901,
+              "rows": 1,
+              "full": 3042917,
+              "maximum_single_bp": 3042912,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.3142.0": {
+              "bin": 1390,
+              "rows": 1,
+              "full": 1669964,
+              "maximum_single_bp": 1669951,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.32295.1": {
+              "bin": 736,
+              "rows": 13,
+              "full": 2952962,
+              "maximum_single_bp": 495345,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.32420.0": {
+              "bin": 834,
+              "rows": 9,
+              "full": 2241302,
+              "maximum_single_bp": 528985,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.32705.0": {
+              "bin": 1127,
+              "rows": 1,
+              "full": 2162199,
+              "maximum_single_bp": 2162192,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.329.0": {
+              "bin": 837,
+              "rows": 8,
+              "full": 2127266,
+              "maximum_single_bp": 2033851,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.329.1": {
+              "bin": 373,
+              "rows": 5,
+              "full": 1667602,
+              "maximum_single_bp": 1667593,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.33033.0": {
+              "bin": 184,
+              "rows": 435,
+              "full": 2319663,
+              "maximum_single_bp": 28247,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.33727.0": {
+              "bin": 1521,
+              "rows": 1,
+              "full": 2577104,
+              "maximum_single_bp": 2452582,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.33907.0": {
+              "bin": 1062,
+              "rows": 9,
+              "full": 1838989,
+              "maximum_single_bp": 1838964,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.3393.1": {
+              "bin": 91,
+              "rows": 52,
+              "full": 2378127,
+              "maximum_single_bp": 350105,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.34194.0": {
+              "bin": 1918,
+              "rows": 1,
+              "full": 1642794,
+              "maximum_single_bp": 1642768,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.34522.0": {
+              "bin": 805,
+              "rows": 11,
+              "full": 2026239,
+              "maximum_single_bp": 1618484,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.34527.0": {
+              "bin": 2166,
+              "rows": 2,
+              "full": 2149844,
+              "maximum_single_bp": 2149838,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.34565.0": {
+              "bin": 593,
+              "rows": 10,
+              "full": 2165968,
+              "maximum_single_bp": 2165960,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.34726.0": {
+              "bin": 893,
+              "rows": 1,
+              "full": 2529478,
+              "maximum_single_bp": 2529466,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.34747.0": {
+              "bin": 646,
+              "rows": 20,
+              "full": 1878699,
+              "maximum_single_bp": 1878677,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.34782.1": {
+              "bin": 2535,
+              "rows": 1,
+              "full": 1950469,
+              "maximum_single_bp": 1950440,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.34836.0": {
+              "bin": 2408,
+              "rows": 1,
+              "full": 2170808,
+              "maximum_single_bp": 2146192,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.34865.0": {
+              "bin": 2353,
+              "rows": 1,
+              "full": 4059867,
+              "maximum_single_bp": 4059847,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.34944.0": {
+              "bin": 1018,
+              "rows": 6,
+              "full": 1670781,
+              "maximum_single_bp": 1670743,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.35088.0": {
+              "bin": 1587,
+              "rows": 1,
+              "full": 1672219,
+              "maximum_single_bp": 1635038,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.35197.0": {
+              "bin": 1345,
+              "rows": 1,
+              "full": 1776391,
+              "maximum_single_bp": 1776390,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.35311.1": {
+              "bin": 136,
+              "rows": 7,
+              "full": 1831128,
+              "maximum_single_bp": 1831117,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.35376.0": {
+              "bin": 2307,
+              "rows": 1,
+              "full": 2129934,
+              "maximum_single_bp": 2129928,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.35864.0": {
+              "bin": 2288,
+              "rows": 1,
+              "full": 2221207,
+              "maximum_single_bp": 2221204,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.360.1": {
+              "bin": 422,
+              "rows": 67,
+              "full": 2184753,
+              "maximum_single_bp": 77406,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.36305.0": {
+              "bin": 1709,
+              "rows": 1,
+              "full": 1643938,
+              "maximum_single_bp": 1643920,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.36412.0": {
+              "bin": 1248,
+              "rows": 1,
+              "full": 1935414,
+              "maximum_single_bp": 1935367,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.36692.0": {
+              "bin": 2405,
+              "rows": 1,
+              "full": 2378872,
+              "maximum_single_bp": 2378843,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.37108.0": {
+              "bin": 424,
+              "rows": 71,
+              "full": 2339898,
+              "maximum_single_bp": 132062,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.37109.0": {
+              "bin": 2635,
+              "rows": 1,
+              "full": 2249024,
+              "maximum_single_bp": 2248988,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.37245.0": {
+              "bin": 1528,
+              "rows": 1,
+              "full": 2173723,
+              "maximum_single_bp": 2173667,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.37402.0": {
+              "bin": 569,
+              "rows": 8,
+              "full": 1950135,
+              "maximum_single_bp": 1950078,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.37560.0": {
+              "bin": 2470,
+              "rows": 1,
+              "full": 1634189,
+              "maximum_single_bp": 1634143,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.37772.0": {
+              "bin": 1275,
+              "rows": 28,
+              "full": 1759887,
+              "maximum_single_bp": 193175,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.37776.0": {
+              "bin": 1694,
+              "rows": 4,
+              "full": 2172875,
+              "maximum_single_bp": 2172863,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.37887.0": {
+              "bin": 1506,
+              "rows": 1,
+              "full": 2154341,
+              "maximum_single_bp": 2154341,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.38092.0": {
+              "bin": 1846,
+              "rows": 4,
+              "full": 2207932,
+              "maximum_single_bp": 2194181,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.38106.0": {
+              "bin": 2334,
+              "rows": 1,
+              "full": 2172899,
+              "maximum_single_bp": 2172895,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.38169.0": {
+              "bin": 457,
+              "rows": 74,
+              "full": 7189071,
+              "maximum_single_bp": 379881,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.38269.0": {
+              "bin": 1588,
+              "rows": 2,
+              "full": 2506025,
+              "maximum_single_bp": 1372849,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.38313.0": {
+              "bin": 139,
+              "rows": 174,
+              "full": 3851214,
+              "maximum_single_bp": 96106,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.38344.0": {
+              "bin": 1712,
+              "rows": 1,
+              "full": 2186370,
+              "maximum_single_bp": 2186356,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.3838.0": {
+              "bin": 1104,
+              "rows": 4,
+              "full": 2220606,
+              "maximum_single_bp": 1429836,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.38628.0": {
+              "bin": 1224,
+              "rows": 1,
+              "full": 2309519,
+              "maximum_single_bp": 2309502,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.38777.0": {
+              "bin": 94,
+              "rows": 892,
+              "full": 8605945,
+              "maximum_single_bp": 43512,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.38908.1": {
+              "bin": 2306,
+              "rows": 1,
+              "full": 4142224,
+              "maximum_single_bp": 4142145,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.39112.0": {
+              "bin": 2480,
+              "rows": 2,
+              "full": 1827308,
+              "maximum_single_bp": 1827304,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.39115.0": {
+              "bin": 1914,
+              "rows": 1,
+              "full": 2143887,
+              "maximum_single_bp": 2143885,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.39153.0": {
+              "bin": 2121,
+              "rows": 1,
+              "full": 2188020,
+              "maximum_single_bp": 2188013,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.39153.1": {
+              "bin": 1068,
+              "rows": 4,
+              "full": 2175832,
+              "maximum_single_bp": 2175734,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.39273.0": {
+              "bin": 1399,
+              "rows": 3,
+              "full": 1636029,
+              "maximum_single_bp": 1636025,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.39365.0": {
+              "bin": 2131,
+              "rows": 1,
+              "full": 4271158,
+              "maximum_single_bp": 4271128,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.39365.1": {
+              "bin": 2363,
+              "rows": 1,
+              "full": 2399175,
+              "maximum_single_bp": 2399088,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.39522.0": {
+              "bin": 1680,
+              "rows": 2,
+              "full": 3261806,
+              "maximum_single_bp": 1828208,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.39679.0": {
+              "bin": 1777,
+              "rows": 2,
+              "full": 1795609,
+              "maximum_single_bp": 1527003,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.39998.0": {
+              "bin": 2278,
+              "rows": 1,
+              "full": 2109759,
+              "maximum_single_bp": 2109759,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.40059.0": {
+              "bin": 463,
+              "rows": 7,
+              "full": 2184862,
+              "maximum_single_bp": 2184842,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.40548.0": {
+              "bin": 2078,
+              "rows": 1,
+              "full": 2175362,
+              "maximum_single_bp": 2175319,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.40587.1": {
+              "bin": 1809,
+              "rows": 1,
+              "full": 2162376,
+              "maximum_single_bp": 2162353,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.40667.0": {
+              "bin": 2456,
+              "rows": 1,
+              "full": 2444904,
+              "maximum_single_bp": 2444896,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.4075.0": {
+              "bin": 1261,
+              "rows": 1,
+              "full": 2843201,
+              "maximum_single_bp": 2843149,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.40838.0": {
+              "bin": 464,
+              "rows": 9,
+              "full": 3631933,
+              "maximum_single_bp": 3003664,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.41189.0": {
+              "bin": 1297,
+              "rows": 1,
+              "full": 2325026,
+              "maximum_single_bp": 2324988,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.41224.0": {
+              "bin": 1072,
+              "rows": 7,
+              "full": 1876516,
+              "maximum_single_bp": 1876479,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.41395.0": {
+              "bin": 898,
+              "rows": 6,
+              "full": 1634109,
+              "maximum_single_bp": 1634086,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.41395.1": {
+              "bin": 1975,
+              "rows": 1,
+              "full": 1629484,
+              "maximum_single_bp": 1629477,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.41452.1": {
+              "bin": 2018,
+              "rows": 1,
+              "full": 1565009,
+              "maximum_single_bp": 1564988,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.41539.0": {
+              "bin": 2654,
+              "rows": 1,
+              "full": 1928252,
+              "maximum_single_bp": 1928229,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.41969.0": {
+              "bin": 1091,
+              "rows": 1,
+              "full": 2518737,
+              "maximum_single_bp": 2399430,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.42200.0": {
+              "bin": 1338,
+              "rows": 2,
+              "full": 2694139,
+              "maximum_single_bp": 2687260,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.42206.0": {
+              "bin": 502,
+              "rows": 63,
+              "full": 1830138,
+              "maximum_single_bp": 186606,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.42261.0": {
+              "bin": 292,
+              "rows": 71,
+              "full": 1819370,
+              "maximum_single_bp": 122671,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.42422.0": {
+              "bin": 2221,
+              "rows": 1,
+              "full": 2137435,
+              "maximum_single_bp": 2137435,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.42502.0": {
+              "bin": 2217,
+              "rows": 1,
+              "full": 1996214,
+              "maximum_single_bp": 1996211,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.42543.1": {
+              "bin": 916,
+              "rows": 2,
+              "full": 2362241,
+              "maximum_single_bp": 2362232,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.42865.0": {
+              "bin": 452,
+              "rows": 135,
+              "full": 2242062,
+              "maximum_single_bp": 64679,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.42878.0": {
+              "bin": 1575,
+              "rows": 1,
+              "full": 2349518,
+              "maximum_single_bp": 2349513,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.429.0": {
+              "bin": 2444,
+              "rows": 2,
+              "full": 2800562,
+              "maximum_single_bp": 2796908,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.42948.0": {
+              "bin": 2428,
+              "rows": 1,
+              "full": 2382853,
+              "maximum_single_bp": 2382848,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.42987.0": {
+              "bin": 1586,
+              "rows": 1,
+              "full": 2524796,
+              "maximum_single_bp": 2524788,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.42989.0": {
+              "bin": 1327,
+              "rows": 1,
+              "full": 1829217,
+              "maximum_single_bp": 1829208,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.43108.0": {
+              "bin": 99,
+              "rows": 322,
+              "full": 2649207,
+              "maximum_single_bp": 45248,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.43152.1": {
+              "bin": 226,
+              "rows": 64,
+              "full": 3842422,
+              "maximum_single_bp": 244368,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.43450.0": {
+              "bin": 1078,
+              "rows": 5,
+              "full": 1738559,
+              "maximum_single_bp": 1738544,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.43518.0": {
+              "bin": 861,
+              "rows": 25,
+              "full": 4191506,
+              "maximum_single_bp": 461206,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.43673.1": {
+              "bin": 2386,
+              "rows": 1,
+              "full": 2372492,
+              "maximum_single_bp": 2372462,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.43676.0": {
+              "bin": 1963,
+              "rows": 1,
+              "full": 2571406,
+              "maximum_single_bp": 2571386,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.43848.0": {
+              "bin": 1704,
+              "rows": 5,
+              "full": 1787436,
+              "maximum_single_bp": 1787423,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.44036.0": {
+              "bin": 1251,
+              "rows": 1,
+              "full": 2688484,
+              "maximum_single_bp": 2688474,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44061.0": {
+              "bin": 484,
+              "rows": 67,
+              "full": 1993967,
+              "maximum_single_bp": 139379,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.44129.0": {
+              "bin": 1022,
+              "rows": 1,
+              "full": 2031692,
+              "maximum_single_bp": 2031689,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44160.0": {
+              "bin": 562,
+              "rows": 3,
+              "full": 2182100,
+              "maximum_single_bp": 1035444,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.44228.0": {
+              "bin": 2093,
+              "rows": 1,
+              "full": 2211485,
+              "maximum_single_bp": 2211482,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44265.0": {
+              "bin": 2464,
+              "rows": 1,
+              "full": 1996151,
+              "maximum_single_bp": 1996145,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44265.1": {
+              "bin": 2575,
+              "rows": 1,
+              "full": 2503066,
+              "maximum_single_bp": 2394124,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44294.0": {
+              "bin": 944,
+              "rows": 1,
+              "full": 1924513,
+              "maximum_single_bp": 1924512,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44484.0": {
+              "bin": 2491,
+              "rows": 1,
+              "full": 1766442,
+              "maximum_single_bp": 1766437,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44550.0": {
+              "bin": 869,
+              "rows": 10,
+              "full": 2064154,
+              "maximum_single_bp": 2064138,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.44565.0": {
+              "bin": 1300,
+              "rows": 7,
+              "full": 1709394,
+              "maximum_single_bp": 1709393,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.44769.0": {
+              "bin": 1103,
+              "rows": 10,
+              "full": 1669766,
+              "maximum_single_bp": 1669764,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.44935.0": {
+              "bin": 2324,
+              "rows": 1,
+              "full": 1890645,
+              "maximum_single_bp": 1890645,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44957.0": {
+              "bin": 169,
+              "rows": 150,
+              "full": 2146480,
+              "maximum_single_bp": 75798,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.44957.1": {
+              "bin": 1130,
+              "rows": 1,
+              "full": 2272494,
+              "maximum_single_bp": 2272479,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.44958.0": {
+              "bin": 1775,
+              "rows": 2,
+              "full": 1769925,
+              "maximum_single_bp": 1769924,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.45053.0": {
+              "bin": 1768,
+              "rows": 1,
+              "full": 1914490,
+              "maximum_single_bp": 1914488,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.45057.0": {
+              "bin": 32,
+              "rows": 558,
+              "full": 2049088,
+              "maximum_single_bp": 21776,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.45058.0": {
+              "bin": 1628,
+              "rows": 2,
+              "full": 1673048,
+              "maximum_single_bp": 1673047,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.45322.0": {
+              "bin": 771,
+              "rows": 1,
+              "full": 1829516,
+              "maximum_single_bp": 1829495,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.45324.0": {
+              "bin": 2453,
+              "rows": 1,
+              "full": 2088772,
+              "maximum_single_bp": 2088759,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.45365.0": {
+              "bin": 2102,
+              "rows": 1,
+              "full": 2096866,
+              "maximum_single_bp": 2096866,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.45366.0": {
+              "bin": 246,
+              "rows": 29,
+              "full": 2023580,
+              "maximum_single_bp": 240105,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.4793.0": {
+              "bin": 197,
+              "rows": 271,
+              "full": 2264603,
+              "maximum_single_bp": 43720,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.485.1": {
+              "bin": 1054,
+              "rows": 1,
+              "full": 2622031,
+              "maximum_single_bp": 2622008,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.4925.0": {
+              "bin": 992,
+              "rows": 1,
+              "full": 1641482,
+              "maximum_single_bp": 1641425,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.4925.1": {
+              "bin": 400,
+              "rows": 10,
+              "full": 1767110,
+              "maximum_single_bp": 1695596,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.5254.0": {
+              "bin": 2049,
+              "rows": 1,
+              "full": 2407846,
+              "maximum_single_bp": 2407815,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.5278.0": {
+              "bin": 1364,
+              "rows": 1,
+              "full": 2272954,
+              "maximum_single_bp": 2272950,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.5301.0": {
+              "bin": 1219,
+              "rows": 1,
+              "full": 1675330,
+              "maximum_single_bp": 1675314,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.5441.1": {
+              "bin": 408,
+              "rows": 17,
+              "full": 3855671,
+              "maximum_single_bp": 560340,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.56.0": {
+              "bin": 1725,
+              "rows": 2,
+              "full": 1754638,
+              "maximum_single_bp": 1684601,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.57.0": {
+              "bin": 1858,
+              "rows": 1,
+              "full": 2835130,
+              "maximum_single_bp": 2835104,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.5757.1": {
+              "bin": 195,
+              "rows": 154,
+              "full": 2012878,
+              "maximum_single_bp": 64680,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.5805.0": {
+              "bin": 961,
+              "rows": 1,
+              "full": 2488699,
+              "maximum_single_bp": 2488681,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.5809.0": {
+              "bin": 516,
+              "rows": 70,
+              "full": 3836419,
+              "maximum_single_bp": 345765,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.6073.0": {
+              "bin": 759,
+              "rows": 15,
+              "full": 2043655,
+              "maximum_single_bp": 2043210,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.7158.0": {
+              "bin": 2473,
+              "rows": 2,
+              "full": 3350939,
+              "maximum_single_bp": 3047621,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.741.0": {
+              "bin": 2058,
+              "rows": 2,
+              "full": 2195458,
+              "maximum_single_bp": 2190677,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.7659.0": {
+              "bin": 266,
+              "rows": 327,
+              "full": 2284135,
+              "maximum_single_bp": 32674,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.8334.0": {
+              "bin": 2037,
+              "rows": 1,
+              "full": 1974262,
+              "maximum_single_bp": 1974259,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.837.0": {
+              "bin": 1322,
+              "rows": 2,
+              "full": 1831949,
+              "maximum_single_bp": 1831866,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.8581.0": {
+              "bin": 163,
+              "rows": 274,
+              "full": 2426551,
+              "maximum_single_bp": 37325,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.9305.0": {
+              "bin": 171,
+              "rows": 293,
+              "full": 1673280,
+              "maximum_single_bp": 38267,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.940.0": {
+              "bin": 80,
+              "rows": 496,
+              "full": 2947662,
+              "maximum_single_bp": 32874,
+              "class": "multi_contig_required"
+            },
+            "OTU_97.9670.0": {
+              "bin": 525,
+              "rows": 1,
+              "full": 2549353,
+              "maximum_single_bp": 2549338,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.9672.0": {
+              "bin": 2147,
+              "rows": 1,
+              "full": 1986154,
+              "maximum_single_bp": 1986143,
+              "class": "single_contig_bin"
+            },
+            "OTU_97.971.0": {
+              "bin": 1048,
+              "rows": 3,
+              "full": 2367880,
+              "maximum_single_bp": 2367878,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.9740.0": {
+              "bin": 2068,
+              "rows": 2,
+              "full": 1669148,
+              "maximum_single_bp": 1669142,
+              "class": "multi_contig_but_one_suffices"
+            },
+            "OTU_97.9740.1": {
+              "bin": 2374,
+              "rows": 1,
+              "full": 1628115,
+              "maximum_single_bp": 1628115,
+              "class": "single_contig_bin"
+            }
+          }
+        }
+      },
+      "fragment_required_gains": [
+        "OTU_97.27573.0",
+        "OTU_97.30394.0",
+        "OTU_97.360.1",
+        "OTU_97.38269.0",
+        "OTU_97.3838.0",
+        "OTU_97.39522.0",
+        "OTU_97.39679.0",
+        "OTU_97.40838.0",
+        "OTU_97.44160.0"
+      ],
+      "fragment_required_losses": [
+        "OTU_97.11308.0"
+      ],
+      "construction": {
+        "graph": {
+          "supported_directed_edges": 9685552,
+          "no_new_retrieval": true,
+          "neighbor_widths": [
+            30,
+            30
+          ]
+        },
+        "generation": {
+          "discarded": {
+            "member_profile_abstention": 17434,
+            "new_reliable_marker_conflict": 1230,
+            "combined_scatter_abstention": 4467,
+            "unchanged_contacted_anchor": 116
+          },
+          "stored_memberships": 120166
+        },
+        "packets": {
+          "assigned_without_supermajority": 1903,
+          "unreciprocated_large_anchor": 109
+        },
+        "original_parents": 3294,
+        "anchors": 603,
+        "long_singleton_anchors": 295,
+        "rows_voting": 111973,
+        "decisions": {
+          "selected": 394,
+          "overlap_old_parent_or_contig": 11
+        },
+        "unchanged_parent_alternative": true,
+        "all_old_parents_atomic": true,
+        "use_heldout_truth": false,
+        "selected_added_bp": 113357666
+      }
+    }
+  },
+  "criteria": {
+    "no_matched_regression": false,
+    "oral_known_shared_nonnegative": false,
+    "two_new_fragment_required": true,
+    "strongest_E009_anchors_matched": false
+  },
+  "frozen_disposition": "MODIFY",
+  "meets_development_upgrade_evidence": false,
+  "strongest_E031_E023_E009": {
+    "E009-noGLM": {
+      "recovered_bp": 58855185,
+      "reference_bp": 554661890,
+      "target_90": 10
+    },
+    "E009-GLM": {
+      "recovered_bp": 58618699,
+      "reference_bp": 554661890,
+      "target_90": 9
+    }
+  },
+  "bin_quality_rows": 5600,
+  "per_bin_quality": {
+    "bytes": 897668,
+    "sha256": "096c15f86a1f11796b26661858d489e90a1e3ce294463ddacb8617948ee0992b"
+  },
+  "per_target": {
+    "bytes": 61786,
+    "sha256": "e4d0f5e1106b5073525147c2f4b4010570a24bb1e8085554e45f7263382b62c1"
+  },
+  "oral_locus_audit": {
+    "bytes": 167801,
+    "sha256": "ea39af8274b585fbef1c68cd1f91c86e0e34cf450126199a2844bb7810a90949"
+  },
+  "E009_N_quarantine_percent": 3.3034,
+  "no_baseline_refit_or_rescore": true,
+  "formal_MIMAG_or_RNA_checks": false
+}

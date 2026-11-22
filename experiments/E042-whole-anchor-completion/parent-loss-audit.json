@@ -1,0 +1,1107 @@
+{
+  "status": "PASS",
+  "scope": "post-outcome diagnosis of existing conservative/provided-origin reviews",
+  "no_refit_or_rescore": true,
+  "examined_native_assembly_and_eligibility": true,
+  "modes": {
+    "E009-noGLM": {
+      "atomic_parents": 131,
+      "losses": [
+        {
+          "genome": "ASV729.15",
+          "delta_R95_bp": -616731,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 14,
+            "dominant_origin": "ASV729.15",
+            "bp": 636023,
+            "confirmed_purity": 0.9697102148821662,
+            "completeness": 0.12548269343496235,
+            "confirmed_other_origin_bp": 11810,
+            "unconfirmed_bp": 7455
+          },
+          "retained_parent_destination": {
+            "bin_id": 15,
+            "dominant_origin": "ASV729.15",
+            "bp": 927860,
+            "confirmed_purity": 0.8261041536438687,
+            "completeness": 0.1559152441295994,
+            "confirmed_other_origin_bp": 68464,
+            "unconfirmed_bp": 92887
+          }
+        }
+      ],
+      "reasons": {
+        "same_target_below_purity": 1
+      },
+      "lost_T90_targets": [],
+      "source_partitions": {
+        "E032": {
+          "bytes": 9247405,
+          "sha256": "354b26193682ebc7f8f79f56a664e6a91e55b9269ba37e1a3666aae8d8016233"
+        },
+        "E042": {
+          "bytes": 8620348,
+          "sha256": "92ae82c9c4441b44f2534f79c1fdf81104f53defb837e4a68726e9b0f47a1b2c"
+        }
+      }
+    },
+    "E009-GLM": {
+      "atomic_parents": 129,
+      "losses": [
+        {
+          "genome": "ASV729.15",
+          "delta_R95_bp": -728454,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 11,
+            "dominant_origin": "ASV729.15",
+            "bp": 758686,
+            "confirmed_purity": 0.9603235066944691,
+            "completeness": 0.1482143267704592,
+            "confirmed_other_origin_bp": 15188,
+            "unconfirmed_bp": 14914
+          },
+          "retained_parent_destination": {
+            "bin_id": 11,
+            "dominant_origin": "ASV729.15",
+            "bp": 1271188,
+            "confirmed_purity": 0.8145309741753384,
+            "completeness": 0.21059381236814248,
+            "confirmed_other_origin_bp": 103306,
+            "unconfirmed_bp": 132460
+          }
+        }
+      ],
+      "reasons": {
+        "same_target_below_purity": 1
+      },
+      "lost_T90_targets": [],
+      "source_partitions": {
+        "E032": {
+          "bytes": 9088580,
+          "sha256": "2684c6c39e990bd97c457fa9839d2024e3e35a52f083e980e11e4d03ce5e37c8"
+        },
+        "E042": {
+          "bytes": 8624432,
+          "sha256": "ea1d8401e92b30f9905cdf9e931b805d190035788f966abaed77bf1e6600abeb"
+        }
+      }
+    },
+    "oral-noGLM": {
+      "atomic_parents": 3294,
+      "losses": [
+        {
+          "genome": "OTU_97.196.0",
+          "delta_R95_bp": -4842052,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 82,
+            "dominant_origin": "OTU_97.196.0",
+            "bp": 5093052,
+            "confirmed_purity": 0.9507171731213425,
+            "completeness": 0.8522155783053096,
+            "confirmed_other_origin_bp": 251000,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 119,
+            "dominant_origin": "OTU_97.196.0",
+            "bp": 5251434,
+            "confirmed_purity": 0.9309139179888769,
+            "completeness": 0.8604139730877365,
+            "confirmed_other_origin_bp": 362801,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.37901.0",
+          "delta_R95_bp": -4055051,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 1982,
+            "dominant_origin": "OTU_97.37901.0",
+            "bp": 4055051,
+            "confirmed_purity": 1.0,
+            "completeness": 0.5576631580858216,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 98,
+            "dominant_origin": "OTU_97.37901.0",
+            "bp": 4509137,
+            "confirmed_purity": 0.8992964729171015,
+            "completeness": 0.5576631580858216,
+            "confirmed_other_origin_bp": 454086,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.11308.0",
+          "delta_R95_bp": -3623281,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 44,
+            "dominant_origin": "OTU_97.11308.0",
+            "bp": 3736601,
+            "confirmed_purity": 0.9696729728435014,
+            "completeness": 0.966172711510883,
+            "confirmed_other_origin_bp": 113178,
+            "unconfirmed_bp": 142
+          },
+          "retained_parent_destination": {
+            "bin_id": 60,
+            "dominant_origin": "OTU_97.11308.0",
+            "bp": 3986066,
+            "confirmed_purity": 0.912755834951052,
+            "completeness": 0.9701789640807885,
+            "confirmed_other_origin_bp": 347619,
+            "unconfirmed_bp": 142
+          }
+        },
+        {
+          "genome": "OTU_97.40084.0",
+          "delta_R95_bp": -3421053,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 13,
+            "dominant_origin": "OTU_97.40084.0",
+            "bp": 3669863,
+            "confirmed_purity": 0.9900440425160285,
+            "completeness": 0.574643675390408,
+            "confirmed_other_origin_bp": 36537,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 19,
+            "dominant_origin": "OTU_97.40084.0",
+            "bp": 4284858,
+            "confirmed_purity": 0.8690425680384274,
+            "completeness": 0.5889409443302008,
+            "confirmed_other_origin_bp": 561134,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.36605.0",
+          "delta_R95_bp": -2919023,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 24,
+            "dominant_origin": "OTU_97.36605.0",
+            "bp": 2966834,
+            "confirmed_purity": 0.9838848415516338,
+            "completeness": 0.8191927577083215,
+            "confirmed_other_origin_bp": 47811,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 34,
+            "dominant_origin": "OTU_97.36605.0",
+            "bp": 3221852,
+            "confirmed_purity": 0.9416425707946858,
+            "completeness": 0.8514129630689823,
+            "confirmed_other_origin_bp": 188019,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.35846.0",
+          "delta_R95_bp": -2173187,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 811,
+            "dominant_origin": "OTU_97.35846.0",
+            "bp": 2173187,
+            "confirmed_purity": 1.0,
+            "completeness": 0.9999981593886593,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 117,
+            "dominant_origin": "OTU_97.35846.0",
+            "bp": 2293142,
+            "confirmed_purity": 0.9476896764352142,
+            "completeness": 0.9999981593886593,
+            "confirmed_other_origin_bp": 119955,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.20752.0",
+          "delta_R95_bp": -2142106,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 1960,
+            "dominant_origin": "OTU_97.20752.0",
+            "bp": 2142106,
+            "confirmed_purity": 1.0,
+            "completeness": 0.9999925307708898,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 519,
+            "dominant_origin": "OTU_97.20752.0",
+            "bp": 2278721,
+            "confirmed_purity": 0.9400475091070825,
+            "completeness": 0.9999925307708898,
+            "confirmed_other_origin_bp": 136615,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.22166.0",
+          "delta_R95_bp": -2066304,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 61,
+            "dominant_origin": "OTU_97.22166.0",
+            "bp": 2108643,
+            "confirmed_purity": 0.9799212099914495,
+            "completeness": 0.5424346745897031,
+            "confirmed_other_origin_bp": 42339,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 86,
+            "dominant_origin": "OTU_97.22166.0",
+            "bp": 2359376,
+            "confirmed_purity": 0.9207184441988051,
+            "completeness": 0.5702656698817687,
+            "confirmed_other_origin_bp": 187055,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.479.0",
+          "delta_R95_bp": -2060882,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 2,
+            "dominant_origin": "OTU_97.479.0",
+            "bp": 2075695,
+            "confirmed_purity": 0.9928635950850198,
+            "completeness": 0.4959450978278238,
+            "confirmed_other_origin_bp": 14813,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 7,
+            "dominant_origin": "OTU_97.479.0",
+            "bp": 2720549,
+            "confirmed_purity": 0.7983469512954922,
+            "completeness": 0.5226713551122089,
+            "confirmed_other_origin_bp": 548606,
+            "unconfirmed_bp": 1
+          }
+        },
+        {
+          "genome": "OTU_97.21322.0",
+          "delta_R95_bp": -2046064,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 1694,
+            "dominant_origin": "OTU_97.21322.0",
+            "bp": 2046064,
+            "confirmed_purity": 1.0,
+            "completeness": 0.9999750747147643,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 473,
+            "dominant_origin": "OTU_97.21322.0",
+            "bp": 2290908,
+            "confirmed_purity": 0.8931235999001269,
+            "completeness": 0.9999750747147643,
+            "confirmed_other_origin_bp": 244844,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.38222.0",
+          "delta_R95_bp": -2039139,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 17,
+            "dominant_origin": "OTU_97.38222.0",
+            "bp": 2128836,
+            "confirmed_purity": 0.9578657068933445,
+            "completeness": 0.5791904440943217,
+            "confirmed_other_origin_bp": 89697,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 24,
+            "dominant_origin": "OTU_97.38222.0",
+            "bp": 3190192,
+            "confirmed_purity": 0.7435608891251686,
+            "completeness": 0.6737641773400582,
+            "confirmed_other_origin_bp": 818090,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.28595.0",
+          "delta_R95_bp": -2028810,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 2446,
+            "dominant_origin": "OTU_97.28595.0",
+            "bp": 2028810,
+            "confirmed_purity": 1.0,
+            "completeness": 0.9999975355071803,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 49,
+            "dominant_origin": "OTU_97.28595.0",
+            "bp": 2478577,
+            "confirmed_purity": 0.8185382176950726,
+            "completeness": 0.9999975355071803,
+            "confirmed_other_origin_bp": 449767,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.27203.0",
+          "delta_R95_bp": -1909973,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 1424,
+            "dominant_origin": "OTU_97.27203.0",
+            "bp": 1909973,
+            "confirmed_purity": 1.0,
+            "completeness": 0.8970833576003292,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 227,
+            "dominant_origin": "OTU_97.27203.0",
+            "bp": 2291897,
+            "confirmed_purity": 0.8542377777011794,
+            "completeness": 0.9195586663234844,
+            "confirmed_other_origin_bp": 334072,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.38845.0",
+          "delta_R95_bp": -1693515,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 413,
+            "dominant_origin": "OTU_97.38845.0",
+            "bp": 2070766,
+            "confirmed_purity": 0.9705167073440456,
+            "completeness": 0.7445074546582074,
+            "confirmed_other_origin_bp": 61053,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 247,
+            "dominant_origin": "OTU_97.38845.0",
+            "bp": 2549361,
+            "confirmed_purity": 0.7883202888880783,
+            "completeness": 0.7445074546582074,
+            "confirmed_other_origin_bp": 539648,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.29976.0",
+          "delta_R95_bp": -1618146,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 575,
+            "dominant_origin": "OTU_97.29976.0",
+            "bp": 1632297,
+            "confirmed_purity": 0.9913306218169855,
+            "completeness": 0.7477268705001231,
+            "confirmed_other_origin_bp": 14151,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 407,
+            "dominant_origin": "OTU_97.29976.0",
+            "bp": 1873212,
+            "confirmed_purity": 0.8638349530111915,
+            "completeness": 0.7477268705001231,
+            "confirmed_other_origin_bp": 255066,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.42468.0",
+          "delta_R95_bp": -1178354,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 116,
+            "dominant_origin": "OTU_97.42468.0",
+            "bp": 1178354,
+            "confirmed_purity": 1.0,
+            "completeness": 0.5999875761470169,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 155,
+            "dominant_origin": "OTU_97.42468.0",
+            "bp": 1766182,
+            "confirmed_purity": 0.9419810642391327,
+            "completeness": 0.8471183789519563,
+            "confirmed_other_origin_bp": 102472,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.16243.0",
+          "delta_R95_bp": -1129699,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 611,
+            "dominant_origin": "OTU_97.16243.0",
+            "bp": 1129699,
+            "confirmed_purity": 1.0,
+            "completeness": 0.5471433926698122,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 419,
+            "dominant_origin": "OTU_97.16243.0",
+            "bp": 1661416,
+            "confirmed_purity": 0.7738086066343408,
+            "completeness": 0.6226591279600837,
+            "confirmed_other_origin_bp": 375798,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.44993.0",
+          "delta_R95_bp": -884354,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 120,
+            "dominant_origin": "OTU_97.44993.0",
+            "bp": 884354,
+            "confirmed_purity": 1.0,
+            "completeness": 0.4793407691748991,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 159,
+            "dominant_origin": "OTU_97.44993.0",
+            "bp": 1528824,
+            "confirmed_purity": 0.80821598823671,
+            "completeness": 0.6697352431355417,
+            "confirmed_other_origin_bp": 293204,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.27484.0",
+          "delta_R95_bp": -865223,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 43,
+            "dominant_origin": "OTU_97.27484.0",
+            "bp": 1419089,
+            "confirmed_purity": 1.0,
+            "completeness": 0.39752541243826345,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 59,
+            "dominant_origin": "OTU_97.27484.0",
+            "bp": 1691321,
+            "confirmed_purity": 0.9143793519976398,
+            "completeness": 0.4332192188541285,
+            "confirmed_other_origin_bp": 144812,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.41293.0",
+          "delta_R95_bp": -847363,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 721,
+            "dominant_origin": "OTU_97.41293.0",
+            "bp": 847363,
+            "confirmed_purity": 1.0,
+            "completeness": 0.5081786511267797,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 358,
+            "dominant_origin": "OTU_97.41293.0",
+            "bp": 1330731,
+            "confirmed_purity": 0.7322501692678686,
+            "completeness": 0.5843817899296591,
+            "confirmed_other_origin_bp": 356303,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.1533.1",
+          "delta_R95_bp": -794231,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 206,
+            "dominant_origin": "OTU_97.1533.1",
+            "bp": 809525,
+            "confirmed_purity": 0.981107439547883,
+            "completeness": 0.23948112237544422,
+            "confirmed_other_origin_bp": 15294,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 253,
+            "dominant_origin": "OTU_97.1533.1",
+            "bp": 1186261,
+            "confirmed_purity": 0.8294844052025651,
+            "completeness": 0.2966968453769766,
+            "confirmed_other_origin_bp": 202276,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.42423.0",
+          "delta_R95_bp": -685836,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 1056,
+            "dominant_origin": "OTU_97.42423.0",
+            "bp": 685836,
+            "confirmed_purity": 1.0,
+            "completeness": 0.3580353255507284,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 364,
+            "dominant_origin": "OTU_97.42423.0",
+            "bp": 1131484,
+            "confirmed_purity": 0.8895326845099003,
+            "completeness": 0.5254312851530157,
+            "confirmed_other_origin_bp": 124992,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.17113.0",
+          "delta_R95_bp": -645480,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 2603,
+            "dominant_origin": "OTU_97.17113.0",
+            "bp": 645480,
+            "confirmed_purity": 1.0,
+            "completeness": 0.3013186542332498,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 185,
+            "dominant_origin": "OTU_97.17113.0",
+            "bp": 680828,
+            "confirmed_purity": 0.9480808662393438,
+            "completeness": 0.3013186542332498,
+            "confirmed_other_origin_bp": 35348,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.17394.0",
+          "delta_R95_bp": -566772,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 4,
+            "dominant_origin": "OTU_97.17394.0",
+            "bp": 573969,
+            "confirmed_purity": 0.9874609952802329,
+            "completeness": 0.137398806404051,
+            "confirmed_other_origin_bp": 7197,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 8,
+            "dominant_origin": "OTU_97.17394.0",
+            "bp": 2194906,
+            "confirmed_purity": 0.693504414312048,
+            "completeness": 0.36901135365843607,
+            "confirmed_other_origin_bp": 672729,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.45181.0",
+          "delta_R95_bp": -565503,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 209,
+            "dominant_origin": "OTU_97.45181.0",
+            "bp": 567882,
+            "confirmed_purity": 0.9958107494162519,
+            "completeness": 0.21006236088782174,
+            "confirmed_other_origin_bp": 2379,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 174,
+            "dominant_origin": "OTU_97.45181.0",
+            "bp": 2051346,
+            "confirmed_purity": 0.8715726162236892,
+            "completeness": 0.6641341687740893,
+            "confirmed_other_origin_bp": 263449,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.39797.0",
+          "delta_R95_bp": -446409,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 499,
+            "dominant_origin": "OTU_97.39797.0",
+            "bp": 702478,
+            "confirmed_purity": 1.0,
+            "completeness": 0.2963689552551131,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 539,
+            "dominant_origin": "OTU_97.39797.0",
+            "bp": 917279,
+            "confirmed_purity": 0.8971632404099517,
+            "completeness": 0.3471945532219373,
+            "confirmed_other_origin_bp": 94330,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.35168.0",
+          "delta_R95_bp": -428360,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 26,
+            "dominant_origin": "OTU_97.35168.0",
+            "bp": 431582,
+            "confirmed_purity": 0.9925344430490614,
+            "completeness": 0.14851473133970786,
+            "confirmed_other_origin_bp": 3222,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 36,
+            "dominant_origin": "OTU_97.35168.0",
+            "bp": 2073167,
+            "confirmed_purity": 0.8853975584214875,
+            "completeness": 0.636404484565195,
+            "confirmed_other_origin_bp": 237590,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.43007.0",
+          "delta_R95_bp": -362857,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 1037,
+            "dominant_origin": "OTU_97.43007.0",
+            "bp": 362857,
+            "confirmed_purity": 1.0,
+            "completeness": 0.1730932796644006,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 264,
+            "dominant_origin": "OTU_97.43007.0",
+            "bp": 941162,
+            "confirmed_purity": 0.8264921448167265,
+            "completeness": 0.3710631400237274,
+            "confirmed_other_origin_bp": 163299,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.10090.0",
+          "delta_R95_bp": -360999,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 179,
+            "dominant_origin": "OTU_97.10090.0",
+            "bp": 366201,
+            "confirmed_purity": 0.9857946865246136,
+            "completeness": 0.164099629206542,
+            "confirmed_other_origin_bp": 5202,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 170,
+            "dominant_origin": "OTU_97.10090.0",
+            "bp": 779098,
+            "confirmed_purity": 0.8286467171010579,
+            "completeness": 0.29346958943613666,
+            "confirmed_other_origin_bp": 133501,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.36221.0",
+          "delta_R95_bp": -322711,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 929,
+            "dominant_origin": "OTU_97.36221.0",
+            "bp": 322711,
+            "confirmed_purity": 1.0,
+            "completeness": 0.18631683174033156,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 931,
+            "dominant_origin": "OTU_97.36221.0",
+            "bp": 911524,
+            "confirmed_purity": 0.9259811041727919,
+            "completeness": 0.48731362456734917,
+            "confirmed_other_origin_bp": 67470,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.29930.0",
+          "delta_R95_bp": -260061,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 276,
+            "dominant_origin": "OTU_97.29930.0",
+            "bp": 271484,
+            "confirmed_purity": 0.9579238555494983,
+            "completeness": 0.06846476142336444,
+            "confirmed_other_origin_bp": 11423,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 304,
+            "dominant_origin": "OTU_97.29930.0",
+            "bp": 356246,
+            "confirmed_purity": 0.9194152355394868,
+            "completeness": 0.08622904252112366,
+            "confirmed_other_origin_bp": 28708,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.4714.0",
+          "delta_R95_bp": -252854,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 498,
+            "dominant_origin": "OTU_97.4714.0",
+            "bp": 252854,
+            "confirmed_purity": 1.0,
+            "completeness": 0.14696490451064978,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 552,
+            "dominant_origin": "OTU_97.4714.0",
+            "bp": 546378,
+            "confirmed_purity": 0.7708692516902218,
+            "completeness": 0.24480356360280056,
+            "confirmed_other_origin_bp": 125192,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.41794.0",
+          "delta_R95_bp": -252829,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 182,
+            "dominant_origin": "OTU_97.41794.0",
+            "bp": 252829,
+            "confirmed_purity": 1.0,
+            "completeness": 0.11115893640837782,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 168,
+            "dominant_origin": "OTU_97.41794.0",
+            "bp": 638887,
+            "confirmed_purity": 0.9309549263015212,
+            "completeness": 0.2614991017735027,
+            "confirmed_other_origin_bp": 44112,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.16180.0",
+          "delta_R95_bp": -238845,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 585,
+            "dominant_origin": "OTU_97.16180.0",
+            "bp": 238845,
+            "confirmed_purity": 1.0,
+            "completeness": 0.10988017588556949,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 631,
+            "dominant_origin": "OTU_97.16180.0",
+            "bp": 550709,
+            "confirmed_purity": 0.9317770365111157,
+            "completeness": 0.2360681349560148,
+            "confirmed_other_origin_bp": 37571,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.32946.0",
+          "delta_R95_bp": -233324,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 1426,
+            "dominant_origin": "OTU_97.32946.0",
+            "bp": 233324,
+            "confirmed_purity": 1.0,
+            "completeness": 0.12647630859430053,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 641,
+            "dominant_origin": "OTU_97.32946.0",
+            "bp": 586158,
+            "confirmed_purity": 0.6943162082578418,
+            "completeness": 0.220608259739246,
+            "confirmed_other_origin_bp": 179179,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.29395.0",
+          "delta_R95_bp": -227910,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 3100,
+            "dominant_origin": "OTU_97.29395.0",
+            "bp": 503127,
+            "confirmed_purity": 1.0,
+            "completeness": 0.23107383632252704,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 1350,
+            "dominant_origin": "OTU_97.29395.0",
+            "bp": 533185,
+            "confirmed_purity": 0.9436255708618959,
+            "completeness": 0.23107383632252704,
+            "confirmed_other_origin_bp": 30058,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.32701.0",
+          "delta_R95_bp": -219207,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 135,
+            "dominant_origin": "OTU_97.32701.0",
+            "bp": 219893,
+            "confirmed_purity": 0.9968803008736067,
+            "completeness": 0.09472757616640406,
+            "confirmed_other_origin_bp": 686,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 176,
+            "dominant_origin": "OTU_97.32701.0",
+            "bp": 446132,
+            "confirmed_purity": 0.9140904485667919,
+            "completeness": 0.17622785403084942,
+            "confirmed_other_origin_bp": 38327,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.25547.0",
+          "delta_R95_bp": -208021,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 1127,
+            "dominant_origin": "OTU_97.25547.0",
+            "bp": 208021,
+            "confirmed_purity": 1.0,
+            "completeness": 0.09469816640976313,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 761,
+            "dominant_origin": "OTU_97.25547.0",
+            "bp": 429653,
+            "confirmed_purity": 0.48416047368457804,
+            "completeness": 0.09469816640976313,
+            "confirmed_other_origin_bp": 221632,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.30455.0",
+          "delta_R95_bp": -205770,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 1894,
+            "dominant_origin": "OTU_97.30455.0",
+            "bp": 205770,
+            "confirmed_purity": 1.0,
+            "completeness": 0.12542010890832025,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 1042,
+            "dominant_origin": "OTU_97.30455.0",
+            "bp": 431243,
+            "confirmed_purity": 0.682357742618431,
+            "completeness": 0.1793573994633821,
+            "confirmed_other_origin_bp": 136981,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.31069.0",
+          "delta_R95_bp": -200913,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 2408,
+            "dominant_origin": "OTU_97.31069.0",
+            "bp": 428988,
+            "confirmed_purity": 1.0,
+            "completeness": 0.19592429529220481,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 1517,
+            "dominant_origin": "OTU_97.31069.0",
+            "bp": 456930,
+            "confirmed_purity": 0.9388484012868492,
+            "completeness": 0.19592429529220481,
+            "confirmed_other_origin_bp": 27942,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.43059.1",
+          "delta_R95_bp": -60693,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 1112,
+            "dominant_origin": "OTU_97.43059.1",
+            "bp": 280582,
+            "confirmed_purity": 1.0,
+            "completeness": 0.10554814071380099,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 474,
+            "dominant_origin": "OTU_97.43059.1",
+            "bp": 497830,
+            "confirmed_purity": 0.5702970893678565,
+            "completeness": 0.10680042974316226,
+            "confirmed_other_origin_bp": 213919,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.24.0",
+          "delta_R95_bp": -15697,
+          "reason": "same_target_below_purity",
+          "before": {
+            "bin_id": 911,
+            "dominant_origin": "OTU_97.24.0",
+            "bp": 710857,
+            "confirmed_purity": 1.0,
+            "completeness": 0.3278859188718086,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 917,
+            "dominant_origin": "OTU_97.24.0",
+            "bp": 793722,
+            "confirmed_purity": 0.8955994668158372,
+            "completeness": 0.3278859188718086,
+            "confirmed_other_origin_bp": 82865,
+            "unconfirmed_bp": 0
+          }
+        },
+        {
+          "genome": "OTU_97.2518.0",
+          "delta_R95_bp": -8044,
+          "reason": "different_dominant_origin",
+          "before": {
+            "bin_id": 2662,
+            "dominant_origin": "OTU_97.2518.0",
+            "bp": 215867,
+            "confirmed_purity": 1.0,
+            "completeness": 0.09925873336794203,
+            "confirmed_other_origin_bp": 0,
+            "unconfirmed_bp": 0
+          },
+          "retained_parent_destination": {
+            "bin_id": 1474,
+            "dominant_origin": "OTU_97.17212.0",
+            "bp": 621623,
+            "confirmed_purity": 0.5785178476343379,
+            "completeness": 0.1655003437760881,
+            "confirmed_other_origin_bp": 262003,
+            "unconfirmed_bp": 0
+          }
+        }
+      ],
+      "reasons": {
+        "same_target_below_purity": 42,
+        "different_dominant_origin": 1
+      },
+      "lost_T90_targets": [
+        "OTU_97.11308.0",
+        "OTU_97.20752.0",
+        "OTU_97.21322.0",
+        "OTU_97.28595.0",
+        "OTU_97.35846.0"
+      ],
+      "source_partitions": {
+        "E032": {
+          "bytes": 161187418,
+          "sha256": "516b90c72b3e6aa1a3e43148b9eaf44e9acea134a72ebe66602362827a191d5a"
+        },
+        "E042": {
+          "bytes": 159510918,
+          "sha256": "b1975f8caa7d407fe8c9f445beed2b142419176e6138dc74df26ab56ede4c13e"
+        }
+      }
+    }
+  }
+}
