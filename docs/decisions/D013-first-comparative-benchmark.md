@@ -1,5 +1,20 @@
 # D013: reusable assembly data and comparisons that inform improvements
 
+## November 22 separate represented, eligible and demonstrated recovery
+
+[E040](../../experiments/E040-taxonomy-and-native-references/completed-review.md)
+completes the same-assembly native references and the matched Oral taxonomy
+transfer. Track a duplicate-safe reference ceiling, method-specific eligible
+support and observed recovery separately. E009's residual long-contig headroom
+is substantial despite the full-reference ceiling. Oral's pooled GSA yields
+many intact successes, making fragmented T90 and reference support diagnostics
+necessary alongside the full-community score. Preserve the native thresholds
+and full denominators. A later practical confirmation needs an untouched
+read-derived human-associated assembly with admitted sample/coverage/reference
+axes, lineage/overlap evidence and sufficient fragmented representation. The
+frozen skin confirmation remains separate.
+[Length and eligibility evidence](../../experiments/E040-taxonomy-and-native-references/interpretation.md#measured-e009-headroom).
+
 ## November 20 E038 and a stronger same-assembly reference
 
 The E009 comparison now measures the taxonomy contribution and localizes

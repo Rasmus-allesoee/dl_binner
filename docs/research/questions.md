@@ -1,5 +1,15 @@
 # Questions and Hypotheses
 
+November 22 E040 completes the matched Oral taxonomy transfer and both
+native references. Q001 retains taxonomy experimentally because the useful
+weighted gain has fragmented-genome regressions. Q003/Q004 distinguish the
+full represented ceiling, method eligibility and actual best-bin recovery
+by length and origin. Q006 now tests cross-bin candidate construction with
+marker seeds and learning fixed. The native Oral result establishes
+recoverable fragmented targets whose support spans E032 bins and unassigned
+DNA. Generalization and the independent read-derived case remain open.
+[Separate results and next step](../../experiments/E040-taxonomy-and-native-references/completed-review.md).
+
 November 20 E039 tests common fixed-learning genome-core reassignment. Q006
 stays open: recovery improves slightly with unchanged multi-contig T90, and
 a bound on suitable whole candidates locates only part of the missing support.

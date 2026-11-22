@@ -1,24 +1,31 @@
 # Google Cloud workspace operations
 
-## E040 supervised native comparisons, November 21
+## E040 completed and stopped, November 22
 
-The existing e2-highmem-8 and the original 30, 300 and 512 GiB disks were
-rechecked. The active E040 allocation began at 12:54:20.878 Copenhagen.
-Its verified current-boot exit watcher and independent November 22,
-18:09:20.878 Copenhagen STOP are active. Native setup has 173.15 GiB
-free on the task disk and 26.28 GiB on the source disk. The existing
-ten Oral BAM generations and same-region Standard storage match.
-[Live handoff](../experiments/E040-taxonomy-and-native-references/HANDOFF.md).
+The only VM is `TERMINATED`. The last E040 allocation ran November 21 from
+12:54:20.878 to 23:22:11.928 Copenhagen. All three independent native runs
+exited and delivered. The matching watchdog requested shutdown after the
+parent exited 0. The original 30, 300 and 512 GiB disks stay attached. Total
+sampled task growth was 56.65 GiB, with 116.51 GiB minimum task free and
+26.28 GiB minimum source free. All 41 object generations and six archives,
+including every regular member and alias, verified independently.
 
-The signed-in Welcome balance was DKK 1,334.87 through January 12,
-2027, with DKK 0 displayed net for November and delayed usage allowed
-in the case. The complete revised estimate including predecessor reserve
-is $13.50 new, split at about $2.18 for E009 SemiBin2, $6.80 for Oral
-taxonomy and $4.52 for Oral SemiBin2. Protected storage is estimated
-separately at $12.85 through the approved dates. There is no new
-provisioning or extension to the November 26 / December 3 boundaries.
-These are SKU estimates rather than invoices.
-[Allocation and credit admission](../experiments/E040-taxonomy-and-native-references/OPERATIONS.md#admission-and-allocation).
+The measured/forecast gross estimate is $4.45 new. The conservative upper
+including the interrupted-start rounding allowance and the original operation
+allowances is $6.22, within all three separately scoped budgets. E040 accounts
+for VM/IP time separately from sampled CPU, and for its export and archive
+storage separately from retained disks. The current balance is DKK 1,303.49
+through January 12, 2027. November shows DKK 410 gross, DKK 410 savings and
+DKK 0 net. Allow for delayed usage. [Closeout and price evidence](../experiments/E040-taxonomy-and-native-references/completed-observed.json).
+
+The remaining protected storage forecast is about $11.32 through the November
+26 active review and December 3 automatic tail at 00:00 Copenhagen. The stopped
+disks cost about $2.75/day, including $1.71/day for the 512 GiB disk at the
+same conservative list-rate convention. The disk holds the reused index and
+other accepted caches alongside regenerable sorted Oral BAMs. Size and
+recovery planning must account for those separately before any release.
+The inspection changed no resources and leaves retention dates unchanged.
+[Operations](../experiments/E040-taxonomy-and-native-references/OPERATIONS.md).
 
 ## E039 completed and stopped, November 20
 

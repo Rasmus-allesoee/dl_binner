@@ -221,6 +221,10 @@ they are not biological standards or statistical significance tests. Preserve a
 failed criterion unchanged, while allowing an explicitly reasoned provisional
 development direction based on the complete paired evidence. Do not turn one
 threshold into a permanent ban on a method or retune it after seeing outcomes.
+Distinguish retaining an optional component from promoting a default. A small
+paired gain can justify retaining a component with its costs and regressions
+recorded. Compare a prospective combination against the strongest unchanged
+version and remove one component selectively when its interaction matters.
 
 Report lineage/origin and length denominators alongside community-wide diagnostic
 aggregates. A representation gain driven by non-target organisms is not evidence
@@ -265,6 +269,16 @@ later short-contig recruitment, coverage filters and actual emitted eligibility.
 A native whole-tool comparison may have different eligibility from our learner;
 keep full-community recovery denominators and length/status strata, and do not
 call it a matched-cutoff ablation. Any common-input control must be prospective.
+When diagnosing a recovery plateau, count the duplicate-safe reference loci
+outside accepted best bins by contig length, actual method eligibility and
+assignment. Use disjoint length strata with a declared rule for loci carried
+by multiple contigs. Separate the full assembly representation ceiling, the
+ceiling imposed by input eligibility and the recovery observed from actual bins.
+Long eligible carriers can reveal a grouping or feature opportunity even when
+many assembly records are short. Shorter inputs may have noisier features and
+higher compute per recovered base. Evaluate their contribution separately from
+whether downstream applications can use short contigs or partial genes. Keep
+full denominators and treat thresholds as scoped method choices.
 When a change admits intact long contigs or changes the minimum contig count per
 bin, report single-contig and multi-contig recovery separately. Preserving valid
 whole-contig bins is useful construction/eligibility evidence; it does not by
@@ -849,6 +863,13 @@ When asked what to do next, do not simply generate code.
 First assess the current state of the project and recommend the strongest next step.
 
 For important decisions, explain the reasoning in plain language.
+
+Keep the full exact following prompt in the experiment's `OPERATIONS.md` and
+return a short copy-ready reference in chat. Record live and failed execution
+evidence with the experiment and use STATE for the current pointer. Include
+this instruction in exact following prompts that call for a results review:
+“After evaluating the separate results, recommend the single strongest next
+research step, explain why, and give me its exact prompt.”
 
 Be willing to say that an old idea is no longer good.
 

@@ -74,3 +74,5 @@ or stopped job is not a successful experiment; inspect its receipts and outputs.
 - [E037: native taxonomy admission and common comparison](E037-native-taxonomy/README.md) — frozen E035 science; separately authorized native gates
 
 - [E038: indexed taxonomy for E009](E038-indexed-taxonomy/README.md) — Metabuli local qualification and one prepared matched recovery test
+
+- [E040: Oral taxonomy transfer and native SemiBin2 references](E040-taxonomy-and-native-references/OPERATIONS.md) — three admitted comparisons and recovery localized by length, eligibility and candidate fragmentation

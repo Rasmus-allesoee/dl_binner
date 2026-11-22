@@ -1,0 +1,187 @@
+{
+  "provided_reference_bp": 554661890,
+  "target_count": 156,
+  "N_quarantine_percent": 3.3034,
+  "totals": {
+    "represented_bp": 102790342,
+    "anchor_missing_bp": 44171643,
+    "excluded_by_anchor_bp": 6308957,
+    "represented_E031_eligible_bp": 96481385,
+    "anchor_recovered_bp": 58618699,
+    "anchor_missing_E031_eligible_bp": 37862686,
+    "eligible_but_unassigned_by_anchor_bp": 19646495,
+    "assigned_only_to_nonqualifying_anchor_bins_bp": 18216191,
+    "represented_SemiBin2_eligible_bp": 74839732,
+    "semibin_recovered_bp": 42757137,
+    "semibin_recovers_anchor_missing_bp": 1140853,
+    "anchor_missing_SemiBin2_eligible_bp": 25118332,
+    "anchor_missing_on_2500bp_and_95pct_supported_contig_bp": 17628751
+  },
+  "target_T90_ceiling_by_support": {
+    "represented_bp": 17,
+    "represented_E031_eligible_bp": 17,
+    "represented_SemiBin2_eligible_bp": 14
+  },
+  "by_longest_supporting_contig_bp": {
+    "0": {
+      "represented_bp": 6308957,
+      "represented_E031_eligible_bp": 0,
+      "represented_SemiBin2_eligible_bp": 0,
+      "anchor_recovered_bp": 0,
+      "semibin_recovered_bp": 0,
+      "anchor_missing_bp": 6308957,
+      "semibin_recovers_anchor_missing_bp": 0,
+      "anchor_missing_E031_eligible_bp": 0,
+      "anchor_missing_SemiBin2_eligible_bp": 0,
+      "excluded_by_anchor_bp": 6308957
+    },
+    "500": {
+      "represented_bp": 9793573,
+      "represented_E031_eligible_bp": 9793573,
+      "represented_SemiBin2_eligible_bp": 0,
+      "anchor_recovered_bp": 3464612,
+      "semibin_recovered_bp": 0,
+      "anchor_missing_bp": 6328961,
+      "semibin_recovers_anchor_missing_bp": 0,
+      "anchor_missing_E031_eligible_bp": 6328961,
+      "anchor_missing_SemiBin2_eligible_bp": 0,
+      "eligible_but_unassigned_by_anchor_bp": 5886919,
+      "assigned_only_to_nonqualifying_anchor_bins_bp": 442042
+    },
+    "1000": {
+      "represented_bp": 5500523,
+      "represented_E031_eligible_bp": 5500523,
+      "represented_SemiBin2_eligible_bp": 0,
+      "anchor_recovered_bp": 2428029,
+      "semibin_recovered_bp": 0,
+      "anchor_missing_bp": 3072494,
+      "semibin_recovers_anchor_missing_bp": 0,
+      "anchor_missing_E031_eligible_bp": 3072494,
+      "anchor_missing_SemiBin2_eligible_bp": 0,
+      "eligible_but_unassigned_by_anchor_bp": 2535289,
+      "assigned_only_to_nonqualifying_anchor_bins_bp": 537205
+    },
+    "1500": {
+      "represented_bp": 3703091,
+      "represented_E031_eligible_bp": 3703091,
+      "represented_SemiBin2_eligible_bp": 0,
+      "anchor_recovered_bp": 1789271,
+      "semibin_recovered_bp": 0,
+      "anchor_missing_bp": 1913820,
+      "semibin_recovers_anchor_missing_bp": 0,
+      "anchor_missing_E031_eligible_bp": 1913820,
+      "anchor_missing_SemiBin2_eligible_bp": 0,
+      "eligible_but_unassigned_by_anchor_bp": 1318179,
+      "assigned_only_to_nonqualifying_anchor_bins_bp": 595641
+    },
+    "2000": {
+      "represented_bp": 2644466,
+      "represented_E031_eligible_bp": 2644466,
+      "represented_SemiBin2_eligible_bp": 0,
+      "anchor_recovered_bp": 1215387,
+      "semibin_recovered_bp": 0,
+      "anchor_missing_bp": 1429079,
+      "semibin_recovers_anchor_missing_bp": 0,
+      "anchor_missing_E031_eligible_bp": 1429079,
+      "anchor_missing_SemiBin2_eligible_bp": 0,
+      "eligible_but_unassigned_by_anchor_bp": 864094,
+      "assigned_only_to_nonqualifying_anchor_bins_bp": 564985
+    },
+    "2500": {
+      "represented_bp": 5203772,
+      "represented_E031_eligible_bp": 5203772,
+      "represented_SemiBin2_eligible_bp": 5203772,
+      "anchor_recovered_bp": 2702195,
+      "semibin_recovered_bp": 2433223,
+      "anchor_missing_bp": 2501577,
+      "semibin_recovers_anchor_missing_bp": 77911,
+      "anchor_missing_E031_eligible_bp": 2501577,
+      "anchor_missing_SemiBin2_eligible_bp": 2501577,
+      "eligible_but_unassigned_by_anchor_bp": 1379811,
+      "anchor_missing_on_2500bp_and_95pct_supported_contig_bp": 1934192,
+      "assigned_only_to_nonqualifying_anchor_bins_bp": 1121766
+    },
+    "4000": {
+      "represented_bp": 2241168,
+      "represented_E031_eligible_bp": 2241168,
+      "represented_SemiBin2_eligible_bp": 2241168,
+      "anchor_recovered_bp": 1171573,
+      "semibin_recovered_bp": 1112482,
+      "anchor_missing_bp": 1069595,
+      "semibin_recovers_anchor_missing_bp": 23828,
+      "anchor_missing_E031_eligible_bp": 1069595,
+      "anchor_missing_SemiBin2_eligible_bp": 1069595,
+      "eligible_but_unassigned_by_anchor_bp": 598451,
+      "anchor_missing_on_2500bp_and_95pct_supported_contig_bp": 837910,
+      "assigned_only_to_nonqualifying_anchor_bins_bp": 471144
+    },
+    "5000": {
+      "represented_bp": 6978781,
+      "represented_E031_eligible_bp": 6978781,
+      "represented_SemiBin2_eligible_bp": 6978781,
+      "anchor_recovered_bp": 4028013,
+      "semibin_recovered_bp": 3775088,
+      "anchor_missing_bp": 2950768,
+      "semibin_recovers_anchor_missing_bp": 137031,
+      "anchor_missing_E031_eligible_bp": 2950768,
+      "anchor_missing_SemiBin2_eligible_bp": 2950768,
+      "assigned_only_to_nonqualifying_anchor_bins_bp": 1145593,
+      "eligible_but_unassigned_by_anchor_bp": 1805175,
+      "anchor_missing_on_2500bp_and_95pct_supported_contig_bp": 2218651
+    },
+    "10000": {
+      "represented_bp": 60416011,
+      "represented_E031_eligible_bp": 60416011,
+      "represented_SemiBin2_eligible_bp": 60416011,
+      "anchor_recovered_bp": 41819619,
+      "semibin_recovered_bp": 35436344,
+      "anchor_missing_bp": 18596392,
+      "semibin_recovers_anchor_missing_bp": 902083,
+      "anchor_missing_E031_eligible_bp": 18596392,
+      "anchor_missing_SemiBin2_eligible_bp": 18596392,
+      "assigned_only_to_nonqualifying_anchor_bins_bp": 13337815,
+      "eligible_but_unassigned_by_anchor_bp": 5258577,
+      "anchor_missing_on_2500bp_and_95pct_supported_contig_bp": 12637998
+    }
+  },
+  "residual_by_any_eligible_carrier": {
+    "E031 excluded / SemiBin2 excluded": 6308957,
+    "E031 eligible / SemiBin2 excluded": 12744354,
+    "E031 eligible / SemiBin2 eligible": 25118332
+  },
+  "anchor": "E031/E023 selected, E009 GLM on",
+  "native": "E040 native SemiBin2 final, E009",
+  "method": "Reference/replicon coordinate union. Every locus goes into its longest contig length stratum. Eligibility and bin status use any confirmed carrier. The 2,500 bp / 95% carrier count describes sequence support and does not assume a method can identify those carriers blind.",
+  "bindings": {
+    "artifacts/e031-bootstrap-preserving-learning/learning-inspection-20261103/native-review/outputs/review-E009-GLM-learning-E023/review.json": {
+      "bytes": 336228,
+      "sha256": "b298394ecb738aafbf737b295d0d8ae6f9b076a8e72124021c061d3d35e03be6"
+    },
+    "artifacts/e031-bootstrap-preserving-learning/learning-inspection-20261103/verified/work/E009-GLM/e023/science/result/selected-partition.json": {
+      "bytes": 19013777,
+      "sha256": "8c4b9fcaa4c8133e8382f1436592153c290708b8a5c41721e7b65dae1e11a22b"
+    },
+    "artifacts/e040-taxonomy-and-native-reference/inspection-20261122/semibin-e009/restored/work/post-full-assignments.tsv": {
+      "bytes": 3732879,
+      "sha256": "aa0f5e78129949bc1ac131aac66dfd443f37fa6fa73fe8e3de2fc333615f4d23"
+    },
+    "artifacts/e040-taxonomy-and-native-reference/review-20261122/semibin-e009/post-target-recovery.json": {
+      "bytes": 38491,
+      "sha256": "54d0ea5014a088ec57413a21f3ea1855bfccbe893065cd25dd49a14dc3b79445"
+    },
+    "artifacts/e009-truth-v2/20261015/attempt-local-v2/truth-v2/truth.json": {
+      "bytes": 69647928,
+      "sha256": "348c63d04a201171302ef9b120f38cb01fb175adea93276d0918611713ddd5b8"
+    },
+    "artifacts/e011-cached-grouping-reference/restore-local/candidate/features/features.npz": {
+      "bytes": 42384557,
+      "sha256": "277da629a666887d47da800847482aea059b71dd992cedf003dad1e9701f182e"
+    }
+  },
+  "per_target": {
+    "bytes": 9700,
+    "sha256": "030444477c56900abea023faf9a06ded7ac229d6dd22de9767d51011b61833dd"
+  },
+  "truth_used_only_after_fitting": true,
+  "baselines_rescored": false
+}

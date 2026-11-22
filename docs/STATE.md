@@ -1,17 +1,25 @@
 # Current Research State
 
-## E040 supervised native comparisons, November 21
+## E040 completed and reviewed, November 22
 
-The supervised phase `references-20261121T115403Z-c7fddd6` has the
-qualified SemiBin2 CPU environment and real tiny reader/writer evidence.
-All ten original E009 BAMs passed. E009 SemiBin2 has started computing
-its native training features and has reached measured BAM coverage. The same
-parent is set to
-qualify the matched Oral taxonomy transfer on the existing Metabuli index,
-then restore and verify the ten Oral BAMs for an independent SemiBin2
-reference. All three retain separate clocks, gates, outputs and prices.
-[Current handoff and exact inspection prompt](../experiments/E040-taxonomy-and-native-references/HANDOFF.md),
-[retained headroom and quality context](../experiments/E040-taxonomy-and-native-references/interpretation.md).
+All three native comparisons and their delivery passed. GCP confirms
+`TERMINATED` November 21 at 23:22:11.928 Copenhagen. Oral taxonomy raises
+matched full R95 34.3786% → 35.2877%, with fragmented T90 57 → 56 and three
+existing fragmented targets lost. The frozen transfer condition fails.
+Keep taxonomy as an experimental component. Native SemiBin2 reaches
+7.7087% on E009 and 22.7470% on Oral. Oral reclustering adds 65 fragmented
+T90 targets and yields 32 T90 targets absent from the E032 post result
+that lack sufficient support in any one E032 emitted bin. E009 has 25.12 Mb
+unrecovered on carriers ≥2,500 bp despite an 18.5321% full-reference ceiling.
+[Verified results and per-bin quality](../experiments/E040-taxonomy-and-native-references/completed-review.md),
+[length and eligibility](../experiments/E040-taxonomy-and-native-references/interpretation.md).
+
+**Next is one marker-seeded cross-bin candidate generator with learning
+fixed.** Preserve existing and intact candidates while testing bounded
+alternatives that recruit compatible fragments across old bin boundaries.
+E009 GLM-off/on and Oral measured-depth/no-GLM keep their separate input
+contracts under one construction rule. No next native execution is admitted
+yet. [Exact local preparation prompt](../experiments/E040-taxonomy-and-native-references/OPERATIONS.md#exact-following-prompt).
 
 ## E039 completed and reviewed, November 20
 
@@ -29,13 +37,10 @@ Copenhagen. Both attempts and exact generations/members verify. New estimated
 cost is $0.109 gross plus optional operations allowance. Existing storage is
 separate. November 26 and December 3 remain. See [CLOUD](CLOUD.md).
 
-Prioritize one source-bound Oral indexed-taxonomy transfer before the 512 GiB
-retention decision. E038's original E009 MODIFY stands independently. Use
-the actual larger view/backend shape to qualify the serial schedule. One
-separately priced SemiBin2 E009 reference is source-pinned and the ten
-sorted BAM headers and sizes passed. The next operation defines cost,
-execution authorization and both scopes.
-[Exact next prompt](../experiments/E039-genome-core-reassignment/OPERATIONS.md#exact-following-prompt),
+E039 prioritized one source-bound Oral indexed-taxonomy transfer and a native
+SemiBin2 reference before the 512 GiB retention decision. E040 has now completed
+both scopes. E038's original E009 MODIFY stands independently.
+[Historical execution prompt](../experiments/E039-genome-core-reassignment/OPERATIONS.md#exact-following-prompt),
 [reference and transfer cases](../experiments/E039-genome-core-reassignment/separate-comparisons.md).
 
 ## E038 completed and reviewed
@@ -53,7 +58,8 @@ December 3 automatic tail remain. See [CLOUD](CLOUD.md).
 E032 10.1760% and six. Stronger E031/E023 remains 10.5684% and nine. Original
 E023 10.4163% and native MetaBAT2 8.5493% are retained. Frozen disposition is
 **MODIFY, optional research**. The practical gain and stronger anchor gates
-both fail. Keep the indexed evidence and defer Oral transfer. Full 156 target
+both fail. The indexed evidence was preserved for the later E040 Oral transfer.
+Full 156 target
 denominators, 3.3034% N-quarantine and all DNA remain. [Completed analysis](../experiments/E038-indexed-taxonomy/completed-review.md).
 
 **Next block is common genome-core fragment reassignment with E031 learning

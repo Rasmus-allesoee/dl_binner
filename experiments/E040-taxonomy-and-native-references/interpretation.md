@@ -1,5 +1,71 @@
 # Interpreting recovery headroom and small gains
 
+## Measured E009 headroom
+
+The exact retained E031/E023 GLM-on result recovers 58,618,699 of
+102,790,342 confirmed represented reference bp, or 57.03%. We traced the
+44,171,643 remaining reference bp through the admitted sequence-truth-v2
+intervals and the actual E031/E023 and SemiBin2 eligibility and assignments.
+For each reference locus, its longest confirmed carrier sets the length
+stratum. Eligibility tests all confirmed carriers. This counts repeated
+coordinates once, including loci represented on more than one contig length.
+[Audit and checksums](E009-headroom.json), [per-target table](E009-headroom-targets.tsv).
+
+| Longest confirmed carrier | Unrecovered bp | Of which eligible to E031 | Of which eligible to SemiBin2 |
+| --- | ---: | ---: | ---: |
+| <500 bp | 6,308,957 | 0 | 0 |
+| 500–999 bp | 6,328,961 | 6,328,961 | 0 |
+| 1,000–1,499 bp | 3,072,494 | 3,072,494 | 0 |
+| 1,500–1,999 bp | 1,913,820 | 1,913,820 | 0 |
+| 2,000–2,499 bp | 1,429,079 | 1,429,079 | 0 |
+| 2,500–3,999 bp | 2,501,577 | 2,501,577 | 2,501,577 |
+| 4,000–4,999 bp | 1,069,595 | 1,069,595 | 1,069,595 |
+| 5,000–9,999 bp | 2,950,768 | 2,950,768 | 2,950,768 |
+| ≥10,000 bp | 18,596,392 | 18,596,392 | 18,596,392 |
+| **Total** | **44,171,643** | **37,862,686** | **25,118,332** |
+
+Under 1,000 bp accounts for 28.6% of the gap. The native 2,500 bp threshold
+still leaves **56.9%** of the gap on eligible contigs. Among those 25.12 Mb,
+16.08 Mb occurs only in E031 bins failing the joint size/purity gate and
+9.04 Mb is eligible but unassigned. For 17.63 Mb of the total gap, at least
+one ≥2,500 bp carrier itself has ≥95% confirmed target DNA. True origins
+are available for this diagnostic only. High support of a carrier does
+not establish that its observed features distinguish it from another strain.
+No unrecovered locus is supported by a second qualifying emitted E031 bin
+for that target. This check concerns the emitted E031/E023 partition. E039's
+separate E032 trace counts alternatives in a larger candidate pool.
+
+| Quantity | Represented or recovered bp | Full-reference R95 scale | Targets with enough evidence for T90 |
+| --- | ---: | ---: | ---: |
+| Full v2 representation ceiling | 102,790,342 | 18.5321% | 17 |
+| E031 eligibility ceiling | 96,481,385 | 17.3946% | 17 |
+| Observed SemiBin2 eligibility ceiling | 74,839,732 | 13.4929% | 14 |
+| Observed E031/E023 GLM-on recovery | 58,618,699 | 10.5684% | 9 actually recovered |
+| Observed SemiBin2 recovery | 42,757,137 | 7.7087% | 7 actually recovered |
+
+The two eligible ceilings use all supported loci on admissible contigs even
+when no single pure bin could contain them. SemiBin2 recovered 1,140,853
+confirmed bp outside E031/E023 GLM-on's best bins. Their union covers 59,759,552
+bp, or 10.7741% on the full denominator, as a locus-level comparison. It may
+combine incompatible bins and supplies no score for a realizable partition.
+More of E009's long eligible DNA may be recoverable. Conversely, 451.87 Mb
+of the provided references has no confirmed represented locus under v2 and
+is outside the scope of a binner given this assembly. This is a dataset and
+truth constraint alongside a method gap on long contigs.
+
+The native SemiBin2 cutoffs here are 2,500 bp for binning and 4,000 bp for
+paired halves. Its implementation also has a 1,000 bp binning path for
+different input length distributions. The length trade-off is real because
+shorter fragments provide fewer observed k-mers and reads for abundance
+estimation. Downstream gene calls can also be incomplete. Neither this audit
+nor a native cutoff measures downstream gene utility. The E031/E023 anchor
+already recovers 8.90 Mb of confirmed loci supported only below 2,500 bp.
+Keep short DNA available for evidence-driven recruitment while diagnosing the
+much larger long eligible gap. [Pinned SemiBin2 source](https://github.com/BigDataBiology/SemiBin/blob/bfce0e6000795bca61e442431e332928d6dae4df/SemiBin/utils.py),
+[VAMB input guidance](https://vamb.readthedocs.io/en/latest/how_to_run.html).
+
+## Prior interpretation and comparison rationale
+
 E009 has **102,790,342 confirmed represented reference bp** out of
 554,661,890 provided bacterial reference bp. Under the admitted v2 truth, its
 full-reference weighted R95 cannot exceed **18.5321%**. That ceiling preserves

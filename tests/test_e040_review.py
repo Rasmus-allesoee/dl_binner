@@ -8,6 +8,7 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path[:0]=[str(ROOT/'src'),str(ROOT/'scripts')]
 from e040_evaluate import metric, native_labels, populations
 from e040_inspect import stage_selected
+from e040_pairs import paired
 
 
 class ReviewContracts(unittest.TestCase):
@@ -42,6 +43,20 @@ class ReviewContracts(unittest.TestCase):
         self.assertTrue(stage_selected('oral-taxonomy','work/parent/annotations/tree.json'))
         self.assertFalse(stage_selected('oral-taxonomy','work/work/oral-noGLM/view-cache/result/vectors.npy'))
         self.assertFalse(stage_selected('semibin-oral','work/bam-00/sort/sorted.bam'))
+
+    def test_paired_t90_tracks_losses_even_when_total_stays_constant(self):
+        """One gained and one lost target must not pass a no-loss rule."""
+        def row(genome, recovered, label):
+            return dict(genome=genome, reference_bp=100, assembly_confirmed_bp=100,
+                        recovered_bp=recovered, best_bin=label)
+
+        old = [row('a', 91, 0), row('b', 70, 1)]
+        new = [row('a', 89, 2), row('b', 95, 3)]
+        result = paired(old, new, {0: 3, 1: 2}, {2: 3, 3: 2})
+        self.assertEqual(result['new_multi_T90'], result['old_multi_T90'])
+        self.assertEqual(result['gained_multi_T90'], ['b'])
+        self.assertEqual(result['lost_multi_T90'], ['a'])
+        self.assertEqual(result['delta_reference_bp'], 23)
 
 
 if __name__=='__main__':

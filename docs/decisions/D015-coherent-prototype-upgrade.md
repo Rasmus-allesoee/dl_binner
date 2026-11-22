@@ -1,5 +1,26 @@
 # D015: a coherent prototype upgrade with selective ablations
 
+## November 22 candidate construction across existing bin boundaries
+
+[E040](../../experiments/E040-taxonomy-and-native-references/completed-review.md)
+shows a substantial within-run gain from native marker-seeded reclustering
+on Oral. It also finds 32 newly recovered T90 genomes whose reference support
+is insufficient in every individual E032 emitted bin. The next common
+candidate-generation upgrade uses reliable marker seeds and bounded local
+recruitment across existing boundaries with E031 learning fixed. Keep intact
+and old whole-parent alternatives in the biological selection. This tests
+the observed fragmentation failure directly and gives a local within-bin
+split alone a lower priority. A larger encoder and a resolution grid have no
+equivalent direct evidence for those misses. Preserve all baselines and use
+truth only after candidates and selections are frozen.
+
+Oral taxonomy's positive weighted gain comes with three existing fragmented
+T90 losses. Retain the experimental component with this trade-off and keep
+E038/E039's frozen dispositions. Test coherent combinations when the evidence
+identifies complementary failure modes. Default promotion requires separate
+transfer evidence, including a prospectively admitted read-derived case.
+[Exact following prompt](../../experiments/E040-taxonomy-and-native-references/OPERATIONS.md#exact-following-prompt).
+
 ## November 21 E040 separates recoverable inputs from method headroom
 
 E009's conservative full-reference representation ceiling is 18.5321%.

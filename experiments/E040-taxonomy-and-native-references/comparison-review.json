@@ -1,0 +1,5257 @@
+{
+  "status": "ALL_THREE_SEPARATE_EVALUATIONS_COMPLETE",
+  "phase": "references-20261121T115403Z-c7fddd6",
+  "new": {
+    "semibin-e009": {
+      "unit": "semibin-e009",
+      "arms": {
+        "pre": {
+          "primary": {
+            "weighted_R95": 0.07708684835008224,
+            "assembly_conditional_R95": 0.41596453682389734,
+            "provided_reference_bp": 554661890,
+            "represented_bp": 102790342,
+            "represented_fraction": 0.18532072214299777,
+            "recovered_bp": 42757137,
+            "targets": 156,
+            "target_T90": 7,
+            "multi_contig_T90": 7,
+            "singleton_T90": 0,
+            "at_least_90pct_represented": 17
+          },
+          "secondary": {
+            "conservative_sequence": {
+              "table": {
+                "bytes": 9243,
+                "sha256": "bb0099ef1285b607f4d6cd4fa05d784d017d493df315b34ecb951acd995ec7fe"
+              },
+              "bin_count": 52,
+              "all_bins": {
+                "threshold_based_HQ": 7,
+                "threshold_based_MQ": 8,
+                "threshold_based_LQ": 6,
+                "high_impurity_or_unresolved": 31
+              },
+              "target_bins": {
+                "threshold_based_HQ": 7,
+                "threshold_based_MQ": 8,
+                "threshold_based_LQ": 2,
+                "high_impurity_or_unresolved": 24
+              },
+              "above_200kb": {
+                "threshold_based_HQ": 7,
+                "threshold_based_MQ": 8,
+                "threshold_based_LQ": 6,
+                "high_impurity_or_unresolved": 31
+              },
+              "all_bin_distributions": {
+                "completeness": {
+                  "defined": 52,
+                  "median": 0.44395132845120183
+                },
+                "impurity_upper_bound": {
+                  "defined": 52,
+                  "median": 0.1507814054135725
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 52,
+                  "median": 0.018067739086556817
+                }
+              },
+              "target_bin_distributions": {
+                "completeness": {
+                  "defined": 41,
+                  "median": 0.6034317389236431
+                },
+                "impurity_upper_bound": {
+                  "defined": 41,
+                  "median": 0.13937782323361458
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 41,
+                  "median": 0.018955746671278677
+                }
+              },
+              "semantics": "full-reference union completeness; 1-confirmed/all-bin purity includes unresolved DNA and is a contamination upper bound; origin oracle is not uniqueness",
+              "thresholds": "HQ completeness>90%, impurity<5%; else MQ completeness>=50%, impurity<10%; else LQ completeness<50%, impurity<10%; else unresolved/high impurity",
+              "formal_MIMAG_or_RNA_screening": false
+            }
+          },
+          "populations": {
+            "0|mixed_target_non_target|excluded|native_excluded|no_clean_marker": {
+              "rows": 3,
+              "bp": 1362,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "0|non_target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 3,
+              "bp": 1002,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "0|non_target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 34885,
+              "bp": 13647509,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "0|target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 62,
+              "bp": 25384,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "0|target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 17182,
+              "bp": 6650767,
+              "quarantined_bp": 518,
+              "known_shared_query_bp": 0
+            },
+            "0|unknown_or_ambiguous|excluded|native_excluded|clean_marker": {
+              "rows": 21,
+              "bp": 8178,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "0|unknown_or_ambiguous|excluded|native_excluded|no_clean_marker": {
+              "rows": 4505,
+              "bp": 1701252,
+              "quarantined_bp": 4469,
+              "known_shared_query_bp": 0
+            },
+            "10000|mixed_target_non_target|assigned|native_eligible|no_clean_marker": {
+              "rows": 1,
+              "bp": 34927,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "10000|non_target_sequence|assigned|native_eligible|clean_marker": {
+              "rows": 25,
+              "bp": 4067630,
+              "quarantined_bp": 796664,
+              "known_shared_query_bp": 0
+            },
+            "10000|non_target_sequence|assigned|native_eligible|no_clean_marker": {
+              "rows": 264,
+              "bp": 20658678,
+              "quarantined_bp": 1957560,
+              "known_shared_query_bp": 0
+            },
+            "10000|non_target_sequence|unassigned|native_eligible|no_clean_marker": {
+              "rows": 26,
+              "bp": 631788,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_sequence|assigned|native_eligible|clean_marker": {
+              "rows": 538,
+              "bp": 37222130,
+              "quarantined_bp": 83145,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_sequence|assigned|native_eligible|no_clean_marker": {
+              "rows": 911,
+              "bp": 27016209,
+              "quarantined_bp": 220328,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_sequence|unassigned|native_eligible|clean_marker": {
+              "rows": 3,
+              "bp": 163508,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_sequence|unassigned|native_eligible|no_clean_marker": {
+              "rows": 53,
+              "bp": 1345034,
+              "quarantined_bp": 64695,
+              "known_shared_query_bp": 0
+            },
+            "10000|unknown_or_ambiguous|assigned|native_eligible|clean_marker": {
+              "rows": 45,
+              "bp": 2025688,
+              "quarantined_bp": 1273037,
+              "known_shared_query_bp": 0
+            },
+            "10000|unknown_or_ambiguous|assigned|native_eligible|no_clean_marker": {
+              "rows": 212,
+              "bp": 6886774,
+              "quarantined_bp": 3201797,
+              "known_shared_query_bp": 0
+            },
+            "10000|unknown_or_ambiguous|unassigned|native_eligible|clean_marker": {
+              "rows": 1,
+              "bp": 12024,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "10000|unknown_or_ambiguous|unassigned|native_eligible|no_clean_marker": {
+              "rows": 5,
+              "bp": 121724,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|mixed_target_non_target|excluded|native_excluded|no_clean_marker": {
+              "rows": 5,
+              "bp": 7082,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|non_target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 12,
+              "bp": 14499,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|non_target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 10099,
+              "bp": 12179814,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 100,
+              "bp": 123122,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 4748,
+              "bp": 5775230,
+              "quarantined_bp": 2417,
+              "known_shared_query_bp": 0
+            },
+            "1000|unknown_or_ambiguous|excluded|native_excluded|clean_marker": {
+              "rows": 31,
+              "bp": 38071,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|unknown_or_ambiguous|excluded|native_excluded|no_clean_marker": {
+              "rows": 1411,
+              "bp": 1724870,
+              "quarantined_bp": 2854,
+              "known_shared_query_bp": 0
+            },
+            "1500|mixed_target_non_target|excluded|native_excluded|no_clean_marker": {
+              "rows": 1,
+              "bp": 1550,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1500|non_target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 15,
+              "bp": 25157,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1500|non_target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 3947,
+              "bp": 6762357,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1500|target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 61,
+              "bp": 106720,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1500|target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 2306,
+              "bp": 3977875,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1500|unknown_or_ambiguous|excluded|native_excluded|clean_marker": {
+              "rows": 32,
+              "bp": 55403,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1500|unknown_or_ambiguous|excluded|native_excluded|no_clean_marker": {
+              "rows": 797,
+              "bp": 1374016,
+              "quarantined_bp": 1672,
+              "known_shared_query_bp": 0
+            },
+            "2000|mixed_target_non_target|excluded|native_excluded|no_clean_marker": {
+              "rows": 2,
+              "bp": 4416,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2000|non_target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 8,
+              "bp": 18000,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2000|non_target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 1893,
+              "bp": 4203436,
+              "quarantined_bp": 2047,
+              "known_shared_query_bp": 0
+            },
+            "2000|target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 33,
+              "bp": 73814,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2000|target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 1304,
+              "bp": 2920520,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2000|unknown_or_ambiguous|excluded|native_excluded|clean_marker": {
+              "rows": 20,
+              "bp": 44645,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2000|unknown_or_ambiguous|excluded|native_excluded|no_clean_marker": {
+              "rows": 482,
+              "bp": 1074676,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|mixed_target_non_target|assigned|native_eligible|no_clean_marker": {
+              "rows": 2,
+              "bp": 8962,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|non_target_sequence|assigned|native_eligible|clean_marker": {
+              "rows": 21,
+              "bp": 75917,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|non_target_sequence|assigned|native_eligible|no_clean_marker": {
+              "rows": 2049,
+              "bp": 6770839,
+              "quarantined_bp": 1315,
+              "known_shared_query_bp": 0
+            },
+            "2500|non_target_sequence|unassigned|native_eligible|no_clean_marker": {
+              "rows": 155,
+              "bp": 520594,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_sequence|assigned|native_eligible|clean_marker": {
+              "rows": 114,
+              "bp": 406107,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_sequence|assigned|native_eligible|no_clean_marker": {
+              "rows": 2167,
+              "bp": 7440968,
+              "quarantined_bp": 227,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_sequence|unassigned|native_eligible|clean_marker": {
+              "rows": 5,
+              "bp": 15986,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_sequence|unassigned|native_eligible|no_clean_marker": {
+              "rows": 208,
+              "bp": 684082,
+              "quarantined_bp": 2740,
+              "known_shared_query_bp": 0
+            },
+            "2500|unknown_or_ambiguous|assigned|native_eligible|clean_marker": {
+              "rows": 51,
+              "bp": 187930,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|unknown_or_ambiguous|assigned|native_eligible|no_clean_marker": {
+              "rows": 944,
+              "bp": 3288019,
+              "quarantined_bp": 6798,
+              "known_shared_query_bp": 0
+            },
+            "2500|unknown_or_ambiguous|unassigned|native_eligible|clean_marker": {
+              "rows": 4,
+              "bp": 16644,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|unknown_or_ambiguous|unassigned|native_eligible|no_clean_marker": {
+              "rows": 60,
+              "bp": 202338,
+              "quarantined_bp": 6651,
+              "known_shared_query_bp": 0
+            },
+            "5000|mixed_target_non_target|assigned|native_eligible|no_clean_marker": {
+              "rows": 1,
+              "bp": 7870,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|mixed_target_non_target|unassigned|native_eligible|no_clean_marker": {
+              "rows": 1,
+              "bp": 5058,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|non_target_sequence|assigned|native_eligible|clean_marker": {
+              "rows": 6,
+              "bp": 41624,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|non_target_sequence|assigned|native_eligible|no_clean_marker": {
+              "rows": 314,
+              "bp": 1981392,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|non_target_sequence|unassigned|native_eligible|no_clean_marker": {
+              "rows": 46,
+              "bp": 302746,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_sequence|assigned|native_eligible|clean_marker": {
+              "rows": 121,
+              "bp": 852921,
+              "quarantined_bp": 525,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_sequence|assigned|native_eligible|no_clean_marker": {
+              "rows": 937,
+              "bp": 6511092,
+              "quarantined_bp": 1942,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_sequence|unassigned|native_eligible|clean_marker": {
+              "rows": 1,
+              "bp": 5378,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_sequence|unassigned|native_eligible|no_clean_marker": {
+              "rows": 68,
+              "bp": 441365,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|unknown_or_ambiguous|assigned|native_eligible|clean_marker": {
+              "rows": 48,
+              "bp": 330625,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|unknown_or_ambiguous|assigned|native_eligible|no_clean_marker": {
+              "rows": 394,
+              "bp": 2698652,
+              "quarantined_bp": 6747,
+              "known_shared_query_bp": 0
+            },
+            "5000|unknown_or_ambiguous|unassigned|native_eligible|clean_marker": {
+              "rows": 1,
+              "bp": 6314,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|unknown_or_ambiguous|unassigned|native_eligible|no_clean_marker": {
+              "rows": 10,
+              "bp": 62687,
+              "quarantined_bp": 8797,
+              "known_shared_query_bp": 0
+            },
+            "500|mixed_target_non_target|excluded|native_excluded|no_clean_marker": {
+              "rows": 11,
+              "bp": 7896,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "500|non_target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 8,
+              "bp": 6198,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "500|non_target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 33450,
+              "bp": 23217977,
+              "quarantined_bp": 761,
+              "known_shared_query_bp": 0
+            },
+            "500|target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 169,
+              "bp": 121970,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "500|target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 14690,
+              "bp": 10210970,
+              "quarantined_bp": 1170,
+              "known_shared_query_bp": 0
+            },
+            "500|unknown_or_ambiguous|excluded|native_excluded|clean_marker": {
+              "rows": 72,
+              "bp": 52449,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "500|unknown_or_ambiguous|excluded|native_excluded|no_clean_marker": {
+              "rows": 3522,
+              "bp": 2467746,
+              "quarantined_bp": 4329,
+              "known_shared_query_bp": 0
+            }
+          }
+        },
+        "post": {
+          "primary": {
+            "weighted_R95": 0.07708684835008224,
+            "assembly_conditional_R95": 0.41596453682389734,
+            "provided_reference_bp": 554661890,
+            "represented_bp": 102790342,
+            "represented_fraction": 0.18532072214299777,
+            "recovered_bp": 42757137,
+            "targets": 156,
+            "target_T90": 7,
+            "multi_contig_T90": 7,
+            "singleton_T90": 0,
+            "at_least_90pct_represented": 17
+          },
+          "secondary": {
+            "conservative_sequence": {
+              "table": {
+                "bytes": 9243,
+                "sha256": "bb0099ef1285b607f4d6cd4fa05d784d017d493df315b34ecb951acd995ec7fe"
+              },
+              "bin_count": 52,
+              "all_bins": {
+                "threshold_based_HQ": 7,
+                "threshold_based_MQ": 8,
+                "threshold_based_LQ": 6,
+                "high_impurity_or_unresolved": 31
+              },
+              "target_bins": {
+                "threshold_based_HQ": 7,
+                "threshold_based_MQ": 8,
+                "threshold_based_LQ": 2,
+                "high_impurity_or_unresolved": 24
+              },
+              "above_200kb": {
+                "threshold_based_HQ": 7,
+                "threshold_based_MQ": 8,
+                "threshold_based_LQ": 6,
+                "high_impurity_or_unresolved": 31
+              },
+              "all_bin_distributions": {
+                "completeness": {
+                  "defined": 52,
+                  "median": 0.44395132845120183
+                },
+                "impurity_upper_bound": {
+                  "defined": 52,
+                  "median": 0.1507814054135725
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 52,
+                  "median": 0.018067739086556817
+                }
+              },
+              "target_bin_distributions": {
+                "completeness": {
+                  "defined": 41,
+                  "median": 0.6034317389236431
+                },
+                "impurity_upper_bound": {
+                  "defined": 41,
+                  "median": 0.13937782323361458
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 41,
+                  "median": 0.018955746671278677
+                }
+              },
+              "semantics": "full-reference union completeness; 1-confirmed/all-bin purity includes unresolved DNA and is a contamination upper bound; origin oracle is not uniqueness",
+              "thresholds": "HQ completeness>90%, impurity<5%; else MQ completeness>=50%, impurity<10%; else LQ completeness<50%, impurity<10%; else unresolved/high impurity",
+              "formal_MIMAG_or_RNA_screening": false
+            }
+          },
+          "populations": {
+            "0|mixed_target_non_target|excluded|native_excluded|no_clean_marker": {
+              "rows": 3,
+              "bp": 1362,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "0|non_target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 3,
+              "bp": 1002,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "0|non_target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 34885,
+              "bp": 13647509,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "0|target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 62,
+              "bp": 25384,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "0|target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 17182,
+              "bp": 6650767,
+              "quarantined_bp": 518,
+              "known_shared_query_bp": 0
+            },
+            "0|unknown_or_ambiguous|excluded|native_excluded|clean_marker": {
+              "rows": 21,
+              "bp": 8178,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "0|unknown_or_ambiguous|excluded|native_excluded|no_clean_marker": {
+              "rows": 4505,
+              "bp": 1701252,
+              "quarantined_bp": 4469,
+              "known_shared_query_bp": 0
+            },
+            "10000|mixed_target_non_target|assigned|native_eligible|no_clean_marker": {
+              "rows": 1,
+              "bp": 34927,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "10000|non_target_sequence|assigned|native_eligible|clean_marker": {
+              "rows": 25,
+              "bp": 4067630,
+              "quarantined_bp": 796664,
+              "known_shared_query_bp": 0
+            },
+            "10000|non_target_sequence|assigned|native_eligible|no_clean_marker": {
+              "rows": 264,
+              "bp": 20658678,
+              "quarantined_bp": 1957560,
+              "known_shared_query_bp": 0
+            },
+            "10000|non_target_sequence|unassigned|native_eligible|no_clean_marker": {
+              "rows": 26,
+              "bp": 631788,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_sequence|assigned|native_eligible|clean_marker": {
+              "rows": 538,
+              "bp": 37222130,
+              "quarantined_bp": 83145,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_sequence|assigned|native_eligible|no_clean_marker": {
+              "rows": 911,
+              "bp": 27016209,
+              "quarantined_bp": 220328,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_sequence|unassigned|native_eligible|clean_marker": {
+              "rows": 3,
+              "bp": 163508,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_sequence|unassigned|native_eligible|no_clean_marker": {
+              "rows": 53,
+              "bp": 1345034,
+              "quarantined_bp": 64695,
+              "known_shared_query_bp": 0
+            },
+            "10000|unknown_or_ambiguous|assigned|native_eligible|clean_marker": {
+              "rows": 45,
+              "bp": 2025688,
+              "quarantined_bp": 1273037,
+              "known_shared_query_bp": 0
+            },
+            "10000|unknown_or_ambiguous|assigned|native_eligible|no_clean_marker": {
+              "rows": 212,
+              "bp": 6886774,
+              "quarantined_bp": 3201797,
+              "known_shared_query_bp": 0
+            },
+            "10000|unknown_or_ambiguous|unassigned|native_eligible|clean_marker": {
+              "rows": 1,
+              "bp": 12024,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "10000|unknown_or_ambiguous|unassigned|native_eligible|no_clean_marker": {
+              "rows": 5,
+              "bp": 121724,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|mixed_target_non_target|excluded|native_excluded|no_clean_marker": {
+              "rows": 5,
+              "bp": 7082,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|non_target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 12,
+              "bp": 14499,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|non_target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 10099,
+              "bp": 12179814,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 100,
+              "bp": 123122,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 4748,
+              "bp": 5775230,
+              "quarantined_bp": 2417,
+              "known_shared_query_bp": 0
+            },
+            "1000|unknown_or_ambiguous|excluded|native_excluded|clean_marker": {
+              "rows": 31,
+              "bp": 38071,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|unknown_or_ambiguous|excluded|native_excluded|no_clean_marker": {
+              "rows": 1411,
+              "bp": 1724870,
+              "quarantined_bp": 2854,
+              "known_shared_query_bp": 0
+            },
+            "1500|mixed_target_non_target|excluded|native_excluded|no_clean_marker": {
+              "rows": 1,
+              "bp": 1550,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1500|non_target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 15,
+              "bp": 25157,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1500|non_target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 3947,
+              "bp": 6762357,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1500|target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 61,
+              "bp": 106720,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1500|target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 2306,
+              "bp": 3977875,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1500|unknown_or_ambiguous|excluded|native_excluded|clean_marker": {
+              "rows": 32,
+              "bp": 55403,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1500|unknown_or_ambiguous|excluded|native_excluded|no_clean_marker": {
+              "rows": 797,
+              "bp": 1374016,
+              "quarantined_bp": 1672,
+              "known_shared_query_bp": 0
+            },
+            "2000|mixed_target_non_target|excluded|native_excluded|no_clean_marker": {
+              "rows": 2,
+              "bp": 4416,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2000|non_target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 8,
+              "bp": 18000,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2000|non_target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 1893,
+              "bp": 4203436,
+              "quarantined_bp": 2047,
+              "known_shared_query_bp": 0
+            },
+            "2000|target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 33,
+              "bp": 73814,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2000|target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 1304,
+              "bp": 2920520,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2000|unknown_or_ambiguous|excluded|native_excluded|clean_marker": {
+              "rows": 20,
+              "bp": 44645,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2000|unknown_or_ambiguous|excluded|native_excluded|no_clean_marker": {
+              "rows": 482,
+              "bp": 1074676,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|mixed_target_non_target|assigned|native_eligible|no_clean_marker": {
+              "rows": 2,
+              "bp": 8962,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|non_target_sequence|assigned|native_eligible|clean_marker": {
+              "rows": 21,
+              "bp": 75917,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|non_target_sequence|assigned|native_eligible|no_clean_marker": {
+              "rows": 2049,
+              "bp": 6770839,
+              "quarantined_bp": 1315,
+              "known_shared_query_bp": 0
+            },
+            "2500|non_target_sequence|unassigned|native_eligible|no_clean_marker": {
+              "rows": 155,
+              "bp": 520594,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_sequence|assigned|native_eligible|clean_marker": {
+              "rows": 114,
+              "bp": 406107,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_sequence|assigned|native_eligible|no_clean_marker": {
+              "rows": 2167,
+              "bp": 7440968,
+              "quarantined_bp": 227,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_sequence|unassigned|native_eligible|clean_marker": {
+              "rows": 5,
+              "bp": 15986,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_sequence|unassigned|native_eligible|no_clean_marker": {
+              "rows": 208,
+              "bp": 684082,
+              "quarantined_bp": 2740,
+              "known_shared_query_bp": 0
+            },
+            "2500|unknown_or_ambiguous|assigned|native_eligible|clean_marker": {
+              "rows": 51,
+              "bp": 187930,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|unknown_or_ambiguous|assigned|native_eligible|no_clean_marker": {
+              "rows": 944,
+              "bp": 3288019,
+              "quarantined_bp": 6798,
+              "known_shared_query_bp": 0
+            },
+            "2500|unknown_or_ambiguous|unassigned|native_eligible|clean_marker": {
+              "rows": 4,
+              "bp": 16644,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|unknown_or_ambiguous|unassigned|native_eligible|no_clean_marker": {
+              "rows": 60,
+              "bp": 202338,
+              "quarantined_bp": 6651,
+              "known_shared_query_bp": 0
+            },
+            "5000|mixed_target_non_target|assigned|native_eligible|no_clean_marker": {
+              "rows": 1,
+              "bp": 7870,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|mixed_target_non_target|unassigned|native_eligible|no_clean_marker": {
+              "rows": 1,
+              "bp": 5058,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|non_target_sequence|assigned|native_eligible|clean_marker": {
+              "rows": 6,
+              "bp": 41624,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|non_target_sequence|assigned|native_eligible|no_clean_marker": {
+              "rows": 314,
+              "bp": 1981392,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|non_target_sequence|unassigned|native_eligible|no_clean_marker": {
+              "rows": 46,
+              "bp": 302746,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_sequence|assigned|native_eligible|clean_marker": {
+              "rows": 121,
+              "bp": 852921,
+              "quarantined_bp": 525,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_sequence|assigned|native_eligible|no_clean_marker": {
+              "rows": 937,
+              "bp": 6511092,
+              "quarantined_bp": 1942,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_sequence|unassigned|native_eligible|clean_marker": {
+              "rows": 1,
+              "bp": 5378,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_sequence|unassigned|native_eligible|no_clean_marker": {
+              "rows": 68,
+              "bp": 441365,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|unknown_or_ambiguous|assigned|native_eligible|clean_marker": {
+              "rows": 48,
+              "bp": 330625,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|unknown_or_ambiguous|assigned|native_eligible|no_clean_marker": {
+              "rows": 394,
+              "bp": 2698652,
+              "quarantined_bp": 6747,
+              "known_shared_query_bp": 0
+            },
+            "5000|unknown_or_ambiguous|unassigned|native_eligible|clean_marker": {
+              "rows": 1,
+              "bp": 6314,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|unknown_or_ambiguous|unassigned|native_eligible|no_clean_marker": {
+              "rows": 10,
+              "bp": 62687,
+              "quarantined_bp": 8797,
+              "known_shared_query_bp": 0
+            },
+            "500|mixed_target_non_target|excluded|native_excluded|no_clean_marker": {
+              "rows": 11,
+              "bp": 7896,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "500|non_target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 8,
+              "bp": 6198,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "500|non_target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 33450,
+              "bp": 23217977,
+              "quarantined_bp": 761,
+              "known_shared_query_bp": 0
+            },
+            "500|target_sequence|excluded|native_excluded|clean_marker": {
+              "rows": 169,
+              "bp": 121970,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "500|target_sequence|excluded|native_excluded|no_clean_marker": {
+              "rows": 14690,
+              "bp": 10210970,
+              "quarantined_bp": 1170,
+              "known_shared_query_bp": 0
+            },
+            "500|unknown_or_ambiguous|excluded|native_excluded|clean_marker": {
+              "rows": 72,
+              "bp": 52449,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "500|unknown_or_ambiguous|excluded|native_excluded|no_clean_marker": {
+              "rows": 3522,
+              "bp": 2467746,
+              "quarantined_bp": 4329,
+              "known_shared_query_bp": 0
+            }
+          }
+        }
+      },
+      "native_information": {
+        "actual_eligible": 9812,
+        "sample_columns": [
+          "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0000/mapping/sample_0000.sorted.bam_cov",
+          "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0002/mapping/sample_0002.sorted.bam_cov",
+          "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0003/mapping/sample_0003.sorted.bam_cov",
+          "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0004/mapping/sample_0004.sorted.bam_cov",
+          "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0006/mapping/sample_0006.sorted.bam_cov",
+          "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0009/mapping/sample_0009.sorted.bam_cov",
+          "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0010/mapping/sample_0010.sorted.bam_cov",
+          "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0011/mapping/sample_0011.sorted.bam_cov",
+          "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0014/mapping/sample_0014.sorted.bam_cov",
+          "/srv/dl_binner/experiments/e009/data-stage-v1/parts/map_0017/mapping/sample_0017.sorted.bam_cov"
+        ],
+        "actual_min_length": 2500,
+        "paired_split_rows": 10544,
+        "same_pre_post_partition": true,
+        "all_BAM_receipts_and_bin_DNA_crosschecked": true
+      },
+      "full_assembly": {
+        "bytes": 237732361,
+        "sha256": "d8ea66f546d9ae74078fb0db59a96b0521be1c3612dc3923ec16a9d245442f33"
+      },
+      "E009_N_quarantine_percent": 3.3034,
+      "oral_truth": null,
+      "baselines_recomputed": false,
+      "primary_rule_changed": false
+    },
+    "oral-taxonomy": {
+      "unit": "oral-taxonomy",
+      "arms": {
+        "pre": {
+          "primary": {
+            "origin": {
+              "weighted_R95": 0.34935622498206326,
+              "assembly_conditional_R95": 0.4357743866741819,
+              "provided_reference_bp": 2083072211,
+              "represented_bp": 1669979389,
+              "represented_fraction": 0.8016905895923355,
+              "recovered_bp": 727734244,
+              "targets": 799,
+              "target_T90": 218,
+              "multi_contig_T90": 56,
+              "singleton_T90": 162,
+              "at_least_90pct_represented": 478
+            },
+            "known_shared_mask": {
+              "weighted_R95": 0.34935622498206326,
+              "assembly_conditional_R95": 0.4357775344881209,
+              "provided_reference_bp": 2083072211,
+              "represented_bp": 1669967326,
+              "represented_fraction": 0.8016847986265033,
+              "recovered_bp": 727734244,
+              "targets": 799,
+              "target_T90": 218,
+              "multi_contig_T90": 56,
+              "singleton_T90": 162,
+              "at_least_90pct_represented": 478
+            }
+          },
+          "secondary": {
+            "provided_origin": {
+              "table": {
+                "bytes": 405605,
+                "sha256": "f2857a133af2aecfade759b4e7fdf7a28cf5b189a66bce268f24610eb62605e7"
+              },
+              "bin_count": 3329,
+              "all_bins": {
+                "threshold_based_HQ": 218,
+                "threshold_based_MQ": 75,
+                "threshold_based_LQ": 2150,
+                "high_impurity_or_unresolved": 886
+              },
+              "target_bins": {
+                "threshold_based_HQ": 218,
+                "threshold_based_MQ": 75,
+                "threshold_based_LQ": 2150,
+                "high_impurity_or_unresolved": 886
+              },
+              "above_200kb": {
+                "threshold_based_HQ": 218,
+                "threshold_based_MQ": 75,
+                "threshold_based_LQ": 192,
+                "high_impurity_or_unresolved": 263
+              },
+              "all_bin_distributions": {
+                "completeness": {
+                  "defined": 3329,
+                  "median": 0.012597052666999866
+                },
+                "impurity_upper_bound": {
+                  "defined": 3329,
+                  "median": 0.0
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 3329,
+                  "median": 0.0
+                }
+              },
+              "target_bin_distributions": {
+                "completeness": {
+                  "defined": 3329,
+                  "median": 0.012597052666999866
+                },
+                "impurity_upper_bound": {
+                  "defined": 3329,
+                  "median": 0.0
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 3329,
+                  "median": 0.0
+                }
+              },
+              "semantics": "full-reference union completeness; 1-confirmed/all-bin purity includes unresolved DNA and is a contamination upper bound; origin oracle is not uniqueness",
+              "thresholds": "HQ completeness>90%, impurity<5%; else MQ completeness>=50%, impurity<10%; else LQ completeness<50%, impurity<10%; else unresolved/high impurity",
+              "formal_MIMAG_or_RNA_screening": false
+            },
+            "known_shared_sensitivity": {
+              "table": {
+                "bytes": 405605,
+                "sha256": "f2857a133af2aecfade759b4e7fdf7a28cf5b189a66bce268f24610eb62605e7"
+              },
+              "bin_count": 3329,
+              "all_bins": {
+                "threshold_based_HQ": 218,
+                "threshold_based_MQ": 75,
+                "threshold_based_LQ": 2150,
+                "high_impurity_or_unresolved": 886
+              },
+              "target_bins": {
+                "threshold_based_HQ": 218,
+                "threshold_based_MQ": 75,
+                "threshold_based_LQ": 2150,
+                "high_impurity_or_unresolved": 886
+              },
+              "above_200kb": {
+                "threshold_based_HQ": 218,
+                "threshold_based_MQ": 75,
+                "threshold_based_LQ": 192,
+                "high_impurity_or_unresolved": 263
+              },
+              "all_bin_distributions": {
+                "completeness": {
+                  "defined": 3329,
+                  "median": 0.012597052666999866
+                },
+                "impurity_upper_bound": {
+                  "defined": 3329,
+                  "median": 0.0
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 3329,
+                  "median": 0.0
+                }
+              },
+              "target_bin_distributions": {
+                "completeness": {
+                  "defined": 3329,
+                  "median": 0.012597052666999866
+                },
+                "impurity_upper_bound": {
+                  "defined": 3329,
+                  "median": 0.0
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 3329,
+                  "median": 0.0
+                }
+              },
+              "semantics": "full-reference union completeness; 1-confirmed/all-bin purity includes unresolved DNA and is a contamination upper bound; origin oracle is not uniqueness",
+              "thresholds": "HQ completeness>90%, impurity<5%; else MQ completeness>=50%, impurity<10%; else LQ completeness<50%, impurity<10%; else unresolved/high impurity",
+              "formal_MIMAG_or_RNA_screening": false
+            }
+          },
+          "populations": {
+            "0|target_origin|excluded|native_excluded|clean_marker": {
+              "rows": 3119,
+              "bp": 1085200,
+              "quarantined_bp": 1,
+              "known_shared_query_bp": 0
+            },
+            "0|target_origin|excluded|native_excluded|no_clean_marker": {
+              "rows": 774665,
+              "bp": 225068259,
+              "quarantined_bp": 181,
+              "known_shared_query_bp": 7832
+            },
+            "10000|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 4173,
+              "bp": 660201498,
+              "quarantined_bp": 653,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 6075,
+              "bp": 126956969,
+              "quarantined_bp": 115,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 234,
+              "bp": 4593077,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 434,
+              "bp": 543172,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 18648,
+              "bp": 22852983,
+              "quarantined_bp": 45,
+              "known_shared_query_bp": 0
+            },
+            "1000|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 2520,
+              "bp": 3087163,
+              "quarantined_bp": 2,
+              "known_shared_query_bp": 0
+            },
+            "1000|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 71331,
+              "bp": 86048270,
+              "quarantined_bp": 135,
+              "known_shared_query_bp": 1237
+            },
+            "1500|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 440,
+              "bp": 765311,
+              "quarantined_bp": 1,
+              "known_shared_query_bp": 0
+            },
+            "1500|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 11132,
+              "bp": 19236811,
+              "quarantined_bp": 4,
+              "known_shared_query_bp": 0
+            },
+            "1500|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 1497,
+              "bp": 2592790,
+              "quarantined_bp": 1,
+              "known_shared_query_bp": 0
+            },
+            "1500|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 27728,
+              "bp": 47618002,
+              "quarantined_bp": 94,
+              "known_shared_query_bp": 1876
+            },
+            "2000|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 346,
+              "bp": 779386,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2000|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 7164,
+              "bp": 16001832,
+              "quarantined_bp": 8,
+              "known_shared_query_bp": 0
+            },
+            "2000|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 978,
+              "bp": 2186188,
+              "quarantined_bp": 4,
+              "known_shared_query_bp": 0
+            },
+            "2000|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 13541,
+              "bp": 30092386,
+              "quarantined_bp": 48,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 1729,
+              "bp": 6428801,
+              "quarantined_bp": 2,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 18415,
+              "bp": 65386421,
+              "quarantined_bp": 115,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 1551,
+              "bp": 5088633,
+              "quarantined_bp": 4,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 14238,
+              "bp": 45152952,
+              "quarantined_bp": 67,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 2098,
+              "bp": 15100464,
+              "quarantined_bp": 7,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 10261,
+              "bp": 70663204,
+              "quarantined_bp": 42,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 226,
+              "bp": 1527359,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 1211,
+              "bp": 7746589,
+              "quarantined_bp": 20,
+              "known_shared_query_bp": 0
+            },
+            "500|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 368,
+              "bp": 285301,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "500|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 34041,
+              "bp": 24639282,
+              "quarantined_bp": 9,
+              "known_shared_query_bp": 0
+            },
+            "500|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 4153,
+              "bp": 3053428,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "500|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 254231,
+              "bp": 175199392,
+              "quarantined_bp": 176,
+              "known_shared_query_bp": 1118
+            }
+          }
+        },
+        "post": {
+          "primary": {
+            "origin": {
+              "weighted_R95": 0.3528770395564554,
+              "assembly_conditional_R95": 0.4401661241101701,
+              "provided_reference_bp": 2083072211,
+              "represented_bp": 1669979389,
+              "represented_fraction": 0.8016905895923355,
+              "recovered_bp": 735068355,
+              "targets": 799,
+              "target_T90": 218,
+              "multi_contig_T90": 56,
+              "singleton_T90": 162,
+              "at_least_90pct_represented": 478
+            },
+            "known_shared_mask": {
+              "weighted_R95": 0.3528770395564554,
+              "assembly_conditional_R95": 0.4401693036478008,
+              "provided_reference_bp": 2083072211,
+              "represented_bp": 1669967326,
+              "represented_fraction": 0.8016847986265033,
+              "recovered_bp": 735068355,
+              "targets": 799,
+              "target_T90": 218,
+              "multi_contig_T90": 56,
+              "singleton_T90": 162,
+              "at_least_90pct_represented": 478
+            }
+          },
+          "secondary": {
+            "provided_origin": {
+              "table": {
+                "bytes": 406104,
+                "sha256": "d7dde5f9992c6578583e2ff21af850c2fecf02c476d2e6925ec561bc03190295"
+              },
+              "bin_count": 3329,
+              "all_bins": {
+                "threshold_based_HQ": 218,
+                "threshold_based_MQ": 78,
+                "threshold_based_LQ": 2147,
+                "high_impurity_or_unresolved": 886
+              },
+              "target_bins": {
+                "threshold_based_HQ": 218,
+                "threshold_based_MQ": 78,
+                "threshold_based_LQ": 2147,
+                "high_impurity_or_unresolved": 886
+              },
+              "above_200kb": {
+                "threshold_based_HQ": 218,
+                "threshold_based_MQ": 78,
+                "threshold_based_LQ": 191,
+                "high_impurity_or_unresolved": 263
+              },
+              "all_bin_distributions": {
+                "completeness": {
+                  "defined": 3329,
+                  "median": 0.012597052666999866
+                },
+                "impurity_upper_bound": {
+                  "defined": 3329,
+                  "median": 0.0
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 3329,
+                  "median": 0.0
+                }
+              },
+              "target_bin_distributions": {
+                "completeness": {
+                  "defined": 3329,
+                  "median": 0.012597052666999866
+                },
+                "impurity_upper_bound": {
+                  "defined": 3329,
+                  "median": 0.0
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 3329,
+                  "median": 0.0
+                }
+              },
+              "semantics": "full-reference union completeness; 1-confirmed/all-bin purity includes unresolved DNA and is a contamination upper bound; origin oracle is not uniqueness",
+              "thresholds": "HQ completeness>90%, impurity<5%; else MQ completeness>=50%, impurity<10%; else LQ completeness<50%, impurity<10%; else unresolved/high impurity",
+              "formal_MIMAG_or_RNA_screening": false
+            },
+            "known_shared_sensitivity": {
+              "table": {
+                "bytes": 406104,
+                "sha256": "d7dde5f9992c6578583e2ff21af850c2fecf02c476d2e6925ec561bc03190295"
+              },
+              "bin_count": 3329,
+              "all_bins": {
+                "threshold_based_HQ": 218,
+                "threshold_based_MQ": 78,
+                "threshold_based_LQ": 2147,
+                "high_impurity_or_unresolved": 886
+              },
+              "target_bins": {
+                "threshold_based_HQ": 218,
+                "threshold_based_MQ": 78,
+                "threshold_based_LQ": 2147,
+                "high_impurity_or_unresolved": 886
+              },
+              "above_200kb": {
+                "threshold_based_HQ": 218,
+                "threshold_based_MQ": 78,
+                "threshold_based_LQ": 191,
+                "high_impurity_or_unresolved": 263
+              },
+              "all_bin_distributions": {
+                "completeness": {
+                  "defined": 3329,
+                  "median": 0.012597052666999866
+                },
+                "impurity_upper_bound": {
+                  "defined": 3329,
+                  "median": 0.0
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 3329,
+                  "median": 0.0
+                }
+              },
+              "target_bin_distributions": {
+                "completeness": {
+                  "defined": 3329,
+                  "median": 0.012597052666999866
+                },
+                "impurity_upper_bound": {
+                  "defined": 3329,
+                  "median": 0.0
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 3329,
+                  "median": 0.0
+                }
+              },
+              "semantics": "full-reference union completeness; 1-confirmed/all-bin purity includes unresolved DNA and is a contamination upper bound; origin oracle is not uniqueness",
+              "thresholds": "HQ completeness>90%, impurity<5%; else MQ completeness>=50%, impurity<10%; else LQ completeness<50%, impurity<10%; else unresolved/high impurity",
+              "formal_MIMAG_or_RNA_screening": false
+            }
+          },
+          "populations": {
+            "0|target_origin|excluded|native_excluded|clean_marker": {
+              "rows": 3119,
+              "bp": 1085200,
+              "quarantined_bp": 1,
+              "known_shared_query_bp": 0
+            },
+            "0|target_origin|excluded|native_excluded|no_clean_marker": {
+              "rows": 774665,
+              "bp": 225068259,
+              "quarantined_bp": 181,
+              "known_shared_query_bp": 7832
+            },
+            "10000|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 4173,
+              "bp": 660201498,
+              "quarantined_bp": 653,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 6075,
+              "bp": 126956969,
+              "quarantined_bp": 115,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 234,
+              "bp": 4593077,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 502,
+              "bp": 626560,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 20456,
+              "bp": 25032451,
+              "quarantined_bp": 46,
+              "known_shared_query_bp": 0
+            },
+            "1000|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 2452,
+              "bp": 3003775,
+              "quarantined_bp": 2,
+              "known_shared_query_bp": 0
+            },
+            "1000|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 69523,
+              "bp": 83868802,
+              "quarantined_bp": 134,
+              "known_shared_query_bp": 1237
+            },
+            "1500|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 463,
+              "bp": 804471,
+              "quarantined_bp": 1,
+              "known_shared_query_bp": 0
+            },
+            "1500|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 11765,
+              "bp": 20319377,
+              "quarantined_bp": 4,
+              "known_shared_query_bp": 0
+            },
+            "1500|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 1474,
+              "bp": 2553630,
+              "quarantined_bp": 1,
+              "known_shared_query_bp": 0
+            },
+            "1500|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 27095,
+              "bp": 46535436,
+              "quarantined_bp": 94,
+              "known_shared_query_bp": 1876
+            },
+            "2000|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 357,
+              "bp": 802820,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2000|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 7421,
+              "bp": 16568795,
+              "quarantined_bp": 8,
+              "known_shared_query_bp": 0
+            },
+            "2000|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 967,
+              "bp": 2162754,
+              "quarantined_bp": 4,
+              "known_shared_query_bp": 0
+            },
+            "2000|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 13284,
+              "bp": 29525423,
+              "quarantined_bp": 48,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 1739,
+              "bp": 6461471,
+              "quarantined_bp": 2,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 18568,
+              "bp": 65838690,
+              "quarantined_bp": 115,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 1541,
+              "bp": 5055963,
+              "quarantined_bp": 4,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 14085,
+              "bp": 44700683,
+              "quarantined_bp": 67,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 2099,
+              "bp": 15106963,
+              "quarantined_bp": 7,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 10262,
+              "bp": 70669009,
+              "quarantined_bp": 42,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 225,
+              "bp": 1520860,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 1210,
+              "bp": 7740784,
+              "quarantined_bp": 20,
+              "known_shared_query_bp": 0
+            },
+            "500|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 441,
+              "bp": 341152,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "500|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 39747,
+              "bp": 28638650,
+              "quarantined_bp": 9,
+              "known_shared_query_bp": 0
+            },
+            "500|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 4080,
+              "bp": 2997577,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "500|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 248525,
+              "bp": 171200024,
+              "quarantined_bp": 176,
+              "known_shared_query_bp": 1118
+            }
+          }
+        }
+      },
+      "native_information": {
+        "actual_eligible": 508763,
+        "annotation_qualification": {
+          "status": "PASS",
+          "axes": {
+            "rows": 1286547,
+            "bp": 1669981123,
+            "eligible": 508763,
+            "samples": [
+              "oral_sample_6",
+              "oral_sample_7",
+              "oral_sample_8",
+              "oral_sample_13",
+              "oral_sample_14",
+              "oral_sample_15",
+              "oral_sample_16",
+              "oral_sample_17",
+              "oral_sample_18",
+              "oral_sample_19"
+            ]
+          },
+          "query": {
+            "bytes": 321864669,
+            "sha256": "6f4c6826bef7cd37a3ad6319d0ee42f69cf0d2c4d6d5e5b6da548fa23882c439"
+          },
+          "runtime": {
+            "status": "PASS",
+            "source": {
+              "bytes": 3321,
+              "sha256": "840556cd6b43762fac9993f293f44c3459c916d7159876d15c8c3635168f08ed"
+            },
+            "runtime": {
+              "bytes": 111640,
+              "sha256": "36aaa9beaf1a8609f15089e0d79a7eab085d376e099fe829258b9eeb4b926476"
+            },
+            "loader": {
+              "bytes": 2775,
+              "sha256": "fd76fde40af9d0620f2349b9426e1b8b9fac8da3165e67d718c3e3aad9deae50"
+            },
+            "database": {
+              "bytes": 6342,
+              "sha256": "3d6c0ebc174ca16b4971668012f4691ce26c57292235322291017345ee7efd24"
+            },
+            "fully_rehashed_index": true,
+            "reference_scope": "unchanged E038 index",
+            "no_reinstall_recopy_or_acquisition": true
+          },
+          "measured": {
+            "wall_seconds": 387.7884506700002,
+            "sampled_tree_RSS_bytes": 40436080640,
+            "sampled_CPU_seconds": 900.41,
+            "exit": {
+              "bytes": 1428,
+              "sha256": "c8259fdef742956c1d3ce61f6435f8012787e3b22f227100be336e510622afd0"
+            },
+            "raw": {
+              "bytes": 6696494,
+              "sha256": "a61980679e1198989a3566e169c902dcfc0e1470e34d2130d4a54d34134e36f2"
+            },
+            "rows": 131072,
+            "completed_batches": 1,
+            "comparison_seconds": [
+              299
+            ],
+            "native_buffer_growth": []
+          },
+          "estimates": {
+            "full_planned_native_batches": 9,
+            "n_or_bp_scaling": 9.815574645996094,
+            "index_pass_scenario_seconds": 3562.5096652537286,
+            "full_annotation_guard_seconds": 5709.549726609841,
+            "native_buffer_growth_observed": false,
+            "sample_bp": 177728253,
+            "full_bp": 1669981123
+          },
+          "schedule": {
+            "status": "PASS",
+            "estimate_seconds": 44779.63411036573,
+            "available_seconds": 52727.05507874489,
+            "query_annotation_seconds": 7509.549726609841,
+            "view_seconds": 1800,
+            "fit_seconds": 22870.084383755893,
+            "backend_seconds": 10800,
+            "collection_seconds": 1800,
+            "native_update_mean_seconds": 0.2876016647856626,
+            "expected_full_parent_slots": 508763,
+            "original_E009_fit_seconds": 1094.6808292229998,
+            "truth_accessed": false
+          },
+          "length_support": [
+            {
+              "start_bp": 0,
+              "end_bp_exclusive": 500,
+              "n": 79293,
+              "bp": 23067766,
+              "usable": 79278,
+              "usable_bp": 23064214,
+              "states": {
+                "ambiguous_partial": 9211,
+                "classified": 70067,
+                "no_hit": 15
+              }
+            },
+            {
+              "start_bp": 500,
+              "end_bp_exclusive": 1000,
+              "n": 29685,
+              "bp": 20585347,
+              "usable": 29683,
+              "usable_bp": 20583852,
+              "states": {
+                "ambiguous_partial": 2605,
+                "classified": 27078,
+                "no_hit": 2
+              }
+            },
+            {
+              "start_bp": 1000,
+              "end_bp_exclusive": 1500,
+              "n": 9405,
+              "bp": 11383139,
+              "usable": 9405,
+              "usable_bp": 11383139,
+              "states": {
+                "ambiguous_partial": 693,
+                "classified": 8712
+              }
+            },
+            {
+              "start_bp": 1500,
+              "end_bp_exclusive": 2000,
+              "n": 4242,
+              "bp": 7322673,
+              "usable": 4242,
+              "usable_bp": 7322673,
+              "states": {
+                "ambiguous_partial": 326,
+                "classified": 3916
+              }
+            },
+            {
+              "start_bp": 2000,
+              "end_bp_exclusive": 5000,
+              "n": 5990,
+              "bp": 17588736,
+              "usable": 5990,
+              "usable_bp": 17588736,
+              "states": {
+                "ambiguous_partial": 378,
+                "classified": 5612
+              }
+            },
+            {
+              "start_bp": 5000,
+              "end_bp_exclusive": 10000,
+              "n": 1433,
+              "bp": 9833920,
+              "usable": 1433,
+              "usable_bp": 9833920,
+              "states": {
+                "ambiguous_partial": 71,
+                "classified": 1362
+              }
+            },
+            {
+              "start_bp": 10000,
+              "end_bp_exclusive": 100000,
+              "n": 941,
+              "bp": 20624386,
+              "usable": 941,
+              "usable_bp": 20624386,
+              "states": {
+                "ambiguous_partial": 37,
+                "classified": 904
+              }
+            },
+            {
+              "start_bp": 100000,
+              "end_bp_exclusive": 2147483648,
+              "n": 83,
+              "bp": 67322286,
+              "usable": 83,
+              "usable_bp": 67322286,
+              "states": {
+                "ambiguous_partial": 1,
+                "classified": 82
+              }
+            }
+          ],
+          "native_tree_shape": {
+            "bytes": 1515,
+            "sha256": "47c3966c4d267de5186a474ab1b406899f6aeba3d714adb259c7ce1ddeeda1fd"
+          },
+          "truth_accessed": false,
+          "no_community_adapter_fit_yet": true
+        },
+        "annotation_audit": {
+          "states": {
+            "classified": 1155622,
+            "ambiguous_partial": 130727,
+            "no_hit": 198
+          },
+          "usable_parents": 1286349,
+          "exact_raw_parse": true,
+          "original_database": {
+            "bytes": 6342,
+            "sha256": "3d6c0ebc174ca16b4971668012f4691ce26c57292235322291017345ee7efd24"
+          }
+        },
+        "learner": {
+          "anchor_weight": 1.0,
+          "batch_size": 256,
+          "composition_weight": 0.1,
+          "confidence": "uncalibrated_ORF_support_proxy",
+          "epochs": 20,
+          "hidden": 64,
+          "hierarchy_weight": 1.0,
+          "intrinsic": "frozen_E031_online_actual_parent_and_crop_heads",
+          "learning_rate": 0.001,
+          "negative_policy": "no_taxon_must_links_or_cannot_links",
+          "objective": "conditional_sibling_CE_available_views_anchor_and_modality_reconstruction",
+          "parent_depth_weight": 0.05,
+          "residual_cap": 0.25,
+          "seed": 11,
+          "taxonomy": "partial_parent_context_not_crop_measurement",
+          "taxonomy_dropout": 0.25,
+          "taxonomy_width": 16,
+          "teacher_proposals": "unchanged_E031_mode_ancestry",
+          "unknown": "exact_intrinsic_fallback",
+          "version": 1,
+          "view_weight": 0.25,
+          "weight_decay": 0.0001
+        }
+      },
+      "full_assembly": {
+        "bytes": 1757466319,
+        "sha256": "ecf1c24c01f3c9498c79703dfe82fff20422b907954f0b11ef4e87ea342ff65d"
+      },
+      "E009_N_quarantine_percent": null,
+      "oral_truth": "provided-origin oracle, known-shared sensitivity",
+      "baselines_recomputed": false,
+      "primary_rule_changed": false
+    },
+    "semibin-oral": {
+      "unit": "semibin-oral",
+      "arms": {
+        "pre": {
+          "primary": {
+            "origin": {
+              "weighted_R95": 0.11696132362259236,
+              "assembly_conditional_R95": 0.14589334731004874,
+              "provided_reference_bp": 2083072211,
+              "represented_bp": 1669979389,
+              "represented_fraction": 0.8016905895923355,
+              "recovered_bp": 243638883,
+              "targets": 799,
+              "target_T90": 68,
+              "multi_contig_T90": 54,
+              "singleton_T90": 14,
+              "at_least_90pct_represented": 478
+            },
+            "known_shared_mask": {
+              "weighted_R95": 0.11696132362259236,
+              "assembly_conditional_R95": 0.14589440116985858,
+              "provided_reference_bp": 2083072211,
+              "represented_bp": 1669967326,
+              "represented_fraction": 0.8016847986265033,
+              "recovered_bp": 243638883,
+              "targets": 799,
+              "target_T90": 68,
+              "multi_contig_T90": 54,
+              "singleton_T90": 14,
+              "at_least_90pct_represented": 478
+            }
+          },
+          "secondary": {
+            "provided_origin": {
+              "table": {
+                "bytes": 39402,
+                "sha256": "6d00e1329766423b0f215d841e59a8261e54418658073ae48f8d665287c00dc4"
+              },
+              "bin_count": 255,
+              "all_bins": {
+                "threshold_based_HQ": 68,
+                "threshold_based_MQ": 24,
+                "threshold_based_LQ": 24,
+                "high_impurity_or_unresolved": 139
+              },
+              "target_bins": {
+                "threshold_based_HQ": 68,
+                "threshold_based_MQ": 24,
+                "threshold_based_LQ": 24,
+                "high_impurity_or_unresolved": 139
+              },
+              "above_200kb": {
+                "threshold_based_HQ": 68,
+                "threshold_based_MQ": 24,
+                "threshold_based_LQ": 24,
+                "high_impurity_or_unresolved": 139
+              },
+              "all_bin_distributions": {
+                "completeness": {
+                  "defined": 255,
+                  "median": 0.9596875717256584
+                },
+                "impurity_upper_bound": {
+                  "defined": 255,
+                  "median": 0.15823726638508995
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 255,
+                  "median": 0.1582372663850899
+                }
+              },
+              "target_bin_distributions": {
+                "completeness": {
+                  "defined": 255,
+                  "median": 0.9596875717256584
+                },
+                "impurity_upper_bound": {
+                  "defined": 255,
+                  "median": 0.15823726638508995
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 255,
+                  "median": 0.1582372663850899
+                }
+              },
+              "semantics": "full-reference union completeness; 1-confirmed/all-bin purity includes unresolved DNA and is a contamination upper bound; origin oracle is not uniqueness",
+              "thresholds": "HQ completeness>90%, impurity<5%; else MQ completeness>=50%, impurity<10%; else LQ completeness<50%, impurity<10%; else unresolved/high impurity",
+              "formal_MIMAG_or_RNA_screening": false
+            },
+            "known_shared_sensitivity": {
+              "table": {
+                "bytes": 39402,
+                "sha256": "6d00e1329766423b0f215d841e59a8261e54418658073ae48f8d665287c00dc4"
+              },
+              "bin_count": 255,
+              "all_bins": {
+                "threshold_based_HQ": 68,
+                "threshold_based_MQ": 24,
+                "threshold_based_LQ": 24,
+                "high_impurity_or_unresolved": 139
+              },
+              "target_bins": {
+                "threshold_based_HQ": 68,
+                "threshold_based_MQ": 24,
+                "threshold_based_LQ": 24,
+                "high_impurity_or_unresolved": 139
+              },
+              "above_200kb": {
+                "threshold_based_HQ": 68,
+                "threshold_based_MQ": 24,
+                "threshold_based_LQ": 24,
+                "high_impurity_or_unresolved": 139
+              },
+              "all_bin_distributions": {
+                "completeness": {
+                  "defined": 255,
+                  "median": 0.9596875717256584
+                },
+                "impurity_upper_bound": {
+                  "defined": 255,
+                  "median": 0.15823726638508995
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 255,
+                  "median": 0.1582372663850899
+                }
+              },
+              "target_bin_distributions": {
+                "completeness": {
+                  "defined": 255,
+                  "median": 0.9596875717256584
+                },
+                "impurity_upper_bound": {
+                  "defined": 255,
+                  "median": 0.15823726638508995
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 255,
+                  "median": 0.1582372663850899
+                }
+              },
+              "semantics": "full-reference union completeness; 1-confirmed/all-bin purity includes unresolved DNA and is a contamination upper bound; origin oracle is not uniqueness",
+              "thresholds": "HQ completeness>90%, impurity<5%; else MQ completeness>=50%, impurity<10%; else LQ completeness<50%, impurity<10%; else unresolved/high impurity",
+              "formal_MIMAG_or_RNA_screening": false
+            }
+          },
+          "populations": {
+            "0|target_origin|excluded|native_excluded|clean_marker": {
+              "rows": 3119,
+              "bp": 1085200,
+              "quarantined_bp": 1,
+              "known_shared_query_bp": 0
+            },
+            "0|target_origin|excluded|native_excluded|no_clean_marker": {
+              "rows": 774665,
+              "bp": 225068259,
+              "quarantined_bp": 181,
+              "known_shared_query_bp": 7832
+            },
+            "10000|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 4163,
+              "bp": 660064043,
+              "quarantined_bp": 653,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 6251,
+              "bp": 130622404,
+              "quarantined_bp": 115,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 10,
+              "bp": 137455,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 58,
+              "bp": 927642,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|target_origin|excluded|native_excluded|clean_marker": {
+              "rows": 2954,
+              "bp": 3630335,
+              "quarantined_bp": 2,
+              "known_shared_query_bp": 0
+            },
+            "1000|target_origin|excluded|native_excluded|no_clean_marker": {
+              "rows": 89979,
+              "bp": 108901253,
+              "quarantined_bp": 180,
+              "known_shared_query_bp": 1237
+            },
+            "1500|target_origin|excluded|native_excluded|clean_marker": {
+              "rows": 1937,
+              "bp": 3358101,
+              "quarantined_bp": 2,
+              "known_shared_query_bp": 0
+            },
+            "1500|target_origin|excluded|native_excluded|no_clean_marker": {
+              "rows": 38860,
+              "bp": 66854813,
+              "quarantined_bp": 98,
+              "known_shared_query_bp": 1876
+            },
+            "2000|target_origin|excluded|native_excluded|clean_marker": {
+              "rows": 1324,
+              "bp": 2965574,
+              "quarantined_bp": 4,
+              "known_shared_query_bp": 0
+            },
+            "2000|target_origin|excluded|native_excluded|no_clean_marker": {
+              "rows": 20705,
+              "bp": 46094218,
+              "quarantined_bp": 56,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 3181,
+              "bp": 11187032,
+              "quarantined_bp": 6,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 31391,
+              "bp": 106463400,
+              "quarantined_bp": 169,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 99,
+              "bp": 330402,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 1262,
+              "bp": 4075973,
+              "quarantined_bp": 13,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 2301,
+              "bp": 16470687,
+              "quarantined_bp": 7,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 11286,
+              "bp": 77170059,
+              "quarantined_bp": 59,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 23,
+              "bp": 157136,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 186,
+              "bp": 1239734,
+              "quarantined_bp": 3,
+              "known_shared_query_bp": 0
+            },
+            "500|target_origin|excluded|native_excluded|clean_marker": {
+              "rows": 4521,
+              "bp": 3338729,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "500|target_origin|excluded|native_excluded|no_clean_marker": {
+              "rows": 288272,
+              "bp": 199838674,
+              "quarantined_bp": 185,
+              "known_shared_query_bp": 1118
+            }
+          }
+        },
+        "post": {
+          "primary": {
+            "origin": {
+              "weighted_R95": 0.22747033468058683,
+              "assembly_conditional_R95": 0.28373831205410166,
+              "provided_reference_bp": 2083072211,
+              "represented_bp": 1669979389,
+              "represented_fraction": 0.8016905895923355,
+              "recovered_bp": 473837133,
+              "targets": 799,
+              "target_T90": 150,
+              "multi_contig_T90": 119,
+              "singleton_T90": 31,
+              "at_least_90pct_represented": 478
+            },
+            "known_shared_mask": {
+              "weighted_R95": 0.22747033468058683,
+              "assembly_conditional_R95": 0.28374036163627314,
+              "provided_reference_bp": 2083072211,
+              "represented_bp": 1669967326,
+              "represented_fraction": 0.8016847986265033,
+              "recovered_bp": 473837133,
+              "targets": 799,
+              "target_T90": 150,
+              "multi_contig_T90": 119,
+              "singleton_T90": 31,
+              "at_least_90pct_represented": 478
+            }
+          },
+          "secondary": {
+            "provided_origin": {
+              "table": {
+                "bytes": 69887,
+                "sha256": "40248965cc892290a55cb40863699645f591ab718646223b15216d5198758115"
+              },
+              "bin_count": 455,
+              "all_bins": {
+                "threshold_based_HQ": 150,
+                "threshold_based_MQ": 60,
+                "threshold_based_LQ": 29,
+                "high_impurity_or_unresolved": 216
+              },
+              "target_bins": {
+                "threshold_based_HQ": 150,
+                "threshold_based_MQ": 60,
+                "threshold_based_LQ": 29,
+                "high_impurity_or_unresolved": 216
+              },
+              "above_200kb": {
+                "threshold_based_HQ": 150,
+                "threshold_based_MQ": 60,
+                "threshold_based_LQ": 29,
+                "high_impurity_or_unresolved": 216
+              },
+              "all_bin_distributions": {
+                "completeness": {
+                  "defined": 455,
+                  "median": 0.9526322120967771
+                },
+                "impurity_upper_bound": {
+                  "defined": 455,
+                  "median": 0.08195153251782306
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 455,
+                  "median": 0.0819515325178231
+                }
+              },
+              "target_bin_distributions": {
+                "completeness": {
+                  "defined": 455,
+                  "median": 0.9526322120967771
+                },
+                "impurity_upper_bound": {
+                  "defined": 455,
+                  "median": 0.08195153251782306
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 455,
+                  "median": 0.0819515325178231
+                }
+              },
+              "semantics": "full-reference union completeness; 1-confirmed/all-bin purity includes unresolved DNA and is a contamination upper bound; origin oracle is not uniqueness",
+              "thresholds": "HQ completeness>90%, impurity<5%; else MQ completeness>=50%, impurity<10%; else LQ completeness<50%, impurity<10%; else unresolved/high impurity",
+              "formal_MIMAG_or_RNA_screening": false
+            },
+            "known_shared_sensitivity": {
+              "table": {
+                "bytes": 69887,
+                "sha256": "40248965cc892290a55cb40863699645f591ab718646223b15216d5198758115"
+              },
+              "bin_count": 455,
+              "all_bins": {
+                "threshold_based_HQ": 150,
+                "threshold_based_MQ": 60,
+                "threshold_based_LQ": 29,
+                "high_impurity_or_unresolved": 216
+              },
+              "target_bins": {
+                "threshold_based_HQ": 150,
+                "threshold_based_MQ": 60,
+                "threshold_based_LQ": 29,
+                "high_impurity_or_unresolved": 216
+              },
+              "above_200kb": {
+                "threshold_based_HQ": 150,
+                "threshold_based_MQ": 60,
+                "threshold_based_LQ": 29,
+                "high_impurity_or_unresolved": 216
+              },
+              "all_bin_distributions": {
+                "completeness": {
+                  "defined": 455,
+                  "median": 0.9526322120967771
+                },
+                "impurity_upper_bound": {
+                  "defined": 455,
+                  "median": 0.08195153251782306
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 455,
+                  "median": 0.0819515325178231
+                }
+              },
+              "target_bin_distributions": {
+                "completeness": {
+                  "defined": 455,
+                  "median": 0.9526322120967771
+                },
+                "impurity_upper_bound": {
+                  "defined": 455,
+                  "median": 0.08195153251782306
+                },
+                "confirmed_other_origin_fraction": {
+                  "defined": 455,
+                  "median": 0.0819515325178231
+                }
+              },
+              "semantics": "full-reference union completeness; 1-confirmed/all-bin purity includes unresolved DNA and is a contamination upper bound; origin oracle is not uniqueness",
+              "thresholds": "HQ completeness>90%, impurity<5%; else MQ completeness>=50%, impurity<10%; else LQ completeness<50%, impurity<10%; else unresolved/high impurity",
+              "formal_MIMAG_or_RNA_screening": false
+            }
+          },
+          "populations": {
+            "0|target_origin|excluded|native_excluded|clean_marker": {
+              "rows": 3119,
+              "bp": 1085200,
+              "quarantined_bp": 1,
+              "known_shared_query_bp": 0
+            },
+            "0|target_origin|excluded|native_excluded|no_clean_marker": {
+              "rows": 774665,
+              "bp": 225068259,
+              "quarantined_bp": 181,
+              "known_shared_query_bp": 7832
+            },
+            "10000|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 4145,
+              "bp": 659669268,
+              "quarantined_bp": 653,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 6250,
+              "bp": 130608768,
+              "quarantined_bp": 115,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 28,
+              "bp": 532230,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "10000|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 59,
+              "bp": 941278,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "1000|target_origin|excluded|native_excluded|clean_marker": {
+              "rows": 2954,
+              "bp": 3630335,
+              "quarantined_bp": 2,
+              "known_shared_query_bp": 0
+            },
+            "1000|target_origin|excluded|native_excluded|no_clean_marker": {
+              "rows": 89979,
+              "bp": 108901253,
+              "quarantined_bp": 180,
+              "known_shared_query_bp": 1237
+            },
+            "1500|target_origin|excluded|native_excluded|clean_marker": {
+              "rows": 1937,
+              "bp": 3358101,
+              "quarantined_bp": 2,
+              "known_shared_query_bp": 0
+            },
+            "1500|target_origin|excluded|native_excluded|no_clean_marker": {
+              "rows": 38860,
+              "bp": 66854813,
+              "quarantined_bp": 98,
+              "known_shared_query_bp": 1876
+            },
+            "2000|target_origin|excluded|native_excluded|clean_marker": {
+              "rows": 1324,
+              "bp": 2965574,
+              "quarantined_bp": 4,
+              "known_shared_query_bp": 0
+            },
+            "2000|target_origin|excluded|native_excluded|no_clean_marker": {
+              "rows": 20705,
+              "bp": 46094218,
+              "quarantined_bp": 56,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 3114,
+              "bp": 10959906,
+              "quarantined_bp": 6,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 31296,
+              "bp": 106148378,
+              "quarantined_bp": 169,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 166,
+              "bp": 557528,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "2500|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 1357,
+              "bp": 4390995,
+              "quarantined_bp": 13,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_origin|assigned|native_eligible|clean_marker": {
+              "rows": 2274,
+              "bp": 16287673,
+              "quarantined_bp": 7,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_origin|assigned|native_eligible|no_clean_marker": {
+              "rows": 11265,
+              "bp": 77030662,
+              "quarantined_bp": 59,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_origin|unassigned|native_eligible|clean_marker": {
+              "rows": 50,
+              "bp": 340150,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "5000|target_origin|unassigned|native_eligible|no_clean_marker": {
+              "rows": 207,
+              "bp": 1379131,
+              "quarantined_bp": 3,
+              "known_shared_query_bp": 0
+            },
+            "500|target_origin|excluded|native_excluded|clean_marker": {
+              "rows": 4521,
+              "bp": 3338729,
+              "quarantined_bp": 0,
+              "known_shared_query_bp": 0
+            },
+            "500|target_origin|excluded|native_excluded|no_clean_marker": {
+              "rows": 288272,
+              "bp": 199838674,
+              "quarantined_bp": 185,
+              "known_shared_query_bp": 1118
+            }
+          }
+        }
+      },
+      "native_information": {
+        "actual_eligible": 60211,
+        "sample_columns": [
+          "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e040/references-20261121T115403Z-c7fddd6/semibin-oral/bam-00/sort/sorted.bam_cov",
+          "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e040/references-20261121T115403Z-c7fddd6/semibin-oral/bam-01/sort/sorted.bam_cov",
+          "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e040/references-20261121T115403Z-c7fddd6/semibin-oral/bam-02/sort/sorted.bam_cov",
+          "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e040/references-20261121T115403Z-c7fddd6/semibin-oral/bam-03/sort/sorted.bam_cov",
+          "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e040/references-20261121T115403Z-c7fddd6/semibin-oral/bam-04/sort/sorted.bam_cov",
+          "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e040/references-20261121T115403Z-c7fddd6/semibin-oral/bam-05/sort/sorted.bam_cov",
+          "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e040/references-20261121T115403Z-c7fddd6/semibin-oral/bam-06/sort/sorted.bam_cov",
+          "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e040/references-20261121T115403Z-c7fddd6/semibin-oral/bam-07/sort/sorted.bam_cov",
+          "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e040/references-20261121T115403Z-c7fddd6/semibin-oral/bam-08/sort/sorted.bam_cov",
+          "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e040/references-20261121T115403Z-c7fddd6/semibin-oral/bam-09/sort/sorted.bam_cov"
+        ],
+        "actual_min_length": 2500,
+        "paired_split_rows": 64090,
+        "same_pre_post_partition": false,
+        "all_BAM_receipts_and_bin_DNA_crosschecked": true
+      },
+      "full_assembly": {
+        "bytes": 1757466319,
+        "sha256": "ecf1c24c01f3c9498c79703dfe82fff20422b907954f0b11ef4e87ea342ff65d"
+      },
+      "E009_N_quarantine_percent": null,
+      "oral_truth": "provided-origin oracle, known-shared sensitivity",
+      "baselines_recomputed": false,
+      "primary_rule_changed": false
+    }
+  },
+  "artifacts": {
+    "semibin-e009": {
+      "review_path": "artifacts/e040-taxonomy-and-native-reference/review-20261122/semibin-e009/review.json",
+      "review": {
+        "bytes": 36190,
+        "sha256": "04672ca450649742b14d91345fd1fb7c4b6d2cf3f93c610732a64a636d354eca"
+      },
+      "admission": {
+        "bytes": 1461,
+        "sha256": "eb7448014b67e707aae8f3d528f3cbf831bd55828bcec62f63168a9f2ec25e6f"
+      },
+      "local_review_resources": {
+        "wall_seconds": 71.16,
+        "cpu_user_seconds": 38.53,
+        "cpu_system_seconds": 3.56,
+        "peak_RSS_bytes": null,
+        "local_timing_wrapper": "macOS time -l refused kern.clockrate after complete successful review write"
+      }
+    },
+    "oral-taxonomy": {
+      "review_path": "artifacts/e040-taxonomy-and-native-reference/review-20261122/oral-taxonomy/review.json",
+      "review": {
+        "bytes": 29222,
+        "sha256": "f8fc35c1ebc461b1610ba4cea4f5bc0ef1b5e8afc483e1cd07fbf92b918f056f"
+      },
+      "admission": {
+        "bytes": 4236,
+        "sha256": "c2e49df2746311263a1bf6e255602e042000f209d671c0d0d5a307c775ca4b2d"
+      },
+      "local_review_resources": {
+        "exit_code": 0,
+        "stop_reason": null,
+        "wall_seconds": 402.39472587899945,
+        "peak_sampled_process_RSS_bytes": 4506718208,
+        "peak_RSS_bytes": 4510253056,
+        "CPU_user_seconds": 351.457799,
+        "CPU_system_seconds": 27.924331,
+        "free_bytes_minimum": 5310939136,
+        "numerical_threads": 4
+      }
+    },
+    "semibin-oral": {
+      "review_path": "artifacts/e040-taxonomy-and-native-reference/review-20261122/semibin-oral/review.json",
+      "review": {
+        "bytes": 21596,
+        "sha256": "31d9f9876ee4726486a170ca1a7c00cf496d5f3eb20fe271062845f05257cf91"
+      },
+      "admission": {
+        "bytes": 1465,
+        "sha256": "39c90f1db069dea46144c10376ef728611b74cfd0f9dcac0e51a3db57ba2d4c0"
+      },
+      "local_review_resources": {
+        "exit_code": 0,
+        "stop_reason": null,
+        "wall_seconds": 328.87652640499437,
+        "peak_sampled_process_RSS_bytes": 1635397632,
+        "peak_RSS_bytes": 1635954688,
+        "CPU_user_seconds": 303.307375,
+        "CPU_system_seconds": 12.623261,
+        "free_bytes_minimum": 5205065728,
+        "numerical_threads": 4
+      }
+    }
+  },
+  "paired": {
+    "oral": {
+      "origin": {
+        "taxonomy_pre_vs_E032": {
+          "delta_reference_bp": 11602244,
+          "provided_reference_bp": 2083072211,
+          "represented_bp": 1669979389,
+          "delta_R95_pp": 0.5569775228497827,
+          "delta_assembly_conditional_R95_pp": 0.6947537242928212,
+          "gains": 82,
+          "losses": 42,
+          "unchanged": 675,
+          "largest_gains": [
+            {
+              "genome": "OTU_97.45326.0",
+              "bp": 1819089
+            },
+            {
+              "genome": "OTU_97.23850.0",
+              "bp": 1665779
+            },
+            {
+              "genome": "OTU_97.32764.1",
+              "bp": 1052768
+            },
+            {
+              "genome": "OTU_97.35168.0",
+              "bp": 981363
+            },
+            {
+              "genome": "OTU_97.24323.0",
+              "bp": 896930
+            },
+            {
+              "genome": "OTU_97.27484.0",
+              "bp": 642088
+            },
+            {
+              "genome": "OTU_97.6797.0",
+              "bp": 608053
+            },
+            {
+              "genome": "OTU_97.21249.0",
+              "bp": 534472
+            },
+            {
+              "genome": "OTU_97.3008.0",
+              "bp": 486674
+            },
+            {
+              "genome": "OTU_97.42468.0",
+              "bp": 477998
+            }
+          ],
+          "largest_losses": [
+            {
+              "genome": "OTU_97.360.1",
+              "bp": -556386
+            },
+            {
+              "genome": "OTU_97.34522.0",
+              "bp": -381250
+            },
+            {
+              "genome": "OTU_97.18880.0",
+              "bp": -363899
+            },
+            {
+              "genome": "OTU_97.36526.1",
+              "bp": -327615
+            },
+            {
+              "genome": "OTU_97.1533.1",
+              "bp": -300739
+            },
+            {
+              "genome": "OTU_97.44160.0",
+              "bp": -257471
+            },
+            {
+              "genome": "OTU_97.32946.0",
+              "bp": -233324
+            },
+            {
+              "genome": "OTU_97.32701.0",
+              "bp": -219207
+            },
+            {
+              "genome": "OTU_97.43143.0",
+              "bp": -160748
+            },
+            {
+              "genome": "OTU_97.17394.0",
+              "bp": -149507
+            }
+          ],
+          "gained_T90": [
+            "OTU_97.15792.1",
+            "OTU_97.23850.0"
+          ],
+          "lost_T90": [
+            "OTU_97.1270.0",
+            "OTU_97.15358.0",
+            "OTU_97.34522.0"
+          ],
+          "old_multi_T90": 57,
+          "new_multi_T90": 56,
+          "gained_multi_T90": [
+            "OTU_97.15792.1",
+            "OTU_97.23850.0"
+          ],
+          "lost_multi_T90": [
+            "OTU_97.1270.0",
+            "OTU_97.15358.0",
+            "OTU_97.34522.0"
+          ]
+        },
+        "taxonomy_post_vs_E032": {
+          "delta_reference_bp": 18936355,
+          "provided_reference_bp": 2083072211,
+          "represented_bp": 1669979389,
+          "delta_R95_pp": 0.9090589802889939,
+          "delta_assembly_conditional_R95_pp": 1.1339274678916411,
+          "gains": 95,
+          "losses": 30,
+          "unchanged": 674,
+          "largest_gains": [
+            {
+              "genome": "OTU_97.45326.0",
+              "bp": 1842160
+            },
+            {
+              "genome": "OTU_97.23850.0",
+              "bp": 1665779
+            },
+            {
+              "genome": "OTU_97.35168.0",
+              "bp": 1407237
+            },
+            {
+              "genome": "OTU_97.32764.1",
+              "bp": 1052768
+            },
+            {
+              "genome": "OTU_97.24323.0",
+              "bp": 896930
+            },
+            {
+              "genome": "OTU_97.3008.0",
+              "bp": 741530
+            },
+            {
+              "genome": "OTU_97.45181.0",
+              "bp": 715767
+            },
+            {
+              "genome": "OTU_97.27484.0",
+              "bp": 698786
+            },
+            {
+              "genome": "OTU_97.26155.0",
+              "bp": 613505
+            },
+            {
+              "genome": "OTU_97.6797.0",
+              "bp": 610227
+            }
+          ],
+          "largest_losses": [
+            {
+              "genome": "OTU_97.360.1",
+              "bp": -556386
+            },
+            {
+              "genome": "OTU_97.34522.0",
+              "bp": -381250
+            },
+            {
+              "genome": "OTU_97.18880.0",
+              "bp": -363899
+            },
+            {
+              "genome": "OTU_97.44160.0",
+              "bp": -257471
+            },
+            {
+              "genome": "OTU_97.32946.0",
+              "bp": -233324
+            },
+            {
+              "genome": "OTU_97.43143.0",
+              "bp": -160748
+            },
+            {
+              "genome": "OTU_97.16243.0",
+              "bp": -141956
+            },
+            {
+              "genome": "OTU_97.38777.0",
+              "bp": -107129
+            },
+            {
+              "genome": "OTU_97.44957.0",
+              "bp": -96865
+            },
+            {
+              "genome": "OTU_97.15358.0",
+              "bp": -93780
+            }
+          ],
+          "gained_T90": [
+            "OTU_97.15792.1",
+            "OTU_97.23850.0"
+          ],
+          "lost_T90": [
+            "OTU_97.1270.0",
+            "OTU_97.15358.0",
+            "OTU_97.34522.0"
+          ],
+          "old_multi_T90": 57,
+          "new_multi_T90": 56,
+          "gained_multi_T90": [
+            "OTU_97.15792.1",
+            "OTU_97.23850.0"
+          ],
+          "lost_multi_T90": [
+            "OTU_97.1270.0",
+            "OTU_97.15358.0",
+            "OTU_97.34522.0"
+          ]
+        },
+        "taxonomy_post_vs_pre": {
+          "delta_reference_bp": 7334111,
+          "provided_reference_bp": 2083072211,
+          "represented_bp": 1669979389,
+          "delta_R95_pp": 0.35208145743921115,
+          "delta_assembly_conditional_R95_pp": 0.43917374359881994,
+          "gains": 38,
+          "losses": 0,
+          "unchanged": 761,
+          "largest_gains": [
+            {
+              "genome": "OTU_97.45181.0",
+              "bp": 812748
+            },
+            {
+              "genome": "OTU_97.42515.0",
+              "bp": 554478
+            },
+            {
+              "genome": "OTU_97.5735.0",
+              "bp": 540695
+            },
+            {
+              "genome": "OTU_97.1533.1",
+              "bp": 459516
+            },
+            {
+              "genome": "OTU_97.3210.0",
+              "bp": 432575
+            },
+            {
+              "genome": "OTU_97.35168.0",
+              "bp": 425874
+            },
+            {
+              "genome": "OTU_97.36526.1",
+              "bp": 424238
+            },
+            {
+              "genome": "OTU_97.32701.0",
+              "bp": 362186
+            },
+            {
+              "genome": "OTU_97.479.0",
+              "bp": 347857
+            },
+            {
+              "genome": "OTU_97.17387.0",
+              "bp": 274278
+            }
+          ],
+          "largest_losses": [],
+          "gained_T90": [],
+          "lost_T90": [],
+          "old_multi_T90": 56,
+          "new_multi_T90": 56,
+          "gained_multi_T90": [],
+          "lost_multi_T90": []
+        },
+        "native_post_vs_E032": {
+          "delta_reference_bp": -242294867,
+          "provided_reference_bp": 2083072211,
+          "represented_bp": 1669979389,
+          "delta_R95_pp": -11.631611507297862,
+          "delta_assembly_conditional_R95_pp": -14.508853737715203,
+          "gains": 76,
+          "losses": 211,
+          "unchanged": 512,
+          "largest_gains": [
+            {
+              "genome": "OTU_97.31214.0",
+              "bp": 4218885
+            },
+            {
+              "genome": "OTU_97.20031.0",
+              "bp": 3797121
+            },
+            {
+              "genome": "OTU_97.27897.0",
+              "bp": 3721828
+            },
+            {
+              "genome": "OTU_97.29.0",
+              "bp": 3560337
+            },
+            {
+              "genome": "OTU_97.22162.0",
+              "bp": 1796913
+            },
+            {
+              "genome": "OTU_97.38344.1",
+              "bp": 1671127
+            },
+            {
+              "genome": "OTU_97.26895.0",
+              "bp": 1567085
+            },
+            {
+              "genome": "OTU_97.7964.0",
+              "bp": 1546506
+            },
+            {
+              "genome": "OTU_97.18127.0",
+              "bp": 1455418
+            },
+            {
+              "genome": "OTU_97.10732.1",
+              "bp": 1438738
+            }
+          ],
+          "largest_losses": [
+            {
+              "genome": "OTU_97.27900.0",
+              "bp": -4159480
+            },
+            {
+              "genome": "OTU_97.38908.1",
+              "bp": -4142145
+            },
+            {
+              "genome": "OTU_97.19857.0",
+              "bp": -4110516
+            },
+            {
+              "genome": "OTU_97.37901.0",
+              "bp": -4055051
+            },
+            {
+              "genome": "OTU_97.24659.0",
+              "bp": -4008848
+            },
+            {
+              "genome": "OTU_97.35552.0",
+              "bp": -4008730
+            },
+            {
+              "genome": "OTU_97.40084.0",
+              "bp": -3633326
+            },
+            {
+              "genome": "OTU_97.6437.0",
+              "bp": -3544638
+            },
+            {
+              "genome": "OTU_97.33307.0",
+              "bp": -3497452
+            },
+            {
+              "genome": "OTU_97.4320.0",
+              "bp": -3305080
+            }
+          ],
+          "gained_T90": [
+            "OTU_97.10732.1",
+            "OTU_97.13391.0",
+            "OTU_97.13996.0",
+            "OTU_97.15792.1",
+            "OTU_97.18437.0",
+            "OTU_97.20031.0",
+            "OTU_97.22162.0",
+            "OTU_97.23341.0",
+            "OTU_97.27573.0",
+            "OTU_97.27897.0",
+            "OTU_97.28774.0",
+            "OTU_97.29.0",
+            "OTU_97.29395.1",
+            "OTU_97.30394.0",
+            "OTU_97.31214.0",
+            "OTU_97.31969.0",
+            "OTU_97.34560.0",
+            "OTU_97.35840.0",
+            "OTU_97.360.1",
+            "OTU_97.38269.0",
+            "OTU_97.38344.1",
+            "OTU_97.3838.0",
+            "OTU_97.39522.0",
+            "OTU_97.39679.0",
+            "OTU_97.40838.0",
+            "OTU_97.42462.0",
+            "OTU_97.42490.0",
+            "OTU_97.44160.0",
+            "OTU_97.44204.0",
+            "OTU_97.44267.1",
+            "OTU_97.45303.0",
+            "OTU_97.7964.0"
+          ],
+          "lost_T90": [
+            "OTU_97.10732.0",
+            "OTU_97.13253.0",
+            "OTU_97.13959.0",
+            "OTU_97.142.0",
+            "OTU_97.14837.0",
+            "OTU_97.15358.0",
+            "OTU_97.16209.0",
+            "OTU_97.16301.0",
+            "OTU_97.16860.0",
+            "OTU_97.17325.0",
+            "OTU_97.17726.0",
+            "OTU_97.1886.0",
+            "OTU_97.19857.0",
+            "OTU_97.20226.0",
+            "OTU_97.20733.0",
+            "OTU_97.21322.0",
+            "OTU_97.22593.0",
+            "OTU_97.23667.0",
+            "OTU_97.24314.0",
+            "OTU_97.25442.0",
+            "OTU_97.2653.0",
+            "OTU_97.27900.0",
+            "OTU_97.281.0",
+            "OTU_97.28342.0",
+            "OTU_97.28595.0",
+            "OTU_97.28688.0",
+            "OTU_97.2889.1",
+            "OTU_97.29264.1",
+            "OTU_97.29545.0",
+            "OTU_97.29547.1",
+            "OTU_97.30399.0",
+            "OTU_97.3084.0",
+            "OTU_97.3142.0",
+            "OTU_97.32705.0",
+            "OTU_97.329.0",
+            "OTU_97.329.1",
+            "OTU_97.33033.0",
+            "OTU_97.33907.0",
+            "OTU_97.34194.0",
+            "OTU_97.34522.0",
+            "OTU_97.34527.0",
+            "OTU_97.34565.0",
+            "OTU_97.34747.0",
+            "OTU_97.34782.1",
+            "OTU_97.34836.0",
+            "OTU_97.34944.0",
+            "OTU_97.35311.1",
+            "OTU_97.35846.0",
+            "OTU_97.37245.0",
+            "OTU_97.37402.0",
+            "OTU_97.37560.0",
+            "OTU_97.37772.0",
+            "OTU_97.37887.0",
+            "OTU_97.38092.0",
+            "OTU_97.38106.0",
+            "OTU_97.38908.1",
+            "OTU_97.39112.0",
+            "OTU_97.39153.0",
+            "OTU_97.39153.1",
+            "OTU_97.39273.0",
+            "OTU_97.40059.0",
+            "OTU_97.40548.0",
+            "OTU_97.40587.1",
+            "OTU_97.41189.0",
+            "OTU_97.41395.0",
+            "OTU_97.41395.1",
+            "OTU_97.42200.0",
+            "OTU_97.42206.0",
+            "OTU_97.42543.1",
+            "OTU_97.42865.0",
+            "OTU_97.42878.0",
+            "OTU_97.42987.0",
+            "OTU_97.43450.0",
+            "OTU_97.43848.0",
+            "OTU_97.44129.0",
+            "OTU_97.44228.0",
+            "OTU_97.44265.1",
+            "OTU_97.44294.0",
+            "OTU_97.44484.0",
+            "OTU_97.44550.0",
+            "OTU_97.44565.0",
+            "OTU_97.44769.0",
+            "OTU_97.44935.0",
+            "OTU_97.44957.1",
+            "OTU_97.44958.0",
+            "OTU_97.45057.0",
+            "OTU_97.45058.0",
+            "OTU_97.45322.0",
+            "OTU_97.45324.0",
+            "OTU_97.45366.0",
+            "OTU_97.4925.0",
+            "OTU_97.4925.1",
+            "OTU_97.5301.0",
+            "OTU_97.57.0",
+            "OTU_97.5757.1",
+            "OTU_97.6073.0",
+            "OTU_97.7158.0",
+            "OTU_97.9305.0",
+            "OTU_97.940.0",
+            "OTU_97.9740.0",
+            "OTU_97.9740.1"
+          ],
+          "old_multi_T90": 57,
+          "new_multi_T90": 119,
+          "gained_multi_T90": [
+            "OTU_97.10732.1",
+            "OTU_97.1148.0",
+            "OTU_97.13391.0",
+            "OTU_97.13658.0",
+            "OTU_97.13996.0",
+            "OTU_97.15792.1",
+            "OTU_97.1704.0",
+            "OTU_97.18437.0",
+            "OTU_97.1906.0",
+            "OTU_97.20031.0",
+            "OTU_97.20271.0",
+            "OTU_97.20752.0",
+            "OTU_97.2213.0",
+            "OTU_97.22162.0",
+            "OTU_97.23.1",
+            "OTU_97.23341.0",
+            "OTU_97.23667.1",
+            "OTU_97.23748.0",
+            "OTU_97.25254.0",
+            "OTU_97.26542.0",
+            "OTU_97.2727.0",
+            "OTU_97.27573.0",
+            "OTU_97.27797.0",
+            "OTU_97.27897.0",
+            "OTU_97.28774.0",
+            "OTU_97.29.0",
+            "OTU_97.29395.1",
+            "OTU_97.30394.0",
+            "OTU_97.30560.0",
+            "OTU_97.31214.0",
+            "OTU_97.31370.0",
+            "OTU_97.31969.0",
+            "OTU_97.33727.0",
+            "OTU_97.34560.0",
+            "OTU_97.34865.0",
+            "OTU_97.35088.0",
+            "OTU_97.35840.0",
+            "OTU_97.35864.0",
+            "OTU_97.360.1",
+            "OTU_97.36305.0",
+            "OTU_97.36412.0",
+            "OTU_97.36692.0",
+            "OTU_97.37776.0",
+            "OTU_97.38269.0",
+            "OTU_97.38344.0",
+            "OTU_97.38344.1",
+            "OTU_97.3838.0",
+            "OTU_97.39365.0",
+            "OTU_97.39365.1",
+            "OTU_97.39522.0",
+            "OTU_97.39679.0",
+            "OTU_97.39998.0",
+            "OTU_97.40838.0",
+            "OTU_97.41224.0",
+            "OTU_97.41969.0",
+            "OTU_97.42422.0",
+            "OTU_97.42462.0",
+            "OTU_97.42490.0",
+            "OTU_97.429.0",
+            "OTU_97.42948.0",
+            "OTU_97.43676.0",
+            "OTU_97.44036.0",
+            "OTU_97.44160.0",
+            "OTU_97.44204.0",
+            "OTU_97.44265.0",
+            "OTU_97.44267.1",
+            "OTU_97.45053.0",
+            "OTU_97.45303.0",
+            "OTU_97.45365.0",
+            "OTU_97.5254.0",
+            "OTU_97.56.0",
+            "OTU_97.5805.0",
+            "OTU_97.741.0",
+            "OTU_97.7964.0",
+            "OTU_97.837.0",
+            "OTU_97.9670.0",
+            "OTU_97.9672.0",
+            "OTU_97.971.0"
+          ],
+          "lost_multi_T90": [
+            "OTU_97.10732.0",
+            "OTU_97.13959.0",
+            "OTU_97.142.0",
+            "OTU_97.15358.0",
+            "OTU_97.28688.0",
+            "OTU_97.30399.0",
+            "OTU_97.33033.0",
+            "OTU_97.34522.0",
+            "OTU_97.37772.0",
+            "OTU_97.42206.0",
+            "OTU_97.42865.0",
+            "OTU_97.45057.0",
+            "OTU_97.45366.0",
+            "OTU_97.5757.1",
+            "OTU_97.9305.0",
+            "OTU_97.940.0"
+          ]
+        },
+        "native_post_vs_pre": {
+          "delta_reference_bp": 230198250,
+          "provided_reference_bp": 2083072211,
+          "represented_bp": 1669979389,
+          "delta_R95_pp": 11.050901105799447,
+          "delta_assembly_conditional_R95_pp": 13.78449647440529,
+          "gains": 97,
+          "losses": 0,
+          "unchanged": 702,
+          "largest_gains": [
+            {
+              "genome": "OTU_97.31214.0",
+              "bp": 7702767
+            },
+            {
+              "genome": "OTU_97.38169.0",
+              "bp": 7183589
+            },
+            {
+              "genome": "OTU_97.29.0",
+              "bp": 7008740
+            },
+            {
+              "genome": "OTU_97.20031.0",
+              "bp": 6815179
+            },
+            {
+              "genome": "OTU_97.12103.0",
+              "bp": 5503671
+            },
+            {
+              "genome": "OTU_97.26542.0",
+              "bp": 4286177
+            },
+            {
+              "genome": "OTU_97.43518.0",
+              "bp": 4175870
+            },
+            {
+              "genome": "OTU_97.34865.0",
+              "bp": 4059847
+            },
+            {
+              "genome": "OTU_97.5441.1",
+              "bp": 3855183
+            },
+            {
+              "genome": "OTU_97.15438.0",
+              "bp": 3752829
+            }
+          ],
+          "largest_losses": [],
+          "gained_T90": [
+            "OTU_97.1148.0",
+            "OTU_97.12103.0",
+            "OTU_97.1270.0",
+            "OTU_97.13391.0",
+            "OTU_97.13391.1",
+            "OTU_97.13658.0",
+            "OTU_97.13996.0",
+            "OTU_97.15438.0",
+            "OTU_97.18437.0",
+            "OTU_97.18522.0",
+            "OTU_97.1906.0",
+            "OTU_97.20031.0",
+            "OTU_97.20271.0",
+            "OTU_97.20364.0",
+            "OTU_97.20752.0",
+            "OTU_97.2213.0",
+            "OTU_97.23363.0",
+            "OTU_97.23667.1",
+            "OTU_97.237.0",
+            "OTU_97.23748.0",
+            "OTU_97.25254.0",
+            "OTU_97.26542.0",
+            "OTU_97.26568.1",
+            "OTU_97.2727.0",
+            "OTU_97.27797.0",
+            "OTU_97.27895.0",
+            "OTU_97.28774.0",
+            "OTU_97.29.0",
+            "OTU_97.29395.1",
+            "OTU_97.30394.0",
+            "OTU_97.30560.0",
+            "OTU_97.31214.0",
+            "OTU_97.33727.0",
+            "OTU_97.34560.0",
+            "OTU_97.34726.0",
+            "OTU_97.34865.0",
+            "OTU_97.35088.0",
+            "OTU_97.35197.0",
+            "OTU_97.35376.0",
+            "OTU_97.35864.0",
+            "OTU_97.360.1",
+            "OTU_97.36305.0",
+            "OTU_97.36692.0",
+            "OTU_97.37108.0",
+            "OTU_97.37109.0",
+            "OTU_97.37776.0",
+            "OTU_97.38169.0",
+            "OTU_97.38344.0",
+            "OTU_97.38344.1",
+            "OTU_97.3838.0",
+            "OTU_97.38628.0",
+            "OTU_97.39365.1",
+            "OTU_97.39522.0",
+            "OTU_97.39998.0",
+            "OTU_97.40667.0",
+            "OTU_97.4075.0",
+            "OTU_97.41224.0",
+            "OTU_97.41969.0",
+            "OTU_97.42261.0",
+            "OTU_97.42422.0",
+            "OTU_97.42502.0",
+            "OTU_97.42948.0",
+            "OTU_97.42989.0",
+            "OTU_97.43518.0",
+            "OTU_97.43673.1",
+            "OTU_97.43676.0",
+            "OTU_97.44036.0",
+            "OTU_97.44061.0",
+            "OTU_97.44160.0",
+            "OTU_97.44204.0",
+            "OTU_97.44265.0",
+            "OTU_97.44957.0",
+            "OTU_97.45053.0",
+            "OTU_97.45303.0",
+            "OTU_97.45365.0",
+            "OTU_97.5441.1",
+            "OTU_97.56.0",
+            "OTU_97.5805.0",
+            "OTU_97.837.0",
+            "OTU_97.9670.0",
+            "OTU_97.9672.0",
+            "OTU_97.971.0"
+          ],
+          "lost_T90": [],
+          "old_multi_T90": 54,
+          "new_multi_T90": 119,
+          "gained_multi_T90": [
+            "OTU_97.1148.0",
+            "OTU_97.1270.0",
+            "OTU_97.13391.0",
+            "OTU_97.13658.0",
+            "OTU_97.13996.0",
+            "OTU_97.18437.0",
+            "OTU_97.18522.0",
+            "OTU_97.1906.0",
+            "OTU_97.20031.0",
+            "OTU_97.20271.0",
+            "OTU_97.20752.0",
+            "OTU_97.2213.0",
+            "OTU_97.23363.0",
+            "OTU_97.23667.1",
+            "OTU_97.23748.0",
+            "OTU_97.25254.0",
+            "OTU_97.26542.0",
+            "OTU_97.2727.0",
+            "OTU_97.27797.0",
+            "OTU_97.28774.0",
+            "OTU_97.29.0",
+            "OTU_97.29395.1",
+            "OTU_97.30394.0",
+            "OTU_97.30560.0",
+            "OTU_97.31214.0",
+            "OTU_97.33727.0",
+            "OTU_97.34560.0",
+            "OTU_97.34865.0",
+            "OTU_97.35088.0",
+            "OTU_97.35864.0",
+            "OTU_97.360.1",
+            "OTU_97.36305.0",
+            "OTU_97.36692.0",
+            "OTU_97.37108.0",
+            "OTU_97.37776.0",
+            "OTU_97.38169.0",
+            "OTU_97.38344.0",
+            "OTU_97.38344.1",
+            "OTU_97.3838.0",
+            "OTU_97.39365.1",
+            "OTU_97.39522.0",
+            "OTU_97.39998.0",
+            "OTU_97.41224.0",
+            "OTU_97.41969.0",
+            "OTU_97.42261.0",
+            "OTU_97.42422.0",
+            "OTU_97.42948.0",
+            "OTU_97.43518.0",
+            "OTU_97.43676.0",
+            "OTU_97.44036.0",
+            "OTU_97.44061.0",
+            "OTU_97.44160.0",
+            "OTU_97.44204.0",
+            "OTU_97.44265.0",
+            "OTU_97.44957.0",
+            "OTU_97.45053.0",
+            "OTU_97.45303.0",
+            "OTU_97.45365.0",
+            "OTU_97.5441.1",
+            "OTU_97.56.0",
+            "OTU_97.5805.0",
+            "OTU_97.837.0",
+            "OTU_97.9670.0",
+            "OTU_97.9672.0",
+            "OTU_97.971.0"
+          ],
+          "lost_multi_T90": []
+        }
+      },
+      "known_shared_mask": {
+        "taxonomy_pre_vs_E032": {
+          "delta_reference_bp": 11602244,
+          "provided_reference_bp": 2083072211,
+          "represented_bp": 1669967326,
+          "delta_R95_pp": 0.5569775228497827,
+          "delta_assembly_conditional_R95_pp": 0.694758742842613,
+          "gains": 82,
+          "losses": 42,
+          "unchanged": 675,
+          "largest_gains": [
+            {
+              "genome": "OTU_97.45326.0",
+              "bp": 1819089
+            },
+            {
+              "genome": "OTU_97.23850.0",
+              "bp": 1665779
+            },
+            {
+              "genome": "OTU_97.32764.1",
+              "bp": 1052768
+            },
+            {
+              "genome": "OTU_97.35168.0",
+              "bp": 981363
+            },
+            {
+              "genome": "OTU_97.24323.0",
+              "bp": 896930
+            },
+            {
+              "genome": "OTU_97.27484.0",
+              "bp": 642088
+            },
+            {
+              "genome": "OTU_97.6797.0",
+              "bp": 608053
+            },
+            {
+              "genome": "OTU_97.21249.0",
+              "bp": 534472
+            },
+            {
+              "genome": "OTU_97.3008.0",
+              "bp": 486674
+            },
+            {
+              "genome": "OTU_97.42468.0",
+              "bp": 477998
+            }
+          ],
+          "largest_losses": [
+            {
+              "genome": "OTU_97.360.1",
+              "bp": -556386
+            },
+            {
+              "genome": "OTU_97.34522.0",
+              "bp": -381250
+            },
+            {
+              "genome": "OTU_97.18880.0",
+              "bp": -363899
+            },
+            {
+              "genome": "OTU_97.36526.1",
+              "bp": -327615
+            },
+            {
+              "genome": "OTU_97.1533.1",
+              "bp": -300739
+            },
+            {
+              "genome": "OTU_97.44160.0",
+              "bp": -257471
+            },
+            {
+              "genome": "OTU_97.32946.0",
+              "bp": -233324
+            },
+            {
+              "genome": "OTU_97.32701.0",
+              "bp": -219207
+            },
+            {
+              "genome": "OTU_97.43143.0",
+              "bp": -160748
+            },
+            {
+              "genome": "OTU_97.17394.0",
+              "bp": -149507
+            }
+          ],
+          "gained_T90": [
+            "OTU_97.15792.1",
+            "OTU_97.23850.0"
+          ],
+          "lost_T90": [
+            "OTU_97.1270.0",
+            "OTU_97.15358.0",
+            "OTU_97.34522.0"
+          ],
+          "old_multi_T90": 57,
+          "new_multi_T90": 56,
+          "gained_multi_T90": [
+            "OTU_97.15792.1",
+            "OTU_97.23850.0"
+          ],
+          "lost_multi_T90": [
+            "OTU_97.1270.0",
+            "OTU_97.15358.0",
+            "OTU_97.34522.0"
+          ]
+        },
+        "taxonomy_post_vs_E032": {
+          "delta_reference_bp": 18936355,
+          "provided_reference_bp": 2083072211,
+          "represented_bp": 1669967326,
+          "delta_R95_pp": 0.9090589802889939,
+          "delta_assembly_conditional_R95_pp": 1.1339356588106084,
+          "gains": 95,
+          "losses": 30,
+          "unchanged": 674,
+          "largest_gains": [
+            {
+              "genome": "OTU_97.45326.0",
+              "bp": 1842160
+            },
+            {
+              "genome": "OTU_97.23850.0",
+              "bp": 1665779
+            },
+            {
+              "genome": "OTU_97.35168.0",
+              "bp": 1407237
+            },
+            {
+              "genome": "OTU_97.32764.1",
+              "bp": 1052768
+            },
+            {
+              "genome": "OTU_97.24323.0",
+              "bp": 896930
+            },
+            {
+              "genome": "OTU_97.3008.0",
+              "bp": 741530
+            },
+            {
+              "genome": "OTU_97.45181.0",
+              "bp": 715767
+            },
+            {
+              "genome": "OTU_97.27484.0",
+              "bp": 698786
+            },
+            {
+              "genome": "OTU_97.26155.0",
+              "bp": 613505
+            },
+            {
+              "genome": "OTU_97.6797.0",
+              "bp": 610227
+            }
+          ],
+          "largest_losses": [
+            {
+              "genome": "OTU_97.360.1",
+              "bp": -556386
+            },
+            {
+              "genome": "OTU_97.34522.0",
+              "bp": -381250
+            },
+            {
+              "genome": "OTU_97.18880.0",
+              "bp": -363899
+            },
+            {
+              "genome": "OTU_97.44160.0",
+              "bp": -257471
+            },
+            {
+              "genome": "OTU_97.32946.0",
+              "bp": -233324
+            },
+            {
+              "genome": "OTU_97.43143.0",
+              "bp": -160748
+            },
+            {
+              "genome": "OTU_97.16243.0",
+              "bp": -141956
+            },
+            {
+              "genome": "OTU_97.38777.0",
+              "bp": -107129
+            },
+            {
+              "genome": "OTU_97.44957.0",
+              "bp": -96865
+            },
+            {
+              "genome": "OTU_97.15358.0",
+              "bp": -93780
+            }
+          ],
+          "gained_T90": [
+            "OTU_97.15792.1",
+            "OTU_97.23850.0"
+          ],
+          "lost_T90": [
+            "OTU_97.1270.0",
+            "OTU_97.15358.0",
+            "OTU_97.34522.0"
+          ],
+          "old_multi_T90": 57,
+          "new_multi_T90": 56,
+          "gained_multi_T90": [
+            "OTU_97.15792.1",
+            "OTU_97.23850.0"
+          ],
+          "lost_multi_T90": [
+            "OTU_97.1270.0",
+            "OTU_97.15358.0",
+            "OTU_97.34522.0"
+          ]
+        },
+        "taxonomy_post_vs_pre": {
+          "delta_reference_bp": 7334111,
+          "provided_reference_bp": 2083072211,
+          "represented_bp": 1669967326,
+          "delta_R95_pp": 0.35208145743921115,
+          "delta_assembly_conditional_R95_pp": 0.4391769159679954,
+          "gains": 38,
+          "losses": 0,
+          "unchanged": 761,
+          "largest_gains": [
+            {
+              "genome": "OTU_97.45181.0",
+              "bp": 812748
+            },
+            {
+              "genome": "OTU_97.42515.0",
+              "bp": 554478
+            },
+            {
+              "genome": "OTU_97.5735.0",
+              "bp": 540695
+            },
+            {
+              "genome": "OTU_97.1533.1",
+              "bp": 459516
+            },
+            {
+              "genome": "OTU_97.3210.0",
+              "bp": 432575
+            },
+            {
+              "genome": "OTU_97.35168.0",
+              "bp": 425874
+            },
+            {
+              "genome": "OTU_97.36526.1",
+              "bp": 424238
+            },
+            {
+              "genome": "OTU_97.32701.0",
+              "bp": 362186
+            },
+            {
+              "genome": "OTU_97.479.0",
+              "bp": 347857
+            },
+            {
+              "genome": "OTU_97.17387.0",
+              "bp": 274278
+            }
+          ],
+          "largest_losses": [],
+          "gained_T90": [],
+          "lost_T90": [],
+          "old_multi_T90": 56,
+          "new_multi_T90": 56,
+          "gained_multi_T90": [],
+          "lost_multi_T90": []
+        },
+        "native_post_vs_E032": {
+          "delta_reference_bp": -242294867,
+          "provided_reference_bp": 2083072211,
+          "represented_bp": 1669967326,
+          "delta_R95_pp": -11.631611507297862,
+          "delta_assembly_conditional_R95_pp": -14.508958542342164,
+          "gains": 76,
+          "losses": 211,
+          "unchanged": 512,
+          "largest_gains": [
+            {
+              "genome": "OTU_97.31214.0",
+              "bp": 4218885
+            },
+            {
+              "genome": "OTU_97.20031.0",
+              "bp": 3797121
+            },
+            {
+              "genome": "OTU_97.27897.0",
+              "bp": 3721828
+            },
+            {
+              "genome": "OTU_97.29.0",
+              "bp": 3560337
+            },
+            {
+              "genome": "OTU_97.22162.0",
+              "bp": 1796913
+            },
+            {
+              "genome": "OTU_97.38344.1",
+              "bp": 1671127
+            },
+            {
+              "genome": "OTU_97.26895.0",
+              "bp": 1567085
+            },
+            {
+              "genome": "OTU_97.7964.0",
+              "bp": 1546506
+            },
+            {
+              "genome": "OTU_97.18127.0",
+              "bp": 1455418
+            },
+            {
+              "genome": "OTU_97.10732.1",
+              "bp": 1438738
+            }
+          ],
+          "largest_losses": [
+            {
+              "genome": "OTU_97.27900.0",
+              "bp": -4159480
+            },
+            {
+              "genome": "OTU_97.38908.1",
+              "bp": -4142145
+            },
+            {
+              "genome": "OTU_97.19857.0",
+              "bp": -4110516
+            },
+            {
+              "genome": "OTU_97.37901.0",
+              "bp": -4055051
+            },
+            {
+              "genome": "OTU_97.24659.0",
+              "bp": -4008848
+            },
+            {
+              "genome": "OTU_97.35552.0",
+              "bp": -4008730
+            },
+            {
+              "genome": "OTU_97.40084.0",
+              "bp": -3633326
+            },
+            {
+              "genome": "OTU_97.6437.0",
+              "bp": -3544638
+            },
+            {
+              "genome": "OTU_97.33307.0",
+              "bp": -3497452
+            },
+            {
+              "genome": "OTU_97.4320.0",
+              "bp": -3305080
+            }
+          ],
+          "gained_T90": [
+            "OTU_97.10732.1",
+            "OTU_97.13391.0",
+            "OTU_97.13996.0",
+            "OTU_97.15792.1",
+            "OTU_97.18437.0",
+            "OTU_97.20031.0",
+            "OTU_97.22162.0",
+            "OTU_97.23341.0",
+            "OTU_97.27573.0",
+            "OTU_97.27897.0",
+            "OTU_97.28774.0",
+            "OTU_97.29.0",
+            "OTU_97.29395.1",
+            "OTU_97.30394.0",
+            "OTU_97.31214.0",
+            "OTU_97.31969.0",
+            "OTU_97.34560.0",
+            "OTU_97.35840.0",
+            "OTU_97.360.1",
+            "OTU_97.38269.0",
+            "OTU_97.38344.1",
+            "OTU_97.3838.0",
+            "OTU_97.39522.0",
+            "OTU_97.39679.0",
+            "OTU_97.40838.0",
+            "OTU_97.42462.0",
+            "OTU_97.42490.0",
+            "OTU_97.44160.0",
+            "OTU_97.44204.0",
+            "OTU_97.44267.1",
+            "OTU_97.45303.0",
+            "OTU_97.7964.0"
+          ],
+          "lost_T90": [
+            "OTU_97.10732.0",
+            "OTU_97.13253.0",
+            "OTU_97.13959.0",
+            "OTU_97.142.0",
+            "OTU_97.14837.0",
+            "OTU_97.15358.0",
+            "OTU_97.16209.0",
+            "OTU_97.16301.0",
+            "OTU_97.16860.0",
+            "OTU_97.17325.0",
+            "OTU_97.17726.0",
+            "OTU_97.1886.0",
+            "OTU_97.19857.0",
+            "OTU_97.20226.0",
+            "OTU_97.20733.0",
+            "OTU_97.21322.0",
+            "OTU_97.22593.0",
+            "OTU_97.23667.0",
+            "OTU_97.24314.0",
+            "OTU_97.25442.0",
+            "OTU_97.2653.0",
+            "OTU_97.27900.0",
+            "OTU_97.281.0",
+            "OTU_97.28342.0",
+            "OTU_97.28595.0",
+            "OTU_97.28688.0",
+            "OTU_97.2889.1",
+            "OTU_97.29264.1",
+            "OTU_97.29545.0",
+            "OTU_97.29547.1",
+            "OTU_97.30399.0",
+            "OTU_97.3084.0",
+            "OTU_97.3142.0",
+            "OTU_97.32705.0",
+            "OTU_97.329.0",
+            "OTU_97.329.1",
+            "OTU_97.33033.0",
+            "OTU_97.33907.0",
+            "OTU_97.34194.0",
+            "OTU_97.34522.0",
+            "OTU_97.34527.0",
+            "OTU_97.34565.0",
+            "OTU_97.34747.0",
+            "OTU_97.34782.1",
+            "OTU_97.34836.0",
+            "OTU_97.34944.0",
+            "OTU_97.35311.1",
+            "OTU_97.35846.0",
+            "OTU_97.37245.0",
+            "OTU_97.37402.0",
+            "OTU_97.37560.0",
+            "OTU_97.37772.0",
+            "OTU_97.37887.0",
+            "OTU_97.38092.0",
+            "OTU_97.38106.0",
+            "OTU_97.38908.1",
+            "OTU_97.39112.0",
+            "OTU_97.39153.0",
+            "OTU_97.39153.1",
+            "OTU_97.39273.0",
+            "OTU_97.40059.0",
+            "OTU_97.40548.0",
+            "OTU_97.40587.1",
+            "OTU_97.41189.0",
+            "OTU_97.41395.0",
+            "OTU_97.41395.1",
+            "OTU_97.42200.0",
+            "OTU_97.42206.0",
+            "OTU_97.42543.1",
+            "OTU_97.42865.0",
+            "OTU_97.42878.0",
+            "OTU_97.42987.0",
+            "OTU_97.43450.0",
+            "OTU_97.43848.0",
+            "OTU_97.44129.0",
+            "OTU_97.44228.0",
+            "OTU_97.44265.1",
+            "OTU_97.44294.0",
+            "OTU_97.44484.0",
+            "OTU_97.44550.0",
+            "OTU_97.44565.0",
+            "OTU_97.44769.0",
+            "OTU_97.44935.0",
+            "OTU_97.44957.1",
+            "OTU_97.44958.0",
+            "OTU_97.45057.0",
+            "OTU_97.45058.0",
+            "OTU_97.45322.0",
+            "OTU_97.45324.0",
+            "OTU_97.45366.0",
+            "OTU_97.4925.0",
+            "OTU_97.4925.1",
+            "OTU_97.5301.0",
+            "OTU_97.57.0",
+            "OTU_97.5757.1",
+            "OTU_97.6073.0",
+            "OTU_97.7158.0",
+            "OTU_97.9305.0",
+            "OTU_97.940.0",
+            "OTU_97.9740.0",
+            "OTU_97.9740.1"
+          ],
+          "old_multi_T90": 57,
+          "new_multi_T90": 119,
+          "gained_multi_T90": [
+            "OTU_97.10732.1",
+            "OTU_97.1148.0",
+            "OTU_97.13391.0",
+            "OTU_97.13658.0",
+            "OTU_97.13996.0",
+            "OTU_97.15792.1",
+            "OTU_97.1704.0",
+            "OTU_97.18437.0",
+            "OTU_97.1906.0",
+            "OTU_97.20031.0",
+            "OTU_97.20271.0",
+            "OTU_97.20752.0",
+            "OTU_97.2213.0",
+            "OTU_97.22162.0",
+            "OTU_97.23.1",
+            "OTU_97.23341.0",
+            "OTU_97.23667.1",
+            "OTU_97.23748.0",
+            "OTU_97.25254.0",
+            "OTU_97.26542.0",
+            "OTU_97.2727.0",
+            "OTU_97.27573.0",
+            "OTU_97.27797.0",
+            "OTU_97.27897.0",
+            "OTU_97.28774.0",
+            "OTU_97.29.0",
+            "OTU_97.29395.1",
+            "OTU_97.30394.0",
+            "OTU_97.30560.0",
+            "OTU_97.31214.0",
+            "OTU_97.31370.0",
+            "OTU_97.31969.0",
+            "OTU_97.33727.0",
+            "OTU_97.34560.0",
+            "OTU_97.34865.0",
+            "OTU_97.35088.0",
+            "OTU_97.35840.0",
+            "OTU_97.35864.0",
+            "OTU_97.360.1",
+            "OTU_97.36305.0",
+            "OTU_97.36412.0",
+            "OTU_97.36692.0",
+            "OTU_97.37776.0",
+            "OTU_97.38269.0",
+            "OTU_97.38344.0",
+            "OTU_97.38344.1",
+            "OTU_97.3838.0",
+            "OTU_97.39365.0",
+            "OTU_97.39365.1",
+            "OTU_97.39522.0",
+            "OTU_97.39679.0",
+            "OTU_97.39998.0",
+            "OTU_97.40838.0",
+            "OTU_97.41224.0",
+            "OTU_97.41969.0",
+            "OTU_97.42422.0",
+            "OTU_97.42462.0",
+            "OTU_97.42490.0",
+            "OTU_97.429.0",
+            "OTU_97.42948.0",
+            "OTU_97.43676.0",
+            "OTU_97.44036.0",
+            "OTU_97.44160.0",
+            "OTU_97.44204.0",
+            "OTU_97.44265.0",
+            "OTU_97.44267.1",
+            "OTU_97.45053.0",
+            "OTU_97.45303.0",
+            "OTU_97.45365.0",
+            "OTU_97.5254.0",
+            "OTU_97.56.0",
+            "OTU_97.5805.0",
+            "OTU_97.741.0",
+            "OTU_97.7964.0",
+            "OTU_97.837.0",
+            "OTU_97.9670.0",
+            "OTU_97.9672.0",
+            "OTU_97.971.0"
+          ],
+          "lost_multi_T90": [
+            "OTU_97.10732.0",
+            "OTU_97.13959.0",
+            "OTU_97.142.0",
+            "OTU_97.15358.0",
+            "OTU_97.28688.0",
+            "OTU_97.30399.0",
+            "OTU_97.33033.0",
+            "OTU_97.34522.0",
+            "OTU_97.37772.0",
+            "OTU_97.42206.0",
+            "OTU_97.42865.0",
+            "OTU_97.45057.0",
+            "OTU_97.45366.0",
+            "OTU_97.5757.1",
+            "OTU_97.9305.0",
+            "OTU_97.940.0"
+          ]
+        },
+        "native_post_vs_pre": {
+          "delta_reference_bp": 230198250,
+          "provided_reference_bp": 2083072211,
+          "represented_bp": 1669967326,
+          "delta_R95_pp": 11.050901105799447,
+          "delta_assembly_conditional_R95_pp": 13.784596046641454,
+          "gains": 97,
+          "losses": 0,
+          "unchanged": 702,
+          "largest_gains": [
+            {
+              "genome": "OTU_97.31214.0",
+              "bp": 7702767
+            },
+            {
+              "genome": "OTU_97.38169.0",
+              "bp": 7183589
+            },
+            {
+              "genome": "OTU_97.29.0",
+              "bp": 7008740
+            },
+            {
+              "genome": "OTU_97.20031.0",
+              "bp": 6815179
+            },
+            {
+              "genome": "OTU_97.12103.0",
+              "bp": 5503671
+            },
+            {
+              "genome": "OTU_97.26542.0",
+              "bp": 4286177
+            },
+            {
+              "genome": "OTU_97.43518.0",
+              "bp": 4175870
+            },
+            {
+              "genome": "OTU_97.34865.0",
+              "bp": 4059847
+            },
+            {
+              "genome": "OTU_97.5441.1",
+              "bp": 3855183
+            },
+            {
+              "genome": "OTU_97.15438.0",
+              "bp": 3752829
+            }
+          ],
+          "largest_losses": [],
+          "gained_T90": [
+            "OTU_97.1148.0",
+            "OTU_97.12103.0",
+            "OTU_97.1270.0",
+            "OTU_97.13391.0",
+            "OTU_97.13391.1",
+            "OTU_97.13658.0",
+            "OTU_97.13996.0",
+            "OTU_97.15438.0",
+            "OTU_97.18437.0",
+            "OTU_97.18522.0",
+            "OTU_97.1906.0",
+            "OTU_97.20031.0",
+            "OTU_97.20271.0",
+            "OTU_97.20364.0",
+            "OTU_97.20752.0",
+            "OTU_97.2213.0",
+            "OTU_97.23363.0",
+            "OTU_97.23667.1",
+            "OTU_97.237.0",
+            "OTU_97.23748.0",
+            "OTU_97.25254.0",
+            "OTU_97.26542.0",
+            "OTU_97.26568.1",
+            "OTU_97.2727.0",
+            "OTU_97.27797.0",
+            "OTU_97.27895.0",
+            "OTU_97.28774.0",
+            "OTU_97.29.0",
+            "OTU_97.29395.1",
+            "OTU_97.30394.0",
+            "OTU_97.30560.0",
+            "OTU_97.31214.0",
+            "OTU_97.33727.0",
+            "OTU_97.34560.0",
+            "OTU_97.34726.0",
+            "OTU_97.34865.0",
+            "OTU_97.35088.0",
+            "OTU_97.35197.0",
+            "OTU_97.35376.0",
+            "OTU_97.35864.0",
+            "OTU_97.360.1",
+            "OTU_97.36305.0",
+            "OTU_97.36692.0",
+            "OTU_97.37108.0",
+            "OTU_97.37109.0",
+            "OTU_97.37776.0",
+            "OTU_97.38169.0",
+            "OTU_97.38344.0",
+            "OTU_97.38344.1",
+            "OTU_97.3838.0",
+            "OTU_97.38628.0",
+            "OTU_97.39365.1",
+            "OTU_97.39522.0",
+            "OTU_97.39998.0",
+            "OTU_97.40667.0",
+            "OTU_97.4075.0",
+            "OTU_97.41224.0",
+            "OTU_97.41969.0",
+            "OTU_97.42261.0",
+            "OTU_97.42422.0",
+            "OTU_97.42502.0",
+            "OTU_97.42948.0",
+            "OTU_97.42989.0",
+            "OTU_97.43518.0",
+            "OTU_97.43673.1",
+            "OTU_97.43676.0",
+            "OTU_97.44036.0",
+            "OTU_97.44061.0",
+            "OTU_97.44160.0",
+            "OTU_97.44204.0",
+            "OTU_97.44265.0",
+            "OTU_97.44957.0",
+            "OTU_97.45053.0",
+            "OTU_97.45303.0",
+            "OTU_97.45365.0",
+            "OTU_97.5441.1",
+            "OTU_97.56.0",
+            "OTU_97.5805.0",
+            "OTU_97.837.0",
+            "OTU_97.9670.0",
+            "OTU_97.9672.0",
+            "OTU_97.971.0"
+          ],
+          "lost_T90": [],
+          "old_multi_T90": 54,
+          "new_multi_T90": 119,
+          "gained_multi_T90": [
+            "OTU_97.1148.0",
+            "OTU_97.1270.0",
+            "OTU_97.13391.0",
+            "OTU_97.13658.0",
+            "OTU_97.13996.0",
+            "OTU_97.18437.0",
+            "OTU_97.18522.0",
+            "OTU_97.1906.0",
+            "OTU_97.20031.0",
+            "OTU_97.20271.0",
+            "OTU_97.20752.0",
+            "OTU_97.2213.0",
+            "OTU_97.23363.0",
+            "OTU_97.23667.1",
+            "OTU_97.23748.0",
+            "OTU_97.25254.0",
+            "OTU_97.26542.0",
+            "OTU_97.2727.0",
+            "OTU_97.27797.0",
+            "OTU_97.28774.0",
+            "OTU_97.29.0",
+            "OTU_97.29395.1",
+            "OTU_97.30394.0",
+            "OTU_97.30560.0",
+            "OTU_97.31214.0",
+            "OTU_97.33727.0",
+            "OTU_97.34560.0",
+            "OTU_97.34865.0",
+            "OTU_97.35088.0",
+            "OTU_97.35864.0",
+            "OTU_97.360.1",
+            "OTU_97.36305.0",
+            "OTU_97.36692.0",
+            "OTU_97.37108.0",
+            "OTU_97.37776.0",
+            "OTU_97.38169.0",
+            "OTU_97.38344.0",
+            "OTU_97.38344.1",
+            "OTU_97.3838.0",
+            "OTU_97.39365.1",
+            "OTU_97.39522.0",
+            "OTU_97.39998.0",
+            "OTU_97.41224.0",
+            "OTU_97.41969.0",
+            "OTU_97.42261.0",
+            "OTU_97.42422.0",
+            "OTU_97.42948.0",
+            "OTU_97.43518.0",
+            "OTU_97.43676.0",
+            "OTU_97.44036.0",
+            "OTU_97.44061.0",
+            "OTU_97.44160.0",
+            "OTU_97.44204.0",
+            "OTU_97.44265.0",
+            "OTU_97.44957.0",
+            "OTU_97.45053.0",
+            "OTU_97.45303.0",
+            "OTU_97.45365.0",
+            "OTU_97.5441.1",
+            "OTU_97.56.0",
+            "OTU_97.5805.0",
+            "OTU_97.837.0",
+            "OTU_97.9670.0",
+            "OTU_97.9672.0",
+            "OTU_97.971.0"
+          ],
+          "lost_multi_T90": []
+        }
+      }
+    },
+    "oral_taxonomy_criteria": {
+      "practical_gain": true,
+      "no_existing_multi_T90_loss": false,
+      "positive_known_shared": true,
+      "retain_as_optional_transfer_evidence": false
+    },
+    "semibin_E009_vs": {
+      "E031_E023_GLM_on": {
+        "delta_reference_bp": -15861562,
+        "provided_reference_bp": 554661890,
+        "represented_bp": 102790342,
+        "delta_R95_pp": -2.859681237519311,
+        "delta_assembly_conditional_R95_pp": -15.430984751466243,
+        "gains": 6,
+        "losses": 19,
+        "unchanged": 131,
+        "largest_gains": [
+          {
+            "genome": "ASV150.14",
+            "bp": 444459
+          },
+          {
+            "genome": "ASV426.8",
+            "bp": 272795
+          },
+          {
+            "genome": "ASV387.0",
+            "bp": 88507
+          },
+          {
+            "genome": "ASV300.8",
+            "bp": 49143
+          },
+          {
+            "genome": "ASV456.0",
+            "bp": 28973
+          },
+          {
+            "genome": "ASV266.11",
+            "bp": 11761
+          }
+        ],
+        "largest_losses": [
+          {
+            "genome": "ASV300.2",
+            "bp": -2854655
+          },
+          {
+            "genome": "ASV551.0",
+            "bp": -2177993
+          },
+          {
+            "genome": "ASV579.0",
+            "bp": -2079526
+          },
+          {
+            "genome": "ASV714.0",
+            "bp": -1725589
+          },
+          {
+            "genome": "ASV134.7",
+            "bp": -1406689
+          },
+          {
+            "genome": "ASV692.1",
+            "bp": -1359130
+          },
+          {
+            "genome": "ASV431.3",
+            "bp": -980741
+          },
+          {
+            "genome": "ASV329.2",
+            "bp": -973944
+          },
+          {
+            "genome": "ASV729.15",
+            "bp": -728454
+          },
+          {
+            "genome": "ASV137.1",
+            "bp": -662192
+          }
+        ],
+        "gained_T90": [
+          "ASV150.14",
+          "ASV387.0",
+          "ASV426.8"
+        ],
+        "lost_T90": [
+          "ASV300.2",
+          "ASV399.6",
+          "ASV406.4",
+          "ASV484.0",
+          "ASV551.0"
+        ]
+      },
+      "MetaBAT2": {
+        "delta_reference_bp": -4662443,
+        "provided_reference_bp": 554661890,
+        "represented_bp": 102790342,
+        "delta_R95_pp": -0.8405919144724365,
+        "delta_assembly_conditional_R95_pp": -4.535876532057847,
+        "gains": 14,
+        "losses": 6,
+        "unchanged": 136,
+        "largest_gains": [
+          {
+            "genome": "ASV456.0",
+            "bp": 566867
+          },
+          {
+            "genome": "ASV337.1",
+            "bp": 360810
+          },
+          {
+            "genome": "ASV406.4",
+            "bp": 357146
+          },
+          {
+            "genome": "ASV470.1",
+            "bp": 340300
+          },
+          {
+            "genome": "ASV387.0",
+            "bp": 331834
+          },
+          {
+            "genome": "ASV426.8",
+            "bp": 272795
+          },
+          {
+            "genome": "ASV714.0",
+            "bp": 187548
+          },
+          {
+            "genome": "ASV150.14",
+            "bp": 152550
+          },
+          {
+            "genome": "ASV284.4",
+            "bp": 128698
+          },
+          {
+            "genome": "ASV399.6",
+            "bp": 60801
+          }
+        ],
+        "largest_losses": [
+          {
+            "genome": "ASV300.2",
+            "bp": -2795835
+          },
+          {
+            "genome": "ASV551.0",
+            "bp": -2190315
+          },
+          {
+            "genome": "ASV579.0",
+            "bp": -1925890
+          },
+          {
+            "genome": "ASV507.0",
+            "bp": -361932
+          },
+          {
+            "genome": "ASV149.0",
+            "bp": -321776
+          },
+          {
+            "genome": "ASV300.8",
+            "bp": -2992
+          }
+        ],
+        "gained_T90": [
+          "ASV150.14",
+          "ASV387.0",
+          "ASV426.8"
+        ],
+        "lost_T90": [
+          "ASV551.0"
+        ]
+      }
+    },
+    "semibin_Oral_parent_evidence": {
+      "nested_final_bins": 455,
+      "number_of_split_parents": 76,
+      "gained_fragmented_T90_over_E032": 78,
+      "gained_targets_already_E032_T90_as_singleton": 46,
+      "gained_targets_with_sufficient_support_in_one_E032_bin": 46,
+      "rows": [
+        {
+          "genome": "OTU_97.10732.1",
+          "reference_bp": 3051613,
+          "native_final_bp": 3051464,
+          "best_E032_recovered_bp": 1612726,
+          "any_E032_bin_support_bp": 1612726,
+          "confirmed_support_outside_E032_bins_bp": 31336,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 310
+        },
+        {
+          "genome": "OTU_97.1148.0",
+          "reference_bp": 2431533,
+          "native_final_bp": 2431497,
+          "best_E032_recovered_bp": 2431497,
+          "any_E032_bin_support_bp": 2431497,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 93
+        },
+        {
+          "genome": "OTU_97.13391.0",
+          "reference_bp": 2038535,
+          "native_final_bp": 2038297,
+          "best_E032_recovered_bp": 773173,
+          "any_E032_bin_support_bp": 773173,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 151
+        },
+        {
+          "genome": "OTU_97.13658.0",
+          "reference_bp": 1762793,
+          "native_final_bp": 1762723,
+          "best_E032_recovered_bp": 1711328,
+          "any_E032_bin_support_bp": 1711328,
+          "confirmed_support_outside_E032_bins_bp": 51395,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 352
+        },
+        {
+          "genome": "OTU_97.13996.0",
+          "reference_bp": 1852433,
+          "native_final_bp": 1687403,
+          "best_E032_recovered_bp": 696929,
+          "any_E032_bin_support_bp": 696929,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 18
+        },
+        {
+          "genome": "OTU_97.15792.1",
+          "reference_bp": 1016707,
+          "native_final_bp": 962604,
+          "best_E032_recovered_bp": 866972,
+          "any_E032_bin_support_bp": 866972,
+          "confirmed_support_outside_E032_bins_bp": 28927,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 149
+        },
+        {
+          "genome": "OTU_97.1704.0",
+          "reference_bp": 2497115,
+          "native_final_bp": 2497087,
+          "best_E032_recovered_bp": 2347805,
+          "any_E032_bin_support_bp": 2347805,
+          "confirmed_support_outside_E032_bins_bp": 149282,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 218
+        },
+        {
+          "genome": "OTU_97.18437.0",
+          "reference_bp": 2015626,
+          "native_final_bp": 2015446,
+          "best_E032_recovered_bp": 815713,
+          "any_E032_bin_support_bp": 815713,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 9
+        },
+        {
+          "genome": "OTU_97.1906.0",
+          "reference_bp": 1636490,
+          "native_final_bp": 1636489,
+          "best_E032_recovered_bp": 1636489,
+          "any_E032_bin_support_bp": 1636489,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 45
+        },
+        {
+          "genome": "OTU_97.20031.0",
+          "reference_bp": 6815283,
+          "native_final_bp": 6815179,
+          "best_E032_recovered_bp": 3018058,
+          "any_E032_bin_support_bp": 3797121,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 195
+        },
+        {
+          "genome": "OTU_97.20271.0",
+          "reference_bp": 1971270,
+          "native_final_bp": 1971265,
+          "best_E032_recovered_bp": 1971265,
+          "any_E032_bin_support_bp": 1971265,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 27
+        },
+        {
+          "genome": "OTU_97.20752.0",
+          "reference_bp": 2142122,
+          "native_final_bp": 2142106,
+          "best_E032_recovered_bp": 2142106,
+          "any_E032_bin_support_bp": 2142106,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 106
+        },
+        {
+          "genome": "OTU_97.2213.0",
+          "reference_bp": 1838126,
+          "native_final_bp": 1838115,
+          "best_E032_recovered_bp": 1838115,
+          "any_E032_bin_support_bp": 1838115,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 142
+        },
+        {
+          "genome": "OTU_97.22162.0",
+          "reference_bp": 2440121,
+          "native_final_bp": 2315791,
+          "best_E032_recovered_bp": 518878,
+          "any_E032_bin_support_bp": 518878,
+          "confirmed_support_outside_E032_bins_bp": 11237,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 353
+        },
+        {
+          "genome": "OTU_97.23.1",
+          "reference_bp": 2130580,
+          "native_final_bp": 2130563,
+          "best_E032_recovered_bp": 2130563,
+          "any_E032_bin_support_bp": 2130563,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 403
+        },
+        {
+          "genome": "OTU_97.23341.0",
+          "reference_bp": 3019213,
+          "native_final_bp": 2772833,
+          "best_E032_recovered_bp": 2649060,
+          "any_E032_bin_support_bp": 2649060,
+          "confirmed_support_outside_E032_bins_bp": 151678,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 77
+        },
+        {
+          "genome": "OTU_97.23667.1",
+          "reference_bp": 2167922,
+          "native_final_bp": 2167920,
+          "best_E032_recovered_bp": 2167920,
+          "any_E032_bin_support_bp": 2167920,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 120
+        },
+        {
+          "genome": "OTU_97.23748.0",
+          "reference_bp": 1643038,
+          "native_final_bp": 1643019,
+          "best_E032_recovered_bp": 1643019,
+          "any_E032_bin_support_bp": 1643019,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 38
+        },
+        {
+          "genome": "OTU_97.25254.0",
+          "reference_bp": 1750482,
+          "native_final_bp": 1695315,
+          "best_E032_recovered_bp": 1695315,
+          "any_E032_bin_support_bp": 1695315,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 49
+        },
+        {
+          "genome": "OTU_97.26542.0",
+          "reference_bp": 4286205,
+          "native_final_bp": 4286177,
+          "best_E032_recovered_bp": 4109678,
+          "any_E032_bin_support_bp": 4109678,
+          "confirmed_support_outside_E032_bins_bp": 176499,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 93
+        },
+        {
+          "genome": "OTU_97.2727.0",
+          "reference_bp": 1775480,
+          "native_final_bp": 1775449,
+          "best_E032_recovered_bp": 1775449,
+          "any_E032_bin_support_bp": 1775449,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 26
+        },
+        {
+          "genome": "OTU_97.27573.0",
+          "reference_bp": 2674170,
+          "native_final_bp": 2674080,
+          "best_E032_recovered_bp": 1965878,
+          "any_E032_bin_support_bp": 1965878,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 419
+        },
+        {
+          "genome": "OTU_97.27797.0",
+          "reference_bp": 2264278,
+          "native_final_bp": 2264278,
+          "best_E032_recovered_bp": 2264278,
+          "any_E032_bin_support_bp": 2264278,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 165
+        },
+        {
+          "genome": "OTU_97.27897.0",
+          "reference_bp": 4888353,
+          "native_final_bp": 4888246,
+          "best_E032_recovered_bp": 1166418,
+          "any_E032_bin_support_bp": 1166418,
+          "confirmed_support_outside_E032_bins_bp": 101517,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 471
+        },
+        {
+          "genome": "OTU_97.28774.0",
+          "reference_bp": 2595492,
+          "native_final_bp": 2593225,
+          "best_E032_recovered_bp": 1906364,
+          "any_E032_bin_support_bp": 1906364,
+          "confirmed_support_outside_E032_bins_bp": 6122,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 59
+        },
+        {
+          "genome": "OTU_97.29.0",
+          "reference_bp": 7008810,
+          "native_final_bp": 7008740,
+          "best_E032_recovered_bp": 3448403,
+          "any_E032_bin_support_bp": 3448403,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 66
+        },
+        {
+          "genome": "OTU_97.29395.1",
+          "reference_bp": 2153416,
+          "native_final_bp": 1995089,
+          "best_E032_recovered_bp": 686783,
+          "any_E032_bin_support_bp": 686783,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 88
+        },
+        {
+          "genome": "OTU_97.30394.0",
+          "reference_bp": 2142100,
+          "native_final_bp": 2142050,
+          "best_E032_recovered_bp": 1404180,
+          "any_E032_bin_support_bp": 1404180,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 9
+        },
+        {
+          "genome": "OTU_97.30560.0",
+          "reference_bp": 2227255,
+          "native_final_bp": 2227249,
+          "best_E032_recovered_bp": 2227249,
+          "any_E032_bin_support_bp": 2227249,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 93
+        },
+        {
+          "genome": "OTU_97.31214.0",
+          "reference_bp": 7702840,
+          "native_final_bp": 7702767,
+          "best_E032_recovered_bp": 3483882,
+          "any_E032_bin_support_bp": 3483882,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 352
+        },
+        {
+          "genome": "OTU_97.31370.0",
+          "reference_bp": 3042917,
+          "native_final_bp": 3042912,
+          "best_E032_recovered_bp": 3042912,
+          "any_E032_bin_support_bp": 3042912,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 21
+        },
+        {
+          "genome": "OTU_97.31969.0",
+          "reference_bp": 2568361,
+          "native_final_bp": 2568161,
+          "best_E032_recovered_bp": 1180554,
+          "any_E032_bin_support_bp": 1180554,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 452
+        },
+        {
+          "genome": "OTU_97.33727.0",
+          "reference_bp": 2577104,
+          "native_final_bp": 2576951,
+          "best_E032_recovered_bp": 2452582,
+          "any_E032_bin_support_bp": 2452582,
+          "confirmed_support_outside_E032_bins_bp": 124369,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 10
+        },
+        {
+          "genome": "OTU_97.34560.0",
+          "reference_bp": 1929905,
+          "native_final_bp": 1929856,
+          "best_E032_recovered_bp": 1212231,
+          "any_E032_bin_support_bp": 1212231,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 107
+        },
+        {
+          "genome": "OTU_97.34865.0",
+          "reference_bp": 4059867,
+          "native_final_bp": 4059847,
+          "best_E032_recovered_bp": 4059847,
+          "any_E032_bin_support_bp": 4059847,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 26
+        },
+        {
+          "genome": "OTU_97.35088.0",
+          "reference_bp": 1672219,
+          "native_final_bp": 1635038,
+          "best_E032_recovered_bp": 1635038,
+          "any_E032_bin_support_bp": 1635038,
+          "confirmed_support_outside_E032_bins_bp": 37155,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 148
+        },
+        {
+          "genome": "OTU_97.35840.0",
+          "reference_bp": 3120417,
+          "native_final_bp": 3049657,
+          "best_E032_recovered_bp": 2591646,
+          "any_E032_bin_support_bp": 2591646,
+          "confirmed_support_outside_E032_bins_bp": 6527,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 415
+        },
+        {
+          "genome": "OTU_97.35864.0",
+          "reference_bp": 2221207,
+          "native_final_bp": 2221204,
+          "best_E032_recovered_bp": 2221204,
+          "any_E032_bin_support_bp": 2221204,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 140
+        },
+        {
+          "genome": "OTU_97.360.1",
+          "reference_bp": 2184753,
+          "native_final_bp": 2033003,
+          "best_E032_recovered_bp": 1938278,
+          "any_E032_bin_support_bp": 1938278,
+          "confirmed_support_outside_E032_bins_bp": 3044,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 345
+        },
+        {
+          "genome": "OTU_97.36305.0",
+          "reference_bp": 1643938,
+          "native_final_bp": 1643920,
+          "best_E032_recovered_bp": 1643920,
+          "any_E032_bin_support_bp": 1643920,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 45
+        },
+        {
+          "genome": "OTU_97.36412.0",
+          "reference_bp": 1935414,
+          "native_final_bp": 1935367,
+          "best_E032_recovered_bp": 1935367,
+          "any_E032_bin_support_bp": 1935367,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 319
+        },
+        {
+          "genome": "OTU_97.36692.0",
+          "reference_bp": 2378872,
+          "native_final_bp": 2378843,
+          "best_E032_recovered_bp": 2378843,
+          "any_E032_bin_support_bp": 2378843,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 0
+        },
+        {
+          "genome": "OTU_97.37776.0",
+          "reference_bp": 2172875,
+          "native_final_bp": 2172863,
+          "best_E032_recovered_bp": 2172863,
+          "any_E032_bin_support_bp": 2172863,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 139
+        },
+        {
+          "genome": "OTU_97.38269.0",
+          "reference_bp": 2506025,
+          "native_final_bp": 2505961,
+          "best_E032_recovered_bp": 1372849,
+          "any_E032_bin_support_bp": 1372849,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 478
+        },
+        {
+          "genome": "OTU_97.38344.0",
+          "reference_bp": 2186370,
+          "native_final_bp": 2186356,
+          "best_E032_recovered_bp": 2186356,
+          "any_E032_bin_support_bp": 2186356,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 1
+        },
+        {
+          "genome": "OTU_97.38344.1",
+          "reference_bp": 2343476,
+          "native_final_bp": 2343212,
+          "best_E032_recovered_bp": 672085,
+          "any_E032_bin_support_bp": 672085,
+          "confirmed_support_outside_E032_bins_bp": 45121,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 0
+        },
+        {
+          "genome": "OTU_97.3838.0",
+          "reference_bp": 2220606,
+          "native_final_bp": 2220399,
+          "best_E032_recovered_bp": 1429836,
+          "any_E032_bin_support_bp": 1429836,
+          "confirmed_support_outside_E032_bins_bp": 9674,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 93
+        },
+        {
+          "genome": "OTU_97.39365.0",
+          "reference_bp": 4271158,
+          "native_final_bp": 4271128,
+          "best_E032_recovered_bp": 4271128,
+          "any_E032_bin_support_bp": 4271128,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 298
+        },
+        {
+          "genome": "OTU_97.39365.1",
+          "reference_bp": 2399175,
+          "native_final_bp": 2399088,
+          "best_E032_recovered_bp": 2399088,
+          "any_E032_bin_support_bp": 2399088,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 116
+        },
+        {
+          "genome": "OTU_97.39522.0",
+          "reference_bp": 3261806,
+          "native_final_bp": 3261759,
+          "best_E032_recovered_bp": 1828208,
+          "any_E032_bin_support_bp": 1828208,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 395
+        },
+        {
+          "genome": "OTU_97.39679.0",
+          "reference_bp": 1795609,
+          "native_final_bp": 1795601,
+          "best_E032_recovered_bp": 1527003,
+          "any_E032_bin_support_bp": 1527003,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 337
+        },
+        {
+          "genome": "OTU_97.39998.0",
+          "reference_bp": 2109759,
+          "native_final_bp": 2109759,
+          "best_E032_recovered_bp": 2109759,
+          "any_E032_bin_support_bp": 2109759,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 122
+        },
+        {
+          "genome": "OTU_97.40838.0",
+          "reference_bp": 3631933,
+          "native_final_bp": 3631745,
+          "best_E032_recovered_bp": 3003664,
+          "any_E032_bin_support_bp": 3003664,
+          "confirmed_support_outside_E032_bins_bp": 2579,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 118
+        },
+        {
+          "genome": "OTU_97.41224.0",
+          "reference_bp": 1876516,
+          "native_final_bp": 1876479,
+          "best_E032_recovered_bp": 1876479,
+          "any_E032_bin_support_bp": 1876479,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 107
+        },
+        {
+          "genome": "OTU_97.41969.0",
+          "reference_bp": 2518737,
+          "native_final_bp": 2399430,
+          "best_E032_recovered_bp": 2399430,
+          "any_E032_bin_support_bp": 2399430,
+          "confirmed_support_outside_E032_bins_bp": 75074,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 84
+        },
+        {
+          "genome": "OTU_97.42422.0",
+          "reference_bp": 2137435,
+          "native_final_bp": 2137435,
+          "best_E032_recovered_bp": 2137435,
+          "any_E032_bin_support_bp": 2137435,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 119
+        },
+        {
+          "genome": "OTU_97.42462.0",
+          "reference_bp": 2365589,
+          "native_final_bp": 2321362,
+          "best_E032_recovered_bp": 2093713,
+          "any_E032_bin_support_bp": 2093713,
+          "confirmed_support_outside_E032_bins_bp": 4092,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 55
+        },
+        {
+          "genome": "OTU_97.42490.0",
+          "reference_bp": 2598348,
+          "native_final_bp": 2582116,
+          "best_E032_recovered_bp": 1672252,
+          "any_E032_bin_support_bp": 1672252,
+          "confirmed_support_outside_E032_bins_bp": 163188,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 246
+        },
+        {
+          "genome": "OTU_97.429.0",
+          "reference_bp": 2800562,
+          "native_final_bp": 2800555,
+          "best_E032_recovered_bp": 2796908,
+          "any_E032_bin_support_bp": 2796908,
+          "confirmed_support_outside_E032_bins_bp": 3647,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 446
+        },
+        {
+          "genome": "OTU_97.42948.0",
+          "reference_bp": 2382853,
+          "native_final_bp": 2382848,
+          "best_E032_recovered_bp": 2382848,
+          "any_E032_bin_support_bp": 2382848,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 381
+        },
+        {
+          "genome": "OTU_97.43676.0",
+          "reference_bp": 2571406,
+          "native_final_bp": 2571386,
+          "best_E032_recovered_bp": 2571386,
+          "any_E032_bin_support_bp": 2571386,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 26
+        },
+        {
+          "genome": "OTU_97.44036.0",
+          "reference_bp": 2688484,
+          "native_final_bp": 2688474,
+          "best_E032_recovered_bp": 2688474,
+          "any_E032_bin_support_bp": 2688474,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 165
+        },
+        {
+          "genome": "OTU_97.44160.0",
+          "reference_bp": 2182100,
+          "native_final_bp": 2182000,
+          "best_E032_recovered_bp": 1292915,
+          "any_E032_bin_support_bp": 1292915,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 9
+        },
+        {
+          "genome": "OTU_97.44204.0",
+          "reference_bp": 2227266,
+          "native_final_bp": 2227166,
+          "best_E032_recovered_bp": 1052987,
+          "any_E032_bin_support_bp": 1052987,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 151
+        },
+        {
+          "genome": "OTU_97.44265.0",
+          "reference_bp": 1996151,
+          "native_final_bp": 1996145,
+          "best_E032_recovered_bp": 1996145,
+          "any_E032_bin_support_bp": 1996145,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 140
+        },
+        {
+          "genome": "OTU_97.44267.1",
+          "reference_bp": 2233640,
+          "native_final_bp": 2230713,
+          "best_E032_recovered_bp": 1834355,
+          "any_E032_bin_support_bp": 1834355,
+          "confirmed_support_outside_E032_bins_bp": 5416,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 431
+        },
+        {
+          "genome": "OTU_97.45053.0",
+          "reference_bp": 1914490,
+          "native_final_bp": 1914488,
+          "best_E032_recovered_bp": 1914488,
+          "any_E032_bin_support_bp": 1914488,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 295
+        },
+        {
+          "genome": "OTU_97.45303.0",
+          "reference_bp": 2136808,
+          "native_final_bp": 2136366,
+          "best_E032_recovered_bp": 929654,
+          "any_E032_bin_support_bp": 929654,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 163
+        },
+        {
+          "genome": "OTU_97.45365.0",
+          "reference_bp": 2096866,
+          "native_final_bp": 2096866,
+          "best_E032_recovered_bp": 2096866,
+          "any_E032_bin_support_bp": 2096866,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 119
+        },
+        {
+          "genome": "OTU_97.5254.0",
+          "reference_bp": 2407846,
+          "native_final_bp": 2407815,
+          "best_E032_recovered_bp": 2407815,
+          "any_E032_bin_support_bp": 2407815,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 313
+        },
+        {
+          "genome": "OTU_97.56.0",
+          "reference_bp": 1754638,
+          "native_final_bp": 1754624,
+          "best_E032_recovered_bp": 1684601,
+          "any_E032_bin_support_bp": 1684601,
+          "confirmed_support_outside_E032_bins_bp": 70023,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 26
+        },
+        {
+          "genome": "OTU_97.5805.0",
+          "reference_bp": 2488699,
+          "native_final_bp": 2488681,
+          "best_E032_recovered_bp": 2488681,
+          "any_E032_bin_support_bp": 2488681,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 59
+        },
+        {
+          "genome": "OTU_97.741.0",
+          "reference_bp": 2195458,
+          "native_final_bp": 2195374,
+          "best_E032_recovered_bp": 2190677,
+          "any_E032_bin_support_bp": 2190677,
+          "confirmed_support_outside_E032_bins_bp": 4697,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 271
+        },
+        {
+          "genome": "OTU_97.7964.0",
+          "reference_bp": 2472645,
+          "native_final_bp": 2472591,
+          "best_E032_recovered_bp": 926085,
+          "any_E032_bin_support_bp": 926085,
+          "confirmed_support_outside_E032_bins_bp": 23825,
+          "at_least_90pct_support_in_single_E032_bin": false,
+          "native_parent": 289
+        },
+        {
+          "genome": "OTU_97.837.0",
+          "reference_bp": 1831949,
+          "native_final_bp": 1831866,
+          "best_E032_recovered_bp": 1831866,
+          "any_E032_bin_support_bp": 1831866,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 107
+        },
+        {
+          "genome": "OTU_97.9670.0",
+          "reference_bp": 2549353,
+          "native_final_bp": 2549338,
+          "best_E032_recovered_bp": 2549338,
+          "any_E032_bin_support_bp": 2549338,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 291
+        },
+        {
+          "genome": "OTU_97.9672.0",
+          "reference_bp": 1986154,
+          "native_final_bp": 1986143,
+          "best_E032_recovered_bp": 1986143,
+          "any_E032_bin_support_bp": 1986143,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 26
+        },
+        {
+          "genome": "OTU_97.971.0",
+          "reference_bp": 2367880,
+          "native_final_bp": 2367878,
+          "best_E032_recovered_bp": 2367878,
+          "any_E032_bin_support_bp": 2367878,
+          "confirmed_support_outside_E032_bins_bp": 0,
+          "at_least_90pct_support_in_single_E032_bin": true,
+          "native_parent": 322
+        }
+      ],
+      "scope": "Provided-origin diagnostic over the existing final assignments. A single-bin support ceiling permits perfect within-bin selection but does not establish it."
+    },
+    "E032_review": {
+      "bytes": 10817666,
+      "sha256": "c3a1500eefa0058efdd0790c3e827742a58b454e1d1f47c111c47787e9c02a86"
+    },
+    "E009_target_table": {
+      "bytes": 74572,
+      "sha256": "4bfe46da9928240f7117cb615a4ca1882aa7d7c9acd829c653ff920b163b0234"
+    },
+    "no_replayed_baseline": true
+  },
+  "local_pair_receipt": {
+    "bytes": 793,
+    "sha256": "b668048cc2b8d0e97b31151019c6aa91ad9418db82fa8e2dc2b1781d2651f134"
+  },
+  "E009_headroom": {
+    "bytes": 8042,
+    "sha256": "95816e63f045d9e395888a243033c64a540169c6b669114cac45bafd14fd83ab"
+  },
+  "compact_bin_quality": {
+    "loc": "bin-quality.tsv",
+    "bytes": 1403876,
+    "sha256": "508e025e91d887fc5af0b3d3fe8f6cad57196630f7a881a60c02d149fa6b9aa8",
+    "physical_rows": 7420,
+    "duplicate_content_groups": 5,
+    "all_new_outcomes_included": true
+  },
+  "retained_quality_context": {
+    "bytes": 11576,
+    "sha256": "5aa1c0d7f86644a63d89aed832b4500bf68408c00ee4850660e9034d2e9591fe"
+  },
+  "data_and_truth_scope": "E009 conservative v2, 156 targets and 3.3034% N quarantine. Oral provided-origin, 799 targets, known-shared sensitivity. Separate development communities.",
+  "old_outputs_rescored": false,
+  "new_science_rerun": false
+}
