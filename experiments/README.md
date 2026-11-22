@@ -76,3 +76,4 @@ or stopped job is not a successful experiment; inspect its receipts and outputs.
 - [E038: indexed taxonomy for E009](E038-indexed-taxonomy/README.md) — Metabuli local qualification and one prepared matched recovery test
 
 - [E040: Oral taxonomy transfer and native SemiBin2 references](E040-taxonomy-and-native-references/OPERATIONS.md) — three admitted comparisons and recovery localized by length, eligibility and candidate fragmentation
+- [E041: Marker-seeded cross-bin recovery](E041-marker-seeded-cross-bin/README.md) — a common cached candidate-generation comparison with E031 learning fixed

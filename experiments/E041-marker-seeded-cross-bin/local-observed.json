@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "tests": 6,
+  "unittest_log": {
+    "bytes": 679,
+    "sha256": "4992b8fcf5e2356d2cf865c359ec147eafa2a47e90a2a2433e9e7c44e8e0cfdb"
+  },
+  "actual_cached_DNA_marker_and_return_fixture": {
+    "status": "PASS",
+    "actual_cached_readers": true,
+    "axes": {
+      "rows": 66,
+      "bp": 128640,
+      "eligible": 64,
+      "samples": [
+        "sample-0",
+        "sample-1",
+        "sample-2",
+        "sample-3",
+        "sample-4",
+        "sample-5",
+        "sample-6",
+        "sample-7",
+        "sample-8",
+        "sample-9"
+      ]
+    },
+    "complete_DNA": true,
+    "exact_alternatives_and_decisions": true,
+    "sealed_noop": true,
+    "changed_seal_rejected": true,
+    "return_verified": {
+      "bytes": 6998,
+      "sha256": "6dc1b6b78e61ab9c9e55f82aaa8931d1eaea2059f1c4f81474856cc4707d239d"
+    },
+    "accepted_input_or_E031_learning_replayed": false,
+    "fixture_only": true
+  },
+  "initial_import_refusal_preserved": true,
+  "fixture_only": true
+}

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "reliable_locus": 0.75,
+  "min_seed_families": 2,
+  "max_degree": 16,
+  "growth_waves": 3,
+  "max_rows": 1024,
+  "max_profile_radius": 2.0,
+  "whole_parent_fraction": 0.6666666666666666,
+  "membership_budget_per_eligible": 96
+}

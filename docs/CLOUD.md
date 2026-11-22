@@ -1,5 +1,14 @@
 # Google Cloud workspace operations
 
+## E041 existing-resource plan, November 22
+
+One cached-only comparison uses the existing stopped 8 CPU / 64 GiB
+allocation and its 30 / 300 / 512 GiB disks after live gates. It needs no
+resource change. Total prospective new gross is about $1.37, with current
+credit, exact input generations, mount reserves and independent shutdown
+controls required before release. November 26 and the December 3 automatic
+tail remain. [E041 operations](../experiments/E041-marker-seeded-cross-bin/OPERATIONS.md).
+
 ## E040 completed and stopped, November 22
 
 The only VM is `TERMINATED`. The last E040 allocation ran November 21 from

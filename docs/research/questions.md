@@ -1,5 +1,12 @@
 # Questions and Hypotheses
 
+November 22 E041 freezes one marker-seeded addition to the existing
+constructor while holding E031 and measured depth fixed. The three paired
+modes test whether new cross-bin alternatives can recover fragmented
+targets while protecting old intact bins. Taxonomy and a native SemiBin2
+length sensitivity address separate questions.
+[E041 prospective design](../../experiments/E041-marker-seeded-cross-bin/design.md).
+
 November 22 E040 completes the matched Oral taxonomy transfer and both
 native references. Q001 retains taxonomy experimentally because the useful
 weighted gain has fragmented-genome regressions. Q003/Q004 distinguish the

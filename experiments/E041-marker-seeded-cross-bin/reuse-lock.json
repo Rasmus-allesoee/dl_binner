@@ -1,0 +1,41 @@
+{
+  "runtime_and_cache": "/srv/dl_binner/experiments/e037/taxonomy-20261114T152801Z-915a738/task/e039/reassign-20261120T202726Z-4a35fff",
+  "runtime_receipts": {
+    "gates/runtime.json": {
+      "bytes": 111791,
+      "sha256": "d234ccfcab3fc68b3fa33f71ced87c35101d99731f791c8c031db877d052f6c3"
+    },
+    "gates/before.json": {
+      "bytes": 2250,
+      "sha256": "2e4077dcbcc309c1aa56043c21d5e635e01845b55a4784e53263378b9fd44fbf"
+    },
+    "config.json": {
+      "bytes": 2174,
+      "sha256": "57386d971ca62cadb15a41551bdc1f043de4559c5613e5094581439d2f0696b2"
+    },
+    "completion.json": {
+      "bytes": 9212,
+      "sha256": "7a11be0cccba487b046c7c3477c274bb385b5f2380f53a16472a4e04fdb65787"
+    }
+  },
+  "prior_source": "4a35fffdecf2bc584537914934fcbb203173da80",
+  "admitted_E039_closeout": {
+    "bytes": 5343,
+    "sha256": "1724c32a089f079e3bf5426baabae8c3ada400954d963e1ada0461518b6d239c"
+  },
+  "preserved_E039_source_lock": {
+    "bytes": 90998,
+    "sha256": "7c5ef9bc9a2df42b89f258e37e33c05f848c8ec3ac01d47b5edddcea7e27efa2"
+  },
+  "verified_original_restore_receipts": {
+    "bootstrap": {
+      "bytes": 16069,
+      "sha256": "8c1dc4ef30a151d8a6f7c91efc8f5b7664f742c206cf80bca358c364b312f57f"
+    },
+    "baseline": {
+      "bytes": 2125,
+      "sha256": "49ba413a166746885a357ed0ef2a0d01b378f94798721b63a826467fbf8331f6"
+    }
+  },
+  "no_reinstall_or_recopy": true
+}

@@ -1,0 +1,54 @@
+{
+  "kind": "E041 fixed treatment and native source overlay",
+  "base": "410f82708d2e85b3a3d24d2a6cdaf46a7c44b1f8",
+  "files": {
+    "AGENTS.md": {
+      "bytes": 68664,
+      "sha256": "ee66768207bf340ddbb363086519632807e3533814288df0ae43728251897530"
+    },
+    "experiments/E041-marker-seeded-cross-bin/design.md": {
+      "bytes": 6361,
+      "sha256": "b6d4774f30bbe91ee5674f9a3b336f3170f20e9d83ccbb169e3e480f1b280cfd"
+    },
+    "experiments/E041-marker-seeded-cross-bin/policy.json": {
+      "bytes": 248,
+      "sha256": "867ae405d5b1466823593817a08ec0f727f57dc177519f525017f11df6911e3e"
+    },
+    "experiments/E041-marker-seeded-cross-bin/reuse-lock.json": {
+      "bytes": 1391,
+      "sha256": "213f65f0f47318085f09cdfc45090b77d79523b1da6969fa6f4c23f3944fe67b"
+    },
+    "scripts/e041_arm.py": {
+      "bytes": 4793,
+      "sha256": "0acafc06a08d035be52a40d74e21ffc40968828330bcbfa519b515899fa935ad"
+    },
+    "scripts/e041_cached.py": {
+      "bytes": 9969,
+      "sha256": "da9cb0e70f43c4020a9bb0faa0e027bf7d59045602955ac16e3e6b8c6078da9d"
+    },
+    "scripts/e041_launch.py": {
+      "bytes": 16352,
+      "sha256": "00d9905e46a48a492af8c5c6b33a219b6d95f26420279e42f9f448ed958224e4"
+    },
+    "scripts/e041_phase.py": {
+      "bytes": 13096,
+      "sha256": "dec2f8c17e30284bfcc30826890d57e0f6ce121f186a0b49d18540d1780db2f7"
+    },
+    "scripts/e041_tiny.py": {
+      "bytes": 2724,
+      "sha256": "095982c08e3e91b24568935a8220fa6d2fe785ef25634b3f18380a1f8719168d"
+    },
+    "src/dl_binner/selection/seeded.py": {
+      "bytes": 15248,
+      "sha256": "1acf1b6b7e449002cf94b1a0e0e2a1aeaec23014bc6cbcf6e41176f32bad9a32"
+    },
+    "tests/test_e041_operations.py": {
+      "bytes": 3017,
+      "sha256": "ffd702935eb07df9f4112b2ffc9675f9cd186ec9955db40c2fe361fb5098a61f"
+    },
+    "tests/test_e041_seeded.py": {
+      "bytes": 3790,
+      "sha256": "361ed0882cff47b21b4e93ff964d14d9bed42c3ba360e5bbc100e895fc299f41"
+    }
+  }
+}

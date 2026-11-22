@@ -1,5 +1,16 @@
 # Current Research State
 
+## E041 cached marker-seeded cross-bin comparison prepared
+
+The prospective constructor keeps E031 embeddings and E032's whole parent
+alternatives and long singletons. It uses reliable cached marker seeds to
+offer bounded, feature-supported cross-bin and unassigned combinations.
+Local sparse, marker, restored-input, complete-export, reuse and launcher
+fixtures pass. The November 22 owner authorizes the three-mode cached
+comparison after live credit and resource gates. See
+[design and decision rules](../experiments/E041-marker-seeded-cross-bin/design.md)
+and [operations](../experiments/E041-marker-seeded-cross-bin/OPERATIONS.md).
+
 ## E040 completed and reviewed, November 22
 
 All three native comparisons and their delivery passed. GCP confirms
