@@ -1,13 +1,15 @@
 # Google Cloud workspace operations
 
-## E041 existing-resource plan, November 22
+## E041 verified stopped, November 22
 
-One cached-only comparison uses the existing stopped 8 CPU / 64 GiB
-allocation and its 30 / 300 / 512 GiB disks after live gates. It needs no
-resource change. Total prospective new gross is about $1.37, with current
-credit, exact input generations, mount reserves and independent shutdown
-controls required before release. November 26 and the December 3 automatic
-tail remain. [E041 operations](../experiments/E041-marker-seeded-cross-bin/OPERATIONS.md).
+The three cached modes and native audits completed on the existing
+8-vCPU / 64 GiB VM. All ten actual exits and all nine private object
+generations verified. The watcher requested shutdown and the control
+plane reports `TERMINATED` at 17:15:23.951 Copenhagen. Priced allocation,
+export and new storage sum to about $0.147 before operations allowance.
+Compute used the existing Free Trial coverage. The 30 / 300 / 512 GiB
+disks and November 26 / December 3 storage boundaries stayed fixed.
+[Completion and cost evidence](../experiments/E041-marker-seeded-cross-bin/completed-observed.json).
 
 ## E040 completed and stopped, November 22
 

@@ -1,0 +1,104 @@
+{
+  "status": "PASS_RELOADED_CANDIDATES",
+  "truth_accessed": false,
+  "modes": {
+    "E009-noGLM": {
+      "seeds": 1235,
+      "alternatives": 852,
+      "protected_intact_parents": 2,
+      "decisions": {
+        "nonviable_parent_remnant": 253,
+        "no_proxy_gain": 493,
+        "overlap_old_parent_or_contig": 99,
+        "selected": 7
+      },
+      "discarded_generation_reasons": {
+        "row_cap_reached": 53,
+        "seed_repeated_locus": 30,
+        "duplicate_alternative": 94,
+        "within_one_old_bin": 138,
+        "below_candidate_size_floor": 115,
+        "too_few_reliable_families": 61
+      },
+      "selected": {
+        "new_bins": 7,
+        "two_or_more_prior_bins": 5,
+        "contigs": 3399,
+        "bp": 13976707,
+        "new_assigned_contigs": 284,
+        "old_and_unassigned": 2
+      },
+      "nonviable_donor_reasons_can_overlap": {
+        "marker_negative_under_200kb": 211,
+        "under_10kb": 14,
+        "nonpositive_proxy": 69
+      }
+    },
+    "E009-GLM": {
+      "seeds": 1235,
+      "alternatives": 787,
+      "protected_intact_parents": 2,
+      "decisions": {
+        "nonviable_parent_remnant": 286,
+        "no_proxy_gain": 390,
+        "selected": 7,
+        "overlap_old_parent_or_contig": 104
+      },
+      "discarded_generation_reasons": {
+        "row_cap_reached": 51,
+        "seed_repeated_locus": 30,
+        "duplicate_alternative": 105,
+        "within_one_old_bin": 195,
+        "below_candidate_size_floor": 114,
+        "too_few_reliable_families": 62
+      },
+      "selected": {
+        "new_bins": 7,
+        "two_or_more_prior_bins": 6,
+        "contigs": 3492,
+        "bp": 9715189,
+        "new_assigned_contigs": 349,
+        "old_and_unassigned": 1
+      },
+      "nonviable_donor_reasons_can_overlap": {
+        "marker_negative_under_200kb": 230,
+        "nonpositive_proxy": 78,
+        "under_10kb": 19
+      }
+    },
+    "oral-noGLM": {
+      "seeds": 15383,
+      "alternatives": 12336,
+      "protected_intact_parents": 295,
+      "decisions": {
+        "nonviable_parent_remnant": 7844,
+        "selected": 59,
+        "no_proxy_gain": 2389,
+        "overlap_old_parent_or_contig": 1803,
+        "candidate_proxy_abstention": 241
+      },
+      "discarded_generation_reasons": {
+        "row_cap_reached": 280,
+        "within_one_old_bin": 645,
+        "seed_repeated_locus": 296,
+        "duplicate_alternative": 109,
+        "below_candidate_size_floor": 2236,
+        "too_few_reliable_families": 1061
+      },
+      "selected": {
+        "new_bins": 59,
+        "two_or_more_prior_bins": 47,
+        "contigs": 19588,
+        "bp": 63162761,
+        "new_assigned_contigs": 13476,
+        "old_and_unassigned": 8,
+        "all_previously_unassigned": 4
+      },
+      "nonviable_donor_reasons_can_overlap": {
+        "marker_negative_under_200kb": 7434,
+        "nonpositive_proxy": 2124,
+        "under_10kb": 2816
+      }
+    }
+  }
+}

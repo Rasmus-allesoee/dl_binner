@@ -283,6 +283,12 @@ When a change admits intact long contigs or changes the minimum contig count per
 bin, report single-contig and multi-contig recovery separately. Preserving valid
 whole-contig bins is useful construction/eligibility evidence; it does not by
 itself demonstrate better representation or clustering of fragmented genomes.
+For an assembly with near-complete contigs, check whether a single member of a
+winning multi-contig bin already supplies the required confirmed reference
+coverage. Preserve both the reported multi-contig count and the stricter count
+requiring several contigs. When a constructor protects whole anchors, verify
+their post-outcome effect on accessible loci. Preserving a whole-bin alternative
+and barring its contigs from new candidates are distinct scientific choices.
 
 An experiment's contig-length cutoff or available feature set is not a product
 constraint. Keep relevant short-contig methods in design comparisons; use separate

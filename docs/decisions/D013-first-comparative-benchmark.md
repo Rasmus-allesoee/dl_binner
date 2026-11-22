@@ -1,5 +1,18 @@
 # D013: reusable assembly data and comparisons that inform improvements
 
+## November 22 distinguish bins with fragments from recovery requiring fragments
+
+The [E041 Oral locus audit](../../experiments/E041-marker-seeded-cross-bin/oral-fragment-audit.json)
+finds that 46 of the retained native SemiBin2's 119 multi-contig T90
+targets already have 90% full-reference support in one member of the
+winning bin. Seventy-three require multiple contigs versus 57 in
+each E032 and E041. Keep one/multiple-contig counts, the stricter
+fragment-required diagnostic, full denominators and native eligibility.
+An independent read-derived comparison is still needed for transfer.
+Shorter-cutoff SemiBin2 would test native length sensitivity. The
+direct recovery decision now centers on the availability of protected
+long anchors. [E041 review](../../experiments/E041-marker-seeded-cross-bin/completed-review.md).
+
 ## November 22 separate represented, eligible and demonstrated recovery
 
 [E040](../../experiments/E040-taxonomy-and-native-references/completed-review.md)

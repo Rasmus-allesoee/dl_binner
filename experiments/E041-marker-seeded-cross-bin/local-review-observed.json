@@ -1,0 +1,101 @@
+{
+  "status": "PASS_LOCAL_EVALUATION",
+  "no_native_replay": true,
+  "phases": {
+    "E009-noGLM": {
+      "wall_seconds": 9.644986760002212,
+      "peak_sampled_process_RSS_bytes": 662466560,
+      "CPU_user_seconds": 7.815789,
+      "CPU_system_seconds": 1.1443539999999999,
+      "free_bytes_minimum": 2765225984,
+      "numerical_threads": 4,
+      "exit_record": {
+        "bytes": 820,
+        "sha256": "5c20345bc285141000a767222e764efc5f0328aad8d64d9314d500d94f8bd07d"
+      }
+    },
+    "E009-GLM": {
+      "wall_seconds": 12.435391616993002,
+      "peak_sampled_process_RSS_bytes": 661491712,
+      "CPU_user_seconds": 10.035415,
+      "CPU_system_seconds": 1.212847,
+      "free_bytes_minimum": 2756161536,
+      "numerical_threads": 4,
+      "exit_record": {
+        "bytes": 810,
+        "sha256": "59cf9c47e33aa8b28ab69d1b5f0f97bb0c0744b39148160613e4be71de4d5163"
+      }
+    },
+    "oral-noGLM-compact": {
+      "wall_seconds": 131.3553207119985,
+      "peak_sampled_process_RSS_bytes": 2033975296,
+      "CPU_user_seconds": 116.766399,
+      "CPU_system_seconds": 6.595089,
+      "free_bytes_minimum": 1664299008,
+      "numerical_threads": 4,
+      "exit_record": {
+        "bytes": 814,
+        "sha256": "84129f1fcf68abbbe493e485a43ac4668fa670b8841a2a8f16d0cd37fddc8ae8"
+      }
+    },
+    "comparison": {
+      "wall_seconds": 3.804457389996969,
+      "peak_sampled_process_RSS_bytes": 794877952,
+      "CPU_user_seconds": 2.262316,
+      "CPU_system_seconds": 0.9776229999999999,
+      "free_bytes_minimum": 1664110592,
+      "numerical_threads": 4,
+      "exit_record": {
+        "bytes": 788,
+        "sha256": "0210df3a8dcc02fe46660bb3671eeb6e20f29c3b9ed788c484d32b3c964b4f12"
+      }
+    },
+    "focal-r2": {
+      "wall_seconds": 24.94263188399782,
+      "peak_sampled_process_RSS_bytes": 1455370240,
+      "CPU_user_seconds": 19.731883,
+      "CPU_system_seconds": 3.111301,
+      "free_bytes_minimum": 2734841856,
+      "numerical_threads": 4,
+      "exit_record": {
+        "bytes": 933,
+        "sha256": "d4c4422b112e42747de8423a0bceb78ef6163fea337e73fa7e074ac1643c9120"
+      }
+    }
+  },
+  "preserved_refusals": {
+    "first_Oral_local_free_space": {
+      "bytes": 832,
+      "sha256": "25fac690378a6d96550520cfea34d8be8ec01bac8cf2fe3151594bbdd4ca305a"
+    },
+    "first_focal_manifest_schema": {
+      "bytes": 932,
+      "sha256": "52b32dda90741d93c82e606d52d505b6f0e79efe1647391d3708dabe8b07ae31"
+    }
+  },
+  "review_storage_reserve_GiB": 1.5,
+  "read_only_prior_comparators": true,
+  "paths": "artifacts/e041-marker-seeded-cross-bin/review-20261122",
+  "review_source_bindings": {
+    "artifacts/e041-marker-seeded-cross-bin/review-20261122/executed-review-source/e041_inspect.py": {
+      "bytes": 9658,
+      "sha256": "419e6c7f4fc70f4eafc66d948cd71be50309adc669f8b72652a90db110c80be3"
+    },
+    "artifacts/e041-marker-seeded-cross-bin/review-20261122/executed-review-source/e041_oral_gaps.py": {
+      "bytes": 11141,
+      "sha256": "12d57a4be97dbc0f7713782616d6f28f454d6c8dce530e3f91db6151ee7f1c18"
+    },
+    "artifacts/e041-marker-seeded-cross-bin/review-20261122/executed-review-source/e041_review.py": {
+      "bytes": 10952,
+      "sha256": "32421da87b35c72a69bd80b13fc6dc42fb0a8d541dc95fc03fc3362adddd8e3c"
+    },
+    "artifacts/e041-marker-seeded-cross-bin/review-20261122/executed-review-source/run-compact.py": {
+      "bytes": 2036,
+      "sha256": "6a33a303fd9994ea13e6656bbb1056bef5e8a4799ad28e287cc0979d7cf1c79a"
+    },
+    "artifacts/e041-marker-seeded-cross-bin/review-20261122/executed-review-source/run-local.py": {
+      "bytes": 2031,
+      "sha256": "7bae96698a74333c3a80e09ee34da60e5449d993fe68b28badbf5c4c6b93e68f"
+    }
+  }
+}

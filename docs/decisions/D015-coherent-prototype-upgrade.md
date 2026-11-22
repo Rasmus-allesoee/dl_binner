@@ -1,5 +1,20 @@
 # D015: a coherent prototype upgrade with selective ablations
 
+## November 22 whole anchors before another cross-bin selector
+
+[E041](../../experiments/E041-marker-seeded-cross-bin/completed-review.md)
+lowers R95 in three matched modes despite isolated fragmented T90 gains.
+Among 32 focal Oral genomes, 25 require confirmed loci in protected long
+singletons to reach T90. Only three focal targets have a qualifying
+candidate and one is recovered. E009 exposes a mixed addition and a high-purity donor
+split. Use a complete long contig or coherent parent as an anchor for
+new alternatives while retaining its whole version and protecting donor
+viability. This is the strongest next recovery test with fixed learning.
+Broader search alone would leave inaccessible anchors and another taxonomy
+stack would change the information question. Keep native length sensitivity,
+taxonomy interaction, and independent read-derived confirmation separate.
+[Prospective next step](../../experiments/E041-marker-seeded-cross-bin/OPERATIONS.md#exact-following-prompt).
+
 ## November 22 candidate construction across existing bin boundaries
 
 [E040](../../experiments/E040-taxonomy-and-native-references/completed-review.md)

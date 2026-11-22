@@ -1,15 +1,20 @@
 # Current Research State
 
-## E041 cached marker-seeded cross-bin comparison prepared
+## E041 completed and reviewed, November 22
 
-The prospective constructor keeps E031 embeddings and E032's whole parent
-alternatives and long singletons. It uses reliable cached marker seeds to
-offer bounded, feature-supported cross-bin and unassigned combinations.
-Local sparse, marker, restored-input, complete-export, reuse and launcher
-fixtures pass. The November 22 owner authorizes the three-mode cached
-comparison after live credit and resource gates. See
-[design and decision rules](../experiments/E041-marker-seeded-cross-bin/design.md)
-and [operations](../experiments/E041-marker-seeded-cross-bin/OPERATIONS.md).
+E041's fixed-E031 marker-seeded alternatives lower matched R95 in every
+mode and add no net T90 targets. Disposition MODIFY, withhold default
+promotion. GCP is verified `TERMINATED`; all ten exits and nine returned
+objects verify. Oral has 25 of 32 focal genomes below 90% accessible
+locus support once long singleton bins are locked out. The Oral native
+SemiBin2 2,500 bp reference has 119 nominal multi-contig T90, of which 73
+require multiple contigs. E032 and E041 each have 57 of the latter.
+[Result and failure localization](../experiments/E041-marker-seeded-cross-bin/completed-review.md).
+
+**Next is whole-anchor bin completion.** Retain whole parents and
+long singletons as alternatives and use them as completion anchors with
+unchanged E031. Test protected donors and supported cross-boundary additions.
+[Exact next prompt](../experiments/E041-marker-seeded-cross-bin/OPERATIONS.md#exact-following-prompt).
 
 ## E040 completed and reviewed, November 22
 

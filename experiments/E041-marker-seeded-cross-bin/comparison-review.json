@@ -1,0 +1,649 @@
+{
+  "status": "COMPLETE",
+  "frozen_disposition": "MODIFY",
+  "criteria": {
+    "all_no_R95_or_T90_decline": false,
+    "oral_known_shared_nonnegative": false,
+    "two_genuine_new_fragmented_targets": false,
+    "stronger_GLM_anchor": false
+  },
+  "modes": {
+    "E009-noGLM": {
+      "before": {
+        "weighted_R95": 0.10284660444221254,
+        "assembly_conditional_R95": 0.5549654849869067,
+        "provided_reference_bp": 554661890,
+        "represented_bp": 102790342,
+        "represented_fraction": 0.18532072214299777,
+        "recovered_bp": 57045092,
+        "targets": 156,
+        "target_T90": 7,
+        "multi_contig_T90": 7,
+        "singleton_T90": 0,
+        "at_least_90pct_represented": 17
+      },
+      "after": {
+        "weighted_R95": 0.09995332832403539,
+        "assembly_conditional_R95": 0.5393532205584062,
+        "provided_reference_bp": 554661890,
+        "represented_bp": 102790342,
+        "represented_fraction": 0.18532072214299777,
+        "recovered_bp": 55440302,
+        "targets": 156,
+        "target_T90": 7,
+        "multi_contig_T90": 7,
+        "singleton_T90": 0,
+        "at_least_90pct_represented": 17
+      },
+      "paired": {
+        "delta_reference_bp": -1604790,
+        "provided_reference_bp": 554661890,
+        "represented_bp": 102790342,
+        "delta_R95_pp": -0.28932761181771477,
+        "delta_assembly_conditional_R95_pp": -1.561226442850049,
+        "gains": 1,
+        "losses": 3,
+        "unchanged": 152,
+        "largest_gains": [
+          {
+            "genome": "ASV284.4",
+            "bp": 89348
+          }
+        ],
+        "largest_losses": [
+          {
+            "genome": "ASV150.14",
+            "bp": -952888
+          },
+          {
+            "genome": "ASV134.7",
+            "bp": -701237
+          },
+          {
+            "genome": "ASV149.0",
+            "bp": -40013
+          }
+        ],
+        "gained_T90": [
+          "ASV284.4"
+        ],
+        "lost_T90": [
+          "ASV150.14"
+        ],
+        "old_multi_T90": 7,
+        "new_multi_T90": 7,
+        "gained_multi_T90": [
+          "ASV284.4"
+        ],
+        "lost_multi_T90": [
+          "ASV150.14"
+        ]
+      },
+      "newly_recovered_multi_T90": [
+        "ASV284.4"
+      ],
+      "old_intact_now_multicontig": [],
+      "lost_old_singleton_T90": [],
+      "quality": {
+        "conservative_sequence": {
+          "bin_count": 134,
+          "counts": {
+            "high_impurity_or_unresolved": 72,
+            "threshold_based_LQ": 39,
+            "threshold_based_MQ": 14,
+            "threshold_based_HQ": 9
+          },
+          "medians": {
+            "completeness": {
+              "median": 0.05297531071616848,
+              "bins": 132
+            },
+            "impurity_upper_bound": {
+              "median": 0.14211884828206722,
+              "bins": 134
+            },
+            "confirmed_other_origin_fraction": {
+              "median": 0.001140001808409885,
+              "bins": 134
+            }
+          },
+          "table": {
+            "bytes": 22256,
+            "sha256": "d1d2dbae22f3c8ea165da2e406220387e5298e40457b56742e13da57c8dfa00f"
+          }
+        }
+      },
+      "full_DNA": {
+        "contigs": 145702,
+        "bp": 231678157,
+        "populations": {
+          "assigned": {
+            "contigs": 48128,
+            "bp": 168536369
+          },
+          "unassigned": {
+            "contigs": 40913,
+            "bp": 41106334
+          },
+          "excluded": {
+            "contigs": 56661,
+            "bp": 22035454
+          }
+        },
+        "full_DNA_manifest": false
+      },
+      "generation": {
+        "bytes": 3915298,
+        "sha256": "54d42846c04c32d5d58625fbfdc008efa5821804222c114307e14f7f40f92d10"
+      },
+      "raw_review": {
+        "bytes": 211968,
+        "sha256": "9a8ae3f53b28b0e71d4ce02d69ae003807e87d850720d1e42f50891c5bc769dd"
+      }
+    },
+    "E009-GLM": {
+      "before": {
+        "weighted_R95": 0.10175990097318567,
+        "assembly_conditional_R95": 0.5491015780451436,
+        "provided_reference_bp": 554661890,
+        "represented_bp": 102790342,
+        "represented_fraction": 0.18532072214299777,
+        "recovered_bp": 56442339,
+        "targets": 156,
+        "target_T90": 6,
+        "multi_contig_T90": 6,
+        "singleton_T90": 0,
+        "at_least_90pct_represented": 17
+      },
+      "after": {
+        "weighted_R95": 0.09665077404182212,
+        "assembly_conditional_R95": 0.5215324704338468,
+        "provided_reference_bp": 554661890,
+        "represented_bp": 102790342,
+        "represented_fraction": 0.18532072214299777,
+        "recovered_bp": 53608501,
+        "targets": 156,
+        "target_T90": 6,
+        "multi_contig_T90": 6,
+        "singleton_T90": 0,
+        "at_least_90pct_represented": 17
+      },
+      "paired": {
+        "delta_reference_bp": -2833838,
+        "provided_reference_bp": 554661890,
+        "represented_bp": 102790342,
+        "delta_R95_pp": -0.5109126931363538,
+        "delta_assembly_conditional_R95_pp": -2.756910761129679,
+        "gains": 0,
+        "losses": 3,
+        "unchanged": 153,
+        "largest_gains": [],
+        "largest_losses": [
+          {
+            "genome": "ASV284.4",
+            "bp": -1986839
+          },
+          {
+            "genome": "ASV134.7",
+            "bp": -672001
+          },
+          {
+            "genome": "ASV149.0",
+            "bp": -174998
+          }
+        ],
+        "gained_T90": [],
+        "lost_T90": [],
+        "old_multi_T90": 6,
+        "new_multi_T90": 6,
+        "gained_multi_T90": [],
+        "lost_multi_T90": []
+      },
+      "newly_recovered_multi_T90": [],
+      "old_intact_now_multicontig": [],
+      "lost_old_singleton_T90": [],
+      "quality": {
+        "conservative_sequence": {
+          "bin_count": 134,
+          "counts": {
+            "threshold_based_LQ": 42,
+            "threshold_based_HQ": 8,
+            "high_impurity_or_unresolved": 69,
+            "threshold_based_MQ": 15
+          },
+          "medians": {
+            "completeness": {
+              "median": 0.05858593928289498,
+              "bins": 129
+            },
+            "impurity_upper_bound": {
+              "median": 0.12831173279022273,
+              "bins": 134
+            },
+            "confirmed_other_origin_fraction": {
+              "median": 0.00041913121949570996,
+              "bins": 134
+            }
+          },
+          "table": {
+            "bytes": 21709,
+            "sha256": "d2494c86f12c2cfa644ba49da6c941dc307af98bbe17822ac14383f5c44d210e"
+          }
+        }
+      },
+      "full_DNA": {
+        "contigs": 145702,
+        "bp": 231678157,
+        "populations": {
+          "assigned": {
+            "contigs": 53294,
+            "bp": 173265423
+          },
+          "unassigned": {
+            "contigs": 35747,
+            "bp": 36377280
+          },
+          "excluded": {
+            "contigs": 56661,
+            "bp": 22035454
+          }
+        },
+        "full_DNA_manifest": false
+      },
+      "generation": {
+        "bytes": 3915293,
+        "sha256": "35d4fc2a4a1ed40c14b26588050bc10625e33849ac9eff6432838f2531210407"
+      },
+      "raw_review": {
+        "bytes": 211225,
+        "sha256": "14c4a67895324cef5e16faac9e6970a2b91e928348fda928da3972a036540593"
+      }
+    },
+    "oral-noGLM": {
+      "before": {
+        "weighted_R95": 0.3437864497535655,
+        "assembly_conditional_R95": 0.42882684943125365,
+        "provided_reference_bp": 2083072211,
+        "represented_bp": 1669979389,
+        "represented_fraction": 0.8016905895923355,
+        "recovered_bp": 716132000,
+        "targets": 799,
+        "target_T90": 219,
+        "multi_contig_T90": 57,
+        "singleton_T90": 162,
+        "at_least_90pct_represented": 478
+      },
+      "after": {
+        "weighted_R95": 0.34204191973640613,
+        "assembly_conditional_R95": 0.42665078544870594,
+        "provided_reference_bp": 2083072211,
+        "represented_bp": 1669979389,
+        "represented_fraction": 0.8016905895923355,
+        "recovered_bp": 712498018,
+        "targets": 799,
+        "target_T90": 219,
+        "multi_contig_T90": 57,
+        "singleton_T90": 162,
+        "at_least_90pct_represented": 478
+      },
+      "paired": {
+        "delta_reference_bp": -3633982,
+        "provided_reference_bp": 2083072211,
+        "represented_bp": 1669979389,
+        "delta_R95_pp": -0.17445300171593522,
+        "delta_assembly_conditional_R95_pp": -0.2176063982547751,
+        "gains": 11,
+        "losses": 24,
+        "unchanged": 764,
+        "largest_gains": [
+          {
+            "genome": "OTU_97.22162.0",
+            "bp": 1575991
+          },
+          {
+            "genome": "OTU_97.20031.0",
+            "bp": 779063
+          },
+          {
+            "genome": "OTU_97.3210.0",
+            "bp": 437924
+          },
+          {
+            "genome": "OTU_97.837.1",
+            "bp": 407087
+          },
+          {
+            "genome": "OTU_97.42515.0",
+            "bp": 406233
+          },
+          {
+            "genome": "OTU_97.31305.0",
+            "bp": 276314
+          },
+          {
+            "genome": "OTU_97.11468.0",
+            "bp": 227899
+          },
+          {
+            "genome": "OTU_97.34522.1",
+            "bp": 206891
+          },
+          {
+            "genome": "OTU_97.44160.0",
+            "bp": 128267
+          },
+          {
+            "genome": "OTU_97.360.1",
+            "bp": 76142
+          }
+        ],
+        "largest_losses": [
+          {
+            "genome": "OTU_97.40084.0",
+            "bp": -1853502
+          },
+          {
+            "genome": "OTU_97.45443.0",
+            "bp": -1688557
+          },
+          {
+            "genome": "OTU_97.38845.0",
+            "bp": -1354332
+          },
+          {
+            "genome": "OTU_97.8405.0",
+            "bp": -849790
+          },
+          {
+            "genome": "OTU_97.1533.1",
+            "bp": -501424
+          },
+          {
+            "genome": "OTU_97.11308.0",
+            "bp": -383619
+          },
+          {
+            "genome": "OTU_97.17394.0",
+            "bp": -337662
+          },
+          {
+            "genome": "OTU_97.29930.0",
+            "bp": -260061
+          },
+          {
+            "genome": "OTU_97.41794.0",
+            "bp": -252829
+          },
+          {
+            "genome": "OTU_97.45181.0",
+            "bp": -166786
+          }
+        ],
+        "gained_T90": [
+          "OTU_97.360.1"
+        ],
+        "lost_T90": [
+          "OTU_97.11308.0"
+        ],
+        "old_multi_T90": 57,
+        "new_multi_T90": 57,
+        "gained_multi_T90": [
+          "OTU_97.360.1"
+        ],
+        "lost_multi_T90": [
+          "OTU_97.11308.0"
+        ]
+      },
+      "newly_recovered_multi_T90": [
+        "OTU_97.360.1"
+      ],
+      "old_intact_now_multicontig": [],
+      "lost_old_singleton_T90": [],
+      "quality": {
+        "provided_origin": {
+          "bin_count": 3184,
+          "counts": {
+            "high_impurity_or_unresolved": 843,
+            "threshold_based_MQ": 74,
+            "threshold_based_LQ": 2048,
+            "threshold_based_HQ": 219
+          },
+          "medians": {
+            "completeness": {
+              "median": 0.012781852201053379,
+              "bins": 3184
+            },
+            "impurity_upper_bound": {
+              "median": 0.0,
+              "bins": 3184
+            },
+            "confirmed_other_origin_fraction": {
+              "median": 0.0,
+              "bins": 3184
+            }
+          },
+          "table": {
+            "bytes": 388390,
+            "sha256": "a999cc0f46d9a66516b7a59785ce69ba9654304c1ace2676373f09d65b82b498"
+          }
+        },
+        "known_shared_sensitivity": {
+          "bin_count": 3184,
+          "counts": {
+            "high_impurity_or_unresolved": 843,
+            "threshold_based_MQ": 74,
+            "threshold_based_LQ": 2048,
+            "threshold_based_HQ": 219
+          },
+          "medians": {
+            "completeness": {
+              "median": 0.012781852201053379,
+              "bins": 3184
+            },
+            "impurity_upper_bound": {
+              "median": 0.0,
+              "bins": 3184
+            },
+            "confirmed_other_origin_fraction": {
+              "median": 0.0,
+              "bins": 3184
+            }
+          },
+          "table": {
+            "bytes": 388390,
+            "sha256": "a999cc0f46d9a66516b7a59785ce69ba9654304c1ace2676373f09d65b82b498"
+          }
+        }
+      },
+      "full_DNA": {
+        "contigs": 1286547,
+        "bp": 1669981123,
+        "populations": {
+          "assigned": {
+            "contigs": 122210,
+            "bp": 1034100685
+          },
+          "unassigned": {
+            "contigs": 386553,
+            "bp": 409726979
+          },
+          "excluded": {
+            "contigs": 777784,
+            "bp": 226153459
+          }
+        },
+        "full_DNA_manifest": false
+      },
+      "generation": {
+        "bytes": 4511722,
+        "sha256": "ea45199b919d15b8bd2907811d5da9a756013a7bea85e61321e973df3ac15994"
+      },
+      "raw_review": {
+        "bytes": 5255691,
+        "sha256": "f2db08ee3d09cf9de1c1284b532303e4e4e8a690b9704a646b769a6d7dd35ad6"
+      },
+      "known_shared": {
+        "before": {
+          "weighted_R95": 0.3437864497535655,
+          "assembly_conditional_R95": 0.42882994705969474,
+          "provided_reference_bp": 2083072211,
+          "represented_bp": 1669967326,
+          "represented_fraction": 0.8016847986265033,
+          "recovered_bp": 716132000,
+          "targets": 799,
+          "target_T90": 219,
+          "multi_contig_T90": 57,
+          "singleton_T90": 162,
+          "at_least_90pct_represented": 478
+        },
+        "after": {
+          "weighted_R95": 0.34204191973640613,
+          "assembly_conditional_R95": 0.42665386735836053,
+          "provided_reference_bp": 2083072211,
+          "represented_bp": 1669967326,
+          "represented_fraction": 0.8016847986265033,
+          "recovered_bp": 712498018,
+          "targets": 799,
+          "target_T90": 219,
+          "multi_contig_T90": 57,
+          "singleton_T90": 162,
+          "at_least_90pct_represented": 478
+        },
+        "paired": {
+          "delta_reference_bp": -3633982,
+          "provided_reference_bp": 2083072211,
+          "represented_bp": 1669967326,
+          "delta_R95_pp": -0.17445300171593522,
+          "delta_assembly_conditional_R95_pp": -0.21760797013342284,
+          "gains": 11,
+          "losses": 24,
+          "unchanged": 764,
+          "largest_gains": [
+            {
+              "genome": "OTU_97.22162.0",
+              "bp": 1575991
+            },
+            {
+              "genome": "OTU_97.20031.0",
+              "bp": 779063
+            },
+            {
+              "genome": "OTU_97.3210.0",
+              "bp": 437924
+            },
+            {
+              "genome": "OTU_97.837.1",
+              "bp": 407087
+            },
+            {
+              "genome": "OTU_97.42515.0",
+              "bp": 406233
+            },
+            {
+              "genome": "OTU_97.31305.0",
+              "bp": 276314
+            },
+            {
+              "genome": "OTU_97.11468.0",
+              "bp": 227899
+            },
+            {
+              "genome": "OTU_97.34522.1",
+              "bp": 206891
+            },
+            {
+              "genome": "OTU_97.44160.0",
+              "bp": 128267
+            },
+            {
+              "genome": "OTU_97.360.1",
+              "bp": 76142
+            }
+          ],
+          "largest_losses": [
+            {
+              "genome": "OTU_97.40084.0",
+              "bp": -1853502
+            },
+            {
+              "genome": "OTU_97.45443.0",
+              "bp": -1688557
+            },
+            {
+              "genome": "OTU_97.38845.0",
+              "bp": -1354332
+            },
+            {
+              "genome": "OTU_97.8405.0",
+              "bp": -849790
+            },
+            {
+              "genome": "OTU_97.1533.1",
+              "bp": -501424
+            },
+            {
+              "genome": "OTU_97.11308.0",
+              "bp": -383619
+            },
+            {
+              "genome": "OTU_97.17394.0",
+              "bp": -337662
+            },
+            {
+              "genome": "OTU_97.29930.0",
+              "bp": -260061
+            },
+            {
+              "genome": "OTU_97.41794.0",
+              "bp": -252829
+            },
+            {
+              "genome": "OTU_97.45181.0",
+              "bp": -166786
+            }
+          ],
+          "gained_T90": [
+            "OTU_97.360.1"
+          ],
+          "lost_T90": [
+            "OTU_97.11308.0"
+          ]
+        }
+      }
+    }
+  },
+  "E031_E023_GLM_anchor": {
+    "recovered_bp": 58618699,
+    "reference_bp": 554661890,
+    "target_90": 9
+  },
+  "target_table": {
+    "bytes": 61514,
+    "sha256": "491fbd5cbd2be1e41bd9c013387ca51dac6b5363f56d642a100e518e4fc52f8b"
+  },
+  "E009_N_quarantine_percent": 3.3034,
+  "retained_baseline_rescored": false,
+  "formal_MIMAG_or_RNA_checks": false,
+  "native_phase": "seeded-20261122T155353Z-0ef88e3",
+  "phase_receipt": {
+    "bytes": 7831,
+    "sha256": "c4137ca88e9e7c8ced7ff2c082f68ffc0326d3b78f581635e986781e8141a548"
+  },
+  "compact_bin_quality": {
+    "bytes": 606078,
+    "sha256": "e77f5c46b7e1d81b8ccd11030890e6d8a57e093264212cea113836e1de7dafac",
+    "rows": 3452
+  },
+  "oral_fragment_audit": {
+    "bytes": 132342,
+    "sha256": "fe86cf5a2f850d9e57d4fe8ee924ed3b9c482da7efb547f75a9fbe014c12ea5e"
+  },
+  "candidate_trace": {
+    "bytes": 2934,
+    "sha256": "33c7ae345a63369a90f9e81ad403d1d8d28d1f00d0f4f1c21af755ba2fc2a591"
+  },
+  "local_resources": {
+    "bytes": 3694,
+    "sha256": "98797326c8f64b14589f0d7c72fac6576456bfde7e5f9bde1a265a5eeac3440b"
+  }
+}

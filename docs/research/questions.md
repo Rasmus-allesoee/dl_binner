@@ -1,11 +1,11 @@
 # Questions and Hypotheses
 
-November 22 E041 freezes one marker-seeded addition to the existing
-constructor while holding E031 and measured depth fixed. The three paired
-modes test whether new cross-bin alternatives can recover fragmented
-targets while protecting old intact bins. Taxonomy and a native SemiBin2
-length sensitivity address separate questions.
-[E041 prospective design](../../experiments/E041-marker-seeded-cross-bin/design.md).
+November 22 E041's marker-seeded addition lowered R95 in all three paired
+modes. The key availability finding is that 25 of 32 focal Oral genomes
+need loci in protected long singleton bins to reach T90. Retain the
+frozen result and test whole-anchor completion with E031 fixed. Taxonomy
+interaction and native length sensitivity remain separate questions.
+[E041 completed review](../../experiments/E041-marker-seeded-cross-bin/completed-review.md).
 
 November 22 E040 completes the matched Oral taxonomy transfer and both
 native references. Q001 retains taxonomy experimentally because the useful

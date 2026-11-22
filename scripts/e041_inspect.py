@@ -3,6 +3,7 @@
 import argparse
 from datetime import datetime
 import hashlib
+import json
 from pathlib import Path
 import shutil
 import subprocess
@@ -121,8 +122,12 @@ def receive(launch, out):
         matched_source = quality_source(c['source_commit'],out)
         if done['status']=='SUCCESS':
             evidence = out/'restored/evidence'
+            guest_matches = [json.loads(v['value']) for v in guest if v.get('key') == 'status']
+            guest_success = any(v['status']=='SUCCESS' and v['root']==c['root']
+                                and v['source']==c['source_commit'] for v in guest_matches)
             if (not done['science_completed'] or parent['numeric_exit_code']!=0
-                    or not parent['systemd_reports_success'] or [r['stage'] for r in done['stages']]!=list(STAGES)
+                    or not guest_success or not parent['systemd_reports_success']
+                    or [r['stage'] for r in done['stages']]!=list(STAGES)
                     or any(s['actual_exit']['exit_code']!=0 or s['actual_exit'].get('stop_reason') is not None for s in done['stages'])
                     or not checked['every_member_verified']
                     or binding(evidence/'config.json')!=done['config']
