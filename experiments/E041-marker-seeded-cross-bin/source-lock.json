@@ -27,8 +27,8 @@
       "sha256": "da9cb0e70f43c4020a9bb0faa0e027bf7d59045602955ac16e3e6b8c6078da9d"
     },
     "scripts/e041_launch.py": {
-      "bytes": 16352,
-      "sha256": "00d9905e46a48a492af8c5c6b33a219b6d95f26420279e42f9f448ed958224e4"
+      "bytes": 17453,
+      "sha256": "e765887147d6908371e0f66db6e0e376985b96906ae3dc6572a9c924f238a445"
     },
     "scripts/e041_phase.py": {
       "bytes": 13096,

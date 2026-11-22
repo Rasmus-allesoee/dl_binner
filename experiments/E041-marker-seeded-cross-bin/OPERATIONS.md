@@ -43,6 +43,13 @@ Copenhagen, and its existing December 3 automatic tail.
 [Cloud Storage pricing](https://cloud.google.com/storage/pricing),
 [Disk pricing](https://cloud.google.com/compute/disks-image-pricing).
 
+The first launch preflight stopped on a provider Cloud Billing API
+`RATE_LIMIT_EXCEEDED` before any scheduling or start. A smaller catalog
+page completed the rate observation. The controller can reuse the fresh
+same-task account link, localized rates and storage inventory, rechecking
+their age, actual totals and complete coverage. It still reads the
+current VM, disks, quota, source generations and bucket permissions.
+
 ## Separate interpretation scope
 
 A 1,000 bp SemiBin2 sensitivity would answer how the native workflow

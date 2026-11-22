@@ -118,7 +118,7 @@ def estimate(browser, catalog, bucket, active, soft, now):
     return value
 
 
-def provider(cloud, browser, output):
+def provider(cloud, browser, output, prior_observations=None):
     """Bind policies, quotas, disk IDs, prior generation IDs and linked current credit."""
     before = cloud.state()
     if (before['status'] != 'TERMINATED' or not before['machineType'].endswith('/e2-highmem-8')
@@ -134,9 +134,16 @@ def provider(cloud, browser, output):
     quota = {q['metric']: q for q in cloud.call(['compute','regions','describe','us-central1'])['quotas']}
     if quota['CPUS']['limit']-quota['CPUS']['usage'] < 8:
         raise ValueError('Eight Iowa E2 CPU allocations are required')
-    account = cloud.call(['billing','projects','describe',PROJECT])
-    if account['billingEnabled'] is not True or browser['linked_account'] != account['billingAccountName']:
+    if prior_observations is None:
+        account = cloud.call(['billing','projects','describe',PROJECT])
+        account_epoch = time.time()
+    else:
+        account = read(prior_observations/'account.json')
+        account_epoch = account.pop('observed_epoch')
+    if (not 0 <= time.time()-account_epoch < 7200 or account['projectId'] != PROJECT
+            or account['billingEnabled'] is not True or browser['linked_account'] != account['billingAccountName']):
         raise ValueError('Signed-in credit and linked billing accounts differ')
+    save(output/'account.json', dict(account, observed_epoch=account_epoch))
     for kind in ('bootstrap','baseline'):
         obj = archive_record(kind)
         metadata = cloud.call(['storage','objects','describe',obj['uri']+'#'+obj['generation']])
@@ -144,8 +151,17 @@ def provider(cloud, browser, output):
                 or int(metadata['size']) != obj['binding']['bytes']):
             raise ValueError('Prior verified immutable archive generation differs: '+kind)
     bucket = cloud.call(['storage','buckets','describe','gs://'+BUCKET_NAME])
-    catalog = sku_catalog(cloud)
-    active, soft = object_inventory(cloud), object_inventory(cloud, soft=True)
+    if prior_observations is None:
+        catalog = sku_catalog(cloud)
+        active, soft = object_inventory(cloud), object_inventory(cloud, soft=True)
+    else:
+        catalog = read(prior_observations/'catalog.json')
+        active, soft = read(prior_observations/'versions.json'), read(prior_observations/'soft-deleted.json')
+        proof = read(prior_observations/'estimate.json')
+        if (not 0 <= time.time()-proof['observed_epoch'] < 7200
+                or proof['existing_active_bytes'] != sum(int(x['size']) for x in active)
+                or proof['existing_soft_deleted_bytes'] != sum(int(x['size']) for x in soft)):
+            raise ValueError('Current same-task version inventory is unproven')
     for name, data in [('catalog', catalog), ('versions', active), ('soft-deleted', soft)]:
         save(output/f'{name}.json', data)
     return before, estimate(browser, catalog, bucket, active, soft, time.time())
@@ -200,7 +216,7 @@ def release_code(c, provider):
                                            'E039_RELEASED', 'E041_RELEASED')
 
 
-def start(output, browser):
+def start(output, browser, observations=None):
     """Price before allocation and give the tested native parent ownership after release."""
     output.mkdir(parents=True, exist_ok=False)
     cloud = Cloud(output/'control')
@@ -212,7 +228,7 @@ def start(output, browser):
     if git('status','--porcelain','--untracked-files=no') or git('branch','--show-current') != BRANCH:
         raise ValueError('Use the exact clean prepared E041 branch')
     frozen = sources()
-    before, money = provider(cloud, read(browser), output)
+    before, money = provider(cloud, read(browser), output, observations)
     save(output/'financial.json', money)
     save(output/'provider-before.json', before)
     packet = output/'source.bundle'
@@ -295,5 +311,6 @@ if __name__ == '__main__':
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('--output', type=Path, required=True)
     cli.add_argument('--browser', type=Path, required=True)
+    cli.add_argument('--observations', type=Path)
     args = cli.parse_args()
-    start(args.output.absolute(), args.browser)
+    start(args.output.absolute(), args.browser, args.observations)
