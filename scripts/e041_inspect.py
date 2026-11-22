@@ -11,6 +11,7 @@ import sys
 import time
 
 sys.path.insert(0, str(Path(__file__).absolute().parent))
+from cached_completion_scope import E041, configured
 from e021_portable_cloud import Cloud, CPU, CPU_ZONE
 from e024_coverage import binding, write
 from e038_launch import provider_stop
@@ -43,11 +44,11 @@ def actual_io(c, done, parent, watch, tails, objects):
             raise ValueError('Closed terminal readback differs: '+file)
 
 
-def quality_source(source, out):
+def quality_source(source, out, scope=E041):
     """Use Git to prove the actual returned operational and scientific source bytes."""
     evidence = out/'restored/evidence'
     files = read(evidence/'source-members.json')
-    lock_path = str((EXP/'source-lock.json').relative_to(ROOT))
+    lock_path = str((scope.experiment/'source-lock.json').relative_to(ROOT))
     lock = evidence/'source'/lock_path
     if files != dict(read(lock)['files'], **{lock_path: binding(lock)}):
         raise ValueError('Returned source inventory and freeze differ')
@@ -64,9 +65,10 @@ def receive(launch, out):
     out.mkdir(parents=True, exist_ok=False)
     cloud = Cloud(out/'control')
     c, priced, start = [read(launch/name) for name in ('identity.json','financial.json','provider-start.json')]
+    scope = configured(c)
     halted = cloud.state()
     write(out/'provider.json', halted)
-    guest = cloud.call(['compute','instances','get-guest-attributes',CPU,'--query-path=e041-candidate/status'],CPU_ZONE)
+    guest = cloud.call(['compute','instances','get-guest-attributes',CPU,f'--query-path={scope.namespace}/status'],CPU_ZONE)
     write(out/'guest.json',guest)
     provider_stop(halted, start, STOP)
     if halted['status'] != 'TERMINATED' or halted['lastStartTimestamp'] != start['lastStartTimestamp']:
@@ -75,7 +77,7 @@ def receive(launch, out):
     if not begin < end < REVIEW_END or end-begin > STOP+120:
         raise ValueError('Actual allocation exceeds the original clock or date')
     now = time.time()
-    finance(priced, now)
+    finance(priced, now, scope)
     if now >= REVIEW_END:
         raise ValueError('Original active retention interval ended')
     prefix = c['archive_prefix']
@@ -114,12 +116,13 @@ def receive(launch, out):
         restore.needed = lambda n: n.startswith(('work/','evidence/'))
         inv = read(out/'inventory.json')
         exact_bytes = sum(b['bytes'] for b in inv['members'].values())
-        if shutil.disk_usage(out).free < exact_bytes+2*GIB:
+        reserve = 2*GIB if scope == E041 else 3*GIB//2
+        if shutil.disk_usage(out).free < exact_bytes+reserve:
             raise ValueError('Exact archive staging footprint and local reserve do not fit')
         with stream(token,prefix+ARCHIVE,obj) as payload:
-            checked = restore.stream_restore(payload,obj,raw,out/'restored',binding(out/'inventory.json'),reserve=2*GIB)
+            checked = restore.stream_restore(payload,obj,raw,out/'restored',binding(out/'inventory.json'),reserve=reserve)
         items[ARCHIVE] = dict(generation=str(obj['generation']),crc32c=obj['crc32c_hash'],**raw)
-        matched_source = quality_source(c['source_commit'],out)
+        matched_source = quality_source(c['source_commit'],out,scope)
         if done['status']=='SUCCESS':
             evidence = out/'restored/evidence'
             guest_matches = [json.loads(v['value']) for v in guest if v.get('key') == 'status']
@@ -142,7 +145,7 @@ def receive(launch, out):
             admission = dict(provider_status='TERMINATED',archive_and_every_member_verified=True,
                              cost_and_retention_admitted=True,workflow_completed=True,
                              exact_source_schedule_axes_verified=True, source=c['source_commit'],
-                             source_members=matched_source, return_verification=checked)
+                             source_members=matched_source, return_verification=checked, experiment=scope.key)
             write(out/'admission.json',admission)
     verified = dict(status='SUCCESS_VERIFIED' if admission else 'FAILURE_VERIFIED',phase=done['phase'],
                     objects=items,cost=cost,parent=parent,watchdog=watch)

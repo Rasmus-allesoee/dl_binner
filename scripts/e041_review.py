@@ -10,6 +10,7 @@ import sys
 import dl_binner as _owned_product
 
 sys.path.insert(0, str(Path(__file__).absolute().parent))
+from cached_completion_scope import E041, SCOPES
 from e024_control import verify_seal
 from e024_coverage import binding, write
 from e040_evaluate import metric
@@ -27,9 +28,10 @@ def contract(base, staged, unit, role, features, comparison):
     from e014_review import manifest_bindings
     from e022_review import admission_contract
 
-    if role != 'student' or unit not in UNITS or comparison != 'E041':
-        raise ValueError('Only the newly admitted E041 post result may be evaluated')
     adm = admission_contract(base/'admission.json')
+    scope = SCOPES[adm.get('experiment', 'e041')]
+    if role != 'student' or unit not in UNITS or comparison != scope.key.upper():
+        raise ValueError('Only the newly admitted cached post result may be evaluated')
     if not adm['exact_source_schedule_axes_verified']:
         raise ValueError('Native scientific source and axes not verified')
     inventory = read(base/'inventory.json')['all_work_members']
@@ -59,7 +61,7 @@ def contract(base, staged, unit, role, features, comparison):
             or seal['inputs'] != proof['inputs'] or seal['inputs']['features'] != binding(features)
             or seal['inputs']['feature_metadata'] != binding(features.with_suffix('.json'))
             or seal['inputs']['E032_post'] != frozen['partition']
-            or seal['policy'] != read(EXP/'policy.json')):
+            or seal['policy'] != read(scope.experiment/'policy.json')):
         raise ValueError('Retained learning, exact output actions, or E032 parent differs')
     for file in (folder/'audit.json', group/'done.json', group/'post-partition.json'):
         if binding(file) != inventory[str(file.relative_to(staged/'work'))]:
@@ -71,7 +73,7 @@ def contract(base, staged, unit, role, features, comparison):
         archive_admission=binding(base/'admission.json'), original_Mac_portability_tolerance_unchanged=True)
 
 
-def unit_review(base, unit, output):
+def unit_review(base, unit, output, scope=E041):
     """Run just the frozen new-output scorer, with no selector or baseline recomputation."""
     import e031_review
     import e017_review
@@ -84,7 +86,7 @@ def unit_review(base, unit, output):
         if unit.startswith('oral'):
             e017_review.export_contract = streamed_export
         return e031_review.review(base, base/'restored', unit, 'student',
-                                   ROOT/cfg['features'][unit], 'E041', ROOT/marker,
+                                   ROOT/cfg['features'][unit], scope.key.upper(), ROOT/marker,
                                    ROOT/cfg['truth_root'], output)
     finally:
         e031_review.contract = old_contract
@@ -123,8 +125,8 @@ def quality(arm, folder):
     return values
 
 
-def compare(base, output):
-    """Apply the predeclared development criteria to exact matched target deltas."""
+def paired_modes(base, output, identifier='E041'):
+    """Summarize only closed new target outcomes against the byte-bound E032 rows."""
     baseline = read(E032/'comparison-review.json')
     anchor = read(ROOT/'experiments/E031-bootstrap-preserving-learning/learning-review.json')
     anchor = anchor['primary_integer_metrics']['E023']['E009-GLM']
@@ -163,8 +165,15 @@ def compare(base, output):
             genome = row['genome']
             x, y = before[genome]['recovered_bp'], row['recovered_bp']
             rows.append(dict(unit=unit, genome=genome, reference_bp=row['reference_bp'],
-                represented_bp=row['assembly_confirmed_bp'], E032_confirmed_bp=x, E041_confirmed_bp=y,
-                delta_confirmed_bp=y-x, newly_recovered_multicontig_T90=genome in new_recovered_multi))
+                represented_bp=row['assembly_confirmed_bp'], E032_confirmed_bp=x, delta_confirmed_bp=y-x,
+                newly_recovered_multicontig_T90=genome in new_recovered_multi,
+                **{identifier+'_confirmed_bp': y}))
+    return modes, rows, anchor
+
+
+def compare(base, output):
+    """Apply E041's unchanged predeclared development criteria."""
+    modes, rows, anchor = paired_modes(base, output)
     glm = modes['E009-GLM']['after']
     gates = dict(all_no_R95_or_T90_decline=all(
                       all(v['after'][k]>=v['before'][k] for k in ('weighted_R95','target_T90','multi_contig_T90'))
@@ -194,8 +203,11 @@ if __name__ == '__main__':
     p.add_argument('--base',type=Path,required=True)
     p.add_argument('--output',type=Path,required=True)
     p.add_argument('--unit',choices=UNITS)
+    p.add_argument('--experiment', choices=SCOPES, default=E041.key)
     a = p.parse_args()
     if a.unit:
-        unit_review(a.base.absolute(), a.unit, a.output.absolute()/('review-'+a.unit))
-    else:
+        unit_review(a.base.absolute(), a.unit, a.output.absolute()/('review-'+a.unit), SCOPES[a.experiment])
+    elif a.experiment == E041.key:
         compare(a.base.absolute(), a.output.absolute())
+    else:
+        p.error('Use e042_review.py to finalize E042')

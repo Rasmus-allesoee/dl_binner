@@ -18,7 +18,7 @@ from e024_coverage import binding, write
 from e041_cached import ROOT, read
 
 
-def fragment_axes(base, comparison, new_file, new_part, parent):
+def fragment_axes(base, comparison, new_file, new_part, parent, label='E041'):
     """Bind each previously scored best-bin membership for a within-bin locus audit."""
     from e040_evaluate import metric
 
@@ -33,7 +33,7 @@ def fragment_axes(base, comparison, new_file, new_part, parent):
     new_labels = new_part['assignment']
     old_truth = read(old)['arms']['post']['evaluation']['origin']['recovery']
     groups = {'E032': (parent['assignment'], old_truth),
-              'E041': (new_labels, actual['evaluation']['origin']['recovery'])}
+              label: (new_labels, actual['evaluation']['origin']['recovery'])}
     root = ROOT/'artifacts/e040-taxonomy-and-native-reference'
     for unit, label in [('semibin-oral','SemiBin2_2500'),('oral-taxonomy','E040_taxonomy')]:
         archive = comparison['artifacts'][unit]
@@ -60,7 +60,8 @@ def fragment_axes(base, comparison, new_file, new_part, parent):
 
 def assess(base, out, review=None):
     """Compute duplicate-safe locus support and purity of generated, not fitted, bins."""
-    admission_contract(base/'admission.json')
+    admission = admission_contract(base/'admission.json')
+    label = admission.get('experiment', 'e041').upper()
     e040 = ROOT/'experiments/E040-taxonomy-and-native-references/comparison-review.json'
     context = read(e040)
     frozen = context['paired']['semibin_Oral_parent_evidence']['rows']
@@ -79,7 +80,7 @@ def assess(base, out, review=None):
     parent = read(old)
     if parent['ids'] != part['ids'] or parent['valid'] != part['valid']:
         raise ValueError('E032 and E041 share a different contig or eligibility axis')
-    fragments = (fragment_axes(review, context, selected_outputs/'post-partition.json',part,parent)
+    fragments = (fragment_axes(review, context, selected_outputs/'post-partition.json',part,parent,label)
                  if review else {})
     with np.load(selected_outputs/'candidate-memberships.npz', allow_pickle=False) as arr:
         eligible, offsets, members = arr['selected'], arr['offsets'], arr['rows']
@@ -175,7 +176,7 @@ def assess(base, out, review=None):
                  source=binding(e040),partition=binding(selected_outputs/'post-partition.json'))
     if fragments:
         value['T90_fragment_dependence'] = {}
-        for label, (_, targets) in fragments.items():
+        for mode, (_, targets) in fragments.items():
             classes = Counter()
             for row in targets.values():
                 enough = 10*row['maximum_single_bp'] >= 9*row['full']
@@ -184,7 +185,8 @@ def assess(base, out, review=None):
                 reason = ('single_contig_bin' if row['rows'] == 1 else
                           'multi_contig_but_one_suffices' if enough else 'multi_contig_required')
                 classes[reason] += 1
-            value['T90_fragment_dependence'][label] = dict(counts=dict(classes), targets=targets)
+                row['class'] = reason
+            value['T90_fragment_dependence'][mode] = dict(counts=dict(classes), targets=targets)
     write(out,value)
     summary = {k:v for k,v in value.items() if k not in ('targets','T90_fragment_dependence')}
     summary['fragment_counts'] = {name: result['counts']

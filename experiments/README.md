@@ -77,3 +77,4 @@ or stopped job is not a successful experiment; inspect its receipts and outputs.
 
 - [E040: Oral taxonomy transfer and native SemiBin2 references](E040-taxonomy-and-native-references/OPERATIONS.md) — three admitted comparisons and recovery localized by length, eligibility and candidate fragmentation
 - [E041: Marker-seeded cross-bin recovery](E041-marker-seeded-cross-bin/README.md) — a common cached candidate-generation comparison with E031 learning fixed
+- [E042: Whole-anchor bin completion](E042-whole-anchor-completion/README.md) — fixed-E031 cached test with atomic parents and fragment donors

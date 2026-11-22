@@ -1,0 +1,86 @@
+{
+  "kind": "E042 fixed treatment and native source overlay",
+  "base": "3bd656594b1f07b8240649003744159228420348",
+  "files": {
+    "AGENTS.md": {
+      "bytes": 69132,
+      "sha256": "a3e95f0cf49e72caa549b3ce3597f518d0b36e9aa70439a46df677cc78fb1840"
+    },
+    "experiments/E042-whole-anchor-completion/design.md": {
+      "bytes": 7370,
+      "sha256": "4fdb737673c8c980e4c33f55072a6a57f93acd545941a99ad73fb3ecc3d1cd33"
+    },
+    "experiments/E042-whole-anchor-completion/policy.json": {
+      "bytes": 298,
+      "sha256": "6327a54be97571411ff66fb1c92b46770b60d2a5be3f548a1837b7b9bf1ea783"
+    },
+    "experiments/E041-marker-seeded-cross-bin/reuse-lock.json": {
+      "bytes": 1391,
+      "sha256": "213f65f0f47318085f09cdfc45090b77d79523b1da6969fa6f4c23f3944fe67b"
+    },
+    "experiments/E031-bootstrap-preserving-learning/review-lock.json": {
+      "bytes": 1653,
+      "sha256": "fe97aed5e0aabed03b04be6142e881938e52947eb07bda824d605c83b136a005"
+    },
+    "experiments/E032-biological-candidate-selection/runtime-plan.json": {
+      "bytes": 2073,
+      "sha256": "a0365be2d998e8045f5fd6c582195f99ecdaf12c25f067f7f5dd9f9a0b310cfc"
+    },
+    "experiments/E032-biological-candidate-selection/reuse-lock.json": {
+      "bytes": 3870,
+      "sha256": "72c6e27c59bfd1f7d9bdfcdf5034d6dc6d83c999daebe950578766c8cf5cad3c"
+    },
+    "scripts/cached_completion_scope.py": {
+      "bytes": 1406,
+      "sha256": "f4ea8dfb57648dfca083eed559527d804b70620e7e959bd8d90339cdbd6bcde0"
+    },
+    "scripts/e041_arm.py": {
+      "bytes": 4793,
+      "sha256": "0acafc06a08d035be52a40d74e21ffc40968828330bcbfa519b515899fa935ad"
+    },
+    "scripts/e041_cached.py": {
+      "bytes": 10369,
+      "sha256": "2f0029e44d2542f9166d9779584d0d2559a8db845d522a6af81ef226e16a911f"
+    },
+    "scripts/e041_inspect.py": {
+      "bytes": 9860,
+      "sha256": "972518c7c40e9ef6fdbf149326685530da7baece215f3dcedeb6abcb541fec10"
+    },
+    "scripts/e041_launch.py": {
+      "bytes": 17961,
+      "sha256": "d5d132fa6b2f8ccc97fa63dc89bf173d32b4f90ed0d946e8413d4f01978791aa"
+    },
+    "scripts/e041_oral_gaps.py": {
+      "bytes": 11479,
+      "sha256": "b818f6576677979b36787b209eefe5f7e6befbdfc71ad0b99789472d94eda2df"
+    },
+    "scripts/e041_phase.py": {
+      "bytes": 13530,
+      "sha256": "45ecf6bb4aa1d6af62a73350c023d278494db367b93cef255ec19f0c2570076c"
+    },
+    "scripts/e041_review.py": {
+      "bytes": 11516,
+      "sha256": "75649659bcd9c451246e313bb81004fed1a85082d41a00b77fb644f2fa21449a"
+    },
+    "scripts/e041_tiny.py": {
+      "bytes": 2940,
+      "sha256": "33856cb576dae3054e36557d744e7a0771e916e9d1a5b14e910a79a62fe6944f"
+    },
+    "scripts/e042_review.py": {
+      "bytes": 9226,
+      "sha256": "00e0b1f53f6bee90172b430a03031a34dee6c5b559a1f6040ac4dfe607811c9a"
+    },
+    "src/dl_binner/selection/seeded.py": {
+      "bytes": 15417,
+      "sha256": "c89487006ed94877e37be4b451a4634f93315e7bfe09061b59f71122009ad361"
+    },
+    "src/dl_binner/selection/anchors.py": {
+      "bytes": 11797,
+      "sha256": "50b94a36643ff676ac211e5aab5e09e6cc727dc04d3b20d89c8c0143f2ef54e1"
+    },
+    "tests/test_e042_anchors.py": {
+      "bytes": 6068,
+      "sha256": "73c7b36a540359daee0ec75859f340e2a93107a971397006b74640e1f872c6ff"
+    }
+  }
+}

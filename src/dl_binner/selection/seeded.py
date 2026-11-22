@@ -32,8 +32,8 @@ def strongest(indptr, indices, strength, degree):
     return result
 
 
-def supported_graph(neighbors, n):
-    """Retain a link when two views agree or one view supports it reciprocally."""
+def supported_links(neighbors, n):
+    """Build the sparse rank-weighted consensus from two retained geometries."""
     require(len(neighbors) == 2, 'Two retained neighbor geometries required')
     views = []
     for indices, distances in neighbors:
@@ -59,6 +59,12 @@ def supported_graph(neighbors, n):
     union = a.minimum(b).maximum(a.minimum(a.T)).maximum(b.minimum(b.T))
     union = union.maximum(union.T)
     union.sort_indices()
+    return union
+
+
+def supported_graph(neighbors, n):
+    """Project rank-weighted consensus to the E041 fixed per-row bound."""
+    union = supported_links(neighbors, n)
     rows = strongest(union.indptr, union.indices, union.data, POLICY['max_degree'])
     return rows, dict(supported_directed_edges=int(union.nnz),
                       retained_directed_edges=int(np.count_nonzero(rows >= 0)),

@@ -7,15 +7,16 @@ import sys
 
 ROOT = Path(__file__).absolute().parents[1]
 sys.path.insert(0, str(ROOT/'scripts'))
+from cached_completion_scope import E041, SCOPES
 from e024_coverage import binding, write
 from e032_tiny import run as make_fixture
 from e033_collect import pack, verify
 from e041_cached import installed, stage
 
 
-def check(root, native_runtime=False):
+def check(root, native_runtime=False, scope=E041):
     """Use real prior serializers and verify both decisions and complete packed returns."""
-    installed(native_runtime)
+    installed(native_runtime, scope)
     root.mkdir(parents=True, exist_ok=False)
     f = root/'fixture'
     make_fixture(f)
@@ -23,9 +24,9 @@ def check(root, native_runtime=False):
     fasta = d/'source.fna'
     args = (d/'data/features.npz', d/'embeddings.npz', d/'graph.npz', d/'markers.json',
             f/'work/tiny', f/'new', fasta, root/'work/tiny/selection')
-    value = stage(*args, engineering=True)
-    audit = stage(*args, engineering=True, audit=True)
-    if stage(*args, engineering=True) != value:
+    value = stage(*args, engineering=True, scope=scope)
+    audit = stage(*args, engineering=True, scope=scope, audit=True)
+    if stage(*args, engineering=True, scope=scope) != value:
         raise ValueError('Sealed tiny restart changed an output')
     write(root/'work/tiny/audit.json', audit)
     (root/'work/tiny/alias.json').hardlink_to(root/'work/tiny/audit.json')
@@ -39,7 +40,7 @@ def check(root, native_runtime=False):
     with corrupt.open('a') as stream:
         stream.write(' ')
     try:
-        stage(*args, engineering=True)
+        stage(*args, engineering=True, scope=scope)
     except ValueError as exc:
         if 'Changed/missing completed stage member' not in str(exc):
             raise
@@ -59,5 +60,6 @@ if __name__ == '__main__':
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('output', type=Path)
     cli.add_argument('--native-runtime', action='store_true')
+    cli.add_argument('--experiment', choices=SCOPES, default=E041.key)
     args = cli.parse_args()
-    check(args.output.absolute(), args.native_runtime)
+    check(args.output.absolute(), args.native_runtime, SCOPES[args.experiment])

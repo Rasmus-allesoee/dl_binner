@@ -11,6 +11,7 @@ import urllib.parse
 import urllib.request
 
 sys.path.insert(0, str(Path(__file__).absolute().parent))
+from cached_completion_scope import E041, SCOPES
 from e021_portable_cloud import Cloud, CPU, CPU_ZONE, PROJECT
 from e024_coverage import binding
 from e031_launch import save, source_code
@@ -19,7 +20,7 @@ from e038_launch import DISKS, SKUS, provider_stop
 from e039_cached import archive_record
 from e041_cached import read, sources
 from e041_phase import (BASE, BUCKET, CEILING, EXPORT, GIB, GROWTH, LIMIT,
-                        MOUNT, RESERVE, REVIEW_END, ROOT, STOP, TAIL_END, USER, finance, validate)
+                        MOUNT, RESERVE, REVIEW_END, ROOT, STOP, TAIL_END, USER, archive_base, finance, validate)
 
 BRANCH = 'marker-seeded-cross-bin-recovery'
 PREVIOUS = 'c7fddd6bc79415e0de23fc35dae997896e71dfbc'
@@ -74,7 +75,7 @@ def object_inventory(cloud, soft=False):
         parameters['pageToken'] = page
 
 
-def estimate(browser, catalog, bucket, active, soft, now):
+def estimate(browser, catalog, bucket, active, soft, now, scope=E041):
     """Bound complete allocation, return and existing storage with delayed usage."""
     if ((browser['status'], browser['account'], browser['scope'], browser['net_DKK']) !=
            ('Available', 'Paid', 'Certain usage; see Free Trial terms', 0)
@@ -103,7 +104,7 @@ def estimate(browser, catalog, bucket, active, soft, now):
     original_disk = (812*rates['balanced']+30*rates['standard'])*(REVIEW_END-now)/3600/720
     protected = original_disk+(active_bytes+soft_bytes)/GIB*STORE_RATE*store_hours
     returned = EXPORT/GIB+.025
-    value = dict(status='PASS_E041_CREDIT_ONLY', observed_epoch=now, billing_epoch=browser['checked_epoch'],
+    value = dict(status=f'PASS_{scope.key.upper()}_CREDIT_ONLY', observed_epoch=now, billing_epoch=browser['checked_epoch'],
                  real_money_authorized=False, retention=[REVIEW_END, TAIL_END],
                  credit_expires_epoch=datetime.fromisoformat(browser['expiry']+'T00:00:00+01:00').timestamp(),
                  remaining_USD=browser['remaining_DKK']/fx, delayed_reserve_USD=35.,
@@ -114,11 +115,11 @@ def estimate(browser, catalog, bucket, active, soft, now):
                  total_upper_USD=rate*STOP/3600+OUTBOUND*returned+STORE_RATE*store_hours*returned+OPS,
                  rates_USD=rates, FX_DKK_per_USD=fx,
                  source='Google ordinary E2, PD, network and same-region private Standard storage')
-    finance(value, now)
+    finance(value, now, scope)
     return value
 
 
-def provider(cloud, browser, output, prior_observations=None):
+def provider(cloud, browser, output, prior_observations=None, scope=E041):
     """Bind policies, quotas, disk IDs, prior generation IDs and linked current credit."""
     before = cloud.state()
     if (before['status'] != 'TERMINATED' or not before['machineType'].endswith('/e2-highmem-8')
@@ -164,16 +165,16 @@ def provider(cloud, browser, output, prior_observations=None):
             raise ValueError('Current same-task version inventory is unproven')
     for name, data in [('catalog', catalog), ('versions', active), ('soft-deleted', soft)]:
         save(output/f'{name}.json', data)
-    return before, estimate(browser, catalog, bucket, active, soft, time.time())
+    return before, estimate(browser, catalog, bucket, active, soft, time.time(), scope)
 
 
-def configuration(commit, phase, start, money):
+def configuration(commit, phase, start, money, scope=E041):
     """Produce the sole native configuration schema from the provider start."""
-    root = MOUNT/'e041'/phase
-    return dict(root=str(root), repo=REPO, source_commit=commit, vm_start_epoch=start,
+    root = MOUNT/scope.key/phase
+    return dict(experiment=scope.key, root=str(root), repo=REPO, source_commit=commit, vm_start_epoch=start,
                 review_deadline_epoch=start+LIMIT, provider_deadline_epoch=start+STOP,
-                setup_deadline_epoch=start+900, service_name='e041-'+phase, user=USER,
-                financial=money, archive_prefix=BUCKET+phase+'/')
+                setup_deadline_epoch=start+900, service_name=scope.key+'-'+phase, user=USER,
+                financial=money, archive_prefix=archive_base(scope)+phase+'/')
 
 
 def host_code(c):
@@ -184,6 +185,7 @@ r=pathlib.Path(c['root']); repo=pathlib.Path(c['repo']); mount=r.parents[1]
 sys.path.insert(0,str(repo/'scripts'))
 from e041_phase import BASE, BOOT, RESERVE, GROWTH, validate
 from e041_cached import sources
+from cached_completion_scope import configured
 from e021_control_json import publish
 if not os.path.ismount(BASE) or os.cpu_count()!=8:
  raise ValueError('Original source mount and eight-CPU VM required')
@@ -198,7 +200,7 @@ task,source=shutil.disk_usage(mount),shutil.disk_usage(BASE)
 if actual.resolve()!=device.resolve() or os.stat(mount).st_dev==os.stat(BASE).st_dev or task.free<RESERVE+GROWTH or source.free<RESERVE:
  raise ValueError('Measured task/source filesystem or reserve differs: '+str((task.free,source.free)))
 c.update(used=task.used,device=os.stat(mount).st_dev,source_device=os.stat(BASE).st_dev)
-validate(c); sources()
+validate(c); sources(configured(c))
 r.mkdir(parents=True,exist_ok=False)
 for name in ('logs','gates','tmp'):(r/name).mkdir()
 publish(dict(boot_id=BOOT.read_text().strip(),source=source._asdict(),task=task._asdict(),
@@ -216,7 +218,7 @@ def release_code(c, provider):
                                            'E039_RELEASED', 'E041_RELEASED')
 
 
-def start(output, browser, observations=None):
+def start(output, browser, observations=None, scope=E041):
     """Price before allocation and give the tested native parent ownership after release."""
     output.mkdir(parents=True, exist_ok=False)
     cloud = Cloud(output/'control')
@@ -225,21 +227,22 @@ def start(output, browser, observations=None):
         return subprocess.check_output(['git',*args], cwd=ROOT, text=True).strip()
 
     source = git('rev-parse','HEAD')
-    if git('status','--porcelain','--untracked-files=no') or git('branch','--show-current') != BRANCH:
+    if git('status','--porcelain','--untracked-files=no') or git('branch','--show-current') != scope.branch:
         raise ValueError('Use the exact clean prepared E041 branch')
-    frozen = sources()
-    before, money = provider(cloud, read(browser), output, observations)
+    frozen = sources(scope)
+    before, money = provider(cloud, read(browser), output, observations, scope)
     save(output/'financial.json', money)
     save(output/'provider-before.json', before)
     packet = output/'source.bundle'
-    subprocess.run(['git','bundle','create',str(packet),'refs/heads/'+BRANCH,'^'+PREVIOUS],
+    subprocess.run(['git','bundle','create',str(packet),'refs/heads/'+scope.branch,'^'+scope.previous],
                    cwd=ROOT, check=True)
-    transport = dict(kind='private_exact_Git_bundle', base=PREVIOUS, path=str(packet), bundle=binding(packet))
+    transport = dict(kind='private_exact_Git_bundle', base=scope.previous, path=str(packet), bundle=binding(packet))
     sync = source_code(dict(source=source, repo=REPO), transport).replace(
-        'bootstrap-preserving-learning', BRANCH).replace('experiments/e031/source-transports','experiments/e041/source-transports')
-    phase = 'seeded-'+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')+'-'+source[:7]
+        'bootstrap-preserving-learning', scope.branch).replace(
+            'experiments/e031/source-transports',f'experiments/{scope.key}/source-transports')
+    phase = scope.phase+'-'+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')+'-'+source[:7]
     now = time.time()
-    probe = configuration(source, phase, now-1, money)
+    probe = configuration(source, phase, now-1, money, scope)
     validate(probe, now, mounted=False)
     for label, program in [('sync', sync), ('host', host_code(probe)),
                            ('release', release_code(probe, {'status':'RUNNING'}))]:
@@ -255,7 +258,7 @@ def start(output, browser, observations=None):
         provider_stop(stopped, before, STOP)
         if stopped['status'] != 'TERMINATED':
             raise ValueError('Unexpected provider start before release')
-        finance(money, time.time())
+        finance(money, time.time(), scope)
         starting = True
         cloud.call(['compute','instances','start',CPU], CPU_ZONE)
         live = cloud.state()
@@ -263,7 +266,7 @@ def start(output, browser, observations=None):
         if live['status'] != 'RUNNING' or live['lastStartTimestamp'] == before['lastStartTimestamp']:
             raise ValueError('Fresh provider RUNNING allocation not verified')
         epoch = datetime.fromisoformat(live['lastStartTimestamp']).timestamp()
-        c = configuration(source, phase, epoch, money)
+        c = configuration(source, phase, epoch, money, scope)
         save(output/'identity.json', c)
         save(output/'provider-start.json', live)
         for i in range(4):
@@ -295,9 +298,10 @@ def start(output, browser, observations=None):
             # armed watchdog remains authoritative once the guest confirms it.
             try:
                 evidence = cloud.call(['compute','instances','get-guest-attributes',CPU,
-                                       '--query-path=e041-candidate/status'],CPU_ZONE)
+                                       f'--query-path={scope.namespace}/status'],CPU_ZONE)
                 save(output/'failed-launch-guest.json', evidence)
-                entries = evidence.get('queryValue',{}).get('items',[])
+                entries = (evidence if isinstance(evidence, list) else
+                           evidence.get('queryValue',{}).get('items',[]))
                 own = [json.loads(x['value']) for x in entries if x.get('key') == 'status']
                 released = any(v['root'] == c['root'] and v['status'] != 'HELD' for v in own)
             except Exception:
@@ -312,5 +316,6 @@ if __name__ == '__main__':
     cli.add_argument('--output', type=Path, required=True)
     cli.add_argument('--browser', type=Path, required=True)
     cli.add_argument('--observations', type=Path)
+    cli.add_argument('--experiment', choices=SCOPES, default=E041.key)
     args = cli.parse_args()
-    start(args.output.absolute(), args.browser, args.observations)
+    start(args.output.absolute(), args.browser, args.observations, SCOPES[args.experiment])

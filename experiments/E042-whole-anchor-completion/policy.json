@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "anchor_min_bp": 200000,
+  "reliable_locus": 0.75,
+  "rank_margin": 1.5,
+  "donor_support_numerator": 2,
+  "donor_support_denominator": 3,
+  "max_member_radius": 2.0,
+  "max_union_radius": 1.0,
+  "membership_budget_per_eligible": 3,
+  "assigned_donor": "complete_parent_only"
+}

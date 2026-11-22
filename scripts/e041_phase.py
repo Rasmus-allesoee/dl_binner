@@ -12,6 +12,7 @@ import time
 import urllib.request
 
 sys.path.insert(0, str(Path(__file__).absolute().parent))
+from cached_completion_scope import E041, configured
 from e009_controls import PhaseGuard
 from e009_exit_watchdog import identity
 from e009_owner import supervisor
@@ -43,9 +44,14 @@ STAGES = ('reuse-before', 'runtime-tiny',
           'reuse-after', 'collection')
 
 
-def finance(value, now):
+def archive_base(scope):
+    """Isolate each experiment's private object prefix."""
+    return BUCKET.removesuffix('e041/')+scope.key+'/'
+
+
+def finance(value, now, scope=E041):
     """Require fresh coverage for the complete paid allocation and protected data."""
-    if (value['status'] != 'PASS_E041_CREDIT_ONLY'
+    if (value['status'] != f'PASS_{scope.key.upper()}_CREDIT_ONLY'
             or value['real_money_authorized'] is not False
             or value['retention'] != [REVIEW_END, TAIL_END]
             or value['credit_expires_epoch'] <= TAIL_END
@@ -63,12 +69,13 @@ def layout(config):
     """Check the owned native path, source commit, and role without an active clock."""
     root = Path(config['root'])
     source = config['source_commit']
-    if (root.parent != MOUNT/'e041'
-            or not re.fullmatch(r'seeded-\d{8}T\d{6}Z-[0-9a-f]{7}', root.name)
+    scope = configured(config)
+    if (root.parent != MOUNT/scope.key
+            or not re.fullmatch(rf'{scope.phase}-\d{{8}}T\d{{6}}Z-[0-9a-f]{{7}}', root.name)
             or not re.fullmatch(r'[0-9a-f]{40}', source)
             or not root.name.endswith(source[:7])
-            or config['repo'] != str(BASE/'repo') or config['archive_prefix'] != BUCKET+root.name+'/'
-            or config['service_name'] != 'e041-'+root.name or config['user'] != USER):
+            or config['repo'] != str(BASE/'repo') or config['archive_prefix'] != archive_base(scope)+root.name+'/'
+            or config['service_name'] != scope.key+'-'+root.name or config['user'] != USER):
         raise ValueError('Current exact native E041 layout required')
     return root
 
@@ -77,7 +84,7 @@ def validate(config, now=None, mounted=True):
     """Admit the original provider-start clock and an independently earlier deadline."""
     now = time.time() if now is None else now
     root = layout(config)
-    finance(config['financial'], now)
+    finance(config['financial'], now, configured(config))
     start = config['vm_start_epoch']
     if (not start <= now < config['review_deadline_epoch']
             or config['review_deadline_epoch'] != start+LIMIT
@@ -97,7 +104,8 @@ def status(c, state, stage):
     value = dict(status=state, stage=stage, root=c['root'],
                  source=c['source_commit'], epoch=time.time())
     print('E041', json.dumps(value), flush=True)
-    url = 'http://metadata.google.internal/computeMetadata/v1/instance/guest-attributes/e041-candidate/status'
+    namespace = configured(c).namespace
+    url = f'http://metadata.google.internal/computeMetadata/v1/instance/guest-attributes/{namespace}/status'
     request = urllib.request.Request(url, json.dumps(value).encode(), method='PUT',
                                       headers={'Metadata-Flavor': 'Google'})
     try:
@@ -130,8 +138,10 @@ def collect(c):
             shutil.copyfile(source, evidence/name)
     for name in ('logs', 'gates'):
         linked_files(root/name, evidence/name, compact_copy=True)
-    locked = read(EXP/'source-lock.json')['files'].copy()
-    locked[str((EXP/'source-lock.json').relative_to(ROOT))] = sources()
+    scope = configured(c)
+    lock = scope.experiment/'source-lock.json'
+    locked = read(lock)['files'].copy()
+    locked[str(lock.relative_to(ROOT))] = sources(scope)
     write(evidence/'source-members.json', locked)
     for name, expected in locked.items():
         target = evidence/'source'/name
@@ -197,13 +207,13 @@ def run(path):
         clean = not subprocess.check_output(['git', 'status', '--porcelain'], cwd=ROOT, text=True).strip()
         if not clean or actual != c['source_commit'] or str(ROOT) != c['repo']:
             raise ValueError('Expected clean frozen native source')
-        sources()
+        sources(configured(c))
         old = Path(read(EXP/'reuse-lock.json')['runtime_and_cache'])
         python = old/'env/bin/python'
         with PhaseGuard(root, deadline-time.time()-840, RESERVE, GROWTH) as disk:
             command('reuse-before', '/usr/bin/python3', 'e041_phase.py',
                     ['--config', path, '--cache-proof', gates/'before.json'], 600)
-            command('runtime-tiny', python, 'e041_tiny.py', [root/'native-tiny', '--native-runtime'], 360)
+            command('runtime-tiny', python, 'e041_tiny.py', [root/'native-tiny', '--native-runtime', '--experiment', configured(c).key], 360)
             for unit in UNITS:
                 args = ['--config', path, '--unit', unit]
                 command(unit+'-select', python, 'e041_cached.py', args, 1800)

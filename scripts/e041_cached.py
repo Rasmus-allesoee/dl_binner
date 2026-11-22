@@ -11,14 +11,15 @@ import sys
 ROOT = Path(__file__).absolute().parents[1]
 EXP = ROOT/'experiments/E041-marker-seeded-cross-bin'
 sys.path.insert(0, str(ROOT/'scripts'))
+from cached_completion_scope import E041, configured
 from e024_control import seal, verify_seal
 from e024_coverage import binding, write
 from e039_cached import EXP as E039, UNITS, load_inputs, read, verify_restore
 
 
-def sources():
+def sources(scope=E041):
     """Check the exact prospective treatment and operational source bytes."""
-    lock = EXP/'source-lock.json'
+    lock = scope.experiment/'source-lock.json'
     for name, expected in read(lock)['files'].items():
         if binding(ROOT/name) != expected:
             raise ValueError('Source member differs: '+name)
@@ -53,7 +54,18 @@ def admit_cache():
                 old_runtime=lock['runtime_and_cache'], no_restore_fallback=True)
 
 
-def installed(verify_runtime=True):
+def load_sidecar(short_name):
+    """Import a source-locked extension without replacing the installed package."""
+    name = 'dl_binner.selection.'+short_name
+    code = ROOT/'src/dl_binner/selection'/(short_name+'.py')
+    spec = importlib.util.spec_from_file_location(name, code)
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[name] = module
+    spec.loader.exec_module(module)
+    return module
+
+
+def installed(verify_runtime=True, scope=E041):
     """Load only the new module against the immutable, already qualified product."""
     from e032_control import product_scope
     product_scope()
@@ -72,12 +84,9 @@ def installed(verify_runtime=True):
         for name, expected in prior['package_files'].items():
             if binding(package/name) != expected:
                 raise ValueError('Installed dependency product differs: '+name)
-    name = 'dl_binner.selection.seeded'
-    spec = importlib.util.spec_from_file_location(name, ROOT/'src/dl_binner/selection/seeded.py')
-    module = importlib.util.module_from_spec(spec)
-    sys.modules[name] = module
-    spec.loader.exec_module(module)
-    if module.POLICY != read(EXP/'policy.json'):
+    seeded = load_sidecar('seeded')
+    module = seeded if scope == E041 else load_sidecar(scope.module)
+    if module.POLICY != read(scope.experiment/'policy.json'):
         raise ValueError('Candidate policy differs')
     return module
 
@@ -93,9 +102,9 @@ def scientific_inputs(features, embeddings, graph, evidence, baseline, fasta):
 
 
 def stage(features, embeddings, graph, evidence, original, baseline, fasta,
-          output, audit=False, engineering=False):
+          output, audit=False, engineering=False, scope=E041):
     """Seal a new partition or independently reproduce its cached decisions and axes."""
-    module = installed(not engineering)
+    module = installed(not engineering, scope)
     import numpy as np
     from dl_binner.information.export import validate_partition, export
 
@@ -114,7 +123,7 @@ def stage(features, embeddings, graph, evidence, original, baseline, fasta,
     part.update(parent_features_sha256=before['features']['sha256'],
                 embedding_sha256=before['embeddings']['sha256'],
                 graph_sha256=before['graph']['sha256'], parent_partition=before['E032_post'],
-                algorithm='frozen marker-seeded cross-bin alternatives')
+                algorithm=scope.algorithm)
     ledgers = [p.evidence for p in candidates]
     offsets = np.r_[0, np.cumsum([len(p.rows) for p in candidates], dtype=np.int64)]
     rows = (np.concatenate([p.rows for p in candidates]).astype(np.int32, copy=False)
@@ -156,6 +165,7 @@ def stage(features, embeddings, graph, evidence, original, baseline, fasta,
 def run(plan, unit, audit):
     """Consume one unit specified by the held native workflow and its input gate."""
     cfg = read(plan)
+    scope = configured(cfg)
     root = Path(cfg['root'])
     from e041_phase import layout
     layout(cfg)
@@ -168,7 +178,7 @@ def run(plan, unit, audit):
     base = cache/'baseline/work'/unit/'select/result'
     output = root/'work'/unit/'selection'
     result = stage(Path(loc['features']), old/'embed/embeddings.npz', old/'graph/result/graph.npz',
-                   Path(loc['marker_evidence']), old, base, Path(loc['fasta']), output, audit=audit)
+                   Path(loc['marker_evidence']), old, base, Path(loc['fasta']), output, audit=audit, scope=scope)
     if audit:
         write(output.parent/'audit.json', result)
     return result
