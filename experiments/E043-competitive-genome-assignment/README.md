@@ -4,6 +4,7 @@ The experiment starts at audit commit `ce0c526`. [D016](../../docs/decisions/D01
 
 - [Prospective comparison](protocol.md) gives the generating and scoring policies, matched controls, end points, original comparators and quantitative decisions.
 - [Training-source admission](training-source.md) explains why the available reference panel fails and specifies a bounded external pilot. The [source review](reference-review.json) is reproducible without a fit.
+- [External pilot source review](pilot/README.md) tracks verified isolate identity, the revised split and the remaining E009 overlap dependency.
 - [Exact original and next prompts](OPERATIONS.md) specify the local preparation and the separately proposed pilot.
 - [Inference and training code](../../src/dl_binner/competitive), [research entry point](../../scripts/e043.py), [test cases](../../tests/test_e043_competitive.py) and [native fixture runner](fixture.py) implement the experiment. Input paths are explicit and the built-in source lock identifies the three actual mode caches.
 

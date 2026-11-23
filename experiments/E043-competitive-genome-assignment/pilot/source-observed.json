@@ -1,0 +1,1956 @@
+{
+  "ANI_tool": {
+    "args": "triangle --medium --no-learned-ani -m 500 -s 80 --min-af 10 -t 4 -E",
+    "binary": {
+      "bytes": 2556444,
+      "sha256": "368883ba1c48dacdf2c0a3f161e23a266b5009d1b72bcc14923c41a68ce993ba"
+    },
+    "package": {
+      "bytes": 680189,
+      "sha256": "b37362a79c218374516a58a91bc4c53f23749f0e63fbb9a691f288923952c23a"
+    },
+    "version": "0.4.0"
+  },
+  "acquisition": {
+    "chromosome_bp": 135207266,
+    "excluded_bp": 14601293,
+    "zip_bytes": 55770619
+  },
+  "acquisition_wrapper": {
+    "exact_readback_exit": 0,
+    "explanation": "Host time -l could not read kern.clockrate after successful acquisition and serialization.",
+    "initial_host_wrapper_exit": 1
+  },
+  "admitted_isolates": 0,
+  "base": "163cd58",
+  "between_fold_threshold_pairs": [],
+  "candidate_isolates": 33,
+  "candidate_manifest": {
+    "catalog": {
+      "bytes": 705971,
+      "sha256": "1e2024c699721fa82d4fcbf3b30528cb26d6dce42ca1adc498defd8d65481e3c"
+    },
+    "choices": {
+      "bytes": 1851,
+      "sha256": "ce6b0ac8da1e88b176b0f1d48fe24783f9f0fd932266cebb8a2bf6066238a670"
+    },
+    "fold_hash_key": "SHA256 of R226.0: followed by f__ name",
+    "folds": {
+      "f__Acetobacteraceae": "train",
+      "f__Alteromonadaceae": "train",
+      "f__Anoxybacillaceae": "train",
+      "f__Haloarculaceae": "calibration",
+      "f__Haloferacaceae": "test",
+      "f__Methanosarcinaceae": "test",
+      "f__Nitrosomonadaceae": "train",
+      "f__Rhizobiaceae": "train",
+      "f__Streptomycetaceae": "train",
+      "f__Sulfolobaceae": "calibration",
+      "f__Synechococcaceae": "train",
+      "f__Thermaceae": "train"
+    },
+    "genomes": [
+      {
+        "accession": "GCF_011611525.1",
+        "assembly_bp": 3644828,
+        "assembly_name": "ASM1161152v1",
+        "basis": "Two distinct fermentation isolates and a fruit isolate in a different genus.",
+        "bioproject": "PRJNA602409",
+        "biosample": "SAMN13895132",
+        "draw_role": "conspecific",
+        "family": "f__Acetobacteraceae",
+        "fold": "train",
+        "genbank": "GCA_011611525.1",
+        "gtdb_assembly": "GCF_011611525.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Pseudomonadota",
+          "c__Alphaproteobacteria",
+          "o__Acetobacterales",
+          "f__Acetobacteraceae",
+          "g__Komagataeibacter",
+          "s__Komagataeibacter rhaeticus"
+        ],
+        "organism": "Komagataeibacter rhaeticus",
+        "release_date": "2020-03-23",
+        "sample_source": {
+          "collection_date": "2019-08",
+          "env_broad_scale": "SCOBY, Kombucha tea",
+          "env_local_scale": "Fermentation batch",
+          "env_medium": "SCOBY; Kombucha tea",
+          "geo_loc_name": "India: Kodaikanal",
+          "isolation_source": "SCOBY from Kombucha tea"
+        },
+        "strain": "ENS 9a1a",
+        "taxonomy_id": 215221
+      },
+      {
+        "accession": "GCF_034063025.1",
+        "assembly_bp": 3563316,
+        "assembly_name": "ASM3406302v1",
+        "basis": "Two distinct fermentation isolates and a fruit isolate in a different genus.",
+        "bioproject": "PRJNA1036397",
+        "biosample": "SAMN38125203",
+        "draw_role": "conspecific",
+        "family": "f__Acetobacteraceae",
+        "fold": "train",
+        "genbank": "GCA_034063025.1",
+        "gtdb_assembly": "GCF_034063025.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Pseudomonadota",
+          "c__Alphaproteobacteria",
+          "o__Acetobacterales",
+          "f__Acetobacteraceae",
+          "g__Komagataeibacter",
+          "s__Komagataeibacter rhaeticus"
+        ],
+        "organism": "Komagataeibacter rhaeticus",
+        "release_date": "2023-12-04",
+        "sample_source": {
+          "collection_date": "2023-09-20",
+          "culture_collection": "CGMCC:2955",
+          "geo_loc_name": "China:Tianjin",
+          "isolation_source": "vinegar"
+        },
+        "strain": "CGMCC 2955",
+        "taxonomy_id": 215221
+      },
+      {
+        "accession": "GCF_030450005.1",
+        "assembly_bp": 2990259,
+        "assembly_name": "ASM3045000v1",
+        "basis": "Two distinct fermentation isolates and a fruit isolate in a different genus.",
+        "bioproject": "PRJNA867340",
+        "biosample": "SAMN30195212",
+        "draw_role": "different_species",
+        "family": "f__Acetobacteraceae",
+        "fold": "train",
+        "genbank": "GCA_030450005.1",
+        "gtdb_assembly": "GCF_030450005.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Pseudomonadota",
+          "c__Alphaproteobacteria",
+          "o__Acetobacterales",
+          "f__Acetobacteraceae",
+          "g__Gluconobacter",
+          "s__Gluconobacter oxydans"
+        ],
+        "organism": "Gluconobacter oxydans",
+        "release_date": "2023-07-13",
+        "sample_source": {
+          "collection_date": "2018-11-08",
+          "culture_collection": "ATCC:9937",
+          "geo_loc_name": "China:Wuxi",
+          "isolation_source": "fruits"
+        },
+        "strain": "ATCC 9937",
+        "taxonomy_id": 442
+      },
+      {
+        "accession": "GCF_001562235.1",
+        "assembly_bp": 4575623,
+        "assembly_name": "ASM156223v1",
+        "basis": "Different ocean collections and a different marine species from another project.",
+        "bioproject": "PRJNA307085",
+        "biosample": "SAMN04372246",
+        "draw_role": "conspecific",
+        "family": "f__Alteromonadaceae",
+        "fold": "train",
+        "genbank": "GCA_001562235.1",
+        "gtdb_assembly": "GCF_001562235.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Pseudomonadota",
+          "c__Gammaproteobacteria",
+          "o__Enterobacterales",
+          "f__Alteromonadaceae",
+          "g__Alteromonas",
+          "s__Alteromonas macleodii"
+        ],
+        "organism": "Alteromonas macleodii",
+        "release_date": "2016-02-17",
+        "sample_source": {
+          "collection_date": "2000",
+          "env_broad_scale": "sea",
+          "env_local_scale": "sea",
+          "env_medium": "seawater",
+          "geo_loc_name": "Thailand: Andaman Sea"
+        },
+        "strain": "D7",
+        "taxonomy_id": 28108
+      },
+      {
+        "accession": "GCF_001578515.1",
+        "assembly_bp": 4801807,
+        "assembly_name": "ASM157851v1",
+        "basis": "Different ocean collections and a different marine species from another project.",
+        "bioproject": "PRJNA288688",
+        "biosample": "SAMN03835502",
+        "draw_role": "conspecific",
+        "family": "f__Alteromonadaceae",
+        "fold": "train",
+        "genbank": "GCA_001578515.1",
+        "gtdb_assembly": "GCF_001578515.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Pseudomonadota",
+          "c__Gammaproteobacteria",
+          "o__Enterobacterales",
+          "f__Alteromonadaceae",
+          "g__Alteromonas",
+          "s__Alteromonas macleodii"
+        ],
+        "organism": "Alteromonas macleodii",
+        "release_date": "2016-03-02",
+        "sample_source": {
+          "collection_date": "2007-08-18",
+          "env_broad_scale": "Ocean biome(ENVO:01000048)",
+          "env_local_scale": "ocean(ENVO:00000015)",
+          "env_medium": "water(ENVO:00002006)",
+          "geo_loc_name": "USA: Hawaii, station ALOHA"
+        },
+        "strain": "HOT1A3",
+        "taxonomy_id": 28108
+      },
+      {
+        "accession": "GCF_001886395.1",
+        "assembly_bp": 4927947,
+        "assembly_name": "ASM188639v1",
+        "basis": "Different ocean collections and a different marine species from another project.",
+        "bioproject": "PRJNA352689",
+        "biosample": "SAMN05991972",
+        "draw_role": "different_species",
+        "family": "f__Alteromonadaceae",
+        "fold": "train",
+        "genbank": "GCA_001886395.1",
+        "gtdb_assembly": "GCF_001886395.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Pseudomonadota",
+          "c__Gammaproteobacteria",
+          "o__Enterobacterales",
+          "f__Alteromonadaceae",
+          "g__Alteromonas",
+          "s__Alteromonas mediterranea"
+        ],
+        "organism": "Alteromonas mediterranea",
+        "release_date": "2016-11-28",
+        "sample_source": {
+          "collection_date": "2014",
+          "geo_loc_name": "Mediterranean Sea",
+          "isolation_source": "seawater"
+        },
+        "strain": "CP48",
+        "taxonomy_id": 314275
+      },
+      {
+        "accession": "GCF_000174795.2",
+        "assembly_bp": 3673940,
+        "assembly_name": "ASM17479v2",
+        "basis": "Hot spring and soil isolates with a separate compost species.",
+        "bioproject": "PRJNA30797",
+        "biosample": "SAMN00713574",
+        "draw_role": "conspecific",
+        "family": "f__Anoxybacillaceae",
+        "fold": "train",
+        "genbank": "GCA_000174795.2",
+        "gtdb_assembly": "GCF_000174795.2",
+        "lineage": [
+          "d__Bacteria",
+          "p__Bacillota",
+          "c__Bacilli",
+          "o__Bacillales",
+          "f__Anoxybacillaceae",
+          "g__Geobacillus",
+          "s__Geobacillus thermoleovorans"
+        ],
+        "organism": "Geobacillus sp. Y412MC52",
+        "release_date": "2011-01-07",
+        "sample_source": {
+          "geo_loc_name": "USA",
+          "isolation_source": "Obsidian Hot Spring in Yellowstone National Park"
+        },
+        "strain": "Y412MC52",
+        "taxonomy_id": 550542
+      },
+      {
+        "accession": "GCF_001719205.1",
+        "assembly_bp": 3544332,
+        "assembly_name": "ASM171920v1",
+        "basis": "Hot spring and soil isolates with a separate compost species.",
+        "bioproject": "PRJNA340206",
+        "biosample": "SAMN04631815",
+        "draw_role": "conspecific",
+        "family": "f__Anoxybacillaceae",
+        "fold": "train",
+        "genbank": "GCA_001719205.1",
+        "gtdb_assembly": "GCF_001719205.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Bacillota",
+          "c__Bacilli",
+          "o__Bacillales",
+          "f__Anoxybacillaceae",
+          "g__Geobacillus",
+          "s__Geobacillus thermoleovorans"
+        ],
+        "organism": "Geobacillus thermoleovorans",
+        "release_date": "2016-09-06",
+        "sample_source": {
+          "collection_date": "2014",
+          "geo_loc_name": "China:Fujian",
+          "isolation_source": "soil"
+        },
+        "strain": "FJAT-2391",
+        "taxonomy_id": 33941
+      },
+      {
+        "accession": "GCF_001592395.1",
+        "assembly_bp": 3721489,
+        "assembly_name": "ASM159239v1",
+        "basis": "Hot spring and soil isolates with a separate compost species.",
+        "bioproject": "PRJNA314835",
+        "biosample": "SAMN04544377",
+        "draw_role": "different_species",
+        "family": "f__Anoxybacillaceae",
+        "fold": "train",
+        "genbank": "GCA_001592395.1",
+        "gtdb_assembly": "GCF_001592395.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Bacillota",
+          "c__Bacilli",
+          "o__Bacillales",
+          "f__Anoxybacillaceae",
+          "g__Geobacillus",
+          "s__Geobacillus zalihae"
+        ],
+        "organism": "Geobacillus sp. JS12",
+        "release_date": "2016-03-15",
+        "sample_source": {
+          "collection_date": "2014-11-12",
+          "geo_loc_name": "South Korea: Namhae",
+          "isolation_source": "compost"
+        },
+        "strain": "JS12",
+        "taxonomy_id": 1813182
+      },
+      {
+        "accession": "GCF_024218775.1",
+        "assembly_bp": 3739652,
+        "assembly_name": "ASM2421877v1",
+        "basis": "Two sediment collections with distinct dates and BioProjects plus a solar-salt isolate.",
+        "bioproject": "PRJNA853861",
+        "biosample": "SAMN29406380",
+        "draw_role": "conspecific",
+        "family": "f__Haloarculaceae",
+        "fold": "calibration",
+        "genbank": "GCA_024218775.1",
+        "gtdb_assembly": "GCF_024218775.1",
+        "lineage": [
+          "d__Archaea",
+          "p__Halobacteriota",
+          "c__Halobacteria",
+          "o__Halobacteriales",
+          "f__Haloarculaceae",
+          "g__Haloarcula",
+          "s__Haloarcula marina"
+        ],
+        "organism": "Haloarcula marina",
+        "release_date": "2022-07-12",
+        "sample_source": {
+          "collection_date": "2018-10",
+          "geo_loc_name": "China: Jiangsu",
+          "isolation_source": "sediment"
+        },
+        "strain": "DT1",
+        "taxonomy_id": 2961574
+      },
+      {
+        "accession": "GCF_024218815.1",
+        "assembly_bp": 3910177,
+        "assembly_name": "ASM2421881v1",
+        "basis": "Two sediment collections with distinct dates and BioProjects plus a solar-salt isolate.",
+        "bioproject": "PRJNA853862",
+        "biosample": "SAMN29406388",
+        "draw_role": "conspecific",
+        "family": "f__Haloarculaceae",
+        "fold": "calibration",
+        "genbank": "GCA_024218815.1",
+        "gtdb_assembly": "GCF_024218815.1",
+        "lineage": [
+          "d__Archaea",
+          "p__Halobacteriota",
+          "c__Halobacteria",
+          "o__Halobacteriales",
+          "f__Haloarculaceae",
+          "g__Haloarcula",
+          "s__Haloarcula marina"
+        ],
+        "organism": "Haloarcula marina",
+        "release_date": "2022-07-12",
+        "sample_source": {
+          "collection_date": "2019-10",
+          "geo_loc_name": "China: Jiangsu",
+          "isolation_source": "sediment"
+        },
+        "strain": "YSSS71",
+        "taxonomy_id": 2961574
+      },
+      {
+        "accession": "GCF_000827835.1",
+        "assembly_bp": 4225046,
+        "assembly_name": "ASM82783v1",
+        "basis": "Two sediment collections with distinct dates and BioProjects plus a solar-salt isolate.",
+        "bioproject": "PRJNA271840",
+        "biosample": "SAMN03278120",
+        "draw_role": "different_species",
+        "family": "f__Haloarculaceae",
+        "fold": "calibration",
+        "genbank": "GCA_000827835.1",
+        "gtdb_assembly": "GCF_000827835.1",
+        "lineage": [
+          "d__Archaea",
+          "p__Halobacteriota",
+          "c__Halobacteria",
+          "o__Halobacteriales",
+          "f__Haloarculaceae",
+          "g__Haloarcula",
+          "s__Haloarcula hispanica"
+        ],
+        "organism": "Haloarcula sp. CBA1115",
+        "release_date": "2015-01-23",
+        "sample_source": {
+          "collection_date": "2013-08",
+          "env_broad_scale": "saltern",
+          "env_local_scale": "saltern",
+          "env_medium": "saltern",
+          "geo_loc_name": "South Korea",
+          "isolation_source": "Solar salt"
+        },
+        "strain": "CBA1115",
+        "taxonomy_id": 1592728
+      },
+      {
+        "accession": "GCF_001190965.1",
+        "assembly_bp": 3918454,
+        "assembly_name": "ASM119096v1",
+        "basis": "Independent saltern and hypersaline lake collections and a separate salt-lake species.",
+        "bioproject": "PRJNA285662",
+        "biosample": "SAMN03755233",
+        "draw_role": "conspecific",
+        "family": "f__Haloferacaceae",
+        "fold": "test",
+        "genbank": "GCA_001190965.1",
+        "gtdb_assembly": "GCF_001190965.1",
+        "lineage": [
+          "d__Archaea",
+          "p__Halobacteriota",
+          "c__Halobacteria",
+          "o__Halobacteriales",
+          "f__Haloferacaceae",
+          "g__Haloferax",
+          "s__Haloferax gibbonsii"
+        ],
+        "organism": "Haloferax gibbonsii",
+        "release_date": "2015-08-03",
+        "sample_source": {
+          "collection_date": "2009-10",
+          "geo_loc_name": "Brazil: Lagoa Vermelha",
+          "isolation_source": "saline saltern"
+        },
+        "strain": "ARA6",
+        "taxonomy_id": 35746
+      },
+      {
+        "accession": "GCF_014969745.1",
+        "assembly_bp": 3996244,
+        "assembly_name": "ASM1496974v1",
+        "basis": "Independent saltern and hypersaline lake collections and a separate salt-lake species.",
+        "bioproject": "PRJNA656928",
+        "biosample": "SAMN15808703",
+        "draw_role": "conspecific",
+        "family": "f__Haloferacaceae",
+        "fold": "test",
+        "genbank": "GCA_014969745.1",
+        "gtdb_assembly": "GCF_014969745.1",
+        "lineage": [
+          "d__Archaea",
+          "p__Halobacteriota",
+          "c__Halobacteria",
+          "o__Halobacteriales",
+          "f__Haloferacaceae",
+          "g__Haloferax",
+          "s__Haloferax gibbonsii"
+        ],
+        "organism": "Haloferax gibbonsii",
+        "release_date": "2020-10-27",
+        "sample_source": {
+          "collection_date": "2011",
+          "geo_loc_name": "Senegal:Lake Retba",
+          "isolation_source": "water(purple)/sediment(white)"
+        },
+        "strain": "LR2-5",
+        "taxonomy_id": 35746
+      },
+      {
+        "accession": "GCF_024730625.1",
+        "assembly_bp": 3720723,
+        "assembly_name": "ASM2473062v1",
+        "basis": "Independent saltern and hypersaline lake collections and a separate salt-lake species.",
+        "bioproject": "PRJNA742554",
+        "biosample": "SAMN19967896",
+        "draw_role": "different_species",
+        "family": "f__Haloferacaceae",
+        "fold": "test",
+        "genbank": "GCA_024730625.1",
+        "gtdb_assembly": "GCF_024730625.1",
+        "lineage": [
+          "d__Archaea",
+          "p__Halobacteriota",
+          "c__Halobacteria",
+          "o__Halobacteriales",
+          "f__Haloferacaceae",
+          "g__Haloferax",
+          "s__Haloferax larsenii"
+        ],
+        "organism": "Haloferax larsenii",
+        "release_date": "2022-08-22",
+        "sample_source": {
+          "collection_date": "2018",
+          "geo_loc_name": "India: Pachpadra Salt Lake, Rajashthan,",
+          "isolation_source": "Salt Lake"
+        },
+        "strain": "NCIM 5678",
+        "taxonomy_id": 302484
+      },
+      {
+        "accession": "GCF_000341715.1",
+        "assembly_bp": 3427949,
+        "assembly_name": "ASM34171v1",
+        "basis": "Independent reservoir sediment and paddy-soil strains plus an anaerobic-digester species.",
+        "bioproject": "PRJNA176295",
+        "biosample": "SAMN02603746",
+        "draw_role": "conspecific",
+        "family": "f__Methanosarcinaceae",
+        "fold": "test",
+        "genbank": "GCA_000341715.1",
+        "gtdb_assembly": "GCF_000341715.1",
+        "lineage": [
+          "d__Archaea",
+          "p__Halobacteriota",
+          "c__Methanosarcinia",
+          "o__Methanosarcinales",
+          "f__Methanosarcinaceae",
+          "g__Methanosarcina",
+          "s__Methanosarcina mazei"
+        ],
+        "organism": "Methanosarcina mazei Tuc01",
+        "release_date": "2013-02-22",
+        "sample_source": {
+          "geo_loc_name": "Brazil",
+          "isolation_source": "sediment sample from the Tucurui hydropower station reservoir"
+        },
+        "strain": "Tuc01",
+        "taxonomy_id": 1236903
+      },
+      {
+        "accession": "GCF_019669945.1",
+        "assembly_bp": 4417125,
+        "assembly_name": "ASM1966994v1",
+        "basis": "Independent reservoir sediment and paddy-soil strains plus an anaerobic-digester species.",
+        "bioproject": "PRJDB8302",
+        "biosample": "SAMD00171895",
+        "draw_role": "conspecific",
+        "family": "f__Methanosarcinaceae",
+        "fold": "test",
+        "genbank": "GCA_019669945.1",
+        "gtdb_assembly": "GCF_019669945.1",
+        "lineage": [
+          "d__Archaea",
+          "p__Halobacteriota",
+          "c__Methanosarcinia",
+          "o__Methanosarcinales",
+          "f__Methanosarcinaceae",
+          "g__Methanosarcina",
+          "s__Methanosarcina mazei"
+        ],
+        "organism": "Methanosarcina mazei",
+        "release_date": "2021-06-02",
+        "sample_source": {
+          "collection_date": "1991-07-16",
+          "env_broad_scale": "cropland",
+          "env_local_scale": "paddy field",
+          "env_medium": "paddy field soil",
+          "geo_loc_name": "Japan:Chikugo, Fukuoka, Kyushu National Agricultural Station",
+          "sample_name": "Methanosarcina mazei"
+        },
+        "strain": "TMA",
+        "taxonomy_id": 2209
+      },
+      {
+        "accession": "GCF_001304615.2",
+        "assembly_bp": 3283688,
+        "assembly_name": "ASM130461v2",
+        "basis": "Independent reservoir sediment and paddy-soil strains plus an anaerobic-digester species.",
+        "bioproject": "PRJNA295508",
+        "biosample": "SAMN04074913",
+        "draw_role": "different_species",
+        "family": "f__Methanosarcinaceae",
+        "fold": "test",
+        "genbank": "GCA_001304615.2",
+        "gtdb_assembly": "GCF_001304615.2",
+        "lineage": [
+          "d__Archaea",
+          "p__Halobacteriota",
+          "c__Methanosarcinia",
+          "o__Methanosarcinales",
+          "f__Methanosarcinaceae",
+          "g__Methanosarcina",
+          "s__Methanosarcina flavescens"
+        ],
+        "organism": "Methanosarcina flavescens",
+        "release_date": "2018-10-16",
+        "sample_source": {
+          "collection_date": "2013-03-05",
+          "culture_collection": "DSM:100822",
+          "env_broad_scale": "anthropogenic terrestrial biome",
+          "env_local_scale": "anaerobic digester",
+          "env_medium": "Anaerobic digester sludge",
+          "geo_loc_name": "Germany: near Cologne"
+        },
+        "strain": "E03.2",
+        "taxonomy_id": 1715806
+      },
+      {
+        "accession": "GCF_001007935.1",
+        "assembly_bp": 4067838,
+        "assembly_name": "ASM100793v1",
+        "basis": "Independent soil or freshwater and groundwater strains plus a separate soil species.",
+        "bioproject": "PRJNA282404",
+        "biosample": "SAMN03569272",
+        "draw_role": "conspecific",
+        "family": "f__Nitrosomonadaceae",
+        "fold": "train",
+        "genbank": "GCA_001007935.1",
+        "gtdb_assembly": "GCF_001007935.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Pseudomonadota",
+          "c__Gammaproteobacteria",
+          "o__Burkholderiales",
+          "f__Nitrosomonadaceae",
+          "g__Nitrosomonas",
+          "s__Nitrosomonas communis"
+        ],
+        "organism": "Nitrosomonas communis",
+        "release_date": "2015-05-15",
+        "sample_source": {
+          "env_broad_scale": "Mediterranean soil",
+          "env_local_scale": "soil",
+          "env_medium": "neutral soil and freshwater",
+          "geo_loc_name": "Greece: Corfu"
+        },
+        "strain": "Nm2",
+        "taxonomy_id": 44574
+      },
+      {
+        "accession": "GCF_024760305.1",
+        "assembly_bp": 4067838,
+        "assembly_name": "ASM2476030v1",
+        "basis": "Independent soil or freshwater and groundwater strains plus a separate soil species.",
+        "bioproject": "PRJNA870303",
+        "biosample": "SAMN30369231",
+        "draw_role": "conspecific",
+        "family": "f__Nitrosomonadaceae",
+        "fold": "train",
+        "genbank": "GCA_024760305.1",
+        "gtdb_assembly": "GCF_024760305.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Pseudomonadota",
+          "c__Gammaproteobacteria",
+          "o__Burkholderiales",
+          "f__Nitrosomonadaceae",
+          "g__Nitrosomonas",
+          "s__Nitrosomonas communis"
+        ],
+        "organism": "Nitrosomonas sp. PLL12",
+        "release_date": "2022-08-29",
+        "sample_source": {
+          "collection_date": "2020-09",
+          "geo_loc_name": "China: Inner Mongolia",
+          "isolation_source": "groundwater"
+        },
+        "strain": "PLL12",
+        "taxonomy_id": 2971128
+      },
+      {
+        "accession": "GCF_001455205.1",
+        "assembly_bp": 3307820,
+        "assembly_name": "ASM145520v1",
+        "basis": "Independent soil or freshwater and groundwater strains plus a separate soil species.",
+        "bioproject": "PRJNA304608",
+        "biosample": "SAMN04305135",
+        "draw_role": "different_species",
+        "family": "f__Nitrosomonadaceae",
+        "fold": "train",
+        "genbank": "GCA_001455205.1",
+        "gtdb_assembly": "GCF_001455205.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Pseudomonadota",
+          "c__Gammaproteobacteria",
+          "o__Burkholderiales",
+          "f__Nitrosomonadaceae",
+          "g__Nitrosomonas",
+          "s__Nitrosomonas ureae"
+        ],
+        "organism": "Nitrosomonas ureae",
+        "release_date": "2015-12-02",
+        "sample_source": {
+          "collection_date": "1991",
+          "geo_loc_name": "Italy: Sardinia",
+          "isolation_source": "soil"
+        },
+        "strain": "Nm10",
+        "taxonomy_id": 44577
+      },
+      {
+        "accession": "GCF_002243365.1",
+        "assembly_bp": 7952546,
+        "assembly_name": "ASM224336v1",
+        "basis": "Root nodule isolates from independent projects and an alternate GTDB species.",
+        "bioproject": "PRJNA395792",
+        "biosample": "SAMN07414824",
+        "draw_role": "conspecific",
+        "family": "f__Rhizobiaceae",
+        "fold": "train",
+        "genbank": "GCA_002243365.1",
+        "gtdb_assembly": "GCF_002243365.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Pseudomonadota",
+          "c__Alphaproteobacteria",
+          "o__Rhizobiales",
+          "f__Rhizobiaceae",
+          "g__Rhizobium",
+          "s__Rhizobium leguminosarum"
+        ],
+        "organism": "Rhizobium leguminosarum bv. viciae",
+        "release_date": "2017-08-08",
+        "sample_source": {
+          "collection_date": "2005-09",
+          "culture_collection": "MCC:2256",
+          "env_broad_scale": "Rhizosphere",
+          "geo_loc_name": "India:Khoksar, Lahual & Spiti Valley",
+          "isolation_source": "root nodules"
+        },
+        "strain": "BIHB 1217",
+        "taxonomy_id": 387
+      },
+      {
+        "accession": "GCF_011604505.1",
+        "assembly_bp": 7932610,
+        "assembly_name": "ASM1160450v1",
+        "basis": "Root nodule isolates from independent projects and an alternate GTDB species.",
+        "bioproject": "PRJNA611463",
+        "biosample": "SAMN14331767",
+        "draw_role": "conspecific",
+        "family": "f__Rhizobiaceae",
+        "fold": "train",
+        "genbank": "GCA_011604505.1",
+        "gtdb_assembly": "GCF_011604505.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Pseudomonadota",
+          "c__Alphaproteobacteria",
+          "o__Rhizobiales",
+          "f__Rhizobiaceae",
+          "g__Rhizobium",
+          "s__Rhizobium leguminosarum"
+        ],
+        "organism": "Rhizobium leguminosarum bv. trifolii",
+        "release_date": "2020-03-22",
+        "sample_source": {
+          "collection_date": "2018",
+          "env_broad_scale": "forest biome",
+          "env_local_scale": "clearing",
+          "env_medium": "Clover nodules",
+          "geo_loc_name": "Russia: Leningrad region",
+          "host": "Trifolium pratense"
+        },
+        "strain": "23B",
+        "taxonomy_id": 386
+      },
+      {
+        "accession": "GCF_021391715.1",
+        "assembly_bp": 7583662,
+        "assembly_name": "ASM2139171v1",
+        "basis": "Root nodule isolates from independent projects and an alternate GTDB species.",
+        "bioproject": "PRJNA790456",
+        "biosample": "SAMN24288877",
+        "draw_role": "different_species",
+        "family": "f__Rhizobiaceae",
+        "fold": "train",
+        "genbank": "GCA_021391715.1",
+        "gtdb_assembly": "GCF_021391715.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Pseudomonadota",
+          "c__Alphaproteobacteria",
+          "o__Rhizobiales",
+          "f__Rhizobiaceae",
+          "g__Rhizobium",
+          "s__Rhizobium acaciae"
+        ],
+        "organism": "Rhizobium leguminosarum",
+        "release_date": "2022-01-09",
+        "sample_source": {
+          "collection_date": "2019",
+          "geo_loc_name": "Russia: Leningrad region",
+          "host": "Trifolium pratense",
+          "isolation_source": "Plant nodule"
+        },
+        "strain": "Tp73_4",
+        "taxonomy_id": 384
+      },
+      {
+        "accession": "GCF_001577385.1",
+        "assembly_bp": 7170504,
+        "assembly_name": "ASM157738v1",
+        "basis": "Subsurface and marine sediment strains plus a genetically distinct soil species.",
+        "bioproject": "PRJNA295319",
+        "biosample": "SAMN04053756",
+        "draw_role": "conspecific",
+        "family": "f__Streptomycetaceae",
+        "fold": "train",
+        "genbank": "GCA_001577385.1",
+        "gtdb_assembly": "GCF_001577385.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Actinomycetota",
+          "c__Actinomycetes",
+          "o__Streptomycetales",
+          "f__Streptomycetaceae",
+          "g__Streptomyces",
+          "s__Streptomyces albidoflavus"
+        ],
+        "organism": "Streptomyces albidoflavus",
+        "release_date": "2016-02-29",
+        "sample_source": {
+          "collection_date": "2010-06-09",
+          "geo_loc_name": "USA: Soudan, MN",
+          "isolation_source": "deep subsurface"
+        },
+        "strain": "SM254",
+        "taxonomy_id": 1886
+      },
+      {
+        "accession": "GCF_015601545.1",
+        "assembly_bp": 6796629,
+        "assembly_name": "ASM1560154v1",
+        "basis": "Subsurface and marine sediment strains plus a genetically distinct soil species.",
+        "bioproject": "PRJNA675425",
+        "biosample": "SAMN16707685",
+        "draw_role": "conspecific",
+        "family": "f__Streptomycetaceae",
+        "fold": "train",
+        "genbank": "GCA_015601545.1",
+        "gtdb_assembly": "GCF_015601545.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Actinomycetota",
+          "c__Actinomycetes",
+          "o__Streptomycetales",
+          "f__Streptomycetaceae",
+          "g__Streptomyces",
+          "s__Streptomyces albidoflavus"
+        ],
+        "organism": "Streptomyces albidoflavus",
+        "release_date": "2020-11-19",
+        "sample_source": {
+          "collection_date": "2012",
+          "geo_loc_name": "China",
+          "isolation_source": "marine sediment"
+        },
+        "strain": "W68",
+        "taxonomy_id": 1886
+      },
+      {
+        "accession": "GCF_003610995.1",
+        "assembly_bp": 7238194,
+        "assembly_name": "ASM361099v1",
+        "basis": "Subsurface and marine sediment strains plus a genetically distinct soil species.",
+        "bioproject": "PRJNA493179",
+        "biosample": "SAMN10130993",
+        "draw_role": "different_species",
+        "family": "f__Streptomycetaceae",
+        "fold": "train",
+        "genbank": "GCA_003610995.1",
+        "gtdb_assembly": "GCF_003610995.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Actinomycetota",
+          "c__Actinomycetes",
+          "o__Streptomycetales",
+          "f__Streptomycetaceae",
+          "g__Streptomyces",
+          "s__Streptomyces sp003116725"
+        ],
+        "organism": "Streptomyces griseus subsp. griseus",
+        "release_date": "2018-10-03",
+        "sample_source": {
+          "collection_date": "1964",
+          "culture_collection": "ATCC:13273",
+          "geo_loc_name": "Japan: Toyonaka",
+          "isolation_source": "soil"
+        },
+        "strain": "ATCC 13273",
+        "taxonomy_id": 67263
+      },
+      {
+        "accession": "GCF_015654385.1",
+        "assembly_bp": 3024820,
+        "assembly_name": "ASM1565438v1",
+        "basis": "Separate documented hot-spring isolate records and a distinct type-strain species.",
+        "bioproject": "PRJNA616127",
+        "biosample": "SAMN14482681",
+        "draw_role": "conspecific",
+        "family": "f__Sulfolobaceae",
+        "fold": "calibration",
+        "genbank": "GCA_015654385.1",
+        "gtdb_assembly": "GCA_015654385.1",
+        "lineage": [
+          "d__Archaea",
+          "p__Thermoproteota",
+          "c__Thermoprotei_A",
+          "o__Sulfolobales",
+          "f__Sulfolobaceae",
+          "g__Saccharolobus",
+          "s__Saccharolobus solfataricus"
+        ],
+        "organism": "Saccharolobus solfataricus",
+        "release_date": "2020-11-23",
+        "sample_source": {
+          "collection_date": "2018-10-30",
+          "geo_loc_name": "Italy: Pozzuoli",
+          "isolation_source": "hot spring"
+        },
+        "strain": "POZ149",
+        "taxonomy_id": 2287
+      },
+      {
+        "accession": "GCF_900079115.1",
+        "assembly_bp": 3034024,
+        "assembly_name": "SSOP1",
+        "basis": "Separate documented hot-spring isolate records and a distinct type-strain species.",
+        "bioproject": "PRJEB13308",
+        "biosample": "SAMEA3920617",
+        "draw_role": "conspecific",
+        "family": "f__Sulfolobaceae",
+        "fold": "calibration",
+        "genbank": "GCA_900079115.1",
+        "gtdb_assembly": "GCF_900079115.1",
+        "lineage": [
+          "d__Archaea",
+          "p__Thermoproteota",
+          "c__Thermoprotei_A",
+          "o__Sulfolobales",
+          "f__Sulfolobaceae",
+          "g__Saccharolobus",
+          "s__Saccharolobus solfataricus"
+        ],
+        "organism": "Saccharolobus solfataricus",
+        "release_date": "2016-04-11",
+        "sample_source": {
+          "geo_loc_name": "Italy",
+          "isolation_source": "hot springs",
+          "sample_name": "1"
+        },
+        "strain": "P1",
+        "taxonomy_id": 2287
+      },
+      {
+        "accession": "GCF_028472365.1",
+        "assembly_bp": 2225130,
+        "assembly_name": "ASM2847236v1",
+        "basis": "Separate documented hot-spring isolate records and a distinct type-strain species.",
+        "bioproject": "PRJNA594306",
+        "biosample": "SAMN13512241",
+        "draw_role": "different_species",
+        "family": "f__Sulfolobaceae",
+        "fold": "calibration",
+        "genbank": "GCA_028472365.1",
+        "gtdb_assembly": "GCF_028472365.1",
+        "lineage": [
+          "d__Archaea",
+          "p__Thermoproteota",
+          "c__Thermoprotei_A",
+          "o__Sulfolobales",
+          "f__Sulfolobaceae",
+          "g__Sulfolobus",
+          "s__Sulfolobus acidocaldarius"
+        ],
+        "organism": "Sulfolobus acidocaldarius DSM 639",
+        "release_date": "2023-02-06",
+        "sample_source": {
+          "collection_date": "2019-03",
+          "culture_collection": "DSM:639",
+          "geo_loc_name": "China",
+          "isolation_source": "hot spring"
+        },
+        "strain": "DSM 639",
+        "taxonomy_id": 330779
+      },
+      {
+        "accession": "GCF_003957805.1",
+        "assembly_bp": 2881223,
+        "assembly_name": "ASM395780v1",
+        "basis": "Different freshwater collections with the distinct GTDB elongatus_A lineage as rival.",
+        "bioproject": "PRJNA496333",
+        "biosample": "SAMN09724271",
+        "draw_role": "conspecific",
+        "family": "f__Synechococcaceae",
+        "fold": "train",
+        "genbank": "GCA_003957805.1",
+        "gtdb_assembly": "GCF_003957805.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Cyanobacteriota",
+          "c__Cyanobacteriia",
+          "o__Synechococcales",
+          "f__Synechococcaceae",
+          "g__Synechococcus",
+          "s__Synechococcus elongatus"
+        ],
+        "organism": "Synechococcus elongatus UTEX 3055",
+        "release_date": "2018-12-21",
+        "sample_source": {
+          "collection_date": "2014-04",
+          "env_broad_scale": "ENVO:00000023",
+          "env_local_scale": "ENVO:00000023",
+          "env_medium": "ENVO:00002006",
+          "geo_loc_name": "USA: Waller Creek, Texas"
+        },
+        "strain": "UTEX 3055",
+        "taxonomy_id": 2479200
+      },
+      {
+        "accession": "GCF_030544905.1",
+        "assembly_bp": 2750114,
+        "assembly_name": "ASM3054490v1",
+        "basis": "Different freshwater collections with the distinct GTDB elongatus_A lineage as rival.",
+        "bioproject": "PRJNA992074",
+        "biosample": "SAMN36340636",
+        "draw_role": "conspecific",
+        "family": "f__Synechococcaceae",
+        "fold": "train",
+        "genbank": "GCA_030544905.1",
+        "gtdb_assembly": "GCF_030544905.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Cyanobacteriota",
+          "c__Cyanobacteriia",
+          "o__Synechococcales",
+          "f__Synechococcaceae",
+          "g__Synechococcus",
+          "s__Synechococcus elongatus"
+        ],
+        "organism": "Synechococcus elongatus PCC 7942 = FACHB-805",
+        "release_date": "2023-07-26",
+        "sample_source": {
+          "collection_date": "1910",
+          "env_broad_scale": "freshwater",
+          "isolation_source": "fresh water"
+        },
+        "strain": "UTEX 2434",
+        "taxonomy_id": 1140
+      },
+      {
+        "accession": "GCF_003846445.2",
+        "assembly_bp": 2804843,
+        "assembly_name": "ASM384644v2",
+        "basis": "Different freshwater collections with the distinct GTDB elongatus_A lineage as rival.",
+        "bioproject": "PRJNA476044",
+        "biosample": "SAMN09425400",
+        "draw_role": "different_species",
+        "family": "f__Synechococcaceae",
+        "fold": "train",
+        "genbank": "GCA_003846445.2",
+        "gtdb_assembly": "GCF_003846445.2",
+        "lineage": [
+          "d__Bacteria",
+          "p__Cyanobacteriota",
+          "c__Cyanobacteriia",
+          "o__Synechococcales",
+          "f__Synechococcaceae",
+          "g__Synechococcus",
+          "s__Synechococcus elongatus_A"
+        ],
+        "organism": "Synechococcus elongatus PCC 11801",
+        "release_date": "2024-02-09",
+        "sample_source": {
+          "collection_date": "2015-06",
+          "geo_loc_name": "India: Powai Lake, Mumbai",
+          "isolation_source": "Powai Lake"
+        },
+        "strain": "PCC 11801",
+        "taxonomy_id": 2219813
+      },
+      {
+        "accession": "GCF_026427635.1",
+        "assembly_bp": 2394514,
+        "assembly_name": "ASM2642763v1",
+        "basis": "Independently sourced hot-spring isolates and another thermophile species.",
+        "bioproject": "PRJNA738171",
+        "biosample": "SAMN19715595",
+        "draw_role": "conspecific",
+        "family": "f__Thermaceae",
+        "fold": "train",
+        "genbank": "GCA_026427635.1",
+        "gtdb_assembly": "GCF_026427635.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Deinococcota",
+          "c__Deinococci",
+          "o__Deinococcales",
+          "f__Thermaceae",
+          "g__Thermus",
+          "s__Thermus antranikianii"
+        ],
+        "organism": "Thermus brevis",
+        "release_date": "2022-11-28",
+        "sample_source": {
+          "collection_date": "2014-08",
+          "geo_loc_name": "Russia:Kunashir",
+          "isolation_source": "hot spring"
+        },
+        "strain": "PS18",
+        "taxonomy_id": 2862456
+      },
+      {
+        "accession": "GCF_028472205.1",
+        "assembly_bp": 2182439,
+        "assembly_name": "ASM2847220v1",
+        "basis": "Independently sourced hot-spring isolates and another thermophile species.",
+        "bioproject": "PRJNA594312",
+        "biosample": "SAMN13512552",
+        "draw_role": "conspecific",
+        "family": "f__Thermaceae",
+        "fold": "train",
+        "genbank": "GCA_028472205.1",
+        "gtdb_assembly": "GCF_028472205.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Deinococcota",
+          "c__Deinococci",
+          "o__Deinococcales",
+          "f__Thermaceae",
+          "g__Thermus",
+          "s__Thermus antranikianii"
+        ],
+        "organism": "Thermus antranikianii",
+        "release_date": "2023-02-06",
+        "sample_source": {
+          "collection_date": "2019-03",
+          "culture_collection": "JCM:19900",
+          "geo_loc_name": "China",
+          "isolation_source": "hot spring"
+        },
+        "strain": "JCM 19900",
+        "taxonomy_id": 88190
+      },
+      {
+        "accession": "GCF_000258245.1",
+        "assembly_bp": 2311212,
+        "assembly_name": "ASM25824v1",
+        "basis": "Independently sourced hot-spring isolates and another thermophile species.",
+        "bioproject": "PRJNA66077",
+        "biosample": "SAMN02261423",
+        "draw_role": "different_species",
+        "family": "f__Thermaceae",
+        "fold": "train",
+        "genbank": "GCA_000258245.1",
+        "gtdb_assembly": "GCF_000258245.1",
+        "lineage": [
+          "d__Bacteria",
+          "p__Deinococcota",
+          "c__Deinococci",
+          "o__Deinococcales",
+          "f__Thermaceae",
+          "g__Thermus",
+          "s__Thermus thermophilus"
+        ],
+        "organism": "Thermus thermophilus JL-18",
+        "release_date": "2012-04-09",
+        "sample_source": {
+          "env_broad_scale": "not provided; submitted under MIGS 2.1",
+          "env_local_scale": "not provided; submitted under MIGS 2.1",
+          "env_medium": "not provided; submitted under MIGS 2.1",
+          "isolation_source": "fresh water hot spring"
+        },
+        "strain": "JL-18",
+        "taxonomy_id": 798128
+      }
+    ],
+    "release": "R226.0",
+    "status": "METADATA_ELIGIBLE_PENDING_SEQUENCE_AND_OVERLAP",
+    "total_reported_assembly_bp": 149808559
+  },
+  "conspecific_pairs": {
+    "f__Acetobacteraceae": {
+      "ANI_percent": 99.42,
+      "assemblies": [
+        "GCF_011611525.1",
+        "GCF_034063025.1"
+      ],
+      "fold": "train",
+      "smaller_AF_percent": 92.05
+    },
+    "f__Alteromonadaceae": {
+      "ANI_percent": 97.05,
+      "assemblies": [
+        "GCF_001562235.1",
+        "GCF_001578515.1"
+      ],
+      "fold": "test",
+      "smaller_AF_percent": 79.22
+    },
+    "f__Anoxybacillaceae": {
+      "ANI_percent": 96.83,
+      "assemblies": [
+        "GCF_000174795.2",
+        "GCF_001719205.1"
+      ],
+      "fold": "train",
+      "smaller_AF_percent": 83.23
+    },
+    "f__Haloarculaceae": {
+      "ANI_percent": 99.24,
+      "assemblies": [
+        "GCF_024218775.1",
+        "GCF_024218815.1"
+      ],
+      "fold": "train",
+      "smaller_AF_percent": 94.96
+    },
+    "f__Haloferacaceae": {
+      "ANI_percent": 99.37,
+      "assemblies": [
+        "GCF_001190965.1",
+        "GCF_014969745.1"
+      ],
+      "fold": "calibration",
+      "smaller_AF_percent": 95.57
+    },
+    "f__Methanosarcinaceae": {
+      "ANI_percent": 99.25,
+      "assemblies": [
+        "GCF_000341715.1",
+        "GCF_019669945.1"
+      ],
+      "fold": "test",
+      "smaller_AF_percent": 95.06
+    },
+    "f__Rhizobiaceae": {
+      "ANI_percent": 98.53,
+      "assemblies": [
+        "GCF_002243365.1",
+        "GCF_011604505.1"
+      ],
+      "fold": "calibration",
+      "smaller_AF_percent": 91.28
+    },
+    "f__Streptomycetaceae": {
+      "ANI_percent": 96.74,
+      "assemblies": [
+        "GCF_001577385.1",
+        "GCF_015601545.1"
+      ],
+      "fold": "train",
+      "smaller_AF_percent": 89.5
+    },
+    "f__Sulfolobaceae": {
+      "ANI_percent": 99.38,
+      "assemblies": [
+        "GCF_015654385.1",
+        "GCF_900079115.1"
+      ],
+      "fold": "train",
+      "smaller_AF_percent": 91.69
+    },
+    "f__Synechococcaceae": {
+      "ANI_percent": 98.88,
+      "assemblies": [
+        "GCF_003957805.1",
+        "GCF_030544905.1"
+      ],
+      "fold": "train",
+      "smaller_AF_percent": 96.0
+    },
+    "f__Thermaceae": {
+      "ANI_percent": 95.65,
+      "assemblies": [
+        "GCF_026427635.1",
+        "GCF_028472205.1"
+      ],
+      "fold": "train",
+      "smaller_AF_percent": 84.11
+    }
+  },
+  "direct_skin_check": {
+    "catalog": {
+      "bytes": 5838671,
+      "sha256": "a21869e64db60f64769ef3c17c6d6c7ef603ca143eea99ab0c12689c10e373e8"
+    },
+    "check": [
+      {
+        "isolate": "GCF_002243365.1",
+        "isolate_bp": 5076409,
+        "isolate_union_bp": 741217,
+        "min_alignment_identity": 85,
+        "raw_alignment_columns": 775642,
+        "reference_bp": 6556348,
+        "reference_union_bp": 746491,
+        "smaller_union_fraction": 0.14601207270730157
+      },
+      {
+        "isolate": "GCF_002243365.1",
+        "isolate_bp": 5076409,
+        "isolate_union_bp": 3475,
+        "min_alignment_identity": 95,
+        "raw_alignment_columns": 3759,
+        "reference_bp": 6556348,
+        "reference_union_bp": 2918,
+        "smaller_union_fraction": 0.0006845390117305363
+      },
+      {
+        "isolate": "GCF_011604505.1",
+        "isolate_bp": 4994037,
+        "isolate_union_bp": 778154,
+        "min_alignment_identity": 85,
+        "raw_alignment_columns": 790784,
+        "reference_bp": 6556348,
+        "reference_union_bp": 778440,
+        "smaller_union_fraction": 0.15581662690925197
+      },
+      {
+        "isolate": "GCF_011604505.1",
+        "isolate_bp": 4994037,
+        "isolate_union_bp": 1089,
+        "min_alignment_identity": 95,
+        "raw_alignment_columns": 1365,
+        "reference_bp": 6556348,
+        "reference_union_bp": 878,
+        "smaller_union_fraction": 0.00021806005842567848
+      },
+      {
+        "isolate": "GCF_021391715.1",
+        "isolate_bp": 4972210,
+        "isolate_union_bp": 776394,
+        "min_alignment_identity": 85,
+        "raw_alignment_columns": 791024,
+        "reference_bp": 6556348,
+        "reference_union_bp": 773721,
+        "smaller_union_fraction": 0.15614666315380887
+      },
+      {
+        "isolate": "GCF_021391715.1",
+        "isolate_bp": 4972210,
+        "isolate_union_bp": 495,
+        "min_alignment_identity": 95,
+        "raw_alignment_columns": 495,
+        "reference_bp": 6556348,
+        "reference_union_bp": 494,
+        "smaller_union_fraction": 9.955331733776329e-05
+      }
+    ],
+    "command": [
+      "artifacts/e043-competitive-genome-assignment/pilot-20261123/tools/minimap2-2.30/minimap2",
+      "-x",
+      "asm20",
+      "-s",
+      "80",
+      "-m",
+      "40",
+      "-n",
+      "2",
+      "-f",
+      "0.0001",
+      "-p",
+      "0.10",
+      "-N",
+      "50",
+      "--secondary=yes",
+      "-c",
+      "--eqx",
+      "-K",
+      "64M",
+      "-t",
+      "4",
+      "artifacts/e043-competitive-genome-assignment/pilot-20261123/screen-index/isolates.mmi",
+      "artifacts/e043-competitive-genome-assignment/pilot-20261123/reserved-direct-check/reference.fa"
+    ],
+    "paf": {
+      "bytes": 2594831,
+      "sha256": "6551dd7b2988f993fd01d24f9b6a478e6b43445afac3e2289f2dad4ee209fc65"
+    },
+    "query": {
+      "bytes": 6556426,
+      "sha256": "0abb0d87863d13d8397d5aace29aa8c7bfcac21d9811f90e38fe9b2d2a26c07e"
+    },
+    "source": "GCA_001664545.1_ASM166454v1.fa"
+  },
+  "exact_duplicates": [
+    [
+      "GCF_001007935.1",
+      "NZ_CP011451.1",
+      "GCF_024760305.1",
+      "NZ_CP103306.1"
+    ]
+  ],
+  "excluded_families": [
+    "f__Nitrosomonadaceae"
+  ],
+  "files": {
+    "acquisition-1.log": {
+      "bytes": 970,
+      "sha256": "3823bb35858f871361f4ddbc8a3ebc1f5cfc8618e1358fa14d78a313658ad633"
+    },
+    "acquisition-verified-replay.log": {
+      "bytes": 864,
+      "sha256": "462d5bc89a0487735c7736c33ae7ae277f14c3349057196012d32226c281b059"
+    },
+    "ani-Oral.log": {
+      "bytes": 2341,
+      "sha256": "f7cc801058d8b508c4188e927aa38262a6381dc18b48fa494557dacdcf1ef395"
+    },
+    "ani-Oral/completed.json": {
+      "bytes": 1591,
+      "sha256": "4dc0b00cf8be3fdd1dbc3a2f5f47167383dd12a2a9a85236cfbaa94a83177aff"
+    },
+    "ani-reserved.log": {
+      "bytes": 3285,
+      "sha256": "6fd9277248874373f5f27af173aacb67062216ac208f4a8677683f5089672b40"
+    },
+    "ani-reserved/completed.json": {
+      "bytes": 1951,
+      "sha256": "5367ad97492d1354f55bc1e4cf02d84f3bf815cc85a1bc8d8dde53d67eb762ca"
+    },
+    "annotation-mask.json": {
+      "bytes": 309363,
+      "sha256": "695de32391ddf1a0fcfb47b11f02d16d634db1e8ca863e6a3834b939eba57b77"
+    },
+    "isolate-packages.json": {
+      "bytes": 111119,
+      "sha256": "52d9faf2344587a2ddce19d5630c1e64cbcf77d645922c4e0a7a76a25aa66714"
+    },
+    "mask-window-distribution.json": {
+      "bytes": 1100,
+      "sha256": "7e9f2ce4024162244aa779fc08749ea141860ab1807e4f6ba7805c8e1aa79c05"
+    },
+    "metadata.log": {
+      "bytes": 1125,
+      "sha256": "c84c3b525f5abb0dee548dc058ff8bec48188bddc6b1e7f4392c201f574a6244"
+    },
+    "metadata/MD5SUM.txt": {
+      "bytes": 5630,
+      "sha256": "00715faa537d601027d611377f7d7dedb4da2decf6fda4c950faab41da64bf3f"
+    },
+    "metadata/VERSION.txt": {
+      "bytes": 29,
+      "sha256": "f1a34e5c882e437196f2823c2c34281100596f273660c8682da63b529f7d62de"
+    },
+    "metadata/ar53_taxonomy_r226.tsv.gz": {
+      "bytes": 227138,
+      "sha256": "4ea492ea290772583348af67a87e98444759b51d8106d8f5adcfe2d57335e6c3"
+    },
+    "metadata/bac120_taxonomy_r226.tsv.gz": {
+      "bytes": 7607942,
+      "sha256": "a54d30b1deb505e813cb754f4298a225687df3cd882675cad7b53796d1429ebc"
+    },
+    "metadata/candidate-catalog.json": {
+      "bytes": 705971,
+      "sha256": "1e2024c699721fa82d4fcbf3b30528cb26d6dce42ca1adc498defd8d65481e3c"
+    },
+    "panel-alignments-review.json": {
+      "bytes": 952,
+      "sha256": "d916dde137ab19169abba1bdfa146327211beda0bc02ecaf909eb1f84acc071d"
+    },
+    "provider-tests-stream.log": {
+      "bytes": 668,
+      "sha256": "fe2b3309e8a4407f9d7c602fa4dc8554af4538226c02181846dceb9007232de3"
+    },
+    "reference-inventory.json": {
+      "bytes": 1714,
+      "sha256": "6c3dd0b66334e105027c8a24c93f24d3246b487b1ebab6ad344e91af979e45b8"
+    },
+    "reserved-direct-check/mapper.log": {
+      "bytes": 972,
+      "sha256": "cb3433d051ca6b02d5148547a156e56a4431383bf74039ae2da32b20670e5399"
+    },
+    "reserved-direct-check/metrics.json": {
+      "bytes": 2794,
+      "sha256": "d8b46f87f36479140a58cfbadcf1bb522f5b00efd6918347a74eee1409c0e5b0"
+    },
+    "reserved-direct-check/run.py": {
+      "bytes": 2567,
+      "sha256": "2095004783a6f145b83a75ca43d90d44e377f64c5b5e3d1c007c30dc4eb99a2e"
+    },
+    "screen-Oral.log": {
+      "bytes": 681,
+      "sha256": "417bb17692e6388c910546cf14708b7144a77133d5321a6f5b22bd4a6589937a"
+    },
+    "screen-Oral/mapper.log": {
+      "bytes": 2036,
+      "sha256": "85722ae27b8b555773210e349ea41ba763a47fa28f4dae43a6d81be8ac11b4ed"
+    },
+    "screen-index/index.json": {
+      "bytes": 7731,
+      "sha256": "e17a1b84502bb7a19f783374c5f2bc459eb5f288f0880bce127b49f102ae7830"
+    },
+    "screen-panel/mapped.json": {
+      "bytes": 1201,
+      "sha256": "b5b2c00b8d2423530a016abeb080a76288137e0346a2b84bfc22b202d812ab8e"
+    },
+    "selection.json": {
+      "bytes": 37943,
+      "sha256": "a22707b88fd7485b22090dc8c05a8df0620858ef40c9c5b06acf2aefbe6c391c"
+    },
+    "shared-panel/minimap2.log": {
+      "bytes": 1568,
+      "sha256": "2cf9daa87769cff47e95e50b3caa754fc18fd6ee1fb165b430785602a59648ff"
+    },
+    "shared-panel/probes.json": {
+      "bytes": 6521885,
+      "sha256": "9b1f772bf6a455f64c5a52d08847ff11df669bcf341cedf9b057b47e3ca73e72"
+    },
+    "shared-panel/probes.paf": {
+      "bytes": 108810576,
+      "sha256": "ba9fc25c429409f50cfd9cb55d29e7bd71fee91ebdc68ce91967e5153ab7d9fd"
+    },
+    "shared-panel/review.json": {
+      "bytes": 28813122,
+      "sha256": "86b61ee2bef1fa6508d32f24e9a6a53933cf5fd17ffb8ad62172ba062e7d20ca"
+    },
+    "skani-panel.log": {
+      "bytes": 327,
+      "sha256": "85ecf8131d4a789623265c403571d2e12f46ef74886684c8db6d88406930eb3d"
+    },
+    "skani-panel.tsv": {
+      "bytes": 9414,
+      "sha256": "a28a34ef14e5bcf37e5f6733c5e2595a257aaa9aab4ab77e2c1596478809b9ea"
+    },
+    "skani-search-positive.log": {
+      "bytes": 781,
+      "sha256": "78388ff961232364f3815df921f97933a7a18cd3ed1b389a186f9dbcf5450822"
+    },
+    "skani-search-positive.tsv": {
+      "bytes": 681,
+      "sha256": "3c363af7f4a8ece5f05e1ed28b60a6997e5af0965f6d5cd880015e4225178c0a"
+    }
+  },
+  "first_page_capped_taxa": 5,
+  "fit_admission_missing": [
+    "E009 near-overlap screen against complete evaluated source set",
+    "Final shared-locus and source admission review"
+  ],
+  "held_out_pilot_result": null,
+  "historical_preparatory_source": {
+    "acquire.py": {
+      "bytes": 11045,
+      "sha256": "0c14c1d7749cace8e8a20fbadd5e510c3ef7b59994fb0593b7b1777015967733"
+    },
+    "ani.py": {
+      "bytes": 6086,
+      "sha256": "b760d42b725e19e3b8ef228e3b879f6c181417378a955085547816711ffd57cd"
+    },
+    "metadata.py": {
+      "bytes": 10815,
+      "sha256": "0acabd2fefb27455674b450fcb1c789ef5107e2f042c08ee59a337ed99497be3"
+    },
+    "review.py": {
+      "bytes": 10600,
+      "sha256": "d42c3c5766ef8f0032676fce9512bf03828641adcf4951082c1572e9f4cdd4d3"
+    },
+    "screen.py": {
+      "bytes": 12433,
+      "sha256": "8ff633a0b2e52279b4418a6ce660ba0d14fa8d86448cd063c23d622a0a61d28f"
+    }
+  },
+  "initial_folds": {
+    "f__Acetobacteraceae": "train",
+    "f__Alteromonadaceae": "train",
+    "f__Anoxybacillaceae": "train",
+    "f__Haloarculaceae": "calibration",
+    "f__Haloferacaceae": "test",
+    "f__Methanosarcinaceae": "test",
+    "f__Nitrosomonadaceae": "train",
+    "f__Rhizobiaceae": "train",
+    "f__Streptomycetaceae": "train",
+    "f__Sulfolobaceae": "calibration",
+    "f__Synechococcaceae": "train",
+    "f__Thermaceae": "train"
+  },
+  "launched_cloud_resources": false,
+  "learned_pilot_decision": "NOT_ASSESSED",
+  "local_masks": {
+    "annotation": {
+      "ambiguous_runs": 10,
+      "chromosome_bp": 123763770,
+      "masking_bp": 1976537,
+      "mobile_feature_rows": 2374,
+      "possible_windows": 23445,
+      "remaining_bp": 121787233
+    },
+    "isolates_falling_below_minimum": [],
+    "maximum_windows_per_isolate": 3190,
+    "minimum_windows_per_isolate": 78,
+    "native_mapper_peak_RSS_GB": 1.938,
+    "per_fold_window_distribution": {
+      "annotation_only": {
+        "calibration": {
+          "12000": 984,
+          "1500-4999": 1121,
+          "500-1499": 1123,
+          "5000-11999": 1080,
+          "bp_in_windows": 19605277,
+          "windows": 4308
+        },
+        "test": {
+          "12000": 896,
+          "1500-4999": 1302,
+          "500-1499": 1345,
+          "5000-11999": 1167,
+          "bp_in_windows": 19752770,
+          "windows": 4710
+        },
+        "train": {
+          "12000": 2757,
+          "1500-4999": 3969,
+          "500-1499": 4267,
+          "5000-11999": 3434,
+          "bp_in_windows": 59743650,
+          "windows": 14427
+        }
+      },
+      "cross_isolate_mask": {
+        "calibration": {
+          "12000": 218,
+          "1500-4999": 705,
+          "500-1499": 2374,
+          "5000-11999": 412,
+          "bp_in_windows": 7327118,
+          "windows": 3709
+        },
+        "test": {
+          "12000": 249,
+          "1500-4999": 864,
+          "500-1499": 3775,
+          "5000-11999": 496,
+          "bp_in_windows": 9230406,
+          "windows": 5384
+        },
+        "train": {
+          "12000": 786,
+          "1500-4999": 2119,
+          "500-1499": 12112,
+          "5000-11999": 1184,
+          "bp_in_windows": 25767205,
+          "windows": 16201
+        }
+      }
+    },
+    "probe_count": 49515,
+    "probe_wall_seconds": 400.9701012459991,
+    "shared_loci": {
+      "added_mask_bp": 54618160,
+      "cross_genome_alignments": 119009,
+      "returned_alignments": 215187,
+      "tiles": 433709
+    },
+    "window_pool_total": 25294
+  },
+  "local_root": "artifacts/e043-competitive-genome-assignment/pilot-20261123",
+  "metadata": {
+    "gtdb_release": "R226.0",
+    "metadata_counts": {
+      "eligible_metadata": 833,
+      "incomplete_or_disallowed_isolate_metadata": 58,
+      "no_exact_R226_assembly_mapping": 463
+    }
+  },
+  "package_count": 36,
+  "panel_chromosome_bp": 123763770,
+  "provider_handoff_source": {
+    "acquire.py": {
+      "bytes": 11045,
+      "sha256": "0c14c1d7749cace8e8a20fbadd5e510c3ef7b59994fb0593b7b1777015967733"
+    },
+    "ani.py": {
+      "bytes": 6086,
+      "sha256": "b760d42b725e19e3b8ef228e3b879f6c181417378a955085547816711ffd57cd"
+    },
+    "mask.py": {
+      "bytes": 3797,
+      "sha256": "ff8da1850077f811c5b2884022466b63f4914f1231d9c595a713e65d37e9242f"
+    },
+    "metadata.py": {
+      "bytes": 10815,
+      "sha256": "0acabd2fefb27455674b450fcb1c789ef5107e2f042c08ee59a337ed99497be3"
+    },
+    "review.py": {
+      "bytes": 10600,
+      "sha256": "d42c3c5766ef8f0032676fce9512bf03828641adcf4951082c1572e9f4cdd4d3"
+    },
+    "screen.py": {
+      "bytes": 13024,
+      "sha256": "4d505d1cacb5732854a71efa937b46078f4451081291fa14a15371371b1fe2a3"
+    },
+    "shared_loci.py": {
+      "bytes": 5728,
+      "sha256": "90d1fcb6a5fd19845dfbbf41e07184e8cf1d867a087b55bf32a51a9d490d4d4b"
+    },
+    "test_screening.py": {
+      "bytes": 2935,
+      "sha256": "6b7ee9c1b5a3f56e1897d6c2d1c23022a431a1a781263696a600673f2ad7333e"
+    }
+  },
+  "reference_screens": {
+    "Oral": {
+      "archive": {
+        "bytes": 1906532721,
+        "sha256": "d77c558eee4e9bb0e02b6f35c477f3f07476fa3b4def32e366beee8b263f68fa"
+      },
+      "binary": {
+        "bytes": 2556444,
+        "sha256": "368883ba1c48dacdf2c0a3f161e23a266b5009d1b72bcc14923c41a68ce993ba"
+      },
+      "catalog": {
+        "bytes": 632236,
+        "sha256": "741a84bd8d23ef96c5ae3b8e117e5736eacda80ca8266f377f0a7708a20fdcc0"
+      },
+      "counts": {
+        "bp": 3112090857,
+        "max_staged_bp": 164453206,
+        "record_count": 1410,
+        "returned_pairs": 0,
+        "source_members": 1057
+      },
+      "files": {
+        "alignments.tsv": {
+          "bytes": 54,
+          "sha256": "4b5b9c7abeb1572340036c24c22a5d42a3904e9b011ba09172dd06515e93fbdf"
+        },
+        "query-axis.jsonl": {
+          "bytes": 241509,
+          "sha256": "3c26e21aaeabe1b8ba8e0d8eed8a8a09cd98d38c531fcd18f06f339d67b927d6"
+        },
+        "search.log": {
+          "bytes": 18379,
+          "sha256": "e336819d098f1d168b1594ca67b9118ea5889af19342a4c83038aa5c2e2e032d"
+        },
+        "sketch.log": {
+          "bytes": 596,
+          "sha256": "bd8a5371c17b80748f57ea88c63749925a124365b7a70d25f8298c3dcc1e13dc"
+        }
+      },
+      "high": [],
+      "isolate_axis": {
+        "bytes": 7731,
+        "sha256": "e17a1b84502bb7a19f783374c5f2bc459eb5f288f0880bce127b49f102ae7830"
+      },
+      "maximum_ANI": null,
+      "maximum_smaller_axis_AF": null,
+      "panel": "Oral",
+      "parameters": [
+        "sketch",
+        "--medium",
+        "-m",
+        "500",
+        "-t",
+        "4",
+        "search",
+        "--no-learned-ani",
+        "-s",
+        "80",
+        "--min-af",
+        "10",
+        "-t",
+        "4"
+      ],
+      "seconds": 299.34848702698946,
+      "status": "NO_HIT_AT_FROZEN_ANI_AF_THRESHOLDS",
+      "version": "0.4.0"
+    },
+    "reserved": {
+      "archive": {
+        "bytes": 2467407842,
+        "sha256": "4f6c2ed29c796907ac60d1d2be6432d0e717d62a613536964f9c4d20d609b3d7"
+      },
+      "binary": {
+        "bytes": 2556444,
+        "sha256": "368883ba1c48dacdf2c0a3f161e23a266b5009d1b72bcc14923c41a68ce993ba"
+      },
+      "catalog": {
+        "bytes": 5838671,
+        "sha256": "a21869e64db60f64769ef3c17c6d6c7ef603ca143eea99ab0c12689c10e373e8"
+      },
+      "counts": {
+        "bp": 4266674864,
+        "max_staged_bp": 165458954,
+        "record_count": 2394,
+        "returned_pairs": 3,
+        "source_members": 1394
+      },
+      "files": {
+        "alignments.tsv": {
+          "bytes": 267,
+          "sha256": "0c2305a5dd4a1df1f0802af9280532ff3da44bab72682b5f7e82de1a05283067"
+        },
+        "query-axis.jsonl": {
+          "bytes": 326188,
+          "sha256": "b0d132daf7c10baebac8387de37bdea7f489db7ef906c6b037a588837ad40290"
+        },
+        "search.log": {
+          "bytes": 23848,
+          "sha256": "5142a66e7c08a983d2142f544dfcfb373c40af226ba0220951c3324b15e01760"
+        },
+        "sketch.log": {
+          "bytes": 596,
+          "sha256": "0ee529e8619392621f505328fa43c04ab255cfcafd27dc251d08d515b3246c32"
+        }
+      },
+      "high": [],
+      "isolate_axis": {
+        "bytes": 7731,
+        "sha256": "e17a1b84502bb7a19f783374c5f2bc459eb5f288f0880bce127b49f102ae7830"
+      },
+      "maximum_ANI": {
+        "ANI": 87.59,
+        "isolate": "GCF_021391715.1",
+        "query_AF": 42.94,
+        "smaller_axis_AF": 56.62,
+        "source": "GCA_001664545.1_ASM166454v1.fa",
+        "target_AF": 56.62
+      },
+      "maximum_smaller_axis_AF": {
+        "ANI": 87.59,
+        "isolate": "GCF_021391715.1",
+        "query_AF": 42.94,
+        "smaller_axis_AF": 56.62,
+        "source": "GCA_001664545.1_ASM166454v1.fa",
+        "target_AF": 56.62
+      },
+      "panel": "reserved",
+      "parameters": [
+        "sketch",
+        "--medium",
+        "-m",
+        "500",
+        "-t",
+        "4",
+        "search",
+        "--no-learned-ani",
+        "-s",
+        "80",
+        "--min-af",
+        "10",
+        "-t",
+        "4"
+      ],
+      "seconds": 427.20981430399115,
+      "status": "NO_HIT_AT_FROZEN_ANI_AF_THRESHOLDS",
+      "version": "0.4.0"
+    }
+  },
+  "references": {
+    "matching_isolates": {},
+    "near_overlap_proved_absent": false,
+    "pools": {
+      "E009": {
+        "bp": 10251869096,
+        "catalog": {
+          "bytes": 36132419,
+          "sha256": "e93d25c3028a596b36828fb0b01c5545a8ed462612718696cdb596a85e810cca"
+        },
+        "cataloged_source_members": 2078,
+        "local_DNA_bytes": 4102120,
+        "local_DNA_members": 9,
+        "missing_cataloged_members": 2069,
+        "missing_uncompressed_member_bytes": 10420022213,
+        "public_archive_probe": {
+          "archive_bytes": 3202310417,
+          "header_range": "bytes 0-65535/3202310417",
+          "http": 206,
+          "locked_full_sha256": "9a0373b6a42f7322583b1c091059b513d8d62bd5be2e57244ac19b50b1f4f69a",
+          "multipart_etag": "0e6a3c89846e95c7b952e01d3cd630e7-6",
+          "prefix_bytes": 65536,
+          "prefix_sha256": "457b2ea71c4fdb1307da42ed7864fdf13e6089b4fabf44893e5e28b515da911c",
+          "url": "https://s3.bi.denbi.de/swift/v1/cami3__human-gut-toy/short/source_genomes.tar.gz"
+        },
+        "records": 65571
+      },
+      "Oral": {
+        "bp": 3112090857,
+        "catalog": {
+          "bytes": 632236,
+          "sha256": "741a84bd8d23ef96c5ae3b8e117e5736eacda80ca8266f377f0a7708a20fdcc0"
+        },
+        "records": 1410,
+        "retained_archive": "artifacts/e014-multiview-reconstruction/oral/setup.tar.gz",
+        "size_matches": true
+      },
+      "reserved": {
+        "bp": 4266674864,
+        "catalog": {
+          "bytes": 5838671,
+          "sha256": "a21869e64db60f64769ef3c17c6d6c7ef603ca143eea99ab0c12689c10e373e8"
+        },
+        "records": 2394,
+        "retained_archive": "artifacts/e021-frozen-sequence-hybrid/skin/setup.tar.gz",
+        "size_matches": true
+      }
+    },
+    "status": "EXACT_CATALOG_COMPARISON"
+  },
+  "searched_taxa": 50,
+  "skani_positive_control": {
+    "ANI_percent": 99.33,
+    "query_AF_percent": 91.18,
+    "reference_AF_percent": 92.05
+  },
+  "status": "BLOCKED_PENDING_E009_SOURCE_TRANSFER",
+  "stratified_folds": {
+    "f__Acetobacteraceae": "train",
+    "f__Alteromonadaceae": "test",
+    "f__Anoxybacillaceae": "train",
+    "f__Haloarculaceae": "train",
+    "f__Haloferacaceae": "calibration",
+    "f__Methanosarcinaceae": "test",
+    "f__Rhizobiaceae": "calibration",
+    "f__Streptomycetaceae": "train",
+    "f__Sulfolobaceae": "train",
+    "f__Synechococcaceae": "train",
+    "f__Thermaceae": "train"
+  },
+  "used_source_panel_count": 33,
+  "validation": {
+    "earlier_Oral_mapper": "Cancelled deliberately when the whole-genome skani screen replaced its role. No near-overlap result from truncated PAF.",
+    "original_19_source_lock_entries_verified": true,
+    "provider_tests_passed": 4,
+    "source_screen_success_exits": {
+      "Oral": 0,
+      "acquisition_verify": 0,
+      "high_identity_tiles": 0,
+      "metadata": 0,
+      "skani_triangle": 0,
+      "skin_archive": 0,
+      "skin_reference_direct": 0
+    }
+  },
+  "within_panel_whole_genome_threshold_pairs": 13
+}

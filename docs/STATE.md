@@ -1,5 +1,9 @@
 # Current Research State
 
+## E043 external-source admission — November 23
+
+Local metadata and byte checks verified 36 RefSeq isolate packages. Two intended distinct strains had identical chromosomes. The revised 33-isolate panel has 11 GTDB families and at least one bacterial and archaeal family in every fold. All 11 intended close pairs passed the independent ANI screen within their folds. Oral and reserved Skin returned no whole-genome hit at the frozen exclusion threshold. All 33 isolates retain at least 78 prospective windows after the within-panel masks. The E009 reference catalog is available locally, with DNA for 9 of 2,078 source members. A verified publisher byte range identifies the full 3.20 GB source archive needed for the near-overlap screen. That separate bulk transfer is pending. The external fit, held-out pass decision and conditional VM comparison remain pending. [External pilot evidence and exact dependency](../experiments/E043-competitive-genome-assignment/pilot/README.md)
+
 ## E043 competitive assignment implemented locally — November 23
 
 The local prototype is frozen at `bd63d92` on `competitive-genome-assignment`, from audit commit `ce0c526`. It compares fragments against whole provisional genomes, offers independent basins and local splits, and can abandon a low-confidence whole bin. The two primary controls reuse the same full proposal bank or remove the independent generator with the scorer fixed. See the [engineering results](../experiments/E043-competitive-genome-assignment/README.md) and [prospective comparison](../experiments/E043-competitive-genome-assignment/protocol.md). E009 and Oral E043 recovery remain unmeasured.

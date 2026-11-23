@@ -1,0 +1,13 @@
+gtdb_family	conspecific_isolate_1	conspecific_isolate_2	rival	review_basis
+f__Acetobacteraceae	GCF_011611525.1	GCF_034063025.1	GCF_030450005.1	Two distinct fermentation isolates and a fruit isolate in a different genus.
+f__Alteromonadaceae	GCF_001562235.1	GCF_001578515.1	GCF_001886395.1	Different ocean collections and a different marine species from another project.
+f__Anoxybacillaceae	GCF_000174795.2	GCF_001719205.1	GCF_001592395.1	Hot spring and soil isolates with a separate compost species.
+f__Haloarculaceae	GCF_024218775.1	GCF_024218815.1	GCF_000827835.1	Two sediment collections with distinct dates and BioProjects plus a solar-salt isolate.
+f__Haloferacaceae	GCF_001190965.1	GCF_014969745.1	GCF_024730625.1	Independent saltern and hypersaline lake collections and a separate salt-lake species.
+f__Methanosarcinaceae	GCF_000341715.1	GCF_019669945.1	GCF_001304615.2	Independent reservoir sediment and paddy-soil strains plus an anaerobic-digester species.
+f__Nitrosomonadaceae	GCF_001007935.1	GCF_024760305.1	GCF_001455205.1	Independent soil or freshwater and groundwater strains plus a separate soil species.
+f__Rhizobiaceae	GCF_002243365.1	GCF_011604505.1	GCF_021391715.1	Root nodule isolates from independent projects and an alternate GTDB species.
+f__Streptomycetaceae	GCF_001577385.1	GCF_015601545.1	GCF_003610995.1	Subsurface and marine sediment strains plus a genetically distinct soil species.
+f__Sulfolobaceae	GCF_015654385.1	GCF_900079115.1	GCF_028472365.1	Separate documented hot-spring isolate records and a distinct type-strain species.
+f__Synechococcaceae	GCF_003957805.1	GCF_030544905.1	GCF_003846445.2	Different freshwater collections with the distinct GTDB elongatus_A lineage as rival.
+f__Thermaceae	GCF_026427635.1	GCF_028472205.1	GCF_000258245.1	Independently sourced hot-spring isolates and another thermophile species.
