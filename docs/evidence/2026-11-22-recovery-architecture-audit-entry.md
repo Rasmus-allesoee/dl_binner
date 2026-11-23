@@ -1,5 +1,9 @@
 # Recovery architecture and benchmark audit entry, November 22
 
+November 23 follow-through: the [completed architecture audit](recovery-architecture-2026-11-22/README.md)
+and [D016](../decisions/D016-competitive-genome-assignment.md) select the next
+implementation. The text below records the opening questions before that research.
+
 This update reuses the completed [September source review](2026-09-30-binner-design-review.md),
 [October competitive audit](2026-10-08-competitive-binner-study.md) and
 [November standalone audit](2026-11-03-depth-and-standalone-candidate-audit.md).

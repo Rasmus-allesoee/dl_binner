@@ -1,5 +1,27 @@
 # Current Research State
 
+## Recovery architecture audit complete — November 23
+
+**Next is local E043 implementation of competitive fragment-to-genome
+assignment.** Build an independent source of candidate genomes and learn to
+compare a fragment with the members of each plausible home, including an
+unassigned option. The [design and proposed success criteria](decisions/D016-competitive-genome-assignment.md)
+and the [exact E043 preparation prompt](../experiments/E043-competitive-genome-assignment/OPERATIONS.md#exact-following-prompt)
+are ready. E043 is unrun. Start with the current development inputs. Additional
+read-derived data is a confirmation milestone.
+
+Two new [retrospective diagnostics](evidence/recovery-architecture-2026-11-22/README.md)
+explain the choice. A truth-assisted, contig-disjoint selection can reach 68
+fragment-required Oral T90 using archived project winners, or 90 when native
+SemiBin2 winners are also available. Among 222 selected E042 expansions of
+initially pure target anchors on Oral, 56 lost original-target purity eligibility.
+The existing gain score per added bp ranked successes above failures only 51.9%
+of the time. E009 has much less headroom from selecting between the two native
+and project outputs studied, so a deployable improvement needs to generate
+better memberships too. The [method-by-method research](evidence/recovery-architecture-2026-11-22/methods.md)
+includes a pinned recent-code survey. E031/E023 remains the strong E009
+reference. E040 and E042 expose distinct Oral quality/fragmentation trade-offs.
+
 ## E042 completed and reviewed, November 22
 
 Whole-anchor completion with E031 fixed raises Oral fragment-required T90
@@ -12,14 +34,9 @@ MODIFY. Keep this as experimental candidate-generation evidence.
 GCP is independently `TERMINATED`, and all exits and return bytes verify.
 [E042 completed review](../experiments/E042-whole-anchor-completion/completed-review.md).
 
-**Next is a comprehensive architecture and benchmark audit, before any
-more isolated grouping tweaks.** Distinguish biology in the input and
-retrieval from candidate and selection limits, using current evidence
-from strong tools. Resolve a source-bound read-derived benchmark with
-enough fragmented targets and fair native eligibility comparisons. Then
-choose one substantial redesign with a falsifiable comparison.
-[Audit entry](evidence/2026-11-22-recovery-architecture-audit-entry.md),
-[Exact following prompt](../experiments/E042-whole-anchor-completion/OPERATIONS.md#exact-following-prompt).
+The [November 22 audit entry](evidence/2026-11-22-recovery-architecture-audit-entry.md)
+and [original prompt](../experiments/E042-whole-anchor-completion/OPERATIONS.md#exact-following-prompt)
+record the pre-audit recommendation. The completed review above owns the current direction.
 
 ## E041 completed and reviewed, November 22
 

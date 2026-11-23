@@ -1,0 +1,153 @@
+{
+  "results": {
+    "E009-noGLM": {
+      "proposals": 40,
+      "selected": 40,
+      "qualifying_original_anchors": 17,
+      "passed": 16,
+      "failed": 1,
+      "gain_concordance": 0.0,
+      "gain_per_added_bp_concordance": 0.625
+    },
+    "E009-GLM": {
+      "proposals": 34,
+      "selected": 34,
+      "qualifying_original_anchors": 14,
+      "passed": 13,
+      "failed": 1,
+      "gain_concordance": 0.0,
+      "gain_per_added_bp_concordance": 0.6923076923076923
+    },
+    "oral-noGLM": {
+      "proposals": 405,
+      "selected": 394,
+      "qualifying_original_anchors": 222,
+      "passed": 166,
+      "failed": 56,
+      "gain_concordance": 0.22913080895008606,
+      "gain_per_added_bp_concordance": 0.5191480206540448
+    }
+  },
+  "opportunity": {
+    "oral_focal": {
+      "targets": 32,
+      "absent": 5,
+      "underfilled": 18,
+      "underfilled_best_fraction": [
+        0.021399509791193896,
+        0.5136275623149503,
+        0.8943843975234606
+      ],
+      "adequate_and_selected": 9
+    },
+    "oral_fragmented": {
+      "overlap": 49,
+      "only_E042": 16,
+      "only_SemiBin2": 24
+    },
+    "paired_changes": {
+      "E009-noGLM": {
+        "gained_targets": 13,
+        "lost_targets": 1,
+        "gained_bp": 231670,
+        "lost_bp": 616731
+      },
+      "E009-GLM": {
+        "gained_targets": 10,
+        "lost_targets": 1,
+        "gained_bp": 101043,
+        "lost_bp": 728454
+      },
+      "oral-noGLM": {
+        "gained_targets": 82,
+        "lost_targets": 43,
+        "gained_bp": 16173886,
+        "lost_bp": 51106905
+      }
+    },
+    "e009_whole_winner_envelope": {
+      "anchor_bp": 58618699,
+      "native_bp": 42757137,
+      "native_better_targets": 6,
+      "per_target_maximum_bp": 59514337
+    }
+  },
+  "inputs": {
+    "experiments/E032-biological-candidate-selection/comparison-review.json": {
+      "bytes": 45318,
+      "sha256": "2d7c5cf352be28b29a34e4db4cba1cea9fa4192df4c300f895410b2037ec6c9e"
+    },
+    "experiments/E042-whole-anchor-completion/comparison-review.json": {
+      "bytes": 129459,
+      "sha256": "8abaafeb959a409a716c030d31b1986f561ebf5a2c27be3a2e0cda5959d6a454"
+    },
+    "artifacts/e042-whole-anchor-completion/inspection/restored/work/E009-noGLM/selection/done.json": {
+      "bytes": 4251,
+      "sha256": "49c29e6beccd12d8b46fcc21c64fdec7dff28f2a8c0818604e85df08023e28df"
+    },
+    "artifacts/e042-whole-anchor-completion/inspection/restored/work/E009-noGLM/selection/choices.json": {
+      "bytes": 22155,
+      "sha256": "aa6e8f6c393a41cd26596a5bc1a8c0aba2a4567b270defdefcd6c34c4e0c3213"
+    },
+    "artifacts/e032-biological-candidate-selection/inspection/review-E009-noGLM/review.json": {
+      "bytes": 420889,
+      "sha256": "40441e1be8d7361d3a596329853229553c288836fffa35a8e19f3e6c869845bc"
+    },
+    "artifacts/e042-whole-anchor-completion/review/review-E009-noGLM/review.json": {
+      "bytes": 208003,
+      "sha256": "f043e9b85df949a800590d00af1964d8b38614e5674a91c019dd337aa5807844"
+    },
+    "artifacts/e042-whole-anchor-completion/inspection/restored/work/E009-GLM/selection/done.json": {
+      "bytes": 4251,
+      "sha256": "75b3dd3276a5bdc7f3bf0d8193e732a932085f8191331777798706a2a3782def"
+    },
+    "artifacts/e042-whole-anchor-completion/inspection/restored/work/E009-GLM/selection/choices.json": {
+      "bytes": 18805,
+      "sha256": "9dbe694f7589c65a5c0a36670c2b64c20df2b35a0a93c5cd48205379eb66e2d8"
+    },
+    "artifacts/e032-biological-candidate-selection/inspection/review-E009-GLM/review.json": {
+      "bytes": 415975,
+      "sha256": "c4d9b0757d7df6645738f42172102ea6de1e1f821caf36f78d7dc71d9780407a"
+    },
+    "artifacts/e042-whole-anchor-completion/review/review-E009-GLM/review.json": {
+      "bytes": 205770,
+      "sha256": "001f654efa976b1b2db0d0e386d67f91d24617192ed085fa47139edb9f3a4ee0"
+    },
+    "artifacts/e042-whole-anchor-completion/inspection/restored/work/oral-noGLM/selection/done.json": {
+      "bytes": 4061,
+      "sha256": "c4c9ead5674599ad621e724474b08fb0550f842e05caeedfd722439b777a85c6"
+    },
+    "artifacts/e042-whole-anchor-completion/inspection/restored/work/oral-noGLM/selection/choices.json": {
+      "bytes": 266918,
+      "sha256": "831c6c3b31b7a77cf3fd2c4be8266d6eacf77bcd358f1068f7f83137733db043"
+    },
+    "artifacts/e032-biological-candidate-selection/inspection/review-oral-noGLM/review.json": {
+      "bytes": 10817666,
+      "sha256": "c3a1500eefa0058efdd0790c3e827742a58b454e1d1f47c111c47787e9c02a86"
+    },
+    "artifacts/e042-whole-anchor-completion/review/review-oral-noGLM/review.json": {
+      "bytes": 4535446,
+      "sha256": "8d7cdfb4bc695f37e5647e54ed115362bbf31d309a2a0ad80648329029528e63"
+    },
+    "experiments/E042-whole-anchor-completion/oral-fragment-audit.json": {
+      "bytes": 167801,
+      "sha256": "ea39af8274b585fbef1c68cd1f91c86e0e34cf450126199a2844bb7810a90949"
+    },
+    "experiments/E042-whole-anchor-completion/targets.tsv": {
+      "bytes": 61786,
+      "sha256": "e4d0f5e1106b5073525147c2f4b4010570a24bb1e8085554e45f7263382b62c1"
+    },
+    "experiments/E040-taxonomy-and-native-references/comparison-review.json": {
+      "bytes": 180105,
+      "sha256": "fde196577d8647dff92c157bcc5b516c83c9ca2eb4b2e0375cdaaecf7eae232b"
+    },
+    "experiments/E040-taxonomy-and-native-references/E009-headroom.json": {
+      "bytes": 8042,
+      "sha256": "95816e63f045d9e395888a243033c64a540169c6b669114cac45bafd14fd83ab"
+    },
+    "experiments/E040-taxonomy-and-native-references/E009-headroom-targets.tsv": {
+      "bytes": 9700,
+      "sha256": "030444477c56900abea023faf9a06ded7ac229d6dd22de9767d51011b61833dd"
+    }
+  }
+}

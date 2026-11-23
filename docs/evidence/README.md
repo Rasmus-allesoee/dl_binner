@@ -1,5 +1,7 @@
 # Evidence
 
+- [November 22–23 independent recovery architecture audit, source survey and new quantitative diagnostics](recovery-architecture-2026-11-22/README.md)
+
 - [2026-11-22: Recovery architecture and benchmark audit entry](2026-11-22-recovery-architecture-audit-entry.md)
 
 - [2026-11-01: bootstrap-state implementation and source-bound E023 priority correction](2026-11-01-bootstrap-and-construction-priority.md)

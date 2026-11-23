@@ -1,0 +1,842 @@
+{
+  "date": "2026-11-22",
+  "scope": "Selected implementation files for source tracing. File inclusion does not mean every line or every repo was audited or that these commits produced published scores. No external binaries executed.",
+  "fresh_default_branch": [
+    {
+      "repo": "Andyargueasae/binferno",
+      "commit": "68a1aa0184ffc177ff78e21179ce2769c94fe55b",
+      "purpose": "Multiview Barlow Twins, optional protein lookup and confidence-masked taxonomic integration",
+      "files": [
+        {
+          "path": "README.rst",
+          "sha256": "4b2bbf90ca588024b91388499dd502bb0b0df87190afe1e1565bfbe1ac60557b",
+          "link": "https://github.com/Andyargueasae/binferno/blob/68a1aa0184ffc177ff78e21179ce2769c94fe55b/README.rst"
+        },
+        {
+          "path": "binferno/main.py",
+          "sha256": "f99babc0d0ac4b8318fc301974a39035d07004119d1fc1dc4722e5ca1db2b3b8",
+          "link": "https://github.com/Andyargueasae/binferno/blob/68a1aa0184ffc177ff78e21179ce2769c94fe55b/binferno/main.py"
+        },
+        {
+          "path": "binferno/training/bt_pair_weights.py",
+          "sha256": "4f871c999e5b3e08dde54b49a1b9844b1d9cf840aa8eff6e2b3f78dfc45480e9",
+          "link": "https://github.com/Andyargueasae/binferno/blob/68a1aa0184ffc177ff78e21179ce2769c94fe55b/binferno/training/bt_pair_weights.py"
+        },
+        {
+          "path": "binferno/training/models/taxonomy_gate.py",
+          "sha256": "43a1de9382d590a82eed27d1dcd48b1d9fc6425a05340885ba798e0edd2f3740",
+          "link": "https://github.com/Andyargueasae/binferno/blob/68a1aa0184ffc177ff78e21179ce2769c94fe55b/binferno/training/models/taxonomy_gate.py"
+        },
+        {
+          "path": "binferno/training/protein_batch.py",
+          "sha256": "e043214c05dd6bc7aafd5e3f06da0abbfcb5c05790788ef1679b4402f951029d",
+          "link": "https://github.com/Andyargueasae/binferno/blob/68a1aa0184ffc177ff78e21179ce2769c94fe55b/binferno/training/protein_batch.py"
+        }
+      ]
+    },
+    {
+      "repo": "apcamargo/magpurify2",
+      "commit": "9619bedbdb64608382b9d1dbc2683f4b4f7bfbba",
+      "purpose": "bin-relative input modules and classifier routing",
+      "files": [
+        {
+          "path": "magpurify2/core.py",
+          "sha256": "dbfe7cf419ece270f0c0cadc7f15cb1fc2ab446bac6be12fb2b6446b91a2090d",
+          "link": "https://github.com/apcamargo/magpurify2/blob/9619bedbdb64608382b9d1dbc2683f4b4f7bfbba/magpurify2/core.py"
+        },
+        {
+          "path": "magpurify2/modules/composition.py",
+          "sha256": "5f780f8be25e1d198d65243c61a87a8e8c7b44caa4fc54d6270128d28305e2d0",
+          "link": "https://github.com/apcamargo/magpurify2/blob/9619bedbdb64608382b9d1dbc2683f4b4f7bfbba/magpurify2/modules/composition.py"
+        },
+        {
+          "path": "magpurify2/modules/coverage.py",
+          "sha256": "b3d765053b23eb14e4d5c3d4694b06f808f32fad1fffe88e111dceca3045dadc",
+          "link": "https://github.com/apcamargo/magpurify2/blob/9619bedbdb64608382b9d1dbc2683f4b4f7bfbba/magpurify2/modules/coverage.py"
+        },
+        {
+          "path": "magpurify2/modules/filter.py",
+          "sha256": "d4f7815d05072c8042f31751e2fde94252d333e1e26b29065467db7990f6380d",
+          "link": "https://github.com/apcamargo/magpurify2/blob/9619bedbdb64608382b9d1dbc2683f4b4f7bfbba/magpurify2/modules/filter.py"
+        }
+      ]
+    },
+    {
+      "repo": "bbushnell/BBTools",
+      "commit": "796c075864b15414831c69510da01badd749b731",
+      "purpose": "QuickBin dispatch, depth decision default and optional evidence",
+      "files": [
+        {
+          "path": "current/bin/Binner.java",
+          "sha256": "1e077be6b71900584d74a3b3d89672358fdc54736e38b00bf0ee52b1c7e2c151",
+          "link": "https://github.com/bbushnell/BBTools/blob/796c075864b15414831c69510da01badd749b731/current/bin/Binner.java"
+        },
+        {
+          "path": "current/bin/CovLR.java",
+          "sha256": "87f52edb38e7257166a4c42cf7d8b0ca90d907039c15aacf58ea3df5f88026fd",
+          "link": "https://github.com/bbushnell/BBTools/blob/796c075864b15414831c69510da01badd749b731/current/bin/CovLR.java"
+        },
+        {
+          "path": "current/bin/Oracle.java",
+          "sha256": "27e1ad9a7343683c910b502ab081e5525a9b9a2fb7b20e18c0b30255d621c476",
+          "link": "https://github.com/bbushnell/BBTools/blob/796c075864b15414831c69510da01badd749b731/current/bin/Oracle.java"
+        },
+        {
+          "path": "quickbin.sh",
+          "sha256": "9ae7831c76947a21f52282433d3f3fd588eca4efd76869dc6d292a74e211787b",
+          "link": "https://github.com/bbushnell/BBTools/blob/796c075864b15414831c69510da01badd749b731/quickbin.sh"
+        }
+      ]
+    },
+    {
+      "repo": "BigDataBiology/SemiBin",
+      "commit": "bfce0e6000795bca61e442431e332928d6dae4df",
+      "purpose": "raw/latent graph intersection, Infomap and marker-seeded split",
+      "files": [
+        {
+          "path": "SemiBin/cluster.py",
+          "sha256": "e1e5690d23f23c0ce5fb5875ca5c8d2d1374df1116e7bcc280b2bd4735e95ee0",
+          "link": "https://github.com/BigDataBiology/SemiBin/blob/bfce0e6000795bca61e442431e332928d6dae4df/SemiBin/cluster.py"
+        },
+        {
+          "path": "SemiBin/self_supervised_model.py",
+          "sha256": "cc004b11c2c2f80e2375d34f36b4abe1cf80155ce6aa5375a4a260085ed528eb",
+          "link": "https://github.com/BigDataBiology/SemiBin/blob/bfce0e6000795bca61e442431e332928d6dae4df/SemiBin/self_supervised_model.py"
+        }
+      ]
+    },
+    {
+      "repo": "BinPro/CONCOCT",
+      "commit": "823dcd670bc42f6ea4622881c2484cda6c253a76",
+      "purpose": "composition/coverage preprocessing and reconciling split fragments",
+      "files": [
+        {
+          "path": "concoct/input.py",
+          "sha256": "26425abd96ca6918543550312bd8bd102f7c90c2628794e66362e30c6c3aeff5",
+          "link": "https://github.com/BinPro/CONCOCT/blob/823dcd670bc42f6ea4622881c2484cda6c253a76/concoct/input.py"
+        },
+        {
+          "path": "concoct/transform.py",
+          "sha256": "c751e3cf6133a2fb493c8a354aa4c0ff2c8b419780bcf1091a8c8a0fde1ef395",
+          "link": "https://github.com/BinPro/CONCOCT/blob/823dcd670bc42f6ea4622881c2484cda6c253a76/concoct/transform.py"
+        },
+        {
+          "path": "scripts/merge_cutup_clustering.py",
+          "sha256": "d53505a77a65fdd1b3746b711186c54a5bfd4313433f5d97cf1e18c268e325d2",
+          "link": "https://github.com/BinPro/CONCOCT/blob/823dcd670bc42f6ea4622881c2484cda6c253a76/scripts/merge_cutup_clustering.py"
+        }
+      ]
+    },
+    {
+      "repo": "cmks/DAS_Tool",
+      "commit": "846d0dc09ddf46eef151dcf1aa4cdb3509b0a857",
+      "purpose": "marker scoring and iterative ownership",
+      "files": [
+        {
+          "path": "src/DAS_Tool.R",
+          "sha256": "3a6a542f0dc98cd1a8c3c107c3eac17e54188b228c99a728558c8f0299fa9b22",
+          "link": "https://github.com/cmks/DAS_Tool/blob/846d0dc09ddf46eef151dcf1aa4cdb3509b0a857/src/DAS_Tool.R"
+        }
+      ]
+    },
+    {
+      "repo": "cucpbioinfo/CoCoBin",
+      "commit": "594fed94cdf3fd2d9e1420eb8c667f3f9eed32ca",
+      "purpose": "separate composition/coverage evidence and size filter",
+      "files": [
+        {
+          "path": "Binning_project/Binning_Main.py",
+          "sha256": "d5c0b2ca0bc16c31f108bece743af6f0b4801c03ad3156fe5804f02ada5aadab",
+          "link": "https://github.com/cucpbioinfo/CoCoBin/blob/594fed94cdf3fd2d9e1420eb8c667f3f9eed32ca/Binning_project/Binning_Main.py"
+        }
+      ]
+    },
+    {
+      "repo": "dsmutin/ParaGVAE",
+      "commit": "aa7226c9913e25bd230a9e212ef2824ba33ba3ea",
+      "purpose": "Graph tensor encoder, losses and oracle-K boundary of documented experiments",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "aa43d781550da3d1a1aee51cc53b8030f9f497dbc52d55d358d16f88f11e18fd",
+          "link": "https://github.com/dsmutin/ParaGVAE/blob/aa7226c9913e25bd230a9e212ef2824ba33ba3ea/README.md"
+        },
+        {
+          "path": "src/paragvae/arch.py",
+          "sha256": "33914a9a8decab9af4ed7a91cc47ef147d3a24a715f3f81530869fd4b3a25f7e",
+          "link": "https://github.com/dsmutin/ParaGVAE/blob/aa7226c9913e25bd230a9e212ef2824ba33ba3ea/src/paragvae/arch.py"
+        },
+        {
+          "path": "src/paragvae/bioloss.py",
+          "sha256": "d4c3db842434e7e7f27b961e1d2f169efd2eed4b7672bad4e7bd265486ce6e23",
+          "link": "https://github.com/dsmutin/ParaGVAE/blob/aa7226c9913e25bd230a9e212ef2824ba33ba3ea/src/paragvae/bioloss.py"
+        }
+      ]
+    },
+    {
+      "repo": "genomewalker/amber",
+      "commit": "7992db287410823890d2b4a6db311ab2356dfb13",
+      "purpose": "Ancient-DNA damage-aware contrastive weighting, distinct from the CAMI evaluator",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "70490636ba8d89f7159b3c01874dd433433cf922ac401881d1a7838fb9d06aca",
+          "link": "https://github.com/genomewalker/amber/blob/7992db287410823890d2b4a6db311ab2356dfb13/README.md"
+        },
+        {
+          "path": "src/bin2/encoder/damage_aware_infonce.h",
+          "sha256": "91942e8f5cfaf20bc2c2a5060895b27a80e296d50f15f191c86e278796f5827f",
+          "link": "https://github.com/genomewalker/amber/blob/7992db287410823890d2b4a6db311ab2356dfb13/src/bin2/encoder/damage_aware_infonce.h"
+        }
+      ]
+    },
+    {
+      "repo": "genotoul-bioinfo/Binette",
+      "commit": "820115d64899ca850b9a61d9734094cb72bd45d3",
+      "purpose": "candidate construction, quality and exclusion of contig conflicts",
+      "files": [
+        {
+          "path": "binette/bin_manager.py",
+          "sha256": "e85688c0d5fb3e45e3d09c80bdcd0cddeaa3e803559f59210e5cadcc0e55dd53",
+          "link": "https://github.com/genotoul-bioinfo/Binette/blob/820115d64899ca850b9a61d9734094cb72bd45d3/binette/bin_manager.py"
+        },
+        {
+          "path": "binette/bin_quality.py",
+          "sha256": "19bb2604c669fd2d1913fa3f88a0b125612444ae9e426e728045b40d61209492",
+          "link": "https://github.com/genotoul-bioinfo/Binette/blob/820115d64899ca850b9a61d9734094cb72bd45d3/binette/bin_quality.py"
+        },
+        {
+          "path": "binette/pipeline.py",
+          "sha256": "07b4ca9e8653c00bbf7efdd47f6f1868526e5d48fe4bc131d4d67db1ceef57fa",
+          "link": "https://github.com/genotoul-bioinfo/Binette/blob/820115d64899ca850b9a61d9734094cb72bd45d3/binette/pipeline.py"
+        }
+      ]
+    },
+    {
+      "repo": "harish0201/tritanc",
+      "commit": "0e7935a0128f42f6f3dd7b8fe5b7e3d3e0c7e5d9",
+      "purpose": "README-only screen of taxonomy, ANI and coverage information",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "da1a093c80984c2cf22ad8b9ee803a64d84e2d3b44ddcea81e934e69aa1e501d",
+          "link": "https://github.com/harish0201/tritanc/blob/0e7935a0128f42f6f3dd7b8fe5b7e3d3e0c7e5d9/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "htaohan/SCGBinner",
+      "commit": "68f927fed7858beb42919f07ae9b26ad8f69192e",
+      "purpose": "marker-driven training batches and candidate grouping",
+      "files": [
+        {
+          "path": "SCGBinner/cluster.py",
+          "sha256": "2bf4e5f41bf52eae40370106abc1494dfb7b559d5faca5680805462fae7dc368",
+          "link": "https://github.com/htaohan/SCGBinner/blob/68f927fed7858beb42919f07ae9b26ad8f69192e/SCGBinner/cluster.py"
+        },
+        {
+          "path": "SCGBinner/simclr.py",
+          "sha256": "dc7ad476a87244e5fcdce05f7a7c5ccf8a088cf8ffa4d45fb18dd25a795a29da",
+          "link": "https://github.com/htaohan/SCGBinner/blob/68f927fed7858beb42919f07ae9b26ad8f69192e/SCGBinner/simclr.py"
+        }
+      ]
+    },
+    {
+      "repo": "ikmb/MAGScoT",
+      "commit": "972c4878237a035dc0bac73c2341df39ba79b3b5",
+      "purpose": "marker scoring and creation of hybrid bins",
+      "files": [
+        {
+          "path": "MAGScoT.R",
+          "sha256": "eccc17bb8caa9b3e889d666c816bf8ca126ecbaa46eff8cece9ef72f8ae83f2d",
+          "link": "https://github.com/ikmb/MAGScoT/blob/972c4878237a035dc0bac73c2341df39ba79b3b5/MAGScoT.R"
+        },
+        {
+          "path": "R/merge.R",
+          "sha256": "d5cb213c13f47a7c327564361cd1884c83690c311094fc385a8dde5b0f7e4d7f",
+          "link": "https://github.com/ikmb/MAGScoT/blob/972c4878237a035dc0bac73c2341df39ba79b3b5/R/merge.R"
+        },
+        {
+          "path": "R/scoring.R",
+          "sha256": "af46620057f76d26af5fe5faf943bf4d8264137931025e4ee8cae2282b12a16d",
+          "link": "https://github.com/ikmb/MAGScoT/blob/972c4878237a035dc0bac73c2341df39ba79b3b5/R/scoring.R"
+        }
+      ]
+    },
+    {
+      "repo": "JiaLonghao1997/LLMBin",
+      "commit": "607229cec056d19fe6c3bcbf7660a565b03e7c49",
+      "purpose": "Language-model representation and clustering code",
+      "files": [
+        {
+          "path": "LLMBin/cluster.py",
+          "sha256": "7e98c0e1b18fa9b3a871a761253b5b6c40a9afc28808ed608344afd0cf5ae6d0",
+          "link": "https://github.com/JiaLonghao1997/LLMBin/blob/607229cec056d19fe6c3bcbf7660a565b03e7c49/LLMBin/cluster.py"
+        },
+        {
+          "path": "README.md",
+          "sha256": "b3b04312b94c35740c350d6961c43cb94e6414c53b73f2af5d2c9ae0c7158245",
+          "link": "https://github.com/JiaLonghao1997/LLMBin/blob/607229cec056d19fe6c3bcbf7660a565b03e7c49/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "liu-congcong/MetaCAT",
+      "commit": "777ed384e16c15370a5f7beb5c9771447e74f073",
+      "purpose": "length-conditioned affinities, ordered depth channels, seed propagation and conditional decomposition",
+      "files": [
+        {
+          "path": "MetaCAT/affinity_model.py",
+          "sha256": "3572e4bb57055a2b8759ac93e17862d801116629d42afacb718666b1310f988d",
+          "link": "https://github.com/liu-congcong/MetaCAT/blob/777ed384e16c15370a5f7beb5c9771447e74f073/MetaCAT/affinity_model.py"
+        },
+        {
+          "path": "MetaCAT/cluster.py",
+          "sha256": "6a6aeb9c65a7adefd0fe06caf388a04d592175e19ec04dc57cd34a01830d856d",
+          "link": "https://github.com/liu-congcong/MetaCAT/blob/777ed384e16c15370a5f7beb5c9771447e74f073/MetaCAT/cluster.py"
+        },
+        {
+          "path": "MetaCAT/coverage_model.py",
+          "sha256": "6813a1223b8c5ccd0223d24ee3207296c17c5937ec06fdbaf89a8e13323e7893",
+          "link": "https://github.com/liu-congcong/MetaCAT/blob/777ed384e16c15370a5f7beb5c9771447e74f073/MetaCAT/coverage_model.py"
+        },
+        {
+          "path": "MetaCAT/kmer_frequency_model.py",
+          "sha256": "a395a75dd889405401a2a165cc9c608506128ada431ada9de868730a2fd93b9d",
+          "link": "https://github.com/liu-congcong/MetaCAT/blob/777ed384e16c15370a5f7beb5c9771447e74f073/MetaCAT/kmer_frequency_model.py"
+        },
+        {
+          "path": "MetaCAT/semi_supervised_model.py",
+          "sha256": "e51d2526ded5c2f01ece890b5c58f93a399c30cfa8fea658d761cc00c5e6e4b9",
+          "link": "https://github.com/liu-congcong/MetaCAT/blob/777ed384e16c15370a5f7beb5c9771447e74f073/MetaCAT/semi_supervised_model.py"
+        }
+      ]
+    },
+    {
+      "repo": "liu-congcong/MetaDecoder",
+      "commit": "f0b4d33c6fcb92b2b5c3861795837319c7003302",
+      "purpose": "seed-conditioned sequence prior and coverage responsibilities",
+      "files": [
+        {
+          "path": "metadecoder/coverage_model.py",
+          "sha256": "c7e1425e9d4e33e248f6cd7cadbf432b17e0c64cf298f802f1308742438ec873",
+          "link": "https://github.com/liu-congcong/MetaDecoder/blob/f0b4d33c6fcb92b2b5c3861795837319c7003302/metadecoder/coverage_model.py"
+        },
+        {
+          "path": "metadecoder/kmer_frequency_model.py",
+          "sha256": "ed25622647f087ecd7d1739ea64584ba9f35a0ef46dbdd0e456459d1fce524f5",
+          "link": "https://github.com/liu-congcong/MetaDecoder/blob/f0b4d33c6fcb92b2b5c3861795837319c7003302/metadecoder/kmer_frequency_model.py"
+        },
+        {
+          "path": "metadecoder/metadecoder_cluster.py",
+          "sha256": "e8d385519452ecafe02e1e4c47e104f9292f1149494a7d7d1a7501785f9c2bae",
+          "link": "https://github.com/liu-congcong/MetaDecoder/blob/f0b4d33c6fcb92b2b5c3861795837319c7003302/metadecoder/metadecoder_cluster.py"
+        },
+        {
+          "path": "metadecoder/seed_selection.py",
+          "sha256": "70f7b7dbe4efcff1cce577406074975531637d3326b6990ec4ebec1c378135cb",
+          "link": "https://github.com/liu-congcong/MetaDecoder/blob/f0b4d33c6fcb92b2b5c3861795837319c7003302/metadecoder/seed_selection.py"
+        }
+      ]
+    },
+    {
+      "repo": "LorMeBioAI/DecBin",
+      "commit": "1b17670a7752c4415240801541de81e7cb567148",
+      "purpose": "read input, proxy K selection and parameters updated by DEC",
+      "files": [
+        {
+          "path": "decbin/dec_train.py",
+          "sha256": "857d6d7d02f0fe02797edc875260ad2059d149abbd77217795b2034d06e10462",
+          "link": "https://github.com/LorMeBioAI/DecBin/blob/1b17670a7752c4415240801541de81e7cb567148/decbin/dec_train.py"
+        },
+        {
+          "path": "decbin/pipelines.py",
+          "sha256": "082315dfd23294e9ffcd9922f98f4dde0ab980a106d6de8f9ad1a45da3b5a0f4",
+          "link": "https://github.com/LorMeBioAI/DecBin/blob/1b17670a7752c4415240801541de81e7cb567148/decbin/pipelines.py"
+        },
+        {
+          "path": "decbin/vae_dec/DEC.py",
+          "sha256": "80cc8d44ed2cb9bb9df0171c970179e80906f096e06d42e4d3fc9cce5569104a",
+          "link": "https://github.com/LorMeBioAI/DecBin/blob/1b17670a7752c4415240801541de81e7cb567148/decbin/vae_dec/DEC.py"
+        },
+        {
+          "path": "decbin/vae_dec/dec_utils.py",
+          "sha256": "19635fe311a9639092362d00c001ac63574da729c0104463dcd326af964b9bac",
+          "link": "https://github.com/LorMeBioAI/DecBin/blob/1b17670a7752c4415240801541de81e7cb567148/decbin/vae_dec/dec_utils.py"
+        }
+      ]
+    },
+    {
+      "repo": "Ludvins/BinComplete",
+      "commit": "3c8e140cd086a68e80e5be59c7fd44df30abd8db",
+      "purpose": "Masked-bin training, hard negatives, set scoring, deployment candidate admission and conflict objective",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "634a3fa849351c85bad3253745ea6bedb1216808f0df44140368d292908345bd",
+          "link": "https://github.com/Ludvins/BinComplete/blob/3c8e140cd086a68e80e5be59c7fd44df30abd8db/README.md"
+        },
+        {
+          "path": "src/bincomplete/defaults.py",
+          "sha256": "d454fda1e92d35c64931f210912167d9bfa6c8388b073cf0fff47ed45df565e2",
+          "link": "https://github.com/Ludvins/BinComplete/blob/3c8e140cd086a68e80e5be59c7fd44df30abd8db/src/bincomplete/defaults.py"
+        },
+        {
+          "path": "src/bincomplete/features/membership.py",
+          "sha256": "4ee29e8fe4947c544aea09cb1cc296c0a01c09a7a3ccc187317946db2385ab1c",
+          "link": "https://github.com/Ludvins/BinComplete/blob/3c8e140cd086a68e80e5be59c7fd44df30abd8db/src/bincomplete/features/membership.py"
+        },
+        {
+          "path": "src/bincomplete/masking.py",
+          "sha256": "9e0143efa8e42b735fff9de5719f4be1d7e4ad2822c04b4afb399c7f825f6918",
+          "link": "https://github.com/Ludvins/BinComplete/blob/3c8e140cd086a68e80e5be59c7fd44df30abd8db/src/bincomplete/masking.py"
+        },
+        {
+          "path": "src/bincomplete/pipeline/examples.py",
+          "sha256": "67c3d5f8b3e4195af7c194f38125a8253edc54f0c2c439f25d397d1df272154f",
+          "link": "https://github.com/Ludvins/BinComplete/blob/3c8e140cd086a68e80e5be59c7fd44df30abd8db/src/bincomplete/pipeline/examples.py"
+        },
+        {
+          "path": "src/bincomplete/prioritization.py",
+          "sha256": "7777c6951e30cd0af95bc45e64cc76d3cafc8fbd66a26e0039f75d5c567b800c",
+          "link": "https://github.com/Ludvins/BinComplete/blob/3c8e140cd086a68e80e5be59c7fd44df30abd8db/src/bincomplete/prioritization.py"
+        },
+        {
+          "path": "src/bincomplete/profiles/standard_v1/hgb_full_pool.json",
+          "sha256": "b6e0ff095f8aa70e4e0a05bc30f75cbd5e4df81c75606c213dfdfa23599d3085",
+          "link": "https://github.com/Ludvins/BinComplete/blob/3c8e140cd086a68e80e5be59c7fd44df30abd8db/src/bincomplete/profiles/standard_v1/hgb_full_pool.json"
+        },
+        {
+          "path": "src/bincomplete/reconcile.py",
+          "sha256": "5536edb6ca543d83c5174e0874993a2f1536fecbdf1f620a7a2521971f6e89b4",
+          "link": "https://github.com/Ludvins/BinComplete/blob/3c8e140cd086a68e80e5be59c7fd44df30abd8db/src/bincomplete/reconcile.py"
+        },
+        {
+          "path": "src/bincomplete/scorers/set_network.py",
+          "sha256": "f89c0a14d0b8ef7eba63c26f6002bf3a9d7de6507c804048167b4502c883ae03",
+          "link": "https://github.com/Ludvins/BinComplete/blob/3c8e140cd086a68e80e5be59c7fd44df30abd8db/src/bincomplete/scorers/set_network.py"
+        },
+        {
+          "path": "src/bincomplete/scorers/sets.py",
+          "sha256": "2f53225c50482b152c55c84bb663ebb6be6be772c25507e6c4624a3a5231670a",
+          "link": "https://github.com/Ludvins/BinComplete/blob/3c8e140cd086a68e80e5be59c7fd44df30abd8db/src/bincomplete/scorers/sets.py"
+        }
+      ]
+    },
+    {
+      "repo": "metagentools/MetaCoAG",
+      "commit": "d7dcafab4772d806dcb2eecfc96f6570bd251ec6",
+      "purpose": "marker-family matching and graph/feature costs",
+      "files": [
+        {
+          "path": "src/metacoag/metacoag_runner.py",
+          "sha256": "e76292b2f36242122616babc558ce4980c778a2aab7f5c3b47c1c596db684b8a",
+          "link": "https://github.com/metagentools/MetaCoAG/blob/d7dcafab4772d806dcb2eecfc96f6570bd251ec6/src/metacoag/metacoag_runner.py"
+        },
+        {
+          "path": "src/metacoag/metacoag_utils/matching_utils.py",
+          "sha256": "1971711d8f95e515e06cd0723e3df0b089a0d519f6e9d98d801890623e5c2a5a",
+          "link": "https://github.com/metagentools/MetaCoAG/blob/d7dcafab4772d806dcb2eecfc96f6570bd251ec6/src/metacoag/metacoag_utils/matching_utils.py"
+        }
+      ]
+    },
+    {
+      "repo": "omar-hajjaji/Calibrating-TNF-Distances-for-Metagenomic-Binning-with-Right-Skewed-Distribution-Models",
+      "commit": "f58ab341d1b50c5d60cdf47267750a26687eddd9",
+      "purpose": "distance series construction and parametric fitting scope",
+      "files": [
+        {
+          "path": "Benchmark_models.py",
+          "sha256": "17fb215c525433798aea35d105e6283dd95aa2d12a9487c248186e71fe823313",
+          "link": "https://github.com/omar-hajjaji/Calibrating-TNF-Distances-for-Metagenomic-Binning-with-Right-Skewed-Distribution-Models/blob/f58ab341d1b50c5d60cdf47267750a26687eddd9/Benchmark_models.py"
+        },
+        {
+          "path": "Fragmented_Data.sh",
+          "sha256": "5038f7db3c2862c2658a9cbfc6686d6f7701466ab0e833977e71839cc58a0083",
+          "link": "https://github.com/omar-hajjaji/Calibrating-TNF-Distances-for-Metagenomic-Binning-with-Right-Skewed-Distribution-Models/blob/f58ab341d1b50c5d60cdf47267750a26687eddd9/Fragmented_Data.sh"
+        },
+        {
+          "path": "generate_pairs.sh",
+          "sha256": "e478de45306fe2543483bdf251d248df4f0a8266616e633474e3cef6becbcd89",
+          "link": "https://github.com/omar-hajjaji/Calibrating-TNF-Distances-for-Metagenomic-Binning-with-Right-Skewed-Distribution-Models/blob/f58ab341d1b50c5d60cdf47267750a26687eddd9/generate_pairs.sh"
+        }
+      ]
+    },
+    {
+      "repo": "ProbstLab/itBins",
+      "commit": "0f84a1e04544f265b44af193210db9702adb5979",
+      "purpose": "contig-level filters and peak/marker procedures",
+      "files": [
+        {
+          "path": "itBins.py",
+          "sha256": "9cb9fcae8167e57309ecb0ed625d2ade7eb45b654ac7cf97b4708da9f8bba712",
+          "link": "https://github.com/ProbstLab/itBins/blob/0f84a1e04544f265b44af193210db9702adb5979/itBins.py"
+        }
+      ]
+    },
+    {
+      "repo": "qdu-bioinfo/TriBin",
+      "commit": "012310fd1c69ce570e05e025a852e780f444cb7e",
+      "purpose": "Trained pair evidence and label propagation in a graph/marker workflow",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "bea69fba461f84b61a5a847fe03232d98231cef5b49b19f65432916fed2ab287",
+          "link": "https://github.com/qdu-bioinfo/TriBin/blob/012310fd1c69ce570e05e025a852e780f444cb7e/README.md"
+        },
+        {
+          "path": "TriBin/TriBin_code/Label_propagation/label_pro.py",
+          "sha256": "3f68a1295edc9d31cfc3965af9b83de8941d7a9f2bb58132f0f9ef03edca0f74",
+          "link": "https://github.com/qdu-bioinfo/TriBin/blob/012310fd1c69ce570e05e025a852e780f444cb7e/TriBin/TriBin_code/Label_propagation/label_pro.py"
+        },
+        {
+          "path": "TriBin/TriBin_code/build_graph/model_node_predict.py",
+          "sha256": "8ba4d130c40b6573d1b896b8090581a9b8ca0bf268322e3bf70b62ae703418c0",
+          "link": "https://github.com/qdu-bioinfo/TriBin/blob/012310fd1c69ce570e05e025a852e780f444cb7e/TriBin/TriBin_code/build_graph/model_node_predict.py"
+        }
+      ]
+    },
+    {
+      "repo": "RasmussenLab/vamb",
+      "commit": "b146fb610921aef1da8aed5d739f1ce80d21b33a",
+      "purpose": "intrinsic/label encoders and optional reclustering",
+      "files": [
+        {
+          "path": "vamb/encode.py",
+          "sha256": "2d836eaca16526b5474c71a82dec8d6beec5f21d2c0531918ac4b2d09aa817f8",
+          "link": "https://github.com/RasmussenLab/vamb/blob/b146fb610921aef1da8aed5d739f1ce80d21b33a/vamb/encode.py"
+        },
+        {
+          "path": "vamb/reclustering.py",
+          "sha256": "bb2eb656a4ab2de5982f84dd02bce90f9e7a85771514e2906bb23d9b4c10f42d",
+          "link": "https://github.com/RasmussenLab/vamb/blob/b146fb610921aef1da8aed5d739f1ce80d21b33a/vamb/reclustering.py"
+        },
+        {
+          "path": "vamb/taxvamb_encode.py",
+          "sha256": "bde25f826890e668e415c7637a18edde2d4881bfbb59c7eb16fc3dee2634bd73",
+          "link": "https://github.com/RasmussenLab/vamb/blob/b146fb610921aef1da8aed5d739f1ce80d21b33a/vamb/taxvamb_encode.py"
+        }
+      ]
+    },
+    {
+      "repo": "rec3141/nclb",
+      "commit": "001eeed075e469fef2cf7b79f6e5acc75108fac7",
+      "purpose": "README-only screen of per-contig recruitment heuristics",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "8ec38671e590f464ac4b781378acf299bda22583a86f642c6143e7c8c9d4f42b",
+          "link": "https://github.com/rec3141/nclb/blob/001eeed075e469fef2cf7b79f6e5acc75108fac7/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "RosieCaTT/GBin",
+      "commit": "3df2032d876f8853a5e9f4589e1f66f4c78c18f0",
+      "purpose": "GPU VAE and marker-constraint design",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "7944f61681f3be1d3c7cc69bc42610a0aaaab492c180ab039b08719d9bc085ce",
+          "link": "https://github.com/RosieCaTT/GBin/blob/3df2032d876f8853a5e9f4589e1f66f4c78c18f0/README.md"
+        },
+        {
+          "path": "gbin/model/train.py",
+          "sha256": "3a3c5faba024949ab0b28a31c94c3aedbac98d468656a23d75af040119ec2d90",
+          "link": "https://github.com/RosieCaTT/GBin/blob/3df2032d876f8853a5e9f4589e1f66f4c78c18f0/gbin/model/train.py"
+        }
+      ]
+    },
+    {
+      "repo": "Sharkbio/ArchLink",
+      "commit": "042abb369a7186ea7a93c0fd47b1ac5337ca1427",
+      "purpose": "Workflow and RF edge augmentation before clustering, followed by a separate scaffolding path",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "cb2021010993d01188a3183b58c79fb41fac125484a3d02625940b422ea62569",
+          "link": "https://github.com/Sharkbio/ArchLink/blob/042abb369a7186ea7a93c0fd47b1ac5337ca1427/README.md"
+        },
+        {
+          "path": "archlink.py",
+          "sha256": "3fb31324cfe9d67af7494ffbce46f5e5785c112b3ea95ec84b41e5908d5f0e96",
+          "link": "https://github.com/Sharkbio/ArchLink/blob/042abb369a7186ea7a93c0fd47b1ac5337ca1427/archlink.py"
+        },
+        {
+          "path": "benchmarks/README.md",
+          "sha256": "1704e5bcb562a33798b7e337fc283cebee16dd965edbda61466a6a7395becbab",
+          "link": "https://github.com/Sharkbio/ArchLink/blob/042abb369a7186ea7a93c0fd47b1ac5337ca1427/benchmarks/README.md"
+        },
+        {
+          "path": "binning02/binning_main.py",
+          "sha256": "50d3a0152a8275f7070c9cb185fada293408af752605ed73bc65521adf307702",
+          "link": "https://github.com/Sharkbio/ArchLink/blob/042abb369a7186ea7a93c0fd47b1ac5337ca1427/binning02/binning_main.py"
+        }
+      ]
+    },
+    {
+      "repo": "soedinglab/McDevol",
+      "commit": "1fa3bad078b45c645df53fc54e6f0ff194a6965e",
+      "purpose": "active positive-view coverage sampling and grouping",
+      "files": [
+        {
+          "path": "mcdevol/byol_model.py",
+          "sha256": "d0261980c49cd58045838c963519ab37aca0673f6a9fa6835d7b7eeb0506c4f5",
+          "link": "https://github.com/soedinglab/McDevol/blob/1fa3bad078b45c645df53fc54e6f0ff194a6965e/mcdevol/byol_model.py"
+        },
+        {
+          "path": "mcdevol/clustering.py",
+          "sha256": "3c956bb62191c6aba031adb1bde36edc6c50459fa677db47680f3c8dea6ca977",
+          "link": "https://github.com/soedinglab/McDevol/blob/1fa3bad078b45c645df53fc54e6f0ff194a6965e/mcdevol/clustering.py"
+        }
+      ]
+    },
+    {
+      "repo": "SorenHeidelbach/epirefine",
+      "commit": "0d1628f208818b8a019a7a4cbea8ba27595cf077",
+      "purpose": "Methylation measurement and predicted discriminability against a nearest rival",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "11f63b0594782591653e4a7ed41f9fa0515edde98116789e426c49ef705fcdf1",
+          "link": "https://github.com/SorenHeidelbach/epirefine/blob/0d1628f208818b8a019a7a4cbea8ba27595cf077/README.md"
+        },
+        {
+          "path": "src/epirefine/assignability.py",
+          "sha256": "baa480eacf7a4194fc3d274394ad863a0c33fcf71ca7b858efff8135b16996d3",
+          "link": "https://github.com/SorenHeidelbach/epirefine/blob/0d1628f208818b8a019a7a4cbea8ba27595cf077/src/epirefine/assignability.py"
+        },
+        {
+          "path": "src/epirefine/calibrate.py",
+          "sha256": "bfdbdb8608d6e0a549feb2ec132a2a94e6cc9099d83df54a206826aaf7f626d1",
+          "link": "https://github.com/SorenHeidelbach/epirefine/blob/0d1628f208818b8a019a7a4cbea8ba27595cf077/src/epirefine/calibrate.py"
+        }
+      ]
+    },
+    {
+      "repo": "zoubohao/CompleteBin",
+      "commit": "5bfbd3de98343201e55b50b26b8d852b2268f1c7",
+      "purpose": "runtime training and eligibility versus separate optional pretraining head",
+      "files": [
+        {
+          "path": "CompleteBin/Binning_steps.py",
+          "sha256": "2a2cc6673055d28176ec3676b0aedb3b9a2de3c80fd54c0205efb3cb25aea375",
+          "link": "https://github.com/zoubohao/CompleteBin/blob/5bfbd3de98343201e55b50b26b8d852b2268f1c7/CompleteBin/Binning_steps.py"
+        },
+        {
+          "path": "CompleteBin/Cluster/first_cluster.py",
+          "sha256": "c6be7a29e56e9befa816c37730147616352ea05641b8b4dad0f55dee4ec8b466",
+          "link": "https://github.com/zoubohao/CompleteBin/blob/5bfbd3de98343201e55b50b26b8d852b2268f1c7/CompleteBin/Cluster/first_cluster.py"
+        },
+        {
+          "path": "CompleteBin/Cluster/sec_cluster.py",
+          "sha256": "5d9b1db61f0df40db0b476b666e9ba3aadc05f90f65b13d9ff30bf8ddbb01d47",
+          "link": "https://github.com/zoubohao/CompleteBin/blob/5bfbd3de98343201e55b50b26b8d852b2268f1c7/CompleteBin/Cluster/sec_cluster.py"
+        },
+        {
+          "path": "CompleteBin/Trainer/dataset.py",
+          "sha256": "e58b4e680a1fed0e2dfc2e52cf70e59578286e6c2839b1119375624ad2b54ce5",
+          "link": "https://github.com/zoubohao/CompleteBin/blob/5bfbd3de98343201e55b50b26b8d852b2268f1c7/CompleteBin/Trainer/dataset.py"
+        },
+        {
+          "path": "CompleteBin/Trainer/far_test_selection.py",
+          "sha256": "a4c7e7412132525c3c9d1ff02b8c8f5ca1569a15576f999e97c1b52319e89559",
+          "link": "https://github.com/zoubohao/CompleteBin/blob/5bfbd3de98343201e55b50b26b8d852b2268f1c7/CompleteBin/Trainer/far_test_selection.py"
+        },
+        {
+          "path": "CompleteBin/Trainer/head_refit.py",
+          "sha256": "0af8893990871aaa949bb11a0292777335d413d08224a0e46a65e77dd598b285",
+          "link": "https://github.com/zoubohao/CompleteBin/blob/5bfbd3de98343201e55b50b26b8d852b2268f1c7/CompleteBin/Trainer/head_refit.py"
+        },
+        {
+          "path": "CompleteBin/Trainer/loss.py",
+          "sha256": "68d69651ac5651d299279a88a5303a76e0d0b38e8cbf7e18324f8f20dc268a4f",
+          "link": "https://github.com/zoubohao/CompleteBin/blob/5bfbd3de98343201e55b50b26b8d852b2268f1c7/CompleteBin/Trainer/loss.py"
+        },
+        {
+          "path": "CompleteBin/Trainer/pair_head.py",
+          "sha256": "eaa7fffdb3a81b3c067823030b0f952c1ecbd07c470348f2b45f051be05b5f71",
+          "link": "https://github.com/zoubohao/CompleteBin/blob/5bfbd3de98343201e55b50b26b8d852b2268f1c7/CompleteBin/Trainer/pair_head.py"
+        },
+        {
+          "path": "CompleteBin/Trainer/ssmt_v2.py",
+          "sha256": "5bd14f00f6592acc8da959f9559ca6fef0f72838ac220cbf98635144053f4260",
+          "link": "https://github.com/zoubohao/CompleteBin/blob/5bfbd3de98343201e55b50b26b8d852b2268f1c7/CompleteBin/Trainer/ssmt_v2.py"
+        },
+        {
+          "path": "CompleteBin/Trainer/trainer.py",
+          "sha256": "7c0cafc59911ae242939d02604735459465b844207e4b793a45027d097036ff5",
+          "link": "https://github.com/zoubohao/CompleteBin/blob/5bfbd3de98343201e55b50b26b8d852b2268f1c7/CompleteBin/Trainer/trainer.py"
+        },
+        {
+          "path": "CompleteBin/cli.py",
+          "sha256": "e4caa34efce413002c5345e6b0194d56738c8707769b3286d75e90868d5a80a4",
+          "link": "https://github.com/zoubohao/CompleteBin/blob/5bfbd3de98343201e55b50b26b8d852b2268f1c7/CompleteBin/cli.py"
+        },
+        {
+          "path": "README.md",
+          "sha256": "4f69d98e7d07a6c9acced8dcbae55fe1bc7ef3daf090850f52bc465e129e9ad0",
+          "link": "https://github.com/zoubohao/CompleteBin/blob/5bfbd3de98343201e55b50b26b8d852b2268f1c7/README.md"
+        }
+      ]
+    },
+    {
+      "repo": "zoubohao/Deepurify",
+      "commit": "ffc873f90fc42f851e0f2a071a8880bc8432a73d",
+      "purpose": "bin decontamination and constrained/fallback split",
+      "files": [
+        {
+          "path": "Deepurify/Utils/FilterContamUtils.py",
+          "sha256": "a1937da2fa1e95313e151c5e90805930c90796a56b93a1f686f85cf0dabf6d5c",
+          "link": "https://github.com/zoubohao/Deepurify/blob/ffc873f90fc42f851e0f2a071a8880bc8432a73d/Deepurify/Utils/FilterContamUtils.py"
+        },
+        {
+          "path": "Deepurify/decontamination.py",
+          "sha256": "1c4752b499364b16dcda51b1674da91860288cdd059a29e4837910d2896ace57",
+          "link": "https://github.com/zoubohao/Deepurify/blob/ffc873f90fc42f851e0f2a071a8880bc8432a73d/Deepurify/decontamination.py"
+        }
+      ]
+    }
+  ],
+  "retained_git_sources": [
+    {
+      "repo": "https://github.com/ziyewang/COMEBin",
+      "commit": "1b476a41fac893294c70212a869573a732560ce5",
+      "files": [
+        {
+          "path": "COMEBin/simclr.py",
+          "sha256": "a8d31c1d8b6e8453653cf2836554860962e4bd88f09e700d01bb438d0b98b6fc",
+          "link": "https://github.com/ziyewang/COMEBin/blob/1b476a41fac893294c70212a869573a732560ce5/COMEBin/simclr.py"
+        },
+        {
+          "path": "COMEBin/leiden_grid.py",
+          "sha256": "2649283d88a63e6054dc873aadbd1ff596975d782fc8310aabb33d8e988b3246",
+          "link": "https://github.com/ziyewang/COMEBin/blob/1b476a41fac893294c70212a869573a732560ce5/COMEBin/leiden_grid.py"
+        },
+        {
+          "path": "COMEBin/data_aug/gen_cov.py",
+          "sha256": "7d84b06ffd0e503c1e03f1a94811809643b8935c48970ef839bbac1896a540e4",
+          "link": "https://github.com/ziyewang/COMEBin/blob/1b476a41fac893294c70212a869573a732560ce5/COMEBin/data_aug/gen_cov.py"
+        }
+      ]
+    },
+    {
+      "repo": "https://github.com/LorMeBioAI/LorBin",
+      "commit": "ee10232282c2b71ed3ce2a34d5dbd78af3dd0b0a",
+      "files": [
+        {
+          "path": "lorbin/cluster.py",
+          "sha256": "7a2a15c760dca7f3696dc845aa7a913ab8bf18ee6bb0d72d125da630219e682e",
+          "link": "https://github.com/LorMeBioAI/LorBin/blob/ee10232282c2b71ed3ce2a34d5dbd78af3dd0b0a/lorbin/cluster.py"
+        },
+        {
+          "path": "lorbin/model/EvaluationModel.py",
+          "sha256": "57889cd8729dfa46b057a33dd21ca05aaa8728448d6e29449a820b9bf6784496",
+          "link": "https://github.com/LorMeBioAI/LorBin/blob/ee10232282c2b71ed3ce2a34d5dbd78af3dd0b0a/lorbin/model/EvaluationModel.py"
+        },
+        {
+          "path": "lorbin/model/KeepModel.py",
+          "sha256": "894108d102299a87ce0fb8ac48c9ec368278bbc74cc06de0b2e0839dbeed124e",
+          "link": "https://github.com/LorMeBioAI/LorBin/blob/ee10232282c2b71ed3ce2a34d5dbd78af3dd0b0a/lorbin/model/KeepModel.py"
+        }
+      ]
+    },
+    {
+      "repo": "https://github.com/ziyewang/MetaBinner",
+      "commit": "50a1281e8200d705a744736f23efe53c6048bbe8",
+      "files": [
+        {
+          "path": "scripts/component_binning.py",
+          "sha256": "231e9850dd1c4cb0aada9d259da6db1f42d35e992d6887beedeb822e4d68214c",
+          "link": "https://github.com/ziyewang/MetaBinner/blob/50a1281e8200d705a744736f23efe53c6048bbe8/scripts/component_binning.py"
+        },
+        {
+          "path": "scripts/split_hhbins.py",
+          "sha256": "3fecf0ba704205dff4473464d0efa619ce57f2ef18a5efded50a4e13390c77c9",
+          "link": "https://github.com/ziyewang/MetaBinner/blob/50a1281e8200d705a744736f23efe53c6048bbe8/scripts/split_hhbins.py"
+        }
+      ]
+    },
+    {
+      "repo": "https://github.com/danielzmbp/remag",
+      "commit": "1c8b52a090cfdc2243f1ea17395d1407a51f6de1",
+      "files": [
+        {
+          "path": "remag/losses.py",
+          "sha256": "1b6745c640b192d91ac3a8a06a2e51185f1fff0323f32b6cddb567f4d8bc2659",
+          "link": "https://github.com/danielzmbp/remag/blob/1c8b52a090cfdc2243f1ea17395d1407a51f6de1/remag/losses.py"
+        },
+        {
+          "path": "remag/rescue.py",
+          "sha256": "db48a94f8044b9be63c01e009d06e482b4361e736d39dadd2a2ac9eaf433c713",
+          "link": "https://github.com/danielzmbp/remag/blob/1c8b52a090cfdc2243f1ea17395d1407a51f6de1/remag/rescue.py"
+        }
+      ]
+    },
+    {
+      "repo": "https://github.com/dengdengf/dcvbin",
+      "commit": "732ee4257f7da200994f4c105e9dacbc74242883",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "77d27e55865fc575b537f05e3ee891c91403f701ecc6ad2cfb7114cf2054169e",
+          "link": "https://github.com/dengdengf/dcvbin/blob/732ee4257f7da200994f4c105e9dacbc74242883/README.md"
+        }
+      ]
+    }
+  ],
+  "unversioned_local": [
+    {
+      "name": "GenomeFace inference script",
+      "sha256": "412043c8b08a5b9edb78e734868f9b0b9807eb594c741db397ee8ae5d8e25535",
+      "path": "genomeface.py",
+      "limit": "Local file identity, no upstream training commit established."
+    }
+  ],
+  "own_source": {
+    "repo": "https://github.com/Rasmus-allesoee/dl_binner",
+    "commit": "759c301aa2f2b0e8e665771bdb0a3ecd3bd6fa7e",
+    "files": [
+      {
+        "path": "src/dl_binner/selection/anchors.py",
+        "sha256": "50b94a36643ff676ac211e5aab5e09e6cc727dc04d3b20d89c8c0143f2ef54e1",
+        "link": "https://github.com/Rasmus-allesoee/dl_binner/blob/759c301aa2f2b0e8e665771bdb0a3ecd3bd6fa7e/src/dl_binner/selection/anchors.py"
+      },
+      {
+        "path": "src/dl_binner/selection/seeded.py",
+        "sha256": "c89487006ed94877e37be4b451a4634f93315e7bfe09061b59f71122009ad361",
+        "link": "https://github.com/Rasmus-allesoee/dl_binner/blob/759c301aa2f2b0e8e665771bdb0a3ecd3bd6fa7e/src/dl_binner/selection/seeded.py"
+      },
+      {
+        "path": "src/dl_binner/selection/reassignment.py",
+        "sha256": "e5acf6a36268f159ed59fc8d6b7919a00f1a02f28d4f008295e61f0700b98565",
+        "link": "https://github.com/Rasmus-allesoee/dl_binner/blob/759c301aa2f2b0e8e665771bdb0a3ecd3bd6fa7e/src/dl_binner/selection/reassignment.py"
+      },
+      {
+        "path": "src/dl_binner/selection/grouping.py",
+        "sha256": "f6679e3faa23f7d101799974a1f753c46ab223d48225029acc9a5220c1143ab0",
+        "link": "https://github.com/Rasmus-allesoee/dl_binner/blob/759c301aa2f2b0e8e665771bdb0a3ecd3bd6fa7e/src/dl_binner/selection/grouping.py"
+      },
+      {
+        "path": "src/dl_binner/construction/grouping.py",
+        "sha256": "2b12e4b89f4a09bcae38c066fde0212d7d7ba740eba37fac507ba0a2dcafe142",
+        "link": "https://github.com/Rasmus-allesoee/dl_binner/blob/759c301aa2f2b0e8e665771bdb0a3ecd3bd6fa7e/src/dl_binner/construction/grouping.py"
+      },
+      {
+        "path": "src/dl_binner/bootstrap/pairs.py",
+        "sha256": "e7d2e28ba9c633ce2e62c085cf38cfda3dc9df4301d4ca52f90dc7c45945d461",
+        "link": "https://github.com/Rasmus-allesoee/dl_binner/blob/759c301aa2f2b0e8e665771bdb0a3ecd3bd6fa7e/src/dl_binner/bootstrap/pairs.py"
+      },
+      {
+        "path": "src/dl_binner/bootstrap/model.py",
+        "sha256": "90c2d22d2d6b7b53236113c9f46df2ffbfe7862d1395cc4814e12d8677eb73e2",
+        "link": "https://github.com/Rasmus-allesoee/dl_binner/blob/759c301aa2f2b0e8e665771bdb0a3ecd3bd6fa7e/src/dl_binner/bootstrap/model.py"
+      },
+      {
+        "path": "src/dl_binner/calibrated/fusion.py",
+        "sha256": "7ec1d335fa4172aa6fdceeb8eb68af0fbbe60782eccd7a344f3b8cd85e02f88b",
+        "link": "https://github.com/Rasmus-allesoee/dl_binner/blob/759c301aa2f2b0e8e665771bdb0a3ecd3bd6fa7e/src/dl_binner/calibrated/fusion.py"
+      }
+    ]
+  }
+}

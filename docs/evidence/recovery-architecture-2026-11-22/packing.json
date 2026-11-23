@@ -1,0 +1,194 @@
+{
+  "truth": "Oral provided origin; archived post winners only",
+  "full_reference_bp": 2083072211,
+  "candidates": 1239,
+  "scipy": "1.13.1",
+  "results": {
+    "E032": {
+      "R95_bp": {
+        "disjoint": 716132000,
+        "ignoring_conflicts": 716132000
+      },
+      "T90": {
+        "disjoint": 219,
+        "ignoring_conflicts": 219
+      },
+      "T90_multiple_required": {
+        "disjoint": 57,
+        "ignoring_conflicts": 57
+      }
+    },
+    "E042": {
+      "R95_bp": {
+        "disjoint": 681198981,
+        "ignoring_conflicts": 681198981
+      },
+      "T90": {
+        "disjoint": 223,
+        "ignoring_conflicts": 223
+      },
+      "T90_multiple_required": {
+        "disjoint": 65,
+        "ignoring_conflicts": 65
+      }
+    },
+    "E040_taxonomy": {
+      "R95_bp": {
+        "disjoint": 735068355,
+        "ignoring_conflicts": 735068355
+      },
+      "T90": {
+        "disjoint": 218,
+        "ignoring_conflicts": 218
+      },
+      "T90_multiple_required": {
+        "disjoint": 56,
+        "ignoring_conflicts": 56
+      }
+    },
+    "SemiBin2_2500": {
+      "R95_bp": {
+        "disjoint": 473837133,
+        "ignoring_conflicts": 473837133
+      },
+      "T90": {
+        "disjoint": 150,
+        "ignoring_conflicts": 150
+      },
+      "T90_multiple_required": {
+        "disjoint": 73,
+        "ignoring_conflicts": 73
+      }
+    },
+    "E032+E042": {
+      "R95_bp": {
+        "disjoint": 732305886,
+        "ignoring_conflicts": 732305886
+      },
+      "T90": {
+        "disjoint": 228,
+        "ignoring_conflicts": 228
+      },
+      "T90_multiple_required": {
+        "disjoint": 66,
+        "ignoring_conflicts": 66
+      }
+    },
+    "E032+E042+E040_taxonomy": {
+      "R95_bp": {
+        "disjoint": 752230188,
+        "ignoring_conflicts": 752344037
+      },
+      "T90": {
+        "disjoint": 230,
+        "ignoring_conflicts": 230
+      },
+      "T90_multiple_required": {
+        "disjoint": 68,
+        "ignoring_conflicts": 68
+      }
+    },
+    "E032+E042+SemiBin2_2500": {
+      "R95_bp": {
+        "disjoint": 776130625,
+        "ignoring_conflicts": 779448077
+      },
+      "T90": {
+        "disjoint": 251,
+        "ignoring_conflicts": 251
+      },
+      "T90_multiple_required": {
+        "disjoint": 89,
+        "ignoring_conflicts": 89
+      }
+    },
+    "E032+E042+E040_taxonomy+SemiBin2_2500": {
+      "R95_bp": {
+        "disjoint": 793133184,
+        "ignoring_conflicts": 796712364
+      },
+      "T90": {
+        "disjoint": 252,
+        "ignoring_conflicts": 252
+      },
+      "T90_multiple_required": {
+        "disjoint": 90,
+        "ignoring_conflicts": 90
+      }
+    }
+  },
+  "inputs": {
+    "experiments/E032-biological-candidate-selection/comparison-review.json": {
+      "bytes": 45318,
+      "sha256": "2d7c5cf352be28b29a34e4db4cba1cea9fa4192df4c300f895410b2037ec6c9e"
+    },
+    "experiments/E042-whole-anchor-completion/comparison-review.json": {
+      "bytes": 129459,
+      "sha256": "8abaafeb959a409a716c030d31b1986f561ebf5a2c27be3a2e0cda5959d6a454"
+    },
+    "experiments/E040-taxonomy-and-native-references/comparison-review.json": {
+      "bytes": 180105,
+      "sha256": "fde196577d8647dff92c157bcc5b516c83c9ca2eb4b2e0375cdaaecf7eae232b"
+    },
+    "experiments/E042-whole-anchor-completion/oral-fragment-audit.json": {
+      "bytes": 167801,
+      "sha256": "ea39af8274b585fbef1c68cd1f91c86e0e34cf450126199a2844bb7810a90949"
+    },
+    "artifacts/e032-biological-candidate-selection/inspection/review-oral-noGLM/review.json": {
+      "bytes": 10817666,
+      "sha256": "c3a1500eefa0058efdd0790c3e827742a58b454e1d1f47c111c47787e9c02a86"
+    },
+    "artifacts/e042-whole-anchor-completion/review/review-oral-noGLM/review.json": {
+      "bytes": 4535446,
+      "sha256": "8d7cdfb4bc695f37e5647e54ed115362bbf31d309a2a0ad80648329029528e63"
+    },
+    "artifacts/e040-taxonomy-and-native-reference/review-20261122/oral-taxonomy/review.json": {
+      "bytes": 29222,
+      "sha256": "f8fc35c1ebc461b1610ba4cea4f5bc0ef1b5e8afc483e1cd07fbf92b918f056f"
+    },
+    "artifacts/e040-taxonomy-and-native-reference/review-20261122/oral-taxonomy/post-bin-quality-provided_origin.tsv": {
+      "bytes": 406104,
+      "sha256": "d7dde5f9992c6578583e2ff21af850c2fecf02c476d2e6925ec561bc03190295"
+    },
+    "artifacts/e040-taxonomy-and-native-reference/review-20261122/oral-taxonomy/post-oracle/evaluation.json": {
+      "bytes": 628525,
+      "sha256": "0448ceb6adf1c859b17232cae58ee6851ec8f41c5ff20529b21c52d65663c023"
+    },
+    "artifacts/e040-taxonomy-and-native-reference/review-20261122/semibin-oral/review.json": {
+      "bytes": 21596,
+      "sha256": "31d9f9876ee4726486a170ca1a7c00cf496d5f3eb20fe271062845f05257cf91"
+    },
+    "artifacts/e040-taxonomy-and-native-reference/review-20261122/semibin-oral/post-bin-quality-provided_origin.tsv": {
+      "bytes": 69887,
+      "sha256": "40248965cc892290a55cb40863699645f591ab718646223b15216d5198758115"
+    },
+    "artifacts/e040-taxonomy-and-native-reference/review-20261122/semibin-oral/post-oracle/evaluation.json": {
+      "bytes": 499451,
+      "sha256": "0f53522f49e607c88be8b83f89ca121dbb9924173b2a7135c94f76c64afc4fa4"
+    },
+    "artifacts/e032-biological-candidate-selection/inspection/verified-all/work/oral-noGLM/select/result/post-partition.json": {
+      "bytes": 161187418,
+      "sha256": "516b90c72b3e6aa1a3e43148b9eaf44e9acea134a72ebe66602362827a191d5a"
+    },
+    "artifacts/e042-whole-anchor-completion/inspection/restored/work/oral-noGLM/selection/post-partition.json": {
+      "bytes": 159510918,
+      "sha256": "b1975f8caa7d407fe8c9f445beed2b142419176e6138dc74df26ab56ede4c13e"
+    },
+    "artifacts/e040-taxonomy-and-native-reference/inspection-20261122/oral-taxonomy/restored/work/work/oral-noGLM/select/result/post-partition.json": {
+      "bytes": 160734504,
+      "sha256": "1a02e843e83d15075581be89f086d25d826f2fc8500d17248c3aeb3e8c2d0446"
+    },
+    "artifacts/e040-taxonomy-and-native-reference/review-20261122/semibin-oral/post-oracle-partition.json": {
+      "bytes": 104260815,
+      "sha256": "c06b044fdfdd8c5bba5c287e4a5f99d457ffce742044cac095fd31f3bcd4d419"
+    },
+    "artifacts/e040-taxonomy-and-native-reference/inspection-20261122/semibin-oral/restored/work/audit.json": {
+      "bytes": 153499,
+      "sha256": "0fc071024c2cb588ca2f662fc50d9c73e799d881f316371c28d6ab19c45c3c52"
+    },
+    "artifacts/e040-taxonomy-and-native-reference/inspection-20261122/semibin-oral/restored/work/post-full-assignments.tsv": {
+      "bytes": 103322076,
+      "sha256": "9a8298a9cd2206500893d92aaa15adf487881f3f5797fe72793c8a9b13a43ee3"
+    }
+  }
+}

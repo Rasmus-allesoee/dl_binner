@@ -1,0 +1,1054 @@
+{
+  "date": "2026-11-22",
+  "inventory_unit": "DOI, else Europe PMC source and accession. Preprint/journal and occasional no-DOI duplicate index records remain distinct. Discovery returns include out-of-scope applications.",
+  "queries": [
+    {
+      "query": "(TITLE_ABS:metagenom* AND (TITLE:binn* OR TITLE:\"genome recovery\" OR TITLE:\"genome reconstruction\") AND FIRST_PDATE:[2024-01-01 TO 2026-11-22])",
+      "label": "recent",
+      "hit_count": 80,
+      "link": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=%28TITLE_ABS%3Ametagenom%2A%20AND%20%28TITLE%3Abinn%2A%20OR%20TITLE%3A%22genome%20recovery%22%20OR%20TITLE%3A%22genome%20reconstruction%22%29%20AND%20FIRST_PDATE%3A%5B2024-01-01%20TO%202026-11-22%5D%29"
+    },
+    {
+      "query": "(SRC:PPR AND TITLE_ABS:metagenom* AND (TITLE:binn* OR TITLE:\"genome recovery\" OR TITLE:\"genome reconstruction\") AND FIRST_PDATE:[2024-01-01 TO 2026-11-22])",
+      "label": "preprints",
+      "hit_count": 28,
+      "link": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=%28SRC%3APPR%20AND%20TITLE_ABS%3Ametagenom%2A%20AND%20%28TITLE%3Abinn%2A%20OR%20TITLE%3A%22genome%20recovery%22%20OR%20TITLE%3A%22genome%20reconstruction%22%29%20AND%20FIRST_PDATE%3A%5B2024-01-01%20TO%202026-11-22%5D%29"
+    },
+    {
+      "query": "(TITLE_ABS:metagenom* AND (TITLE_ABS:\"contig binning\" OR TITLE_ABS:\"metagenomic binning\" OR TITLE_ABS:\"metagenome binning\") AND FIRST_PDATE:[2026-08-01 TO 2026-11-22])",
+      "label": "specific",
+      "hit_count": 23,
+      "link": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&pageSize=1000&query=%28TITLE_ABS%3Ametagenom%2A%20AND%20%28TITLE_ABS%3A%22contig%20binning%22%20OR%20TITLE_ABS%3A%22metagenomic%20binning%22%20OR%20TITLE_ABS%3A%22metagenome%20binning%22%29%20AND%20FIRST_PDATE%3A%5B2026-08-01%20TO%202026-11-22%5D%29"
+    }
+  ],
+  "distinct_records": 98,
+  "records": [
+    {
+      "title": "EMtrace: offline nanopore metagenomics on a laptop for rapid viral diagnostics, genome recovery and 16S profiling",
+      "locator": "https://doi.org/10.64898/2026.11.09.765303",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "EsViritu is a sensitive and specific profiler for viral pathogen detection and genome recovery in metagenomes",
+      "locator": "https://doi.org/10.64898/2026.09.29.755457",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Integrated optimization of experimental and computational workflows improves genome recovery in long-read gut metagenomics.",
+      "locator": "https://doi.org/10.1128/msystems.01138-26",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Taxonomy bias in metagenome-assembled genome recovery.",
+      "locator": "https://doi.org/10.1099/mgen.0.001736",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Comprehensive benchmarking of metagenomic binning tools reveals key factors for improved genome recovery.",
+      "locator": "https://doi.org/10.1038/s41467-026-71521-w",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Culture-Enriched Nanopore Metagenomics for Improved Genome Recovery and Resistome Profiling of Animal Microbiome Samples",
+      "locator": "https://doi.org/10.21203/rs.3.rs-10725495/v1",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "nf-core/viralmetagenome: A novel pipeline for untargeted viral genome reconstruction.",
+      "locator": "https://doi.org/10.1093/bioinformatics/btag187",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Cultivation-independent high-quality microbial genome reconstruction from environmental samples with midi-metagenomics.",
+      "locator": "https://doi.org/10.1101/gr.280099.124",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Bacterial genome reconstruction and community profiling in Neotropical Drosophila.",
+      "locator": "https://doi.org/10.1038/s41598-026-36282-y",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Integrated optimization of experimental and computational workflows improves genome recovery in long-read gut metagenomics",
+      "locator": "https://doi.org/10.64898/2026.05.22.727065",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Artificial intelligence in metagenome-assembled genome reconstruction: Tools, pipelines, and future directions.",
+      "locator": "https://doi.org/10.1016/j.mimet.2026.107390",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "One health viral metagenomics for pathogen surveillance: robust mNGS workflows for viral detection and genome recovery from swab and tissue specimens.",
+      "locator": "https://doi.org/10.1186/s12866-026-05105-5",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Enhancing genome recovery across metagenomic samples using MAGmax.",
+      "locator": "https://doi.org/10.1093/bioinformatics/btaf538",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "An alternative technique for organelle genome recovery in diatoms using culture-independent, minimal-cell whole genome amplification.",
+      "locator": "https://doi.org/10.7717/peerj.20767",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "A Graph Contrastive Learning Method for Enhancing Genome Recovery in Complex Microbial Communities.",
+      "locator": "https://doi.org/10.3390/e27090921",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Enhancing genome recovery across metagenomic samples using MAGmax",
+      "locator": "https://doi.org/10.1101/2025.05.28.656617",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "nf-core/viralmetagenome: A Novel Pipeline for Untargeted Viral Genome Reconstruction",
+      "locator": "https://doi.org/10.1101/2025.06.27.661954",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "One Health Viral Metagenomics for Pandemic Preparedness: Validated mNGS Workflows for Viral Detection and Genome Recovery from Swab and Tissue Specimens",
+      "locator": "https://doi.org/10.21203/rs.3.rs-8563816/v1",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Nanopore-based pathogen surveillance allows complete metagenome-assembled genome reconstruction of low-abundance enteric pathogens in wastewater samples",
+      "locator": "https://doi.org/10.1101/2025.03.19.25324250",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Targeted whole-genome recovery of single viral species in a complex environmental sample.",
+      "locator": "https://doi.org/10.1073/pnas.2404727121",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "MuDoGeR: Multi‐Domain Genome recovery from metagenomes made easy",
+      "locator": "https://europepmc.org/article/AGR/IND608174170",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Simulation of 69 microbial communities indicates sequencing depth and false positives are major drivers of bias in prokaryotic metagenome-assembled genome recovery.",
+      "locator": "https://doi.org/10.1371/journal.pcbi.1012530",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Nanomotif: Leveraging DNA Methylation Motifs for Genome Recovery and Host Association of Plasmids in Metagenomes from Complex Microbial Communities",
+      "locator": "https://doi.org/10.1101/2024.04.29.591623",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Different assembly and binning strategies recover contrasting genome catalogues and community profiles",
+      "locator": "https://doi.org/10.64898/2026.11.13.766504",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Pre-binning correction of chimeric contigs reduces reference-discordant gene annotations in near-complete metagenome-assembled genomes",
+      "locator": "https://doi.org/10.64898/2026.10.15.759294",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Advancing long-read metagenomic binning via single-copy-gene guided contrastive learning",
+      "locator": "https://doi.org/10.64898/2026.09.07.749871",
+      "searches": [
+        "recent",
+        "preprints",
+        "specific"
+      ]
+    },
+    {
+      "title": "DecBin: Bayesian-optimized deep clustering for long-read metagenomic binning.",
+      "locator": "https://doi.org/10.1093/bib/bbag571",
+      "searches": [
+        "recent",
+        "specific"
+      ]
+    },
+    {
+      "title": "DecBin: Bayesian-optimized deep clustering for long-read metagenomic binning",
+      "locator": "https://europepmc.org/article/PMC/PMC13662220",
+      "searches": [
+        "recent",
+        "specific"
+      ]
+    },
+    {
+      "title": "Deployable high-fidelity metagenome binning at scale with QuickBin.",
+      "locator": "https://doi.org/10.1038/s42003-026-10782-z",
+      "searches": [
+        "recent",
+        "specific"
+      ]
+    },
+    {
+      "title": "Community-driven updates for comprehensive long-read metagenomics and enhanced binning in nf-core/mag v5.",
+      "locator": "https://doi.org/10.1093/bioinformatics/btag628",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Calibrating tetranucleotide-frequency distances for metagenomic binning with right-skewed distribution models.",
+      "locator": "https://doi.org/10.1093/bioadv/vbag207",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Long-read metagenomics and methylation-based binning support the discovery of antibiotic resistance gene-host associations in complex communities.",
+      "locator": "https://doi.org/10.1186/s13059-026-04200-0",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "VirBinn improves viral genome binning from metagenomic Hi-C through graph diffusion.",
+      "locator": "https://doi.org/10.1093/bioinformatics/btag271",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "DCVBin: a novel binning method for single-sample metagenomes based on DNA language model and variational autoencoder.",
+      "locator": "https://doi.org/10.1093/bib/bbag241",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Improving metagenome binning by integrating intrinsic features and taxonomy.",
+      "locator": "https://doi.org/10.1038/s41587-026-03098-0",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Automated refinement of metagenomic bins and estimation of binning success using  itBins",
+      "locator": "https://doi.org/10.64898/2026.03.30.715291",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Metagenomic Hi‑C Protocols for Viral Genome Binning, Taxonomic Annotation, and Interaction Network Visualization.",
+      "locator": "https://doi.org/10.1002/cpz1.70341",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Long-read metagenomics and methylation-based binning allow the description of the emerging high-risk antibiotic resistance genes and their hidden hosts in complex communities",
+      "locator": "https://doi.org/10.64898/2026.02.18.26346558",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Metagenomic sequencing and binning reveal carbon cycling microorganisms and gene functions in park environments.",
+      "locator": "https://doi.org/10.1186/s12866-026-04799-x",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "An ensemble binning approach to identify functional diversity in cleanroom environments.",
+      "locator": "https://doi.org/10.1098/rsta.2024.0438",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Deployable high-fidelity metagenome binning at scale with QuickBin",
+      "locator": "https://doi.org/10.64898/2026.01.08.698506",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Evaluation of metagenome binning: advances and challenges.",
+      "locator": "https://doi.org/10.1093/bib/bbaf617",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "CompleteBin: A transformer-based framework unlocks microbial dark matter through improved short contig binning",
+      "locator": "https://doi.org/10.21203/rs.3.rs-7962084/v1",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "LorBin: efficient binning of long-read metagenomes by multiscale adaptive clustering and evaluation.",
+      "locator": "https://doi.org/10.1038/s41467-025-64916-8",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Metagenomic binning reveals community and functional characteristics of sulfur- and methane-oxidizing bacteria in cold seep sponge ground.",
+      "locator": "https://doi.org/10.1186/s40793-025-00777-4",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Highly-accurate prediction of colorectal cancer through low abundance uncultivated genomes recovered using metagenomic co-assembly and binning approach.",
+      "locator": "https://doi.org/10.1186/s12885-025-14787-5",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "GraphK-LR: Enhancing Long-read Metagenomic Binning with Read-overlap Graphs Across Microbial Kingdoms",
+      "locator": "https://doi.org/10.21203/rs.3.rs-7390699/v1",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "CoCoBin: Graph-Based Metagenomic Binning via Composition–Coverage Separation",
+      "locator": "https://doi.org/10.1101/2025.08.27.672549",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "AEMB: efficient abundance estimation for metagenomic binning",
+      "locator": "https://doi.org/10.1101/2025.07.30.667338",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "CompleteBin: A transformer-based framework unlocks microbial dark matter through improved short contig binning",
+      "locator": "https://doi.org/10.1101/2025.04.20.649691",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Benchmarking metagenomic binning tools on real datasets across sequencing platforms and binning modes.",
+      "locator": "https://doi.org/10.1038/s41467-025-57957-6",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "MetaComBin: combining abundances and overlaps for binning metagenomics reads.",
+      "locator": "https://doi.org/10.3389/fbinf.2025.1504728",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Insights into the mobility and bacterial hosts of antibiotic resistance genes under dinotefuran selection pressure in aerobic granular sludge based on metagenomic binning and functional modules",
+      "locator": "https://europepmc.org/article/AGR/IND608872953",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "A review of neural networks for metagenomic binning.",
+      "locator": "https://doi.org/10.1093/bib/bbaf065",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Shotgun and Hi-C Sequencing Datasets for Binning Wheat Rhizosphere Microbiome.",
+      "locator": "https://doi.org/10.1038/s41597-025-04651-3",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Evaluation of Metagenome Binning: Advances and Challenges",
+      "locator": "https://doi.org/10.1101/2025.02.21.639465",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Evaluating the potential of assembler-binner combinations in recovering low-abundance and strain-resolved genomes from human metagenomes.",
+      "locator": "https://doi.org/10.1016/j.heliyon.2025.e41938",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Insights into the mobility and bacterial hosts of antibiotic resistance genes under dinotefuran selection pressure in aerobic granular sludge based on metagenomic binning and functional modules.",
+      "locator": "https://doi.org/10.1016/j.envres.2025.120807",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Evaluating the potential of assembler-binner combinations in recovering low-abundance and strain-resolved genomes from human metagenomes",
+      "locator": "https://europepmc.org/article/AGR/IND608908551",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Complementary insights into gut viral genomes: a comparative benchmark of short- and long-read metagenomes using diverse assemblers and binners.",
+      "locator": "https://doi.org/10.1186/s40168-024-01981-z",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Complementary insights into gut viral genomes: a comparative benchmark of short- and long-Read metagenomes using diverse assemblers and binners",
+      "locator": "https://doi.org/10.21203/rs.3.rs-5088576/v1",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Binning meets taxonomy: TaxVAMB improves metagenome binning using bi-modal variational autoencoder",
+      "locator": "https://doi.org/10.1101/2024.10.25.620172",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Binning Metagenomic Contigs Using Contig Embedding and Decomposed Tetranucleotide Frequency.",
+      "locator": "https://doi.org/10.3390/biology13100755",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Imputing Metagenomic Hi-C Contacts Facilitates the Integrative Contig Binning Through Constrained Random Walk with Restart.",
+      "locator": "https://doi.org/10.1089/cmb.2024.0663",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Coassembly and binning of a twenty-year metagenomic time-series from Lake Mendota.",
+      "locator": "https://doi.org/10.1038/s41597-024-03826-8",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "SMeta, a binning tool using single-cell sequences to aid in reconstructing species from metagenome accurately",
+      "locator": "https://doi.org/10.1101/2024.08.25.609542",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Fairy: fast approximate coverage for multi-sample metagenomic binning.",
+      "locator": "https://doi.org/10.1186/s40168-024-01861-6",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "AFITbin: a metagenomic contig binning method using aggregate l-mer frequency based on initial and terminal nucleotides.",
+      "locator": "https://doi.org/10.1186/s12859-024-05859-7",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Solving genomic puzzles: computational methods for metagenomic binning.",
+      "locator": "https://doi.org/10.1093/bib/bbae372",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Highly accurate metagenome-assembled genomes from human gut microbiota using long-read assembly, binning, and consolidation methods",
+      "locator": "https://doi.org/10.1101/2024.05.10.593587",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "BinBencher: Fast, flexible and meaningful benchmarking suite for metagenomic binning",
+      "locator": "https://doi.org/10.1101/2024.05.06.592671",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Diverse bacterial hosts and potential risk of antibiotic resistomes in ship ballast water revealed by metagenomic binning.",
+      "locator": "https://doi.org/10.1016/j.envres.2024.119056",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Oxygen mediated mobilization and co-occurrence of antibiotic resistance in lab-scale bioreactor using metagenomic binning",
+      "locator": "https://europepmc.org/article/AGR/IND608428454",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Fairy: fast approximate coverage for multi-sample metagenomic binning",
+      "locator": "https://doi.org/10.1101/2024.04.23.590803",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Oxygen mediated mobilization and co-occurrence of antibiotic resistance in lab-scale bioreactor using metagenomic binning.",
+      "locator": "https://doi.org/10.1007/s11274-024-03952-w",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "BASALT refines binning from metagenomic data and increases resolution of genome-resolved metagenomic analysis.",
+      "locator": "https://doi.org/10.1038/s41467-024-46539-7",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Cultivation and characterization of functional-yet-uncultivable phenanthrene degraders by stable-isotope-probing and metagenomic-binning directed cultivation (SIP-MDC).",
+      "locator": "https://doi.org/10.1016/j.envint.2024.108555",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "GenomeFace: a deep learning-based metagenome binner trained on 43,000 microbial genomes",
+      "locator": "https://doi.org/10.1101/2024.02.07.579326",
+      "searches": [
+        "recent",
+        "preprints"
+      ]
+    },
+    {
+      "title": "Effective binning of metagenomic contigs using contrastive multi-view representation learning.",
+      "locator": "https://doi.org/10.1038/s41467-023-44290-z",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "metaProbiotics: a tool for mining probiotic from metagenomic binning data based on a language model.",
+      "locator": "https://doi.org/10.1093/bib/bbae085",
+      "searches": [
+        "recent"
+      ]
+    },
+    {
+      "title": "Draft genome sequences of <i>Desulfobulbus oralis</i> strains reconstructed from archeological dental calculus of ancient Pacific Islanders.",
+      "locator": "https://doi.org/10.1128/mra.00756-26",
+      "searches": [
+        "specific"
+      ]
+    },
+    {
+      "title": "The chromosomal genome sequence of a staghorn coral, Acropora cf. manni (Scleractinia: Acroporidae)",
+      "locator": "https://doi.org/10.12688/wellcomeopenres.27174.1",
+      "searches": [
+        "specific"
+      ]
+    },
+    {
+      "title": "Trade-off mechanisms between N<sub>2</sub>O emissions and nitrogen multifunctionality in a lake littoral mesocosm wetland under seasonal water-level fluctuations: insights from metagenomics and machine learning.",
+      "locator": "https://doi.org/10.1016/j.watres.2026.126777",
+      "searches": [
+        "specific"
+      ]
+    },
+    {
+      "title": "Urban parks as potential hotspots for pathogenic determinants: A One Health perspective on environmental-human transmission risks.",
+      "locator": "https://doi.org/10.1016/j.jenvman.2026.131067",
+      "searches": [
+        "specific"
+      ]
+    },
+    {
+      "title": "Enriched multifunctional microbes coupling antibiotic resistance risk and nitrogen metabolic potential in eutrophic lakes.",
+      "locator": "https://doi.org/10.1016/j.envres.2026.125764",
+      "searches": [
+        "specific"
+      ]
+    },
+    {
+      "title": "Earthworm-assisted enrichment of specific indigenous soil microbes for the preferential degradation of hexaconazole R-enantiomer.",
+      "locator": "https://doi.org/10.1016/j.jhazmat.2026.143986",
+      "searches": [
+        "specific"
+      ]
+    },
+    {
+      "title": "Systematic insights into 6PPD-quinone biotransformation by acclimated aerobic sludge: Kinetics, pathways, toxicity, and enzymatic mechanisms.",
+      "locator": "https://doi.org/10.1016/j.jhazmat.2026.143870",
+      "searches": [
+        "specific"
+      ]
+    },
+    {
+      "title": "Metabolic Versatility Drives the Late-Successional Dominance of Ammonia-Oxidizing Archaea in Retreating Glacier Soils.",
+      "locator": "https://doi.org/10.1111/1462-2920.70450",
+      "searches": [
+        "specific"
+      ]
+    },
+    {
+      "title": "Temperature-responded microbial vanadium(V) reduction under a global warming scenario in aquifers.",
+      "locator": "https://doi.org/10.1016/j.jhazmat.2026.143692",
+      "searches": [
+        "specific"
+      ]
+    },
+    {
+      "title": "Habitat disturbance associated with habitat-use strategies is linked to divergence in gut opportunistic pathogen communities and resistomes of overwintering waterbirds.",
+      "locator": "https://doi.org/10.1016/j.envpol.2026.129570",
+      "searches": [
+        "specific"
+      ]
+    },
+    {
+      "title": "Niche Divergence-Based Identification of Microbial Indicators Tracking Cyanobacterial Bloom Succession: A Metagenomic and Machine Learning Framework.",
+      "locator": "https://doi.org/10.1021/acs.est.6c04563",
+      "searches": [
+        "specific"
+      ]
+    },
+    {
+      "title": "Winter Caching of Artemisia frigida Is Associated With Host Physiological and Gut Microbial Variation in Brandt's Voles.",
+      "locator": "https://doi.org/10.1111/mec.70576",
+      "searches": [
+        "specific"
+      ]
+    },
+    {
+      "title": "Temperature sensitivity of pyrrhotite-driven metavanadate bioreduction in groundwater.",
+      "locator": "https://doi.org/10.1016/j.envres.2026.125571",
+      "searches": [
+        "specific"
+      ]
+    },
+    {
+      "title": "AI-guided discovery of antimicrobial peptides for urinary tract infections leveraging a new catalogue of the human urinary microbiome",
+      "locator": "https://doi.org/10.64898/2026.08.05.741749",
+      "searches": [
+        "specific"
+      ]
+    },
+    {
+      "title": "Metagenomic Recovery and Structural Characterization of Novel Electroactive Bacterial Lineages from an Intertidal Cable-Bacteria Enrichment Biofilm",
+      "locator": "https://doi.org/10.21203/rs.3.rs-10978654/v2",
+      "searches": [
+        "specific"
+      ]
+    },
+    {
+      "title": "Multi-omics identifies microbial and microRNA biomarkers from rumen fluid for susceptibility to subacute ruminal acidosis in dairy goats.",
+      "locator": "https://doi.org/10.3168/jds.2025-27860",
+      "searches": [
+        "specific"
+      ]
+    },
+    {
+      "title": "Metagenomic Recovery and Structural Characterization of Novel Electroactive Bacterial Lineages from an Intertidal Cable-Bacteria Enrichment Biofilm",
+      "locator": "https://doi.org/10.21203/rs.3.rs-10978654/v1",
+      "searches": [
+        "specific"
+      ]
+    },
+    {
+      "title": "Microalgal-bacterial sludge enhances dimethyl phthalate (DMP) biodegradation beyond adsorption: Metabolic pathways, microbial responses, and adaptive mechanisms.",
+      "locator": "https://doi.org/10.1016/j.jhazmat.2026.143497",
+      "searches": [
+        "specific"
+      ]
+    }
+  ],
+  "supplementary_searches": [
+    "CompleteBin",
+    "genomeface",
+    "CoCoBin",
+    "SCGBinner",
+    "ReMAG",
+    "Binette",
+    "McDevol",
+    "SemiBin2",
+    "MetagenBERT",
+    "UncertainGen",
+    "QuickBin",
+    "MetaCAT",
+    "SolidBin",
+    "binny",
+    "MetaBinner",
+    "AVAMB",
+    "deepurify",
+    "STRONG",
+    "RepBin",
+    "MAGpurify",
+    "Nanomotif",
+    "MAGISTA",
+    "MetaCoAG",
+    "MAG-E",
+    "UnitigBIN",
+    "bin3C",
+    "MetaBAT",
+    "DecBin",
+    "Metabuli",
+    "LorBin",
+    "AEMB",
+    "GraphK-LR"
+  ],
+  "biorxiv_versions": {
+    "10.1101/2025.04.20.649691": [
+      {
+        "title": "Dynamic Contrastive Learning with Pretrained Deep Language Model Enhances Metagenome Binning for Contigs",
+        "version": "1",
+        "date": "2025-04-24",
+        "published": "NA"
+      },
+      {
+        "title": "CompleteBin: A transformer-based framework unlocks microbial dark matter through improved short contig binning",
+        "version": "2",
+        "date": "2025-10-29",
+        "published": "NA"
+      },
+      {
+        "title": "CompleteBin: A transformer-based framework unlocks microbial dark matter through improved short contig binning",
+        "version": "3",
+        "date": "2025-10-29",
+        "published": "NA"
+      },
+      {
+        "title": "CompleteBin: A transformer-based framework unlocks microbial dark matter through improved short contig binning",
+        "version": "4",
+        "date": "2026-10-21",
+        "published": "NA"
+      }
+    ],
+    "10.1101/2024.02.07.579326": [
+      {
+        "title": "GenomeFace: a deep learning-based metagenome binner trained on 43,000 microbial genomes",
+        "version": "1",
+        "date": "2024-02-08",
+        "published": "NA"
+      }
+    ],
+    "10.64898/2026.09.07.749871": [
+      {
+        "title": "Advancing long-read metagenomic binning via single-copy-gene guided contrastive learning",
+        "version": "1",
+        "date": "2026-09-09",
+        "published": "NA"
+      }
+    ],
+    "10.1101/2025.08.27.672549": [
+      {
+        "title": "CoCoBin: Graph-Based Metagenomic Binning via Composition-Coverage Separation",
+        "version": "1",
+        "date": "2025-09-01",
+        "published": "NA"
+      }
+    ],
+    "10.64898/2026.04.06.712906": [
+      {
+        "title": "End-to-end evaluation of pipelines for metagenome-assembled genomes reveals hidden performance gaps",
+        "version": "1",
+        "date": "2026-04-09",
+        "published": "NA"
+      }
+    ],
+    "10.64898/2026.03.05.709928": [
+      {
+        "title": "REMAG: recovery of eukaryotic genomes from metagenomic data using contrastive learning",
+        "version": "1",
+        "date": "2026-03-08",
+        "published": "NA"
+      },
+      {
+        "title": "REMAG: recovery of eukaryotic genomes from metagenomic data using contrastive learning",
+        "version": "2",
+        "date": "2026-03-23",
+        "published": "NA"
+      },
+      {
+        "title": "REMAG: recovery of eukaryotic genomes from metagenomic data using non-contrastive self-supervised learning",
+        "version": "3",
+        "date": "2026-10-13",
+        "published": "NA"
+      }
+    ],
+    "10.64898/2026.11.13.766504": [
+      {
+        "title": "Different assembly and binning strategies recover contrasting genome catalogues and community profiles",
+        "version": "1",
+        "date": "2026-11-16",
+        "published": "NA"
+      }
+    ],
+    "10.64898/2026.10.15.759294": [
+      {
+        "title": "Pre-binning correction of chimeric contigs reduces reference-discordant gene annotations in near-complete metagenome-assembled genomes",
+        "version": "1",
+        "date": "2026-10-15",
+        "published": "NA"
+      }
+    ],
+    "10.64898/2026.03.30.715291": [
+      {
+        "title": "Automated refinement of metagenomic bins and estimation of binning success using itBins",
+        "version": "1",
+        "date": "2026-04-01",
+        "published": "NA"
+      }
+    ],
+    "10.1101/2024.04.20.585171": [
+      {
+        "title": "Binette: a fast and accurate bin refinement tool to construct high quality Metagenome Assembled Genomes.",
+        "version": "1",
+        "date": "2024-04-22",
+        "published": "10.21105/joss.06782"
+      }
+    ],
+    "10.1101/2025.07.30.667338": [
+      {
+        "title": "AEMB: a computationally efficient abundance estimation method for metagenomic binning",
+        "version": "1",
+        "date": "2025-08-01",
+        "published": "NA"
+      }
+    ]
+  },
+  "version_service": "https://api.biorxiv.org/details/biorxiv/{doi}",
+  "other_routes": [
+    "PubMed/PMC, arXiv, OpenReview and publisher pages by method/title",
+    "Independent benchmark tables, references and project thesis",
+    "Official repositories and default-branch commits as of 2026-11-22 00:00 UTC; older native and cached pins distinguished in the audit"
+  ],
+  "github_discovery": {
+    "service": "https://api.github.com/search/repositories",
+    "sort": "stars, descending; retrieved all returned pages (per_page=100)",
+    "distinct_repository_names": 105,
+    "queries": [
+      {
+        "query": "metagenome binning created:2025-01-01..2026-11-22",
+        "count": 33,
+        "names": [
+          "ericcombiolab/CompleteBin",
+          "dsamoht/mag-ont",
+          "RogerLab/MetagenomeBinningWorkflow",
+          "Moin-Sheam/giant-virus-binning",
+          "neotechz/shotgun-metagenomics",
+          "dib-lab/sourmash-midgie-raker",
+          "jojyjohn28/semibin2-soil-mag-workflow",
+          "sanger-tol/metabintools",
+          "werner291/maxbin-rs",
+          "nmoragas/nf-metagenomics-pipeline",
+          "githubholiday/Binning_nf",
+          "ulbingmaximilian-cloud/Metagenome-Binning-ML",
+          "ZachPella/metagenome-binning-pipeline",
+          "amrutlik/automated_binning",
+          "anulocaulis/binning-classification-wrapper",
+          "raaz-again/mag-binning-recovery",
+          "Gabriela-F-Bio/Metagenome-Pipeline",
+          "dsmutin/ParaGVAE",
+          "BariSayed/longread-metagenome-mag",
+          "oxo-flow-community/oxo-flow-mag",
+          "Qasim-Hussain-Code/moshpit_whole_metagenome_analysis",
+          "nullvoid42/metagenomics-mag-pipeline",
+          "Rhizobium-gits/MetaWeaver",
+          "XiangZhouCAS/MetaBAW",
+          "XiangZhouCAS/MetaBAW_Zenodo_release",
+          "rdcadamuro/NanoPurify",
+          "rec3141/nclb",
+          "BioKEA/binner-fleets-demo",
+          "claudiovare/antarctic-metagenomics",
+          "annafabiagai/SemiBin2",
+          "Arun17796/G-Mix_Pipeline",
+          "axp-knickei/X-ARCH",
+          "petersonben50/Peterson_Lab_Bioinformatics_Scaffold"
+        ]
+      },
+      {
+        "query": "metagenomic binning created:2025-01-01..2026-11-22",
+        "count": 79,
+        "names": [
+          "danielzmbp/remag",
+          "genomewalker/amber",
+          "metagentools/graphbin-viz",
+          "l1stes0n/Metagenomic_pipeline",
+          "cucpbioinfo/CoCoBin",
+          "Andyargueasae/binferno",
+          "RogerLab/MetagenomeBinningWorkflow",
+          "melinamarkkanen/Long-read-metagenomics-and-methylation-based-binning-support-the-discovery-of-ARG-host-associations",
+          "SorenHeidelbach/epirefine",
+          "Naturalist1986/Metagenomic_Assembly_and_Binning_pipeline",
+          "neotechz/shotgun-metagenomics",
+          "rhyer0418/Metagenomics_Pipeline_Snakemake",
+          "ShaodongWei/microbial_metagenomics_workflow",
+          "ajbellowalker/scalable-metagenomic-analysis-pipeline",
+          "nmoragas/nf-metagenomics-pipeline",
+          "dyxstat/VirBinn",
+          "kala02/Metagenomic-Analysis-Pipeline",
+          "dorra28/Hybrid-Metagenomics-Analysis-of-Soil-Biocrust-Microbiome-Long-Short-Reads-",
+          "Tinnifo/MegoBin",
+          "Khuanwara/Metagenomic-Binning",
+          "fconstancias/shotgun_metagenomics_binning",
+          "martaforjaz/metagenomic-binning-benchmark-atlas",
+          "tfc-dias/ASP-Metagenomic-Binning-Tool",
+          "JiyaMishra/Adaptive-ensemble-metagenomic-binning",
+          "Vini2/graph-ml-binning",
+          "202012392015694/Metagenomic",
+          "FaragIF89/Metagenomics",
+          "Bachina-Pranav/Metagenomic-Binning-using-Graph-Neural-Networks",
+          "EnuhBlaise/Metagenomic_analysis_pipeline",
+          "GABallena/metagenomics-NGS",
+          "arog-bioinfo/MeeW-Binning",
+          "gallegobq/Metagenomic-pipeline",
+          "rhyer0418/Metagenomics_Pipeline_Container",
+          "RosieCaTT/GBin",
+          "zzsunday/SCGB",
+          "basintim/BlobTools2-Visualization-Workflow-for-Metagenomic-Binning",
+          "nullvoid42/metagenomics-mag-pipeline",
+          "raaz-again/mag-binning-recovery",
+          "huscos/metagenomic-assembly-benchmark",
+          "Aarsha203/Metagenomics",
+          "GeertsManon/EEG_Metagenomics",
+          "wangyan1108iocas/code_for_meta_binning",
+          "omar-hajjaji/Calibrating-TNF-Distances-for-Metagenomic-Binning-with-Right-Skewed-Distribution-Models",
+          "claudiovare/antarctic-metagenomics",
+          "sachinkavindaa/zygnema-microbiome-metagenomics",
+          "danejo3/Codon-Usage",
+          "krupali23/nanopore-metagenomics-pipeline",
+          "werner291/concoct-rs",
+          "harish0201/tritanc",
+          "anulocaulis/binning-classification-visualization",
+          "azertyang/Long-reads-shotgun-metagenomics-of-rice-straw-decomposition",
+          "ZachPella/metagenome-binning-pipeline",
+          "quliping/The-optimized-metagenomic-analysis-pipeline",
+          "umairatgc/chicken-amr-wetmarket-metagenomics",
+          "rajarshimondal13052001-dev/BinNet",
+          "liuwenxu44-hub/MAGPath-Diagnostics",
+          "rpatinonavarrete/Cloud4SAMS-UseCase-Metacardis",
+          "PizziLab/MetaComBin",
+          "srusher/Align-ID",
+          "KatharinaHoff/resuscitate-BRAKER3-snake",
+          "Ludvins/BinComplete",
+          "JiaLonghao1997/LLMBin",
+          "beelaal93/meta-bgc-pipeline",
+          "Sharkbio/ArchLink",
+          "summerdream2018/MetaAHCB",
+          "qdu-bioinfo/TriBin",
+          "anulocaulis/assembly-eval-pipeline",
+          "ianalvess/MetaBiosurfPipeline",
+          "jerrychent/MetaSGB-Assembly-Workflow",
+          "annafabiagai/SemiBin2",
+          "ZainBioBytes/MetaBlastBin",
+          "Gabriela-F-Bio/Metagenome-Pipeline",
+          "Qasim-Hussain-Code/moshpit_cocoa_fermentation_analysis",
+          "Arun17796/G-Mix_Pipeline",
+          "maxineangeley/MG_NP",
+          "NicolasDutilleux/KinSim",
+          "microbioinformatic/Layer1_MAGs_generator",
+          "cheahhl814/ena-submit",
+          "julianzaugg/PsrABC_prediction"
+        ]
+      },
+      {
+        "query": "contig binning created:2025-01-01..2026-11-22",
+        "count": 11,
+        "names": [
+          "ericcombiolab/CompleteBin",
+          "bokulich-lab/q2-mag",
+          "bluker17/Contig_Binning_Program",
+          "werner291/concoct-rs",
+          "ZachPella/metagenome-binning-pipeline",
+          "Ludvins/BinComplete",
+          "rec3141/nclb",
+          "ZainBioBytes/MetaBlastBin",
+          "tpall/logan-assembly-eval",
+          "azertyang/Long-reads-shotgun-metagenomics-of-rice-straw-decomposition",
+          "summerdream2018/MetaAHCB"
+        ]
+      }
+    ],
+    "scope": "Repository names and descriptions are discovery only. The method review and source inventory identify selected author code, README-only screens and version qualifications."
+  }
+}

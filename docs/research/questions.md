@@ -1,5 +1,15 @@
 # Questions and Hypotheses
 
+November 23 architecture audit. Q006 now has a contig-disjoint whole-bin
+opportunity measurement and a comparison of E042 expansion scores with actual
+purity loss. Twenty-three of 32 focal missing Oral genomes lack enough loci
+in any E042 alternative. A learned membership decision and an independent
+proposal family address different losses. Q001/Q003 remain open on transferable
+supervision and evidence availability, including strain-level rivals and
+all-zero depth. The [new measurements](../evidence/recovery-architecture-2026-11-22/README.md)
+and [D016](../decisions/D016-competitive-genome-assignment.md) select the next
+development hypothesis. Its performance is unmeasured.
+
 November 22 E042 raises Oral fragment-required T90 from 57 to 65 while
 lowering matched R95 in all three modes. The parent audit localizes the
 losses to impurity after whole-bin additions. Q006 retains whole anchors

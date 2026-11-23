@@ -25,3 +25,4 @@ The numerical decisions inside [historical planning](../history/DECISIONS.md) be
 - [D014: Google Cloud connected Linux workspace and bounded credit use](D014-google-cloud-workspace.md)
 
 - [D015: A coherent prototype upgrade with selective ablations](D015-coherent-prototype-upgrade.md)
+- [D016: Competitive fragment-to-genome assignment and independent candidate generation](D016-competitive-genome-assignment.md)
