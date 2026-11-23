@@ -1,14 +1,14 @@
 # Current Research State
 
-## Recovery architecture audit complete — November 23
+## E043 competitive assignment implemented locally — November 23
 
-**Next is local E043 implementation of competitive fragment-to-genome
-assignment.** Build an independent source of candidate genomes and learn to
-compare a fragment with the members of each plausible home, including an
-unassigned option. The [design and proposed success criteria](decisions/D016-competitive-genome-assignment.md)
-and the [exact E043 preparation prompt](../experiments/E043-competitive-genome-assignment/OPERATIONS.md#exact-following-prompt)
-are ready. E043 is unrun. Start with the current development inputs. Additional
-read-derived data is a confirmation milestone.
+The local prototype is frozen at `bd63d92` on `competitive-genome-assignment`, from audit commit `ce0c526`. It compares fragments against whole provisional genomes, offers independent basins and local splits, and can abandon a low-confidence whole bin. The two primary controls reuse the same full proposal bank or remove the independent generator with the scorer fixed. See the [engineering results](../experiments/E043-competitive-genome-assignment/README.md) and [prospective comparison](../experiments/E043-competitive-genome-assignment/protocol.md). E009 and Oral E043 recovery remain unmeasured.
+
+**Next is an overlap-screened external-source pilot.** Fifteen of the sixteen available E003 chromosome sequences match Oral byte for byte, and the panel has one isolate per species. The [source contract](../experiments/E043-competitive-genome-assignment/training-source.md) defines a bounded acquisition, independent folds and calibration against analytic and affine scorers. The [exact next prompt](../experiments/E043-competitive-genome-assignment/OPERATIONS.md#exact-next-prompt) requests separate authorization for that work. Later native cloud and community comparisons retain their own scope.
+
+## Historical recovery architecture audit — November 23
+
+The audit recommended E043 and set out its [design and proposed success criteria](decisions/D016-competitive-genome-assignment.md). The [original preparation prompt](../experiments/E043-competitive-genome-assignment/OPERATIONS.md#exact-following-prompt) records the scope implemented above.
 
 Two new [retrospective diagnostics](evidence/recovery-architecture-2026-11-22/README.md)
 explain the choice. A truth-assisted, contig-disjoint selection can reach 68

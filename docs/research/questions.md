@@ -1,5 +1,7 @@
 # Questions and Hypotheses
 
+November 23 E043 engineering. Q006 now has executable controls separating independent candidate reach, fixed-bank scoring and final disjoint selection. A synthetic orphan group was unreachable after one split and recoverable after the second. A different fixture showed why whole-bin abstention needs a cost for failure. Q001/Q003 remain open on biological transfer. Fifteen of the 16 candidate E003 reference chromosomes exactly match Oral DNA. The next supervision test needs independently verified close relatives and screened folds. [E043 engineering](../../experiments/E043-competitive-genome-assignment/README.md) · [Source-screening evidence](../../experiments/E043-competitive-genome-assignment/reference-review.json)
+
 November 23 architecture audit. Q006 now has a contig-disjoint whole-bin
 opportunity measurement and a comparison of E042 expansion scores with actual
 purity loss. Twenty-three of 32 focal missing Oral genomes lack enough loci

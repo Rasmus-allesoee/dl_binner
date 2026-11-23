@@ -1,0 +1,865 @@
+{
+  "status": "LOCAL_ENGINEERING_VERIFIED",
+  "source": "bd63d92bb81e0783f4dc40df4183e25e6968457d",
+  "source_lock": {
+    "bytes": 3478,
+    "sha256": "aa01c6c87f8fdcbf1f053d2c8f0cd6cce6a9c4a0d6b2624fbd784e0175c4056e"
+  },
+  "source_files_reverified": 19,
+  "historical_input_lock": {
+    "bytes": 8776,
+    "sha256": "706437d3036eda01a7ab4c832cfdc67d745d8b20c32e4e2136f5b8e83970b72d"
+  },
+  "tests": {
+    "E043": 13,
+    "E041_E042": 12,
+    "skips": 0
+  },
+  "native_inputs": {
+    "E023": {
+      "bytes": 11396,
+      "sha256": "813543969734c4c040884900b5e6490e4453fe72c2b2f332edba5f4f18c0cd47"
+    },
+    "E032": {
+      "bytes": 5958,
+      "sha256": "ac35d2884bc4d0e34fc88c3d2e275a6b9c0d14f1781a4537b595ea1c8b1c431a"
+    },
+    "embeddings": {
+      "bytes": 16061,
+      "sha256": "cdf0b59c21a53593d0011b75734b60342145d12621b5a791eadaa3547a7d3f9f"
+    },
+    "embeddings_metadata": {
+      "bytes": 323,
+      "sha256": "8e29c353c0b4f9b587ca2eb373f8b3a2f2bd42342afd2ae34c25b537fbfef71b"
+    },
+    "fasta": {
+      "bytes": 129580,
+      "sha256": "fd6f1840939bce61095de4f97cce21f13f7875b0e4a21c64bd09da8b57cfa6a1"
+    },
+    "features": {
+      "bytes": 19654,
+      "sha256": "c2a6e1ee14a07c44a33f55eeb64a8803d9129968cd15079d3227f6d9efbfa54c"
+    },
+    "features_metadata": {
+      "bytes": 755,
+      "sha256": "641d6bef4cba71d3aa937e6036170452d7c8f864f98c2f65fe0ee9a36ccdc84f"
+    },
+    "markers": {
+      "bytes": 315,
+      "sha256": "015f42174a9a81329c2748beb759ebcf8cbde9484a0204f14e0ccf8a32d7505f"
+    },
+    "model": {
+      "bytes": 12093,
+      "sha256": "d6fcf54c733fbcead658017fe9eb7c465e084df4099159cf954b21afec81da5f"
+    }
+  },
+  "native_axes": {
+    "bp": 128640,
+    "eligible": 64,
+    "rows": 66,
+    "samples": [
+      "sample-0",
+      "sample-1",
+      "sample-2",
+      "sample-3",
+      "sample-4",
+      "sample-5",
+      "sample-6",
+      "sample-7",
+      "sample-8",
+      "sample-9"
+    ]
+  },
+  "native_populations": {
+    "analytic-fixed": {
+      "assigned": {
+        "bp": 0,
+        "contigs": 0
+      },
+      "excluded": {
+        "bp": 640,
+        "contigs": 2
+      },
+      "unassigned": {
+        "bp": 128000,
+        "contigs": 64
+      }
+    },
+    "learned-full": {
+      "assigned": {
+        "bp": 0,
+        "contigs": 0
+      },
+      "excluded": {
+        "bp": 640,
+        "contigs": 2
+      },
+      "unassigned": {
+        "bp": 128000,
+        "contigs": 64
+      }
+    },
+    "learned-inherited": {
+      "assigned": {
+        "bp": 0,
+        "contigs": 0
+      },
+      "excluded": {
+        "bp": 640,
+        "contigs": 2
+      },
+      "unassigned": {
+        "bp": 128000,
+        "contigs": 64
+      }
+    }
+  },
+  "positive_native_axes": {
+    "bp": 28960,
+    "eligible": 8,
+    "rows": 9,
+    "samples": []
+  },
+  "positive_native_populations": {
+    "analytic-fixed": {
+      "assigned": {
+        "bp": 28800,
+        "contigs": 8
+      },
+      "excluded": {
+        "bp": 160,
+        "contigs": 1
+      },
+      "unassigned": {
+        "bp": 0,
+        "contigs": 0
+      }
+    },
+    "learned-full": {
+      "assigned": {
+        "bp": 28800,
+        "contigs": 8
+      },
+      "excluded": {
+        "bp": 160,
+        "contigs": 1
+      },
+      "unassigned": {
+        "bp": 0,
+        "contigs": 0
+      }
+    },
+    "learned-inherited": {
+      "assigned": {
+        "bp": 28800,
+        "contigs": 8
+      },
+      "excluded": {
+        "bp": 160,
+        "contigs": 1
+      },
+      "unassigned": {
+        "bp": 0,
+        "contigs": 0
+      }
+    }
+  },
+  "synthetic_assessments": {
+    "analytic": {
+      "calibration": {
+        "ambiguous_masked": 0,
+        "ambiguous_masked_bp": 0,
+        "bins": 144,
+        "by_family": {
+          "f1": {
+            "bins": 144,
+            "log_loss": 0.644052479598907,
+            "pass_brier": 0.12792253788594557,
+            "queries": 48
+          }
+        },
+        "calibration": [
+          {
+            "lower": 0.0,
+            "n": 16,
+            "observed": 0.3125,
+            "predicted": 0.05003718597497246
+          },
+          {
+            "lower": 0.2,
+            "n": 2,
+            "observed": 0.0,
+            "predicted": 0.31635259050205683
+          },
+          {
+            "lower": 0.4,
+            "n": 5,
+            "observed": 0.6,
+            "predicted": 0.509690167375261
+          },
+          {
+            "lower": 0.6,
+            "n": 2,
+            "observed": 0.0,
+            "predicted": 0.7069122975523819
+          },
+          {
+            "lower": 0.8,
+            "n": 119,
+            "observed": 0.8991596638655462,
+            "predicted": 0.9602358588557147
+          }
+        ],
+        "conditional_fraction_mae": 0.012101572263263064,
+        "contaminated_support": 16,
+        "episodes": 48,
+        "families": 1,
+        "genomes": 4,
+        "log_loss": 0.644052479598907,
+        "null": 12,
+        "null_actual": 12,
+        "null_confusion": {
+          "actual_0_called_0": 35,
+          "actual_0_called_1": 1,
+          "actual_1_called_0": 6,
+          "actual_1_called_1": 6
+        },
+        "paired_purity_crossings": 29,
+        "pass_bins": 115,
+        "pass_brier": 0.12792253788594557,
+        "retrieval_miss": 0,
+        "top1": 0.8333333333333334,
+        "verified_close_rival": 17,
+        "withheld_home": 12
+      },
+      "test": {
+        "ambiguous_masked": 0,
+        "ambiguous_masked_bp": 0,
+        "bins": 144,
+        "by_family": {
+          "f2": {
+            "bins": 144,
+            "log_loss": 0.6873607191571276,
+            "pass_brier": 0.13911934824273356,
+            "queries": 48
+          }
+        },
+        "calibration": [
+          {
+            "lower": 0.0,
+            "n": 22,
+            "observed": 0.3181818181818182,
+            "predicted": 0.0017066180912115787
+          },
+          {
+            "lower": 0.2,
+            "n": 0,
+            "observed": null,
+            "predicted": null
+          },
+          {
+            "lower": 0.4,
+            "n": 4,
+            "observed": 0.5,
+            "predicted": 0.5052685170418365
+          },
+          {
+            "lower": 0.6,
+            "n": 7,
+            "observed": 0.2857142857142857,
+            "predicted": 0.6939291264448365
+          },
+          {
+            "lower": 0.8,
+            "n": 111,
+            "observed": 0.9099099099099099,
+            "predicted": 0.9610691724313765
+          }
+        ],
+        "conditional_fraction_mae": 0.012333576366270884,
+        "contaminated_support": 16,
+        "episodes": 48,
+        "families": 1,
+        "genomes": 4,
+        "log_loss": 0.6873607191571276,
+        "null": 12,
+        "null_actual": 12,
+        "null_confusion": {
+          "actual_0_called_0": 32,
+          "actual_0_called_1": 4,
+          "actual_1_called_0": 6,
+          "actual_1_called_1": 6
+        },
+        "paired_purity_crossings": 32,
+        "pass_bins": 112,
+        "pass_brier": 0.13911934824273356,
+        "retrieval_miss": 0,
+        "top1": 0.7083333333333334,
+        "verified_close_rival": 18,
+        "withheld_home": 12
+      }
+    },
+    "learned": {
+      "calibration": {
+        "ambiguous_masked": 0,
+        "ambiguous_masked_bp": 0,
+        "bins": 144,
+        "by_family": {
+          "f1": {
+            "bins": 144,
+            "log_loss": 0.4690942892251333,
+            "pass_brier": 0.10989239168972699,
+            "queries": 48
+          }
+        },
+        "calibration": [
+          {
+            "lower": 0.0,
+            "n": 0,
+            "observed": null,
+            "predicted": null
+          },
+          {
+            "lower": 0.2,
+            "n": 3,
+            "observed": 0.0,
+            "predicted": 0.3125066408239135
+          },
+          {
+            "lower": 0.4,
+            "n": 20,
+            "observed": 0.35,
+            "predicted": 0.5253215696224431
+          },
+          {
+            "lower": 0.6,
+            "n": 49,
+            "observed": 0.7551020408163265,
+            "predicted": 0.718334809901436
+          },
+          {
+            "lower": 0.8,
+            "n": 72,
+            "observed": 0.9861111111111112,
+            "predicted": 0.9494117263016201
+          }
+        ],
+        "conditional_fraction_mae": 0.006938568049854408,
+        "contaminated_support": 16,
+        "episodes": 48,
+        "families": 1,
+        "genomes": 4,
+        "log_loss": 0.4690942892251333,
+        "null": 12,
+        "null_actual": 12,
+        "null_confusion": {
+          "actual_0_called_0": 36,
+          "actual_0_called_1": 0,
+          "actual_1_called_0": 7,
+          "actual_1_called_1": 5
+        },
+        "paired_purity_crossings": 29,
+        "pass_bins": 115,
+        "pass_brier": 0.10989239168972699,
+        "retrieval_miss": 0,
+        "top1": 0.7916666666666666,
+        "verified_close_rival": 17,
+        "withheld_home": 12
+      },
+      "test": {
+        "ambiguous_masked": 0,
+        "ambiguous_masked_bp": 0,
+        "bins": 144,
+        "by_family": {
+          "f2": {
+            "bins": 144,
+            "log_loss": 0.5228609508093452,
+            "pass_brier": 0.11520135618893332,
+            "queries": 48
+          }
+        },
+        "calibration": [
+          {
+            "lower": 0.0,
+            "n": 0,
+            "observed": null,
+            "predicted": null
+          },
+          {
+            "lower": 0.2,
+            "n": 7,
+            "observed": 0.0,
+            "predicted": 0.26138328562951313
+          },
+          {
+            "lower": 0.4,
+            "n": 24,
+            "observed": 0.5416666666666666,
+            "predicted": 0.495139032975284
+          },
+          {
+            "lower": 0.6,
+            "n": 45,
+            "observed": 0.7111111111111111,
+            "predicted": 0.7128904258665434
+          },
+          {
+            "lower": 0.8,
+            "n": 68,
+            "observed": 0.9852941176470589,
+            "predicted": 0.9589531435336489
+          }
+        ],
+        "conditional_fraction_mae": 0.006979103725559496,
+        "contaminated_support": 16,
+        "episodes": 48,
+        "families": 1,
+        "genomes": 4,
+        "log_loss": 0.5228609508093452,
+        "null": 12,
+        "null_actual": 12,
+        "null_confusion": {
+          "actual_0_called_0": 36,
+          "actual_0_called_1": 0,
+          "actual_1_called_0": 6,
+          "actual_1_called_1": 6
+        },
+        "paired_purity_crossings": 32,
+        "pass_bins": 112,
+        "pass_brier": 0.11520135618893332,
+        "retrieval_miss": 0,
+        "top1": 0.7708333333333334,
+        "verified_close_rival": 18,
+        "withheld_home": 12
+      }
+    },
+    "linear": {
+      "calibration": {
+        "ambiguous_masked": 0,
+        "ambiguous_masked_bp": 0,
+        "bins": 144,
+        "by_family": {
+          "f1": {
+            "bins": 144,
+            "log_loss": 0.4705265699920609,
+            "pass_brier": 0.11078544001848561,
+            "queries": 48
+          }
+        },
+        "calibration": [
+          {
+            "lower": 0.0,
+            "n": 0,
+            "observed": null,
+            "predicted": null
+          },
+          {
+            "lower": 0.2,
+            "n": 3,
+            "observed": 0.0,
+            "predicted": 0.3103217461590506
+          },
+          {
+            "lower": 0.4,
+            "n": 20,
+            "observed": 0.35,
+            "predicted": 0.538300040923984
+          },
+          {
+            "lower": 0.6,
+            "n": 51,
+            "observed": 0.7647058823529411,
+            "predicted": 0.7182345673678949
+          },
+          {
+            "lower": 0.8,
+            "n": 70,
+            "observed": 0.9857142857142858,
+            "predicted": 0.9524724612039547
+          }
+        ],
+        "conditional_fraction_mae": 0.006835476522278657,
+        "contaminated_support": 16,
+        "episodes": 48,
+        "families": 1,
+        "genomes": 4,
+        "log_loss": 0.4705265699920609,
+        "null": 12,
+        "null_actual": 12,
+        "null_confusion": {
+          "actual_0_called_0": 36,
+          "actual_0_called_1": 0,
+          "actual_1_called_0": 7,
+          "actual_1_called_1": 5
+        },
+        "paired_purity_crossings": 29,
+        "pass_bins": 115,
+        "pass_brier": 0.11078544001848561,
+        "retrieval_miss": 0,
+        "top1": 0.7916666666666666,
+        "verified_close_rival": 17,
+        "withheld_home": 12
+      },
+      "test": {
+        "ambiguous_masked": 0,
+        "ambiguous_masked_bp": 0,
+        "bins": 144,
+        "by_family": {
+          "f2": {
+            "bins": 144,
+            "log_loss": 0.5263190797841796,
+            "pass_brier": 0.11520042324689365,
+            "queries": 48
+          }
+        },
+        "calibration": [
+          {
+            "lower": 0.0,
+            "n": 0,
+            "observed": null,
+            "predicted": null
+          },
+          {
+            "lower": 0.2,
+            "n": 7,
+            "observed": 0.0,
+            "predicted": 0.255174492702415
+          },
+          {
+            "lower": 0.4,
+            "n": 24,
+            "observed": 0.5416666666666666,
+            "predicted": 0.5089043457693121
+          },
+          {
+            "lower": 0.6,
+            "n": 45,
+            "observed": 0.7111111111111111,
+            "predicted": 0.7092901834257688
+          },
+          {
+            "lower": 0.8,
+            "n": 68,
+            "observed": 0.9852941176470589,
+            "predicted": 0.9583131525738622
+          }
+        ],
+        "conditional_fraction_mae": 0.00677968536136451,
+        "contaminated_support": 16,
+        "episodes": 48,
+        "families": 1,
+        "genomes": 4,
+        "log_loss": 0.5263190797841796,
+        "null": 12,
+        "null_actual": 12,
+        "null_confusion": {
+          "actual_0_called_0": 36,
+          "actual_0_called_1": 0,
+          "actual_1_called_0": 6,
+          "actual_1_called_1": 6
+        },
+        "paired_purity_crossings": 32,
+        "pass_bins": 112,
+        "pass_brier": 0.11520042324689365,
+        "retrieval_miss": 0,
+        "top1": 0.7708333333333334,
+        "verified_close_rival": 18,
+        "withheld_home": 12
+      }
+    }
+  },
+  "resource_measurements": {
+    "disk_bytes": {
+      "comparison": 75494,
+      "scale-2080": 543179,
+      "scale-256": 83506
+    },
+    "model_bytes": 12093,
+    "stages": [
+      {
+        "platform": "macOS-26.1-x86_64-i386-64bit",
+        "process_peak_rss_bytes": 255074304,
+        "python": "3.10.15",
+        "stage": "fit",
+        "versions": {
+          "igraph": "0.11.8",
+          "leidenalg": "0.10.2",
+          "numba": "0.60.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "torch": "2.2.2"
+        },
+        "wall_seconds": 3.4445349000015995
+      },
+      {
+        "platform": "macOS-26.1-x86_64-i386-64bit",
+        "process_peak_rss_bytes": 209637376,
+        "python": "3.10.15",
+        "stage": "compare",
+        "versions": {
+          "igraph": "0.11.8",
+          "leidenalg": "0.10.2",
+          "numba": "0.60.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "torch": "2.2.2"
+        },
+        "wall_seconds": 2.919237277994398
+      },
+      {
+        "platform": "macOS-26.1-x86_64-i386-64bit",
+        "process_peak_rss_bytes": 183996416,
+        "python": "3.10.15",
+        "stage": "scale-256",
+        "versions": {
+          "igraph": "0.11.8",
+          "leidenalg": "0.10.2",
+          "numba": "0.60.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "torch": "2.2.2"
+        },
+        "wall_seconds": 9.559653781005181
+      },
+      {
+        "platform": "macOS-26.1-x86_64-i386-64bit",
+        "process_peak_rss_bytes": 200028160,
+        "python": "3.10.15",
+        "stage": "scale-2080",
+        "versions": {
+          "igraph": "0.11.8",
+          "leidenalg": "0.10.2",
+          "numba": "0.60.0",
+          "numpy": "1.26.4",
+          "scipy": "1.13.1",
+          "torch": "2.2.2"
+        },
+        "wall_seconds": 86.72293398200418
+      }
+    ]
+  },
+  "scale_2080_stage_seconds": {
+    "analytic-fixed/fixed_votes_and_score_export": 14.802706832997501,
+    "analytic-fixed/quality_selection": 0.04100996300985571,
+    "full/bank_export": 0.049011534996679984,
+    "full/generation": 18.025158794000163,
+    "full/retrieval_audit": 11.574986634004745,
+    "full/whole_features": 12.141980882995995,
+    "inherited/bank_export": 0.07260580299771391,
+    "inherited/generation": 19.293630082000163,
+    "inherited/retrieval_audit": 3.4829355090041645,
+    "inherited/whole_features": 6.839362243001233,
+    "learned-full/fixed_votes_and_score_export": 0.005214101998717524,
+    "learned-full/quality_selection": 0.06282910599838942,
+    "learned-inherited/fixed_votes_and_score_export": 0.005408597004134208,
+    "learned-inherited/quality_selection": 0.03069084300659597
+  },
+  "diagnostics": {
+    "native-cache": {
+      "analytic-fixed": {
+        "bank": "full.npz",
+        "candidates": 47,
+        "memberships": 456,
+        "comparisons": 1053,
+        "rows_without_home": 0,
+        "exact_per_view_lists_verified": 24,
+        "combined_best_retrieved": 24,
+        "combined_best_available": 24,
+        "exhaustive_and_shortlist_decisions_equal": 24,
+        "maximum_component": 47,
+        "objective": 0.0,
+        "upper_bound": 0.0,
+        "greedy": 0.0
+      },
+      "learned-full": {
+        "bank": "full.npz",
+        "candidates": 47,
+        "memberships": 456,
+        "comparisons": 1053,
+        "rows_without_home": 0,
+        "exact_per_view_lists_verified": 24,
+        "combined_best_retrieved": 24,
+        "combined_best_available": 24,
+        "exhaustive_and_shortlist_decisions_equal": 24,
+        "maximum_component": 47,
+        "objective": 0.0,
+        "upper_bound": 0.0,
+        "greedy": 0.0
+      },
+      "learned-inherited": {
+        "bank": "inherited.npz",
+        "candidates": 5,
+        "memberships": 160,
+        "comparisons": 128,
+        "rows_without_home": 0,
+        "exact_per_view_lists_verified": 24,
+        "combined_best_retrieved": 24,
+        "combined_best_available": 24,
+        "exhaustive_and_shortlist_decisions_equal": 24,
+        "maximum_component": 5,
+        "objective": 0.0,
+        "upper_bound": 0.0,
+        "greedy": 0.0
+      }
+    },
+    "scale-256": {
+      "analytic-fixed": {
+        "bank": "full.npz",
+        "candidates": 117,
+        "memberships": 2181,
+        "comparisons": 2614,
+        "rows_without_home": 0,
+        "exact_per_view_lists_verified": 24,
+        "combined_best_retrieved": 24,
+        "combined_best_available": 24,
+        "exhaustive_and_shortlist_decisions_equal": 24,
+        "maximum_component": 117,
+        "objective": 1974770.3435890698,
+        "upper_bound": 1974910.8958985594,
+        "greedy": 1974770.3435890698
+      },
+      "learned-full": {
+        "bank": "full.npz",
+        "candidates": 117,
+        "memberships": 2181,
+        "comparisons": 2614,
+        "rows_without_home": 0,
+        "exact_per_view_lists_verified": 24,
+        "combined_best_retrieved": 24,
+        "combined_best_available": 24,
+        "exhaustive_and_shortlist_decisions_equal": 24,
+        "maximum_component": 117,
+        "objective": 1164924.6768226794,
+        "upper_bound": 1307353.3977264112,
+        "greedy": 1164924.6768226794
+      },
+      "learned-inherited": {
+        "bank": "inherited.npz",
+        "candidates": 49,
+        "memberships": 1186,
+        "comparisons": 2648,
+        "rows_without_home": 0,
+        "exact_per_view_lists_verified": 24,
+        "combined_best_retrieved": 24,
+        "combined_best_available": 24,
+        "exhaustive_and_shortlist_decisions_equal": 24,
+        "maximum_component": 49,
+        "objective": 907907.2846044004,
+        "upper_bound": 1018847.964534048,
+        "greedy": 907907.2846044004
+      }
+    },
+    "scale-2080": {
+      "analytic-fixed": {
+        "bank": "full.npz",
+        "candidates": 1112,
+        "memberships": 17760,
+        "comparisons": 24281,
+        "rows_without_home": 0,
+        "exact_per_view_lists_verified": 24,
+        "combined_best_retrieved": 23,
+        "combined_best_available": 24,
+        "exhaustive_and_shortlist_decisions_equal": 24,
+        "maximum_component": 1112,
+        "objective": 15925019.644353999,
+        "upper_bound": 15925955.15050287,
+        "greedy": 15925019.644353999
+      },
+      "learned-full": {
+        "bank": "full.npz",
+        "candidates": 1112,
+        "memberships": 17760,
+        "comparisons": 24281,
+        "rows_without_home": 0,
+        "exact_per_view_lists_verified": 24,
+        "combined_best_retrieved": 23,
+        "combined_best_available": 24,
+        "exhaustive_and_shortlist_decisions_equal": 24,
+        "maximum_component": 1112,
+        "objective": 9591572.143068522,
+        "upper_bound": 10492042.649972688,
+        "greedy": 9591572.143068522
+      },
+      "learned-inherited": {
+        "bank": "inherited.npz",
+        "candidates": 408,
+        "memberships": 9356,
+        "comparisons": 26856,
+        "rows_without_home": 0,
+        "exact_per_view_lists_verified": 24,
+        "combined_best_retrieved": 24,
+        "combined_best_available": 24,
+        "exhaustive_and_shortlist_decisions_equal": 24,
+        "maximum_component": 408,
+        "objective": 6165008.833940712,
+        "upper_bound": 6417487.79465438,
+        "greedy": 6165008.833940712
+      }
+    }
+  },
+  "artifact_root": "artifacts/e043-competitive-genome-assignment/preparation",
+  "files": {
+    "unit-final.log": {
+      "bytes": 1833,
+      "sha256": "94c27d5fb64f4fe831cf18b28f212ccd50bd90521a1a0d2087db2e5997ebab60"
+    },
+    "regression-final.log": {
+      "bytes": 1991,
+      "sha256": "ae443d35444342dd04e4990f6097a5ba791a9e4de28e8fce7239fa0f62d10bcd"
+    },
+    "regression-isolated.log": {
+      "bytes": 1228,
+      "sha256": "ce1229ca1689f4e71a2e2390b9005ba3b902e372ff32c42b322129858ffc5c01"
+    },
+    "source-final.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "verify-final.log": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "unit-7.log": {
+      "bytes": 2387,
+      "sha256": "7559e92eaccb909a1c8850644764ae012a1f10f6b9924a1ad2163c215990ec55"
+    },
+    "unit-1.log": {
+      "bytes": 185,
+      "sha256": "2e1eac38f8dbbff710932acdf8a5d0a20378780f9c71d7498f2f2f36ecb4fba5"
+    },
+    "native-bd63d92/model.json": {
+      "bytes": 12093,
+      "sha256": "d6fcf54c733fbcead658017fe9eb7c465e084df4099159cf954b21afec81da5f"
+    },
+    "native-bd63d92/measured.json": {
+      "bytes": 1716,
+      "sha256": "51ad2b8ca0b4c11657b2335b7cbed247d05180271661c7341582269888649a0a"
+    },
+    "native-bd63d92/comparison/completed.json": {
+      "bytes": 24859,
+      "sha256": "3d99f88caf449feb6dc394683fc29c1b6af242e05c7c0d6d63fc921a07259a13"
+    },
+    "native-bd63d92/scale-256/summary.json": {
+      "bytes": 18003,
+      "sha256": "445114feef008476a2e85aa11376b0e7acdca40cc0ab99ed81de9753ecea979e"
+    },
+    "native-bd63d92/scale-2080/summary.json": {
+      "bytes": 18220,
+      "sha256": "78a6787340767f38ce7149c76687ed641ad594598dce36603690533c07f71ec0"
+    },
+    "positive-native-bd63d92/comparison/completed.json": {
+      "bytes": 12631,
+      "sha256": "5c47a53c57dbf643e8ec907f4078a8b4843d9e39bc3fcef943b9e7a3d0574ab7"
+    },
+    "native-1/comparison/completed.json": {
+      "bytes": 24168,
+      "sha256": "9944596b147320a47ae9726b7cae875c202bc3d89dde81d56fb48569c09132ff"
+    }
+  },
+  "native_dependency_check": "29 of 29 installed distribution versions matched the prior local standalone receipt; distribution metadata locations resolved inside the prefix",
+  "source_review_replayed": true,
+  "native_result_verified_separate_process": true,
+  "biological_training": false,
+  "community_result": null,
+  "cloud_used": false
+}
