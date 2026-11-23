@@ -1,0 +1,89 @@
+{
+  "base": "ce0c5264f97e2b5148a3e0d0128a647321098447",
+  "inherited_product_tree": "410ed21dcda58e2d68fb095171f54c4e920f820f",
+  "inputs_and_source": {
+    "src/dl_binner/competitive/__init__.py": {
+      "bytes": 81,
+      "sha256": "b5e5e1af0e8109fe4ba6267bf51d4e25bceb8551645170176cb0f6d7e2ed4954"
+    },
+    "src/dl_binner/competitive/diagnostics.py": {
+      "bytes": 1942,
+      "sha256": "097a93586e4d60fc62a56d2991cc5d9ac1588fefc91b893fd3fcb4107bee0218"
+    },
+    "src/dl_binner/competitive/pipeline.py": {
+      "bytes": 6693,
+      "sha256": "e15c6f8fc2fd49420d2e85da4248aca8c79c3e2dcd2100d9196f6c4f83345757"
+    },
+    "src/dl_binner/competitive/profiles.py": {
+      "bytes": 7482,
+      "sha256": "3a3e51caf2dd65a7a6cd85485b264a00318238343e9bd0e2fc29c3abf312906c"
+    },
+    "src/dl_binner/competitive/proposals.py": {
+      "bytes": 6754,
+      "sha256": "43808af2645728db191030837305d63b26cb96b8af3c32a17caea7e02a49e11a"
+    },
+    "src/dl_binner/competitive/scoring.py": {
+      "bytes": 5927,
+      "sha256": "249216a349cf937043e0175a75e564832ccdc9db059e883caea995f01adcc2e0"
+    },
+    "src/dl_binner/competitive/selection.py": {
+      "bytes": 3316,
+      "sha256": "faa63a19fcc8b551f00c7a04c360a9ae3bb18d7d661857ba60d84154dda0bf68"
+    },
+    "src/dl_binner/competitive/training.py": {
+      "bytes": 16349,
+      "sha256": "0805899c5229715055e8dacb0b8c0e384c124ee0b02f536f8a196d38df72efcb"
+    },
+    "src/dl_binner/competitive/worker.py": {
+      "bytes": 8634,
+      "sha256": "b18f86c5771259ede95fefbc193ffc11bf6e91e001b7e685d5c0c4ba4d7437df"
+    },
+    "tests/test_e043_competitive.py": {
+      "bytes": 18981,
+      "sha256": "83efc8db15f3cb9ce1736cd376283e58e95135e4b31f5c762182d94dc63c7231"
+    },
+    "scripts/e043.py": {
+      "bytes": 303,
+      "sha256": "5141c70b95a6fbd006c6b328e0a20ac62b1b39d3abebf3a2da1bf16ab19cfbcb"
+    },
+    "pyproject.toml": {
+      "bytes": 868,
+      "sha256": "675180d83fbd3efb82f7f5f93272e466a9a179a1b67ff05122debd5bbca1c9c7"
+    },
+    "AGENTS.md": {
+      "bytes": 69448,
+      "sha256": "9a3f1199dcf9622a0f6c1522dfe83233e2c9cbc65782aef567aa8d8e79a0705d"
+    },
+    "experiments/E043-competitive-genome-assignment/evaluate.py": {
+      "bytes": 4896,
+      "sha256": "ad70f0748774e08ab023f2f976b1582d60ef4d990baa4e13e1707712239f72a1"
+    },
+    "experiments/E043-competitive-genome-assignment/fixture.py": {
+      "bytes": 6482,
+      "sha256": "375fda07e6085c28bebdc158252f5cafb01a5377c371ffc046d55b405825369a"
+    },
+    "experiments/E043-competitive-genome-assignment/review_sources.py": {
+      "bytes": 2829,
+      "sha256": "4c90a68cc25f97ec225787185668bd24ab7c4619d9a609bfea2d040958b80eec"
+    },
+    "experiments/E043-competitive-genome-assignment/input-lock.json": {
+      "bytes": 8776,
+      "sha256": "706437d3036eda01a7ab4c832cfdc67d745d8b20c32e4e2136f5b8e83970b72d"
+    },
+    "experiments/E043-competitive-genome-assignment/protocol.md": {
+      "bytes": 17360,
+      "sha256": "db1991280e2ccb5652f42afc10ef1b31bbaca2006e50caacd88aabf64beaefb3"
+    },
+    "experiments/E043-competitive-genome-assignment/training-source.md": {
+      "bytes": 9931,
+      "sha256": "6cf0ca2b793f7aee3bcbbc2168799412f67d759cb2dada981b7ef38aeeeb8f95"
+    }
+  },
+  "local_numerical_dependency_receipt": {
+    "bytes": 11144,
+    "sha256": "d4cfedbe88ef571acda35e8a9ae8205f1b6412a1e7c275e4ebb23a46b917f3d1"
+  },
+  "local_runtime_distribution_count": 29,
+  "external_training": "pending",
+  "community_fit": "pending"
+}

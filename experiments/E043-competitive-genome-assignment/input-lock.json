@@ -1,0 +1,256 @@
+{
+  "baseline": "ce0c526",
+  "inventory_E031": {
+    "bytes": 432412,
+    "sha256": "4938fa080d1e5be90e59ce1068a5a5a3f580369fa672e4d186cc573a4ee80eef"
+  },
+  "inventory_E032": {
+    "bytes": 98445,
+    "sha256": "4ddf7ce1ee3e2f22cf91c9871b403273bf37ecb0d2d17f726f72ed47cb090635"
+  },
+  "modes": {
+    "E009-noGLM": {
+      "axis": {
+        "rows": 145702,
+        "bp": 231678157,
+        "eligible": 89041,
+        "samples": [
+          "cami3_toy_human_gut_short_read_sample_0",
+          "cami3_toy_human_gut_short_read_sample_2",
+          "cami3_toy_human_gut_short_read_sample_3",
+          "cami3_toy_human_gut_short_read_sample_4",
+          "cami3_toy_human_gut_short_read_sample_6",
+          "cami3_toy_human_gut_short_read_sample_9",
+          "cami3_toy_human_gut_short_read_sample_10",
+          "cami3_toy_human_gut_short_read_sample_11",
+          "cami3_toy_human_gut_short_read_sample_14",
+          "cami3_toy_human_gut_short_read_sample_17"
+        ]
+      },
+      "files": {
+        "features": {
+          "bytes": 42384557,
+          "sha256": "277da629a666887d47da800847482aea059b71dd992cedf003dad1e9701f182e"
+        },
+        "features_metadata": {
+          "bytes": 1103,
+          "sha256": "2b24603bd278f81178b3b843faeb961fb27061accb0df3f7968d9d5a937f9a8a"
+        },
+        "markers": {
+          "bytes": 1301132,
+          "sha256": "035d88e159a8c6aa29580c4fec28a3f0c470e553f97a0f9a9d04cf6a76b44c05"
+        },
+        "fasta": {
+          "bytes": 237732361,
+          "sha256": "d8ea66f546d9ae74078fb0db59a96b0521be1c3612dc3923ec16a9d245442f33"
+        },
+        "embeddings": {
+          "bytes": 21879293,
+          "sha256": "ab8b75bc2027d26c6eba683c22872d02816b43c7d7441e7ac4cd5b9ffd811445"
+        },
+        "embeddings_metadata": {
+          "bytes": 1042,
+          "sha256": "6fa3f9ff943b89b4dc0fccd16b666239cfed9a25d1b7523ff3d9f337228bc9a5"
+        },
+        "E023": {
+          "bytes": 19133758,
+          "sha256": "636dff299d9179ed8afa8b08dfba346a20f3e03eb1febf940ae19e1f3d6a92d6"
+        },
+        "E032": {
+          "bytes": 9247405,
+          "sha256": "354b26193682ebc7f8f79f56a664e6a91e55b9269ba37e1a3666aae8d8016233"
+        }
+      },
+      "lineage": {
+        "bootstrap": {
+          "bytes": 3636592,
+          "sha256": "ab0160ed5793addf5f36ceec64d70b523d655d5c4b5fe98597defc43e69404ca"
+        },
+        "source_pairs": {
+          "bytes": 520258,
+          "sha256": "0724b48db6368be2e18db2af5c578cd96e8be76ac2d688aefbc431b11a8e6af4"
+        },
+        "confidence_receipt": {
+          "bytes": 31880,
+          "sha256": "d91971abc60c6b0ba67182652fb49ae4738a92c064b637f61713843d8c3a4df5"
+        },
+        "admitted_pairs": {
+          "bytes": 2214,
+          "sha256": "1f4de40b81a8aece55c303f8591d5c2de824ddd7dd789cc5cd426db2dca1e458"
+        },
+        "frozen": null,
+        "student": {
+          "bytes": 4443664,
+          "sha256": "0fe53089c0a1b6635238ecbd77f9d999b030a447ecf2ff5f7661f153c042f9df"
+        },
+        "student_metadata": {
+          "bytes": 52892,
+          "sha256": "02765e86535f853e9257d698bcc20298d8c783d5bdb94f05b481e497322751da"
+        }
+      }
+    },
+    "E009-GLM": {
+      "axis": {
+        "rows": 145702,
+        "bp": 231678157,
+        "eligible": 89041,
+        "samples": [
+          "cami3_toy_human_gut_short_read_sample_0",
+          "cami3_toy_human_gut_short_read_sample_2",
+          "cami3_toy_human_gut_short_read_sample_3",
+          "cami3_toy_human_gut_short_read_sample_4",
+          "cami3_toy_human_gut_short_read_sample_6",
+          "cami3_toy_human_gut_short_read_sample_9",
+          "cami3_toy_human_gut_short_read_sample_10",
+          "cami3_toy_human_gut_short_read_sample_11",
+          "cami3_toy_human_gut_short_read_sample_14",
+          "cami3_toy_human_gut_short_read_sample_17"
+        ]
+      },
+      "files": {
+        "features": {
+          "bytes": 42384557,
+          "sha256": "277da629a666887d47da800847482aea059b71dd992cedf003dad1e9701f182e"
+        },
+        "features_metadata": {
+          "bytes": 1103,
+          "sha256": "2b24603bd278f81178b3b843faeb961fb27061accb0df3f7968d9d5a937f9a8a"
+        },
+        "markers": {
+          "bytes": 1301132,
+          "sha256": "035d88e159a8c6aa29580c4fec28a3f0c470e553f97a0f9a9d04cf6a76b44c05"
+        },
+        "fasta": {
+          "bytes": 237732361,
+          "sha256": "d8ea66f546d9ae74078fb0db59a96b0521be1c3612dc3923ec16a9d245442f33"
+        },
+        "embeddings": {
+          "bytes": 21878882,
+          "sha256": "542b54a59b71a26cc3ef51c682d92c33bcad3ad49fd41fadb9a91f3cfb9e890b"
+        },
+        "embeddings_metadata": {
+          "bytes": 1042,
+          "sha256": "3e5b04d7fed25a39c1fa9c03b9bd8c9094b91d9859067762557744c26b2a2562"
+        },
+        "E023": {
+          "bytes": 19013777,
+          "sha256": "8c4b9fcaa4c8133e8382f1436592153c290708b8a5c41721e7b65dae1e11a22b"
+        },
+        "E032": {
+          "bytes": 9088580,
+          "sha256": "2684c6c39e990bd97c457fa9839d2024e3e35a52f083e980e11e4d03ce5e37c8"
+        }
+      },
+      "lineage": {
+        "bootstrap": {
+          "bytes": 5506582,
+          "sha256": "d78fd7b988f09918ce6c5789b803fea216e8c0a0ddf83b7918a82d8ca73373a7"
+        },
+        "source_pairs": {
+          "bytes": 519958,
+          "sha256": "97e30136e7925c854b1c0c0b08d4651326c821ac731130d5c3f983cdf9b3ba52"
+        },
+        "confidence_receipt": {
+          "bytes": 31974,
+          "sha256": "8d3808d5670966ae9ad4af7ac290c21759e90c173119ac4a56096ac21b5913f3"
+        },
+        "admitted_pairs": {
+          "bytes": 2212,
+          "sha256": "bae6d6b92291fb75162ba7b460a928ad5f0086be3669331ee3e4960e980a049d"
+        },
+        "frozen": {
+          "bytes": 6063,
+          "sha256": "636f1fb852c3efd6899321e0f1a3de90a91271cf438c4dfb2508b2ba9eb01520"
+        },
+        "student": {
+          "bytes": 6777188,
+          "sha256": "eef881e01a1fa8c5986732737a5eb7f954be6f484de94484297d94087c4ae52e"
+        },
+        "student_metadata": {
+          "bytes": 98798,
+          "sha256": "b32b88c63c4a3025fa084b49587aa199641b67b13334cc56439419d7c612aae1"
+        }
+      }
+    },
+    "oral-noGLM": {
+      "axis": {
+        "rows": 1286547,
+        "bp": 1669981123,
+        "eligible": 508763,
+        "samples": [
+          "oral_sample_6",
+          "oral_sample_7",
+          "oral_sample_8",
+          "oral_sample_13",
+          "oral_sample_14",
+          "oral_sample_15",
+          "oral_sample_16",
+          "oral_sample_17",
+          "oral_sample_18",
+          "oral_sample_19"
+        ]
+      },
+      "files": {
+        "features": {
+          "bytes": 338210613,
+          "sha256": "2e63033f1da4720a4e42fbb8aa8f45af2187377ba36bb5fc6aa245549e7846c5"
+        },
+        "features_metadata": {
+          "bytes": 852,
+          "sha256": "b03907a416f4cfe146a42ce461cd2a937e011a5299382d0e6984c62c5b5c780a"
+        },
+        "markers": {
+          "bytes": 26815264,
+          "sha256": "e8d44c1dc18ea9f55e70548fb4de01581c4639834e87db720134e43c2127b8f1"
+        },
+        "fasta": {
+          "bytes": 1757466319,
+          "sha256": "ecf1c24c01f3c9498c79703dfe82fff20422b907954f0b11ef4e87ea342ff65d"
+        },
+        "embeddings": {
+          "bytes": 185984963,
+          "sha256": "08a4deb436a65711022202fd31568c7d29b95935b806f17bf63d57d921f69b9f"
+        },
+        "embeddings_metadata": {
+          "bytes": 785,
+          "sha256": "3f9c5528cad1339fd03dbe776ad1f8549a64930aa457d3a528a1771687d8b050"
+        },
+        "E023": {
+          "bytes": 356468588,
+          "sha256": "ec38483cad2b5e6d2d5e6e560eef80f2ae9a88d724bb79e71ec030a11f770ee2"
+        },
+        "E032": {
+          "bytes": 161187418,
+          "sha256": "516b90c72b3e6aa1a3e43148b9eaf44e9acea134a72ebe66602362827a191d5a"
+        }
+      },
+      "lineage": {
+        "bootstrap": {
+          "bytes": 3636336,
+          "sha256": "1d4d58963b3887612c9754958d2df410b64a997b1908fc755492cc1635adc6cf"
+        },
+        "source_pairs": {
+          "bytes": 63371959,
+          "sha256": "e9c007bcbc9adf54be6ef426eb7bef5517feadcaa490264edc7b78a222103dca"
+        },
+        "confidence_receipt": {
+          "bytes": 31868,
+          "sha256": "f8267ac9a4b233220793d2c5852df65a5ddd2655ee387f6cc500398300945e59"
+        },
+        "admitted_pairs": {
+          "bytes": 1968,
+          "sha256": "281e13f987d0cdf5f17305d17b2ef2100e65437fdbbd64616ae7b6a3f38eda0d"
+        },
+        "frozen": null,
+        "student": {
+          "bytes": 4443408,
+          "sha256": "5c29881d96a61b34e85542e86c075475241f566c257a69cd1b45b42f04164d6c"
+        },
+        "student_metadata": {
+          "bytes": 52811,
+          "sha256": "86c2ce2fbcb11e64253d5302a0b024a6b36052474196fdc6c925158cb96716c6"
+        }
+      }
+    }
+  }
+}

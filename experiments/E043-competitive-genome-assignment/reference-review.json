@@ -1,0 +1,181 @@
+{
+  "source_files_verified": 32,
+  "bp": 37671129,
+  "species": 16,
+  "sources": {
+    "experiments/E003-representation-screen/sources.json": {
+      "bytes": 31886,
+      "sha256": "ff066a8d5c364df48ef97af9531c131db4d597fea536187bf44ddbb8c74d74fc"
+    },
+    "artifacts/e014-multiview-reconstruction/source-validation-v2/references.json": {
+      "bytes": 632236,
+      "sha256": "741a84bd8d23ef96c5ae3b8e117e5736eacda80ca8266f377f0a7708a20fdcc0"
+    },
+    "artifacts/e009-truth-v2/20261015/attempt-local-v2/truth-v2/reference-map.json": {
+      "bytes": 3271444,
+      "sha256": "93a76a04993bdfca258930faafbef03543d28b3f7fafbf44d3f7323b1981614d"
+    }
+  },
+  "oral_records": 1410,
+  "E009_canonical_records": 7607,
+  "panel": [
+    {
+      "accession": "NC_013715.1",
+      "oral_catalog_hits": [
+        "AP011540.1"
+      ],
+      "oral_identical_dna": [
+        "AP011540.1"
+      ],
+      "E009_catalog_hits": []
+    },
+    {
+      "accession": "NC_014643.1",
+      "oral_catalog_hits": [
+        "CP002280.1"
+      ],
+      "oral_identical_dna": [
+        "CP002280.1"
+      ],
+      "E009_catalog_hits": []
+    },
+    {
+      "accession": "NC_004350.2",
+      "oral_catalog_hits": [
+        "AE014133.2"
+      ],
+      "oral_identical_dna": [
+        "AE014133.2"
+      ],
+      "E009_catalog_hits": []
+    },
+    {
+      "accession": "NC_009785.1",
+      "oral_catalog_hits": [
+        "CP000725.1"
+      ],
+      "oral_identical_dna": [
+        "CP000725.1"
+      ],
+      "E009_catalog_hits": []
+    },
+    {
+      "accession": "NC_009009.1",
+      "oral_catalog_hits": [
+        "CP000387.1"
+      ],
+      "oral_identical_dna": [
+        "CP000387.1"
+      ],
+      "E009_catalog_hits": []
+    },
+    {
+      "accession": "NC_013853.1",
+      "oral_catalog_hits": [
+        "FN568063.1"
+      ],
+      "oral_identical_dna": [
+        "FN568063.1"
+      ],
+      "E009_catalog_hits": []
+    },
+    {
+      "accession": "NC_002950.2",
+      "oral_catalog_hits": [
+        "AE015924.1"
+      ],
+      "oral_identical_dna": [
+        "AE015924.1"
+      ],
+      "E009_catalog_hits": []
+    },
+    {
+      "accession": "NC_016610.1",
+      "oral_catalog_hits": [
+        "CP003191.1"
+      ],
+      "oral_identical_dna": [
+        "CP003191.1"
+      ],
+      "E009_catalog_hits": []
+    },
+    {
+      "accession": "NC_002967.9",
+      "oral_catalog_hits": [
+        "AE017226.1"
+      ],
+      "oral_identical_dna": [
+        "AE017226.1"
+      ],
+      "E009_catalog_hits": []
+    },
+    {
+      "accession": "NC_003454.1",
+      "oral_catalog_hits": [
+        "AE009951.2"
+      ],
+      "oral_identical_dna": [
+        "AE009951.2"
+      ],
+      "E009_catalog_hits": []
+    },
+    {
+      "accession": "NC_013192.1",
+      "oral_catalog_hits": [
+        "CP001685.1"
+      ],
+      "oral_identical_dna": [
+        "CP001685.1"
+      ],
+      "E009_catalog_hits": []
+    },
+    {
+      "accession": "NC_015964.1",
+      "oral_catalog_hits": [
+        "FQ312002.1"
+      ],
+      "oral_identical_dna": [
+        "FQ312002.1"
+      ],
+      "E009_catalog_hits": []
+    },
+    {
+      "accession": "NC_000907.1",
+      "oral_catalog_hits": [
+        "L42023.1"
+      ],
+      "oral_identical_dna": [
+        "L42023.1"
+      ],
+      "E009_catalog_hits": []
+    },
+    {
+      "accession": "NC_003112.2",
+      "oral_catalog_hits": [
+        "AE002098.2"
+      ],
+      "oral_identical_dna": [
+        "AE002098.2"
+      ],
+      "E009_catalog_hits": []
+    },
+    {
+      "accession": "NC_002946.2",
+      "oral_catalog_hits": [
+        "AE004969.1"
+      ],
+      "oral_identical_dna": [
+        "AE004969.1"
+      ],
+      "E009_catalog_hits": []
+    },
+    {
+      "accession": "NC_006085.1",
+      "oral_catalog_hits": [],
+      "oral_identical_dna": [],
+      "E009_catalog_hits": []
+    }
+  ],
+  "near_overlap": "unmeasured",
+  "independently_admitted_for_training": false
+}

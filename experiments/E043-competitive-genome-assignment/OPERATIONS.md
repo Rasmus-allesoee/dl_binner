@@ -1,6 +1,6 @@
 # E043 — Competitive genome assignment
 
-**Proposed for local implementation at the November 23 handoff. The protocol and biological comparison are pending.** [D016](../../docs/decisions/D016-competitive-genome-assignment.md) owns the architecture choice and prospective comparison. The [recovery audit](../../docs/evidence/recovery-architecture-2026-11-22/README.md) owns measured opportunity and failure localization. The [method survey](../../docs/evidence/recovery-architecture-2026-11-22/methods.md) and its [source inventory](../../docs/evidence/recovery-architecture-2026-11-22/source-code.json) give exact implementation precedents. This document owns the following local preparation prompt. It becomes an instruction to act when the owner invokes it.
+The owner invoked the local preparation prompt below from `ce0c526`. The [protocol](protocol.md) owns the prospective scientific thresholds and the [source contract](training-source.md) owns the external pilot. The [engineering record](README.md) owns actual local outcomes. The following original prompt is retained as provenance.
 
 ## Exact following prompt
 
@@ -17,3 +17,10 @@
 > After evaluating the separate results, recommend the single strongest next research step, explain why, and give me its exact prompt.
 
 A change that only adjusts old graph ranks, marker cutoffs or anchor-size weights would leave the main D016 hypothesis untested. Report a local engineering success separately from any later biological recovery result.
+
+
+## Exact next prompt
+
+> Prepare the E043 external-source pilot from the committed local E043 prototype and engineering receipt. Use the [training-source contract](training-source.md) and [frozen protocol](protocol.md). I authorize a bounded local acquisition of metadata and at most 36 independently verified isolate assemblies, up to 0.5 GB uncompressed chromosome DNA, and one external-only development fit with the prescribed analytic and affine controls. Start with a dated lineage-metadata inventory, available evaluation reference catalogs and existing overlap evidence. Check which reference DNA or sketches actually exist for the near-overlap screen. If screening needs a separate bulk reference transfer or paid access, record the missing bytes, source and smallest way to resolve it, complete the independent metadata work and ask before that transfer.
+>
+> Freeze versioned accession and BioSample pairs, chromosome intervals, family-disjoint folds, ANI/overlap tool and parameters, E009/Oral/reserved inventories, runtime and exclusions before admitting the source panel. Retain close verified different-isolate rivals and both sides of the whole-bin purity boundary. Keep the reviewed E003 chromosome panel excluded. Fit only after the source review passes. Evaluate once on held-out test families, report actual pilot resource use and compare membership, null decisions, pass calibration and conditional mass against both controls. Preserve null or negative results. Keep the learned checkpoint only under the pilot decision in the source contract. Return the single strongest next step and its exact prompt. Cloud, community fits, full reference pretraining and any larger acquisition require separate authorization.
