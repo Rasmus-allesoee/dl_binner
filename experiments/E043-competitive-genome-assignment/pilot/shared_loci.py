@@ -48,6 +48,62 @@ def indistinguishable_tiles(lo, hi, cigar):
     return query, {tile for tile, n in enumerate(errors,first) if n <= 2}
 
 
+def reverse_axes(cigar, strand):
+    """Reorient an EQX CIGAR to walk the forward query axis as the new target."""
+    steps = CIGAR.findall(cigar)
+    if strand == '-':
+        steps.reverse()
+    swap = str.maketrans('ID', 'DI')
+    return ''.join(bp + op.translate(swap) for bp, op in steps)
+
+
+def reconcile(root, out):
+    """Use both coordinates in retained alignments without rerunning the mapper."""
+    panel = root/'screen-index/index.json'
+    ann = root/'annotation-mask.json'
+    prior = root/'shared-panel/review.json'
+    probes = root/'shared-panel/probes.json'
+    paf = root/'shared-panel/probes.paf'
+    basis = json.loads(prior.read_text())
+    acquisition = json.loads(probes.read_text())
+    if (basis['probes'] != binding(probes) or acquisition['paf'] != binding(paf)
+            or basis['source_index'] != binding(panel) or basis['annotation_mask'] != binding(ann)):
+        raise ValueError('The retained shared-locus evidence changed')
+    targets = json.loads(panel.read_text())['axis']
+    annotations = json.loads(ann.read_text())['ranges']
+    query_tiles = defaultdict(set)
+    for row,q,t,start,end,lo,hi,_,_ in alignments(paf,acquisition['axis'],targets):
+        if q['assembly'] == t['assembly'] or end-start < TILE:
+            continue
+        cigar, = [s[5:] for s in row[12:] if s.startswith('cg:Z:')]
+        consumed, tiles = indistinguishable_tiles(start+q['offset'],end+q['offset'],
+                                                  reverse_axes(cigar,row[4]))
+        if consumed != hi-lo:
+            raise ValueError('Reoriented CIGAR does not consume the target span')
+        query_tiles[q['chromosome']].update(tiles)
+
+    total, windows, lengths = Counter(), Counter(), defaultdict(Counter)
+    reviewed = {}
+    for axis,t in targets.items():
+        parent = annotations[t['assembly']][t['record']]
+        earlier = basis['eligible_intervals'][axis]
+        masks = earlier['added_shared_tiles']
+        known = {lo//TILE for lo, _ in masks}
+        additional = [[i*TILE,(i+1)*TILE] for i in sorted(query_tiles[axis]-known)]
+        allowed = intervals([*parent['mobile'],*parent['uncertain'],*masks,*additional],t['bp'])
+        usable = sum(hi-lo for lo,hi in allowed)
+        old = sum(hi-lo for lo,hi in earlier['allowed'])
+        total.update(chromosome_bp=t['bp'], eligible_bp=usable, excluded_bp=t['bp']-usable,
+                     extra_query_mask_bp=old-usable)
+        for lo,hi in worker_windows(allowed):
+            windows[t['assembly']] += 1
+            lengths[t['fold']].update(windows=1, window_bp=hi-lo, below_1500=(hi-lo < 1500))
+        reviewed[axis] = dict(allowed=allowed, added_query_tiles=additional)
+    write_json(out,dict(status='WITHIN_PANEL_BOTH_AXES_REVIEWED', prior=binding(prior),
+                        counts=dict(total), per_isolate_windows=dict(windows),
+                        by_fold=dict(lengths), eligible_intervals=reviewed))
+
+
 def query_probes(out, root, frozen, binary):
     """Align overlapping short probes so a whole-chromosome self hit cannot hide a local rival."""
     start = monotonic()
@@ -127,5 +183,9 @@ if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('root',type=Path)
     p.add_argument('minimap2',type=Path)
+    p.add_argument('--reconcile',type=Path)
     args = p.parse_args()
-    run(args.root,args.minimap2)
+    if args.reconcile:
+        reconcile(args.root,args.reconcile)
+    else:
+        run(args.root,args.minimap2)

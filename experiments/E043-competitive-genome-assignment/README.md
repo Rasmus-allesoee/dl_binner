@@ -4,7 +4,7 @@ The experiment starts at audit commit `ce0c526`. [D016](../../docs/decisions/D01
 
 - [Prospective comparison](protocol.md) gives the generating and scoring policies, matched controls, end points, original comparators and quantitative decisions.
 - [Training-source admission](training-source.md) explains why the available reference panel fails and specifies a bounded external pilot. The [source review](reference-review.json) is reproducible without a fit.
-- [External pilot source review](pilot/README.md) tracks verified isolate identity, the revised split and the remaining E009 overlap dependency.
+- [External pilot](pilot/README.md) records the admitted 33-isolate panel, the passing held-out comparison and the native execution boundary.
 - [Exact original and next prompts](OPERATIONS.md) specify the local preparation and the separately proposed pilot.
 - [Inference and training code](../../src/dl_binner/competitive), [research entry point](../../scripts/e043.py), [test cases](../../tests/test_e043_competitive.py) and [native fixture runner](fixture.py) implement the experiment. Input paths are explicit and the built-in source lock identifies the three actual mode caches.
 
@@ -52,4 +52,4 @@ Wall times start inside each child after importing Torch. RSS is the process hig
 
 At the measured large-probe rate, a purely proportional extrapolation gives about 1.0 hour per E009 mode and 5.9 hours for Oral on this local CPU. Home count, conflict structure, depth availability, high-dimensional search and serialization can change that rate materially. In particular the 2,048-landmark cap leaves only 32 nonlandmarks in this probe. A target-shaped Linux profile with many more nonlandmarks is needed before using these figures for execution or cost admission. Community peak RAM and external biological pilot cost are unmeasured.
 
-**Next decision.** Obtain the small screened external panel, then determine whether learned membership and whole-bin risk generalize to held-out real isolates. The available E003 panel has 15 whole-chromosome sequence matches to Oral and zero conspecific pairs. Reference supervision and calibration now determine whether a community comparison would answer the intended question. [Exact next prompt](OPERATIONS.md#exact-next-prompt)
+The external pilot has since passed the frozen gate with the admitted checkpoint. Linux qualification and all three community modes remain pending. [Pilot result and execution boundary](pilot/README.md)

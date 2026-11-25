@@ -1,0 +1,1245 @@
+{
+  "advances": true,
+  "artifact_root": "artifacts/e043-competitive-genome-assignment/pilot-20261123",
+  "assessments": {
+    "analytic": {
+      "calibration": {
+        "ambiguous_masked": 0,
+        "ambiguous_masked_bp": 0,
+        "bins": 216,
+        "by_family": {
+          "f__Haloferacaceae": {
+            "bins": 108,
+            "log_loss": 1.5848378942541148,
+            "pass_brier": 0.26363376579018083,
+            "queries": 36
+          },
+          "f__Rhizobiaceae": {
+            "bins": 108,
+            "log_loss": 1.5514504796617234,
+            "pass_brier": 0.31613670100206526,
+            "queries": 36
+          }
+        },
+        "calibration": [
+          {
+            "lower": 0.0,
+            "n": 119,
+            "observed": 0.48739495798319327,
+            "predicted": 0.0032475382286757198
+          },
+          {
+            "lower": 0.2,
+            "n": 1,
+            "observed": 0.0,
+            "predicted": 0.2620433761513427
+          },
+          {
+            "lower": 0.4,
+            "n": 1,
+            "observed": 0.0,
+            "predicted": 0.5631939654930854
+          },
+          {
+            "lower": 0.6,
+            "n": 1,
+            "observed": 0.0,
+            "predicted": 0.6238644352281036
+          },
+          {
+            "lower": 0.8,
+            "n": 94,
+            "observed": 0.9574468085106383,
+            "predicted": 0.9592819383726716
+          }
+        ],
+        "conditional_fraction_mae": 0.02215736424419771,
+        "contaminated_support": 24,
+        "episodes": 72,
+        "families": 2,
+        "genomes": 6,
+        "log_loss": 1.568144186957919,
+        "null": 12,
+        "null_actual": 12,
+        "null_confusion": {
+          "actual_0_called_0": 21,
+          "actual_0_called_1": 39,
+          "actual_1_called_0": 3,
+          "actual_1_called_1": 9
+        },
+        "paired_purity_crossings": 68,
+        "pass_bins": 148,
+        "pass_brier": 0.28988523339612304,
+        "retrieval_miss": 0,
+        "top1": 0.25,
+        "verified_close_rival": 42,
+        "withheld_home": 12
+      },
+      "test": {
+        "ambiguous_masked": 0,
+        "ambiguous_masked_bp": 0,
+        "bins": 216,
+        "by_family": {
+          "f__Alteromonadaceae": {
+            "bins": 108,
+            "log_loss": 1.4684709506943499,
+            "pass_brier": 0.2807671924985187,
+            "queries": 36
+          },
+          "f__Methanosarcinaceae": {
+            "bins": 108,
+            "log_loss": 1.5848204570249005,
+            "pass_brier": 0.31248381196093333,
+            "queries": 36
+          }
+        },
+        "calibration": [
+          {
+            "lower": 0.0,
+            "n": 114,
+            "observed": 0.5087719298245614,
+            "predicted": 0.004225958821451733
+          },
+          {
+            "lower": 0.2,
+            "n": 1,
+            "observed": 1.0,
+            "predicted": 0.39921647321840903
+          },
+          {
+            "lower": 0.4,
+            "n": 2,
+            "observed": 1.0,
+            "predicted": 0.584710359742034
+          },
+          {
+            "lower": 0.6,
+            "n": 2,
+            "observed": 1.0,
+            "predicted": 0.7008974526490191
+          },
+          {
+            "lower": 0.8,
+            "n": 97,
+            "observed": 0.9381443298969072,
+            "predicted": 0.9604790756625375
+          }
+        ],
+        "conditional_fraction_mae": 0.021913749383930783,
+        "contaminated_support": 24,
+        "episodes": 72,
+        "families": 2,
+        "genomes": 6,
+        "log_loss": 1.526645703859625,
+        "null": 16,
+        "null_actual": 16,
+        "null_confusion": {
+          "actual_0_called_0": 26,
+          "actual_0_called_1": 30,
+          "actual_1_called_0": 8,
+          "actual_1_called_1": 8
+        },
+        "paired_purity_crossings": 62,
+        "pass_bins": 154,
+        "pass_brier": 0.29662550222972606,
+        "retrieval_miss": 4,
+        "top1": 0.3194444444444444,
+        "verified_close_rival": 39,
+        "withheld_home": 12
+      }
+    },
+    "learned": {
+      "calibration": {
+        "ambiguous_masked": 0,
+        "ambiguous_masked_bp": 0,
+        "bins": 216,
+        "by_family": {
+          "f__Haloferacaceae": {
+            "bins": 108,
+            "log_loss": 1.5815643227484653,
+            "pass_brier": 0.12512252279631217,
+            "queries": 36
+          },
+          "f__Rhizobiaceae": {
+            "bins": 108,
+            "log_loss": 1.4425023031048654,
+            "pass_brier": 0.1341377278858938,
+            "queries": 36
+          }
+        },
+        "calibration": [
+          {
+            "lower": 0.0,
+            "n": 0,
+            "observed": null,
+            "predicted": null
+          },
+          {
+            "lower": 0.2,
+            "n": 35,
+            "observed": 0.2571428571428571,
+            "predicted": 0.3387678710293652
+          },
+          {
+            "lower": 0.4,
+            "n": 60,
+            "observed": 0.38333333333333336,
+            "predicted": 0.4925772945496668
+          },
+          {
+            "lower": 0.6,
+            "n": 42,
+            "observed": 0.8809523809523809,
+            "predicted": 0.6826721242469985
+          },
+          {
+            "lower": 0.8,
+            "n": 79,
+            "observed": 1.0,
+            "predicted": 0.9862817489594526
+          }
+        ],
+        "conditional_fraction_mae": 0.0040961142903459865,
+        "contaminated_support": 24,
+        "episodes": 72,
+        "families": 2,
+        "genomes": 6,
+        "log_loss": 1.5120333129266652,
+        "null": 12,
+        "null_actual": 12,
+        "null_confusion": {
+          "actual_0_called_0": 28,
+          "actual_0_called_1": 32,
+          "actual_1_called_0": 7,
+          "actual_1_called_1": 5
+        },
+        "paired_purity_crossings": 68,
+        "pass_bins": 148,
+        "pass_brier": 0.129630125341103,
+        "retrieval_miss": 0,
+        "top1": 0.20833333333333334,
+        "verified_close_rival": 42,
+        "withheld_home": 12
+      },
+      "test": {
+        "ambiguous_masked": 0,
+        "ambiguous_masked_bp": 0,
+        "bins": 216,
+        "by_family": {
+          "f__Alteromonadaceae": {
+            "bins": 108,
+            "log_loss": 1.3822140222980088,
+            "pass_brier": 0.12636739325967328,
+            "queries": 36
+          },
+          "f__Methanosarcinaceae": {
+            "bins": 108,
+            "log_loss": 1.5611434437145488,
+            "pass_brier": 0.1349705204412685,
+            "queries": 36
+          }
+        },
+        "calibration": [
+          {
+            "lower": 0.0,
+            "n": 0,
+            "observed": null,
+            "predicted": null
+          },
+          {
+            "lower": 0.2,
+            "n": 37,
+            "observed": 0.32432432432432434,
+            "predicted": 0.33877261335365444
+          },
+          {
+            "lower": 0.4,
+            "n": 62,
+            "observed": 0.4838709677419355,
+            "predicted": 0.4950169436693718
+          },
+          {
+            "lower": 0.6,
+            "n": 38,
+            "observed": 0.868421052631579,
+            "predicted": 0.6873907879561827
+          },
+          {
+            "lower": 0.8,
+            "n": 79,
+            "observed": 1.0,
+            "predicted": 0.9859686802724245
+          }
+        ],
+        "conditional_fraction_mae": 0.005006500345752102,
+        "contaminated_support": 24,
+        "episodes": 72,
+        "families": 2,
+        "genomes": 6,
+        "log_loss": 1.471678733006279,
+        "null": 16,
+        "null_actual": 16,
+        "null_confusion": {
+          "actual_0_called_0": 28,
+          "actual_0_called_1": 28,
+          "actual_1_called_0": 7,
+          "actual_1_called_1": 9
+        },
+        "paired_purity_crossings": 62,
+        "pass_bins": 154,
+        "pass_brier": 0.1306689568504709,
+        "retrieval_miss": 4,
+        "top1": 0.3194444444444444,
+        "verified_close_rival": 39,
+        "withheld_home": 12
+      }
+    },
+    "linear": {
+      "calibration": {
+        "ambiguous_masked": 0,
+        "ambiguous_masked_bp": 0,
+        "bins": 216,
+        "by_family": {
+          "f__Haloferacaceae": {
+            "bins": 108,
+            "log_loss": 1.5805653924112055,
+            "pass_brier": 0.12452884281300346,
+            "queries": 36
+          },
+          "f__Rhizobiaceae": {
+            "bins": 108,
+            "log_loss": 1.441646699376901,
+            "pass_brier": 0.13397826768797877,
+            "queries": 36
+          }
+        },
+        "calibration": [
+          {
+            "lower": 0.0,
+            "n": 0,
+            "observed": null,
+            "predicted": null
+          },
+          {
+            "lower": 0.2,
+            "n": 37,
+            "observed": 0.24324324324324326,
+            "predicted": 0.33879625938335084
+          },
+          {
+            "lower": 0.4,
+            "n": 59,
+            "observed": 0.4067796610169492,
+            "predicted": 0.49816579421941837
+          },
+          {
+            "lower": 0.6,
+            "n": 41,
+            "observed": 0.8780487804878049,
+            "predicted": 0.6839801928546808
+          },
+          {
+            "lower": 0.8,
+            "n": 79,
+            "observed": 1.0,
+            "predicted": 0.9877160971342667
+          }
+        ],
+        "conditional_fraction_mae": 0.0032557303511105778,
+        "contaminated_support": 24,
+        "episodes": 72,
+        "families": 2,
+        "genomes": 6,
+        "log_loss": 1.5111060458940533,
+        "null": 12,
+        "null_actual": 12,
+        "null_confusion": {
+          "actual_0_called_0": 28,
+          "actual_0_called_1": 32,
+          "actual_1_called_0": 7,
+          "actual_1_called_1": 5
+        },
+        "paired_purity_crossings": 68,
+        "pass_bins": 148,
+        "pass_brier": 0.1292535552504911,
+        "retrieval_miss": 0,
+        "top1": 0.20833333333333334,
+        "verified_close_rival": 42,
+        "withheld_home": 12
+      },
+      "test": {
+        "ambiguous_masked": 0,
+        "ambiguous_masked_bp": 0,
+        "bins": 216,
+        "by_family": {
+          "f__Alteromonadaceae": {
+            "bins": 108,
+            "log_loss": 1.3867315695336784,
+            "pass_brier": 0.12596150626350444,
+            "queries": 36
+          },
+          "f__Methanosarcinaceae": {
+            "bins": 108,
+            "log_loss": 1.5666990217524401,
+            "pass_brier": 0.133867849217735,
+            "queries": 36
+          }
+        },
+        "calibration": [
+          {
+            "lower": 0.0,
+            "n": 0,
+            "observed": null,
+            "predicted": null
+          },
+          {
+            "lower": 0.2,
+            "n": 37,
+            "observed": 0.32432432432432434,
+            "predicted": 0.33920622722580634
+          },
+          {
+            "lower": 0.4,
+            "n": 60,
+            "observed": 0.48333333333333334,
+            "predicted": 0.4935855675477014
+          },
+          {
+            "lower": 0.6,
+            "n": 39,
+            "observed": 0.8461538461538461,
+            "predicted": 0.6778660371893606
+          },
+          {
+            "lower": 0.8,
+            "n": 80,
+            "observed": 1.0,
+            "predicted": 0.9853788187424136
+          }
+        ],
+        "conditional_fraction_mae": 0.004173458637788774,
+        "contaminated_support": 24,
+        "episodes": 72,
+        "families": 2,
+        "genomes": 6,
+        "log_loss": 1.4767152956430594,
+        "null": 16,
+        "null_actual": 16,
+        "null_confusion": {
+          "actual_0_called_0": 28,
+          "actual_0_called_1": 28,
+          "actual_1_called_0": 7,
+          "actual_1_called_1": 9
+        },
+        "paired_purity_crossings": 62,
+        "pass_bins": 154,
+        "pass_brier": 0.12991467774061968,
+        "retrieval_miss": 4,
+        "top1": 0.3194444444444444,
+        "verified_close_rival": 39,
+        "withheld_home": 12
+      }
+    }
+  },
+  "calibration_parameters": {
+    "learned_quality_offset": -0.20326203187470027,
+    "learned_temperature": 1.6698021704192665
+  },
+  "checks": {
+    "brier_worsening_at_most_002": true,
+    "improves_one": true,
+    "log_loss_worsening_at_most_002": true,
+    "purity_crossings": true,
+    "retrieved_conspecific": true,
+    "withheld_home": true
+  },
+  "cloud": {
+    "active_through": "2026-11-26T00:00:00+01:00",
+    "added_allocation_seconds": 0,
+    "automatic_tail_through": "2026-12-03T00:00:00+01:00",
+    "available_seconds": 7674,
+    "blocker": "No qualified execution fits the remaining authorized storage window; signed-in credit read also timed out.",
+    "community": "NOT_RUN",
+    "credit_verified": false,
+    "decision_observed_at": "2026-11-25T21:52:06+01:00",
+    "live_vm": {
+      "disk_GiB": [
+        30,
+        300,
+        512
+      ],
+      "machine": "e2-highmem-8",
+      "state": "TERMINATED",
+      "zone": "us-central1-a"
+    },
+    "price_admission": "NOT_REACHED",
+    "qualification": "NOT_RUN",
+    "resource_changes": false,
+    "status": "BLOCKED_BEFORE_START",
+    "synthetic_post_landmark": {
+      "n": 6000,
+      "nonlandmarks": 3952,
+      "platform": "macOS-26.1-x86_64-i386-64bit",
+      "process_peak_rss_bytes": 225738752,
+      "proportional_E009_local_hours_per_mode": 1.4738151744204901,
+      "proportional_Oral_local_hours": 8.421093985733446,
+      "python": "3.10.15",
+      "receipts": {
+        "post-landmark-preflight/scale-6000-resources.json": {
+          "bytes": 336,
+          "sha256": "bfdd6e2f5f2bb309406489272269547203f384332d0aefbd26ca429388b2147d"
+        },
+        "post-landmark-preflight/scale-6000.exit": {
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+        },
+        "post-landmark-preflight/scale-6000/times.json": {
+          "bytes": 757,
+          "sha256": "cdf30407c68ee4d3dfaf447f1d64ff0f01693c41f56a407f817f5bbb6380a348"
+        },
+        "provider-instance-explicit-project.txt": {
+          "bytes": 106,
+          "sha256": "dc6bb05812463c319ab2ef4906d444bb55f271d534eee71f719acdb228a28d2d"
+        },
+        "provider-instance-status.stderr": {
+          "bytes": 358,
+          "sha256": "ac2917506033292cc506e41e75d79dd53badc82da8bfe904870785b8922024f4"
+        }
+      },
+      "stage": "scale-6000",
+      "stage_seconds": {
+        "analytic-fixed/fixed_votes_and_score_export": 55.74497197702294,
+        "analytic-fixed/quality_selection": 0.1498961669858545,
+        "full/bank_export": 0.25162806300795637,
+        "full/generation": 111.68798943801085,
+        "full/retrieval_audit": 47.05211628897814,
+        "full/whole_features": 49.319747819012264,
+        "inherited/bank_export": 0.14876711199758574,
+        "inherited/generation": 63.97420691899606,
+        "inherited/retrieval_audit": 8.351080357009778,
+        "inherited/whole_features": 19.70036665999214,
+        "learned-full/fixed_votes_and_score_export": 0.007698408007854596,
+        "learned-full/quality_selection": 0.18611704700742848,
+        "learned-inherited/fixed_votes_and_score_export": 0.002989601023728028,
+        "learned-inherited/quality_selection": 0.07144540498848073
+      },
+      "versions": {
+        "igraph": "0.11.8",
+        "leidenalg": "0.10.2",
+        "numba": "0.60.0",
+        "numpy": "1.26.4",
+        "scipy": "1.13.1",
+        "torch": "2.2.2"
+      },
+      "wall_seconds": 357.52527226202074
+    }
+  },
+  "episode_design": {
+    "calibration": {
+      "comparisons": 288,
+      "counters": {
+        "ambiguous_masked": 0,
+        "ambiguous_masked_bp": 0,
+        "contaminated_support": 24,
+        "families": 2,
+        "genomes": 6,
+        "null": 12,
+        "paired_purity_crossings": 68,
+        "retrieval_miss": 0,
+        "verified_close_rival": 42,
+        "withheld_home": 12
+      },
+      "offered_support_size": {
+        "2": 72,
+        "3": 90,
+        "4": 30,
+        "5": 67,
+        "6": 29
+      },
+      "query_lengths": {
+        "12000": 1,
+        "1500_to_4999": 16,
+        "5000_to_11999": 3,
+        "500_to_1499": 52
+      },
+      "whole_bin_size": {
+        "1": 72,
+        "2": 24,
+        "3": 24,
+        "4": 24,
+        "5": 48,
+        "7": 24
+      }
+    },
+    "test": {
+      "comparisons": 288,
+      "counters": {
+        "ambiguous_masked": 0,
+        "ambiguous_masked_bp": 0,
+        "contaminated_support": 24,
+        "families": 2,
+        "genomes": 6,
+        "null": 16,
+        "paired_purity_crossings": 62,
+        "retrieval_miss": 4,
+        "verified_close_rival": 39,
+        "withheld_home": 12
+      },
+      "offered_support_size": {
+        "2": 61,
+        "3": 106,
+        "4": 25,
+        "5": 66,
+        "6": 30
+      },
+      "query_lengths": {
+        "12000": 2,
+        "1500_to_4999": 12,
+        "5000_to_11999": 7,
+        "500_to_1499": 51
+      },
+      "whole_bin_size": {
+        "1": 72,
+        "2": 24,
+        "3": 24,
+        "4": 24,
+        "5": 48,
+        "7": 24
+      }
+    },
+    "train": {
+      "comparisons": 1027,
+      "counters": {
+        "ambiguous_masked": 0,
+        "ambiguous_masked_bp": 0,
+        "contaminated_support": 84,
+        "families": 7,
+        "genomes": 21,
+        "null": 76,
+        "paired_purity_crossings": 214,
+        "retrieval_miss": 16,
+        "verified_close_rival": 129,
+        "withheld_home": 60
+      },
+      "offered_support_size": {
+        "2": 215,
+        "3": 348,
+        "4": 123,
+        "5": 256,
+        "6": 85
+      },
+      "query_lengths": {
+        "12000": 13,
+        "1500_to_4999": 53,
+        "5000_to_11999": 26,
+        "500_to_1499": 160
+      },
+      "whole_bin_size": {
+        "1": 252,
+        "2": 84,
+        "3": 84,
+        "4": 84,
+        "5": 168,
+        "7": 84
+      }
+    }
+  },
+  "files": {
+    "admission-screen.json": {
+      "bytes": 4565112,
+      "sha256": "fab3b012e7d15f01098b08a43f95bd751bb1b767ce548aa131d7df000d5fa582"
+    },
+    "admitted-panel.json": {
+      "bytes": 4563254,
+      "sha256": "ab71f4169d2efea8761b1650f6adc8bfa5bcae46ab2b10f66c532f88d4905873"
+    },
+    "fit-pilot-1/checkpoint.json": {
+      "bytes": 12954,
+      "sha256": "433cb1742ceea83b906a9a76ab11f5f395d6039827d22fb000aa12f489abe56a"
+    },
+    "fit-pilot-1/episode-preflight.exit": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "fit-pilot-1/episode-preflight.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fit-pilot-1/episodes.json": {
+      "bytes": 2120,
+      "sha256": "949f1182b4d3b0db0440561698458e3a40d32c5414ac4a3ce3ce7c4c71803205"
+    },
+    "fit-pilot-1/exit": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "fit-pilot-1/fit.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fit-pilot-1/fit.stdout": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "fit-pilot-1/process.resource": {
+      "bytes": 273,
+      "sha256": "b6fed22e440ead38d6397088f7da92904d90f7e263cab938363428932feb3b10"
+    },
+    "fit-pilot-1/source-before-fit.json": {
+      "bytes": 2478,
+      "sha256": "3a7fe4d4f269deb3caa5c1620e24cfa5db31304d4d70437a2d56525a7ee7c5a6"
+    },
+    "fit-runtime.json": {
+      "bytes": 1551,
+      "sha256": "a18a4ca40b8da71e3ff6d50fcde5117dcb71df7fcfbc5c6996f8d958288bf390"
+    }
+  },
+  "learned_minus_control": {
+    "analytic": {
+      "by_family": {
+        "f__Alteromonadaceae": {
+          "bins": 108,
+          "delta": {
+            "log_loss": -0.08625692839634103,
+            "pass_brier": -0.15439979923884545
+          },
+          "queries": 36
+        },
+        "f__Methanosarcinaceae": {
+          "bins": 108,
+          "delta": {
+            "log_loss": -0.023677013310351658,
+            "pass_brier": -0.17751329151966483
+          },
+          "queries": 36
+        }
+      },
+      "overall": {
+        "log_loss": -0.05496697085334601,
+        "pass_brier": -0.16595654537925517
+      }
+    },
+    "linear": {
+      "by_family": {
+        "f__Alteromonadaceae": {
+          "bins": 108,
+          "delta": {
+            "log_loss": -0.00451754723566955,
+            "pass_brier": 0.00040588699616883606
+          },
+          "queries": 36
+        },
+        "f__Methanosarcinaceae": {
+          "bins": 108,
+          "delta": {
+            "log_loss": -0.005555578037891307,
+            "pass_brier": 0.0011026712235334968
+          },
+          "queries": 36
+        }
+      },
+      "overall": {
+        "log_loss": -0.005036562636780317,
+        "pass_brier": 0.000754279109851208
+      }
+    }
+  },
+  "resources": {
+    "completed_utc": "2026-11-25T20:49:17.417877+00:00",
+    "peak_RSS_bytes_macOS": 355753984,
+    "rss_scope": "maximum across the source episode preflight and the actual fit child",
+    "started_utc": "2026-11-25T20:47:03.408393+00:00",
+    "wall_seconds": 134.04303134800284
+  },
+  "resumed_from": "7de33be",
+  "runtime": {
+    "python": "3.10.15 | packaged by conda-forge | (main, Oct 16 2024, 01:21:29) [Clang 17.0.6 ]",
+    "versions": {
+      "igraph": "0.11.8",
+      "leidenalg": "0.10.2",
+      "numba": "0.60.0",
+      "numpy": "1.26.4",
+      "scipy": "1.13.1",
+      "threadpoolctl": "3.5.0",
+      "torch": "2.2.2"
+    }
+  },
+  "scientific_source": "bd63d92",
+  "source_admission": {
+    "E009_GET": {
+      "bytes": 3202310417,
+      "seconds": 1218.628669,
+      "status": 200
+    },
+    "E009_overlap_review": {
+      "ani": {
+        "bytes": 2022,
+        "sha256": "f64ea2d8849d4dfe6d9e666bf9f144c53af08d1f88e426b61499aba9f47d9aad"
+      },
+      "correction_audit": {
+        "AF_changed_by_regressor": false,
+        "conservative_lower_percent": 93.0,
+        "minimum_regression_prediction_percent": 93.50828941252317,
+        "model_compression": 125,
+        "raw_ANI_gate_percent": 95.0,
+        "sketch_compression": 70,
+        "source": {
+          "chain.rs": {
+            "bytes": 67699,
+            "sha256": "9ccb71e800fdd939ef9ffa1a4a637b762db8263c58afadf9f5fd1e089fa8a1dd"
+          },
+          "gbdt-0.1.1.crate": {
+            "bytes": 34198,
+            "sha256": "74248386ea349f903cee13fae53f41bdae987f74eb798c6cbcb08370c99ccd34"
+          },
+          "model.rs": {
+            "bytes": 792672,
+            "sha256": "7f417e0210bf16a5e8a4cd9c2b8d43bb84c1326e1ca24a39946dc6f9966aee07"
+          },
+          "regression.rs": {
+            "bytes": 2221,
+            "sha256": "212ed25dab3f7b7f66913b059ab81e0066868e449b71dbcc4c99abbb1781996c"
+          },
+          "search.rs": {
+            "bytes": 13818,
+            "sha256": "919b8b3af73edb8fcd4f6769cfce5afee200b66c9811fe82c9bddb32d3f954de"
+          },
+          "skani-Cargo.lock": {
+            "bytes": 48766,
+            "sha256": "834feefa3fac694cc292c3a2cbf085a31daca0ba08b70cb329aeb52184821fc6"
+          },
+          "triangle.rs": {
+            "bytes": 6531,
+            "sha256": "2761ddcc28cd78fd7e4d891c1c650f87701bf3b8c357d10b4ae8a1b6acdd6a4e"
+          }
+        },
+        "status": "SEARCH_CORRECTION_ACTIVE"
+      },
+      "direct_alignments": [],
+      "host_92_AF": {},
+      "publisher": {
+        "etag": "0e6a3c89846e95c7b952e01d3cd630e7-6",
+        "headers": {
+          "bytes": 444,
+          "sha256": "4e1be96dccea05c6a18572c1ed838a5936f9cc2a386060b90e08b121a4b4211f"
+        },
+        "timing": {
+          "ended.utc": {
+            "bytes": 21,
+            "sha256": "a131d73d78e249b86754444ea20ceeb9c5cc5d5c710b7066fbfbb8f6c5e0a3f4"
+          },
+          "started.utc": {
+            "bytes": 21,
+            "sha256": "72f0c1220d62bae5023056b5e0aed2da6e153061847bcae8ec66a08c5c159cb2"
+          }
+        },
+        "transfer": {
+          "bytes": 53,
+          "sha256": "a58ebb660a638dd8c3f6b0910d91b8a8ae1d2e3558a795e2277012940353c6fa"
+        },
+        "url": "https://s3.bi.denbi.de/swift/v1/cami3__human-gut-toy/short/source_genomes.tar.gz"
+      },
+      "review_required": [],
+      "status": "NO_EXCLUSION_HIT"
+    },
+    "files": {
+      "admit-2.stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "admit.stderr": {
+        "bytes": 499,
+        "sha256": "e92c0187733124cf4d7f446e9e071903142749b8b12d10ce10163f36c840e0b4"
+      },
+      "ani-E009.exit": {
+        "bytes": 2,
+        "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+      },
+      "ani-E009.resource": {
+        "bytes": 106,
+        "sha256": "61c1b78c28d529f527e71b2579aa4d929b6350eea5d47ea7948be8bff365e142"
+      },
+      "both-axis-mask.json": {
+        "bytes": 4115568,
+        "sha256": "024bcbce8f16466b50cc486f5085e872886f1bf73e440ad1f1ebb10b3b1bd5e1"
+      },
+      "both-axis-mask.resource": {
+        "bytes": 106,
+        "sha256": "ea801faaad1367b31a677269c425fd20a4c2b9a2fbb18ae76f4ca75a1531c216"
+      },
+      "e009-axis-readback.txt": {
+        "bytes": 134,
+        "sha256": "a47f2d4ffdbd5ebd8c31ef1a2ba2740cc7d53c20332bf8692e2f629b3d96a37f"
+      },
+      "e009-transport/screen-worker.sha256": {
+        "bytes": 126,
+        "sha256": "a318c4f6cb53933a4f64577049f342119d17ae6427dcdf061ca5facafc357272"
+      },
+      "provider-tests-complete.log": {
+        "bytes": 1167,
+        "sha256": "070e020fd2b2da57109df1155980a10536b8be7fada7ce45e07d4ffa5ed57b0b"
+      },
+      "worker-tests-current-checkout.log": {
+        "bytes": 1834,
+        "sha256": "fb48fa4e5e1a85b1feeeb7ea8b786f4412ee499fb34560aa037eb69b6af0207a"
+      },
+      "worker-tests-inherited.log": {
+        "bytes": 985,
+        "sha256": "baf880c0aa069642205fb0c073d36df825d883f032633b0fb0336101d73745c1"
+      }
+    },
+    "fold_families": {
+      "calibration": 2,
+      "test": 2,
+      "train": 7
+    },
+    "isolates": 33,
+    "masks": {
+      "by_fold": {
+        "calibration": {
+          "below_1500": 3387,
+          "window_bp": 6581562,
+          "windows": 4667
+        },
+        "test": {
+          "below_1500": 3775,
+          "window_bp": 9203189,
+          "windows": 5384
+        },
+        "train": {
+          "below_1500": 12167,
+          "window_bp": 25707810,
+          "windows": 16274
+        }
+      },
+      "counts": {
+        "chromosome_bp": 123763770,
+        "eligible_bp": 66910925,
+        "excluded_bp": 56852845,
+        "extra_query_mask_bp": 258148
+      },
+      "per_isolate_windows": {
+        "GCF_000174795.2": 711,
+        "GCF_000258245.1": 377,
+        "GCF_000341715.1": 227,
+        "GCF_000827835.1": 628,
+        "GCF_001190965.1": 105,
+        "GCF_001304615.2": 621,
+        "GCF_001562235.1": 1328,
+        "GCF_001577385.1": 3189,
+        "GCF_001578515.1": 1443,
+        "GCF_001592395.1": 993,
+        "GCF_001719205.1": 854,
+        "GCF_001886395.1": 1080,
+        "GCF_002243365.1": 641,
+        "GCF_003610995.1": 1373,
+        "GCF_003846445.2": 611,
+        "GCF_003957805.1": 262,
+        "GCF_011604505.1": 643,
+        "GCF_011611525.1": 121,
+        "GCF_014969745.1": 112,
+        "GCF_015601545.1": 3052,
+        "GCF_015654385.1": 130,
+        "GCF_019669945.1": 685,
+        "GCF_021391715.1": 2574,
+        "GCF_024218775.1": 123,
+        "GCF_024218815.1": 104,
+        "GCF_024730625.1": 592,
+        "GCF_026427635.1": 1162,
+        "GCF_028472205.1": 1150,
+        "GCF_028472365.1": 416,
+        "GCF_030450005.1": 547,
+        "GCF_030544905.1": 239,
+        "GCF_034063025.1": 77,
+        "GCF_900079115.1": 155
+      }
+    },
+    "source_panels": {
+      "E009": {
+        "archive": {
+          "bytes": 3202310417,
+          "sha256": "9a0373b6a42f7322583b1c091059b513d8d62bd5be2e57244ac19b50b1f4f69a"
+        },
+        "binary": {
+          "bytes": 2556444,
+          "sha256": "368883ba1c48dacdf2c0a3f161e23a266b5009d1b72bcc14923c41a68ce993ba"
+        },
+        "catalog": {
+          "bytes": 36132419,
+          "sha256": "e93d25c3028a596b36828fb0b01c5545a8ed462612718696cdb596a85e810cca"
+        },
+        "counts": {
+          "bp": 10251869096,
+          "host_bp": 3117292070,
+          "host_records": 25,
+          "max_staged_bp": 183018713,
+          "query_files": 2288,
+          "record_count": 65571,
+          "returned_pairs": 0,
+          "source_members": 2078
+        },
+        "direct_review_shortlist": {
+          "min_ANI": 92,
+          "min_smaller_axis_AF": 55,
+          "no_smaller_axis_AF_gate_for_host": true,
+          "records": []
+        },
+        "files": {
+          "alignments.tsv": {
+            "bytes": 54,
+            "sha256": "4b5b9c7abeb1572340036c24c22a5d42a3904e9b011ba09172dd06515e93fbdf"
+          },
+          "query-axis.jsonl": {
+            "bytes": 2128228,
+            "sha256": "5955db65641e1ec644bb141ed86835314311f29d80aef4f10c07e6cab3dc0cad"
+          },
+          "search.log": {
+            "bytes": 51802,
+            "sha256": "dc142f09799e218350fc267e1c6a2e744f0c7ba4c3d0ba7ecb1af393439bbf01"
+          },
+          "sketch.log": {
+            "bytes": 596,
+            "sha256": "bccf79c15e17fac1c34fa66dbca311c094848ca659d61f3c4b947e59bfabf60b"
+          }
+        },
+        "high": [],
+        "host_segment_max_bp": 16000000,
+        "host_source": "T2T_mitochondrion.fna",
+        "isolate_axis": {
+          "bytes": 7731,
+          "sha256": "e17a1b84502bb7a19f783374c5f2bc459eb5f288f0880bce127b49f102ae7830"
+        },
+        "maximum_ANI": null,
+        "maximum_smaller_axis_AF": null,
+        "panel": "E009",
+        "parameters": [
+          "sketch",
+          "--medium",
+          "-m",
+          "500",
+          "-t",
+          "4",
+          "search",
+          "--no-learned-ani",
+          "-s",
+          "80",
+          "--min-af",
+          "10",
+          "-t",
+          "4"
+        ],
+        "seconds": 1106.4836789320107,
+        "status": "NO_HIT_AT_FROZEN_ANI_AF_THRESHOLDS",
+        "transfer_exit": {
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+        },
+        "version": "0.4.0"
+      },
+      "Oral": {
+        "archive": {
+          "bytes": 1906532721,
+          "sha256": "d77c558eee4e9bb0e02b6f35c477f3f07476fa3b4def32e366beee8b263f68fa"
+        },
+        "binary": {
+          "bytes": 2556444,
+          "sha256": "368883ba1c48dacdf2c0a3f161e23a266b5009d1b72bcc14923c41a68ce993ba"
+        },
+        "catalog": {
+          "bytes": 632236,
+          "sha256": "741a84bd8d23ef96c5ae3b8e117e5736eacda80ca8266f377f0a7708a20fdcc0"
+        },
+        "counts": {
+          "bp": 3112090857,
+          "max_staged_bp": 164453206,
+          "record_count": 1410,
+          "returned_pairs": 0,
+          "source_members": 1057
+        },
+        "files": {
+          "alignments.tsv": {
+            "bytes": 54,
+            "sha256": "4b5b9c7abeb1572340036c24c22a5d42a3904e9b011ba09172dd06515e93fbdf"
+          },
+          "query-axis.jsonl": {
+            "bytes": 241509,
+            "sha256": "3c26e21aaeabe1b8ba8e0d8eed8a8a09cd98d38c531fcd18f06f339d67b927d6"
+          },
+          "search.log": {
+            "bytes": 18379,
+            "sha256": "e336819d098f1d168b1594ca67b9118ea5889af19342a4c83038aa5c2e2e032d"
+          },
+          "sketch.log": {
+            "bytes": 596,
+            "sha256": "bd8a5371c17b80748f57ea88c63749925a124365b7a70d25f8298c3dcc1e13dc"
+          }
+        },
+        "high": [],
+        "isolate_axis": {
+          "bytes": 7731,
+          "sha256": "e17a1b84502bb7a19f783374c5f2bc459eb5f288f0880bce127b49f102ae7830"
+        },
+        "maximum_ANI": null,
+        "maximum_smaller_axis_AF": null,
+        "panel": "Oral",
+        "parameters": [
+          "sketch",
+          "--medium",
+          "-m",
+          "500",
+          "-t",
+          "4",
+          "search",
+          "--no-learned-ani",
+          "-s",
+          "80",
+          "--min-af",
+          "10",
+          "-t",
+          "4"
+        ],
+        "seconds": 299.34848702698946,
+        "status": "NO_HIT_AT_FROZEN_ANI_AF_THRESHOLDS",
+        "version": "0.4.0"
+      },
+      "reserved": {
+        "archive": {
+          "bytes": 2467407842,
+          "sha256": "4f6c2ed29c796907ac60d1d2be6432d0e717d62a613536964f9c4d20d609b3d7"
+        },
+        "binary": {
+          "bytes": 2556444,
+          "sha256": "368883ba1c48dacdf2c0a3f161e23a266b5009d1b72bcc14923c41a68ce993ba"
+        },
+        "catalog": {
+          "bytes": 5838671,
+          "sha256": "a21869e64db60f64769ef3c17c6d6c7ef603ca143eea99ab0c12689c10e373e8"
+        },
+        "counts": {
+          "bp": 4266674864,
+          "max_staged_bp": 165458954,
+          "record_count": 2394,
+          "returned_pairs": 3,
+          "source_members": 1394
+        },
+        "files": {
+          "alignments.tsv": {
+            "bytes": 267,
+            "sha256": "0c2305a5dd4a1df1f0802af9280532ff3da44bab72682b5f7e82de1a05283067"
+          },
+          "query-axis.jsonl": {
+            "bytes": 326188,
+            "sha256": "b0d132daf7c10baebac8387de37bdea7f489db7ef906c6b037a588837ad40290"
+          },
+          "search.log": {
+            "bytes": 23848,
+            "sha256": "5142a66e7c08a983d2142f544dfcfb373c40af226ba0220951c3324b15e01760"
+          },
+          "sketch.log": {
+            "bytes": 596,
+            "sha256": "0ee529e8619392621f505328fa43c04ab255cfcafd27dc251d08d515b3246c32"
+          }
+        },
+        "high": [],
+        "isolate_axis": {
+          "bytes": 7731,
+          "sha256": "e17a1b84502bb7a19f783374c5f2bc459eb5f288f0880bce127b49f102ae7830"
+        },
+        "maximum_ANI": {
+          "ANI": 87.59,
+          "isolate": "GCF_021391715.1",
+          "query_AF": 42.94,
+          "smaller_axis_AF": 56.62,
+          "source": "GCA_001664545.1_ASM166454v1.fa",
+          "target_AF": 56.62
+        },
+        "maximum_smaller_axis_AF": {
+          "ANI": 87.59,
+          "isolate": "GCF_021391715.1",
+          "query_AF": 42.94,
+          "smaller_axis_AF": 56.62,
+          "source": "GCA_001664545.1_ASM166454v1.fa",
+          "target_AF": 56.62
+        },
+        "panel": "reserved",
+        "parameters": [
+          "sketch",
+          "--medium",
+          "-m",
+          "500",
+          "-t",
+          "4",
+          "search",
+          "--no-learned-ani",
+          "-s",
+          "80",
+          "--min-af",
+          "10",
+          "-t",
+          "4"
+        ],
+        "seconds": 427.20981430399115,
+        "status": "NO_HIT_AT_FROZEN_ANI_AF_THRESHOLDS",
+        "version": "0.4.0"
+      }
+    },
+    "status": "PASS"
+  },
+  "status": "ADVANCE",
+  "test": {
+    "bins": 216,
+    "episodes": 72,
+    "families": 2,
+    "genomes": 6,
+    "null_actual": 16,
+    "paired_purity_crossings": 62,
+    "pass_bins": 154,
+    "retrieval_miss": 4,
+    "verified_close_rival": 39,
+    "withheld_home": 12
+  },
+  "validation": {
+    "checkpoint_fixture": {
+      "arms": [
+        "analytic-fixed",
+        "learned-full",
+        "learned-inherited"
+      ],
+      "axes": {
+        "bp": 128640,
+        "eligible": 64,
+        "rows": 66,
+        "samples": [
+          "sample-0",
+          "sample-1",
+          "sample-2",
+          "sample-3",
+          "sample-4",
+          "sample-5",
+          "sample-6",
+          "sample-7",
+          "sample-8",
+          "sample-9"
+        ]
+      },
+      "files": 15,
+      "receipts": {
+        "checkpoint-fixture/compare.exit": {
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+        },
+        "checkpoint-fixture/result/completed.json": {
+          "bytes": 24898,
+          "sha256": "9ef08ba94f0120cb74dda2ec512b0a726b4695b62ca3fcc33d553acb8af4ac52"
+        },
+        "checkpoint-fixture/verify.exit": {
+          "bytes": 2,
+          "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+        }
+      }
+    },
+    "provider_tests_pass": 7,
+    "unchanged_frozen_science_entries": 19,
+    "worker_tests_pass": 13
+  }
+}

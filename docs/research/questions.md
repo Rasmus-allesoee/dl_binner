@@ -1,5 +1,7 @@
 # Questions and Hypotheses
 
+November 25 E043 external pilot. Both held-out families show lower membership log loss and purity-pass Brier for the learned scorer than for the analytic control. Top-1 remains 23/72 for all arms, and affine nearly matches the MLP. Q006 advances the screened checkpoint to native qualification when execution is feasible. The result measures sequence-only scoring. Q001/Q003 and the candidate-reach and selected-recovery parts of Q006 remain open. [Held-out results and native execution boundary](../../experiments/E043-competitive-genome-assignment/pilot/README.md)
+
 November 23 E043 engineering. Q006 now has executable controls separating independent candidate reach, fixed-bank scoring and final disjoint selection. A synthetic orphan group was unreachable after one split and recoverable after the second. A different fixture showed why whole-bin abstention needs a cost for failure. Q001/Q003 remain open on biological transfer. Fifteen of the 16 candidate E003 reference chromosomes exactly match Oral DNA. The next supervision test needs independently verified close relatives and screened folds. [E043 engineering](../../experiments/E043-competitive-genome-assignment/README.md) · [Source-screening evidence](../../experiments/E043-competitive-genome-assignment/reference-review.json)
 
 November 23 architecture audit. Q006 now has a contig-disjoint whole-bin

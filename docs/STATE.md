@@ -1,14 +1,16 @@
 # Current Research State
 
-## E043 external-source admission — November 23
+## E043 pilot passed, VM window insufficient — November 25
 
-Local metadata and byte checks verified 36 RefSeq isolate packages. Two intended distinct strains had identical chromosomes. The revised 33-isolate panel has 11 GTDB families and at least one bacterial and archaeal family in every fold. All 11 intended close pairs passed the independent ANI screen within their folds. Oral and reserved Skin returned no whole-genome hit at the frozen exclusion threshold. All 33 isolates retain at least 78 prospective windows after the within-panel masks. The E009 reference catalog is available locally, with DNA for 9 of 2,078 source members. A verified publisher byte range identifies the full 3.20 GB source archive needed for the near-overlap screen. That separate bulk transfer is pending. The external fit, held-out pass decision and conditional VM comparison remain pending. [External pilot evidence and exact dependency](../experiments/E043-competitive-genome-assignment/pilot/README.md)
+The one authorized E009 archive read matched the locked SHA256 and verified all 2,078 source FASTAs and 65,571 DNA records. Together with Oral and reserved Skin this admitted the 33-isolate, 11-family panel. The single frozen pilot passed. Learned test membership log loss was 1.4717 versus 1.5266 analytic, and purity-pass Brier was 0.1307 versus 0.2966. Affine scores were 1.4767 and 0.1299. The retained checkpoint reloaded and sealed all three arms on the local native-cache fixture. [Pilot evidence and checkpoint binding](../experiments/E043-competitive-genome-assignment/pilot/README.md)
+
+Linux qualification and E009 GLM off, E009 GLM on and Oral GLM off remain pending. About 2 hours 8 minutes were available through the November 26 at 00:00 Copenhagen active-storage boundary. The local 6,000-row post-landmark probe took 357.5 seconds, leaving no qualified path to run and seal the full workload within the authorized window. The signed-in credit read also timed out. A read-only provider query confirmed the existing VM was stopped. [Native execution boundary](../experiments/E043-competitive-genome-assignment/pilot/README.md#native-execution-boundary)
 
 ## E043 competitive assignment implemented locally — November 23
 
 The local prototype is frozen at `bd63d92` on `competitive-genome-assignment`, from audit commit `ce0c526`. It compares fragments against whole provisional genomes, offers independent basins and local splits, and can abandon a low-confidence whole bin. The two primary controls reuse the same full proposal bank or remove the independent generator with the scorer fixed. See the [engineering results](../experiments/E043-competitive-genome-assignment/README.md) and [prospective comparison](../experiments/E043-competitive-genome-assignment/protocol.md). E009 and Oral E043 recovery remain unmeasured.
 
-**Next is an overlap-screened external-source pilot.** Fifteen of the sixteen available E003 chromosome sequences match Oral byte for byte, and the panel has one isolate per species. The [source contract](../experiments/E043-competitive-genome-assignment/training-source.md) defines a bounded acquisition, independent folds and calibration against analytic and affine scorers. The [exact next prompt](../experiments/E043-competitive-genome-assignment/OPERATIONS.md#exact-next-prompt) requests separate authorization for that work. Later native cloud and community comparisons retain their own scope.
+The earlier source review ruled out the E003 panel because 15 of its 16 chromosomes exactly match Oral. The current checkpoint uses the separate screened panel and the original [training-source contract](../experiments/E043-competitive-genome-assignment/training-source.md).
 
 ## Historical recovery architecture audit — November 23
 
