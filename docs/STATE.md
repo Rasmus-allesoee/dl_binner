@@ -1,10 +1,10 @@
 # Current Research State
 
-## E043 advancing to native comparison — November 25
+## E043 native comparison running — November 25
 
 The single external pilot passed using the admitted 33-isolate panel. Learned test membership log loss was 1.4717 versus 1.5266 analytic, and purity-pass Brier was 0.1307 versus 0.2966. Affine scores were 1.4767 and 0.1299. The retained checkpoint reloaded and sealed all three arms on the local native-cache fixture. [Pilot report](../experiments/E043-competitive-genome-assignment/pilot/README.md)
 
-The owner renewed execution and authorized the agent to choose and price the compute, runtime and retention schedule. Linux qualification, the source-blind scale probe and the three locked community modes are in scope. [Exact following prompt and revised storage dates](../experiments/E043-competitive-genome-assignment/OPERATIONS.md#exact-following-prompt)
+Linux qualification, independent output readback and both target-shaped probes passed. The verified allocation started at 23:09:54 Copenhagen. At 23:21:19, E009 GLM off, E009 GLM on and Oral GLM off entered the frozen comparison. The live credit check, provider STOP and same-boot exit watcher passed. Active storage review is December 3 at 00:00 Copenhagen with a possible automatic tail through December 10. Output delivery, shutdown readback and truth evaluation are pending. [Native qualification receipt](../experiments/E043-competitive-genome-assignment/native-run.json) · [Active prompt](../experiments/E043-competitive-genome-assignment/OPERATIONS.md#exact-following-prompt)
 
 ## E043 competitive assignment implemented locally — November 23
 

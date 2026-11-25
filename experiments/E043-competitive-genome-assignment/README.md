@@ -52,4 +52,4 @@ Wall times start inside each child after importing Torch. RSS is the process hig
 
 At the measured large-probe rate, a purely proportional extrapolation gives about 1.0 hour per E009 mode and 5.9 hours for Oral on this local CPU. Home count, conflict structure, depth availability, high-dimensional search and serialization can change that rate materially. In particular the 2,048-landmark cap leaves only 32 nonlandmarks in this probe. A target-shaped Linux profile with many more nonlandmarks is needed before using these figures for execution or cost admission. Community peak RAM and external biological pilot cost are unmeasured.
 
-The external pilot has since passed the frozen gate with the admitted checkpoint. Linux qualification and all three community modes remain pending. [Pilot result and execution boundary](pilot/README.md)
+The external pilot passed the frozen gate with the admitted checkpoint. The native fixture, separate readback and both target-shaped probes also passed, and the three locked modes entered the community comparison. [Pilot result](pilot/README.md) · [Native launch](native-run.json)

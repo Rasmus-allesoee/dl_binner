@@ -1,5 +1,18 @@
 # Google Cloud workspace operations
 
+## E043 qualified and comparing, November 25
+
+The paid account's live Welcome credit covers the renewed comparison, with a
+complete upper of about $43.40 gross plus a separate $35 delayed-usage reserve.
+The only VM is the existing Iowa e2-highmem-8 with the original three disks.
+Verified provider start was November 25 at 23:09:54 Copenhagen. The guest
+work limit is 54 hours and provider STOP is 55 hours from that start. The
+current-boot watcher verified the enrolled parent process and automatic
+restart is disabled. Active storage review is December 3 at 00:00 Copenhagen.
+The existing seven-day soft-delete policy gives a possible December 10 tail.
+The local passing checkpoint qualified on Linux. All three native modes entered
+the comparison at 23:21:19. [Launch and qualification](../experiments/E043-competitive-genome-assignment/native-run.json)
+
 ## E042 verified stopped, November 22
 
 E042 used the original 8-vCPU / 64 GiB Iowa VM and 30 / 300 / 512 GiB

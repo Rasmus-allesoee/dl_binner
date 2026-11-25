@@ -4,7 +4,7 @@ The [protocol](protocol.md) owns the frozen community criteria. The [pilot recor
 
 ## Exact following prompt
 
-> Continue E043 from `86c811a`. Reuse the sealed checkpoint, frozen source and inputs, and the existing Linux cache. Qualify Linux, verify the output independently, and profile a source-blind target-shaped workload. Then run E009 GLM off, E009 GLM on, and Oral GLM off. Use the frozen arms, truth views and criteria. I authorize you to choose and record a credit-covered compute, runtime and storage schedule. Verify live Free Trial coverage, full costs and independent shutdown controls before cloud changes. The former November 26 and December 3 dates are superseded for this task. Preserve failed attempts, finish the evaluation and evidence delivery, verify the VM stopped, and update the research state. After evaluating the results, recommend the single strongest next step and give me its exact copy-ready chat prompt.
+> Continue the E043 VM comparison already running in `native-run.json`. Follow that exact allocation through shutdown and independently verify the delivered modes and all output seals. Evaluate E009 GLM off, E009 GLM on, and Oral GLM off with the frozen criteria. Use the existing qualified checkpoint and caches. Preserve failed attempts, repair recoverable issues within the authorized credit and storage scope, update the research state, and give me the strongest next step as a short copy-ready chat prompt.
 
 ## Authorized native schedule
 
@@ -12,9 +12,15 @@ The November 25 owner continuation authorizes the existing eight-vCPU Iowa VM, t
 
 Live pricing and the linked account support approximately $25.66 gross at the planning assumption of 12 hours and 1.25 GiB of delivered evidence. The 55-hour upper case is about $43.28 gross, including up to $20.17 for VM and IP, $19.32 for existing disks, about $0.85 for existing and new object retention, $1.94 for two complete capped downloads, and $1.00 for operations. The case reserves another $35 for delayed usage within the eligible credit. Measure actual allocation, bytes and prices after shutdown. The provider rate includes the original e2-highmem-8 and one external address. Preserve the underlying private billing and generation inventories outside Git.
 
+The provider started at 23:09:54 Copenhagen on November 25. Linux fixture execution and separate output readback passed. The two source-blind scale probes returned in 181.43 and 401.57 seconds, including interpreter startup. The planned critical-path allowance from the slower measured per-row rate was 9.92 hours with assembly-scale runtime still to observe. All three community modes were released at 23:21:19 on one numerical thread per mode. The original cache projection delivered 123,576,320 bytes for old-neighbor and marker diagnostics. Its conservative additional allowance is $0.12. The native source, clocks, exact checkpoint and observed returns are bound by the [qualification and launch receipt](native-run.json).
+
 ## Historical prompts
 
 The original prompts below document already completed or superseded work. Their quoted text is retained.
+
+### Native qualification and comparison launch
+
+> Continue E043 from `86c811a`. Reuse the sealed checkpoint, frozen source and inputs, and the existing Linux cache. Qualify Linux, verify the output independently, and profile a source-blind target-shaped workload. Then run E009 GLM off, E009 GLM on, and Oral GLM off. Use the frozen arms, truth views and criteria. I authorize you to choose and record a credit-covered compute, runtime and storage schedule. Verify live Free Trial coverage, full costs and independent shutdown controls before cloud changes. The former November 26 and December 3 dates are superseded for this task. Preserve failed attempts, finish the evaluation and evidence delivery, verify the VM stopped, and update the research state. After evaluating the results, recommend the single strongest next step and give me its exact copy-ready chat prompt.
 
 ### Historical local prototype prompt
 
