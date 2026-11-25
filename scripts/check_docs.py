@@ -81,6 +81,21 @@ def check_links(paths):
     return errors, missing_cache, count
 
 
+def check_agent_instructions():
+    """Require CLAUDE.md to import AGENTS.md, the single instruction source.
+
+    Returns a list of error strings; empty when Codex and Claude Code read the
+    same instructions.
+    """
+    claude = ROOT / "CLAUDE.md"
+    if not claude.exists():
+        return ["CLAUDE.md is missing; it must contain the line '@AGENTS.md'"]
+    lines = [line.strip() for line in claude.read_text(encoding="utf-8").splitlines()]
+    if "@AGENTS.md" not in lines:
+        return ["CLAUDE.md must import AGENTS.md with a line '@AGENTS.md'"]
+    return []
+
+
 def check_context():
     errors, missing_cache = [], set()
     count = 0
@@ -122,6 +137,7 @@ def main():
         return 2
     paths = maintained_files()
     errors, missing_cache, link_count = check_links(paths)
+    errors.extend(check_agent_instructions())
     source_count = 0
     if args.check_context:
         source_errors, source_missing, source_count = check_context()

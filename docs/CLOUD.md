@@ -2529,6 +2529,19 @@ cache were collected. The first sandboxed calls failed with
 succeeded with escalation. Keep both observations: desktop access passed, while
 ordinary sandbox operation needed a host prerequisite repair.
 
+### Claude Code access (2026-11-25)
+
+Claude Code reuses the same access as Codex; nothing new was created. From the
+Mac checkout it drives Google Cloud with the project-local SDK and ignored login
+configuration (the `CLOUDSDK_CONFIG=... gcloud` form shown under
+[VM start, stop and cost control](#vm-start-stop-and-cost-control)), and reaches
+the VM with `ssh dl-binner-gcp`. Both passed read-only checks on 2026-11-25
+(account listing, instance/disk listing, billing enabled; remote hostname and
+repository HEAD). The Claude desktop app also lists `dl-binner-gcp` under
+**Settings → Connections → SSH** with the remote project `/srv/dl_binner/repo`.
+Free Trial credit balance is a console page, not a `gcloud` command; read it in
+the browser as before. Spending limits in AGENTS still govern Claude Code.
+
 ### Ubuntu sandbox prerequisite
 
 The native kernel log attributes the failure to Ubuntu 24.04's AppArmor user-namespace

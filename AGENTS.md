@@ -2,6 +2,10 @@
 
 `AGENTS.md` is itself a living project document.
 
+It is the single instruction source for every coding agent (Codex and Claude
+Code). `CLAUDE.md` only imports it with `@AGENTS.md`; never copy guidance into
+`CLAUDE.md`. Statements below addressed to Codex apply equally to Claude Code.
+
 Actively update this file when durable changes occur in how agents should work in this repository, how project information should be interpreted, or how the research workflow should operate. Future agents should inherit the current working conventions rather than outdated instructions.
 
 Do not use `AGENTS.md` as a running research log or fill it with temporary implementation details. Put transient hypotheses, experiment-specific information, results, and short-lived plans in the appropriate research documentation instead.
