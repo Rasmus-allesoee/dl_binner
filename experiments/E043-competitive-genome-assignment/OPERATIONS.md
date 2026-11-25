@@ -1,8 +1,22 @@
 # E043 — Competitive genome assignment
 
-The owner invoked the local preparation prompt below from `ce0c526`. The [protocol](protocol.md) owns the prospective scientific thresholds and the [source contract](training-source.md) owns the external pilot. The [engineering record](README.md) owns actual local outcomes. The following original prompt is retained as provenance.
+The [protocol](protocol.md) owns the frozen community criteria. The [pilot record](pilot/README.md) and [receipt](pilot/run-observed.json) own external source admission, the passing fit, and the sealed checkpoint.
 
 ## Exact following prompt
+
+> Continue E043 from `86c811a`. Reuse the sealed checkpoint, frozen source and inputs, and the existing Linux cache. Qualify Linux, verify the output independently, and profile a source-blind target-shaped workload. Then run E009 GLM off, E009 GLM on, and Oral GLM off. Use the frozen arms, truth views and criteria. I authorize you to choose and record a credit-covered compute, runtime and storage schedule. Verify live Free Trial coverage, full costs and independent shutdown controls before cloud changes. The former November 26 and December 3 dates are superseded for this task. Preserve failed attempts, finish the evaluation and evidence delivery, verify the VM stopped, and update the research state. After evaluating the results, recommend the single strongest next step and give me its exact copy-ready chat prompt.
+
+## Authorized native schedule
+
+The November 25 owner continuation authorizes the existing eight-vCPU Iowa VM, three verified disks and ordinary private storage within Free Trial coverage. The new guest work deadline is 54 hours from verified provider start. The independent provider STOP is 55 hours from that start, with automatic restart disabled. The current-boot watcher requests shutdown after the enrolled parent exits. Storage review is December 3 at 00:00 Copenhagen. The existing seven-day soft-delete policy gives a possible tail through December 10 at 00:00. Keep original inputs and unique evidence. Use measured qualification and target-shaped workload results to admit the full run within the priced envelope. Retain the exact checkpoint, runtime and model/source bindings. [Current Free Trial terms](https://cloud.google.com/free/docs/free-cloud-features) · [Provider STOP](https://docs.cloud.google.com/compute/docs/instances/limit-vm-runtime) · [Storage prices](https://cloud.google.com/storage/pricing)
+
+Live pricing and the linked account support approximately $25.66 gross at the planning assumption of 12 hours and 1.25 GiB of delivered evidence. The 55-hour upper case is about $43.28 gross, including up to $20.17 for VM and IP, $19.32 for existing disks, about $0.85 for existing and new object retention, $1.94 for two complete capped downloads, and $1.00 for operations. The case reserves another $35 for delayed usage within the eligible credit. Measure actual allocation, bytes and prices after shutdown. The provider rate includes the original e2-highmem-8 and one external address. Preserve the underlying private billing and generation inventories outside Git.
+
+## Historical prompts
+
+The original prompts below document already completed or superseded work. Their quoted text is retained.
+
+### Historical local prototype prompt
 
 > Prepare and implement E043 locally from the completed recovery-architecture audit on branch `recovery-architecture-audit`, project baseline `759c301`. Use D016, the audit evidence and the closest prior-art code paths. Build one coherent prototype of our own. The unit of learning is a fragment competing for a provisional genome given multiple support fragments, plausible rivals and an unresolved option.
 >
@@ -19,19 +33,19 @@ The owner invoked the local preparation prompt below from `ce0c526`. The [protoc
 A change that only adjusts old graph ranks, marker cutoffs or anchor-size weights would leave the main D016 hypothesis untested. Report a local engineering success separately from any later biological recovery result.
 
 
-## Exact next prompt
+### Historical external-source pilot prompt
 
 > Prepare the E043 external-source pilot from the committed local E043 prototype and engineering receipt. Use the [training-source contract](training-source.md) and [frozen protocol](protocol.md). I authorize a bounded local acquisition of metadata and at most 36 independently verified isolate assemblies, up to 0.5 GB uncompressed chromosome DNA, and one external-only development fit with the prescribed analytic and affine controls. Start with a dated lineage-metadata inventory, available evaluation reference catalogs and existing overlap evidence. Check which reference DNA or sketches actually exist for the near-overlap screen. If screening needs a separate bulk reference transfer or paid access, record the missing bytes, source and smallest way to resolve it, complete the independent metadata work and ask before that transfer.
 >
 > Freeze versioned accession and BioSample pairs, chromosome intervals, family-disjoint folds, ANI/overlap tool and parameters, E009/Oral/reserved inventories, runtime and exclusions before admitting the source panel. Retain close verified different-isolate rivals and both sides of the whole-bin purity boundary. Keep the reviewed E003 chromosome panel excluded. Fit only after the source review passes. Evaluate once on held-out test families, report actual pilot resource use and compare membership, null decisions, pass calibration and conditional mass against both controls. Preserve null or negative results. Keep the learned checkpoint only under the pilot decision in the source contract. Return the single strongest next step and its exact prompt. Cloud, community fits, full reference pretraining and any larger acquisition require separate authorization.
 
-## Paused at E009 source admission
+### Paused at E009 source admission
 
 The local pilot has a verified acquisition and a revised family split. The [pilot record](pilot/README.md) and [source receipt](pilot/source-observed.json) give the retained isolate and reference evidence. Advancement depends on near-overlap screening against E009's full source set and review of shared-locus exclusions.
 
 > I authorize one local read of the 3,202,310,417-byte public CAMI E009 source archive for the E043 overlap screen. Verify the locked archive SHA256 and all consumed source members. Reuse the verified isolate packages, fold assignment, and the completed local reference screens. Finish source admission and the already authorized single held-out pilot from `163cd58`. Apply the frozen criteria once. If the checkpoint passes and is ready, continue under the existing conditional VM authorization and current storage dates.
 
-## Passed pilot and native continuation
+### Superseded native continuation
 
 The November 25 continuation completed source admission and passed the frozen pilot. The screened checkpoint and results are hash-bound in the [pilot evidence](pilot/run-observed.json). A separate process verified its real local fixture export. Linux qualification and the three-mode comparison were blocked before start by the remaining storage window and the unsuccessful live credit read. [Observed execution boundary](pilot/README.md#native-execution-boundary)
 

@@ -1,10 +1,10 @@
 # Current Research State
 
-## E043 pilot passed, VM window insufficient — November 25
+## E043 advancing to native comparison — November 25
 
-The one authorized E009 archive read matched the locked SHA256 and verified all 2,078 source FASTAs and 65,571 DNA records. Together with Oral and reserved Skin this admitted the 33-isolate, 11-family panel. The single frozen pilot passed. Learned test membership log loss was 1.4717 versus 1.5266 analytic, and purity-pass Brier was 0.1307 versus 0.2966. Affine scores were 1.4767 and 0.1299. The retained checkpoint reloaded and sealed all three arms on the local native-cache fixture. [Pilot evidence and checkpoint binding](../experiments/E043-competitive-genome-assignment/pilot/README.md)
+The single external pilot passed using the admitted 33-isolate panel. Learned test membership log loss was 1.4717 versus 1.5266 analytic, and purity-pass Brier was 0.1307 versus 0.2966. Affine scores were 1.4767 and 0.1299. The retained checkpoint reloaded and sealed all three arms on the local native-cache fixture. [Pilot report](../experiments/E043-competitive-genome-assignment/pilot/README.md)
 
-Linux qualification and E009 GLM off, E009 GLM on and Oral GLM off remain pending. About 2 hours 8 minutes were available through the November 26 at 00:00 Copenhagen active-storage boundary. The local 6,000-row post-landmark probe took 357.5 seconds, leaving no qualified path to run and seal the full workload within the authorized window. The signed-in credit read also timed out. A read-only provider query confirmed the existing VM was stopped. [Native execution boundary](../experiments/E043-competitive-genome-assignment/pilot/README.md#native-execution-boundary)
+The owner renewed execution and authorized the agent to choose and price the compute, runtime and retention schedule. Linux qualification, the source-blind scale probe and the three locked community modes are in scope. [Exact following prompt and revised storage dates](../experiments/E043-competitive-genome-assignment/OPERATIONS.md#exact-following-prompt)
 
 ## E043 competitive assignment implemented locally — November 23
 
@@ -14,7 +14,7 @@ The earlier source review ruled out the E003 panel because 15 of its 16 chromoso
 
 ## Historical recovery architecture audit — November 23
 
-The audit recommended E043 and set out its [design and proposed success criteria](decisions/D016-competitive-genome-assignment.md). The [original preparation prompt](../experiments/E043-competitive-genome-assignment/OPERATIONS.md#exact-following-prompt) records the scope implemented above.
+The audit recommended E043 and set out its [design and proposed success criteria](decisions/D016-competitive-genome-assignment.md). The [original preparation prompt](../experiments/E043-competitive-genome-assignment/OPERATIONS.md#historical-local-prototype-prompt) records the scope implemented above.
 
 Two new [retrospective diagnostics](evidence/recovery-architecture-2026-11-22/README.md)
 explain the choice. A truth-assisted, contig-disjoint selection can reach 68
