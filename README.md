@@ -1,5 +1,10 @@
 # dl-binner
 
+> **Frozen on 2026-11-27.** Development continues in the new repository
+> [`binner`](https://github.com/Rasmus-allesoee/binner), locally at `../binner`.
+> This repository stays as read-only history and evidence. Agents opened here
+> should switch to `../binner` and read its `AGENTS.md` and `STATE.md`.
+
 An experimental CPU metagenomic binner. The dev5 research candidate adds multiview
 DNA learning and reconstruction, with explicit composition/depth encoders, CPM
 grouping and quality-aware marker refinement. It retains features, embeddings and both

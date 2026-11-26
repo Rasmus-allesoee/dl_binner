@@ -1,5 +1,34 @@
 # Current Research State
 
+## Frozen: work moved to the binner repository — November 27
+
+The owner and Claude decided on November 26–27 to continue in a fresh repository,
+[`binner`](https://github.com/Rasmus-allesoee/binner) (locally `../binner`). It
+inherits the lessons of E001–E043 (its `docs/lessons.md`), uses the standard
+AMBER-style NC metric with a sealed test suite, and supersedes the E044 prompt
+below. The new E044 first scores E032, E040 and native SemiBin2 Oral bins on
+the standard metric. This repository is now read-only history.
+
+**Cloud and storage, November 27.**
+- **Data disks deleted.** The 300 GB `dl-binner-work` and 512 GB
+  `e037-task-1794670128` disks were deleted after their contents were classified.
+  They held public downloads (reads, reference genomes, GTDB proteins),
+  alignments, indexes (the 170 GB Metabuli GTDB index, deleted with owner
+  approval), software environments and run work directories. Every experiment's
+  evidence was already archived.
+- **Safety copies made first.** Small, slow-to-rebuild inputs were uploaded to
+  `gs://dl-binner-archive-167650584170/keep-20261126/` with `SHA256SUMS` and
+  `README.txt`:
+  - the E009 MEGAHIT assembly and 10-sample depth;
+  - the Oral 10-sample combined depth;
+  - the Oral marker-gene calls;
+  - the E009 and Oral marker evidence.
+- **What remains.** The VM is stopped with only its 30 GB boot disk, plus the
+  90 GB bucket; together about $3/month.
+- **gcloud moved.** The SDK and private config moved to
+  `~/.config/binner-gcp`. `artifacts/gcp-workspace` is now a symlink to it, and
+  `~/.ssh/config` points there. [Cleanup record](evidence/2026-11-26-local-cleanup.md)
+
 ## E043 closed: MODIFY; next is truth-free selection — November 26
 
 Claude became the lead research agent on November 26. `CLAUDE.md` imports `AGENTS.md`, so both agents read the same rules.

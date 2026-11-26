@@ -1,3 +1,8 @@
+> **Frozen on 2026-11-27.** Development continues in the new repository
+> [`binner`](https://github.com/Rasmus-allesoee/binner), locally at `../binner`.
+> This repository stays as read-only history and evidence. Agents opened here
+> should switch to `../binner` and read its `AGENTS.md` and `STATE.md`.
+
 ## Keep AGENTS.md current
 
 `AGENTS.md` is itself a living project document.
