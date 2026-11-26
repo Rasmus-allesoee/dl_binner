@@ -1,5 +1,7 @@
 # Evidence
 
+- [2026-11-26: Local storage cleanup, first pass](2026-11-26-local-cleanup.md)
+
 - [2026-11-26: Critical review of the November 22 audit after E043](2026-11-26-audit-review.md)
 
 - [November 22–23 independent recovery architecture audit, source survey and new quantitative diagnostics](recovery-architecture-2026-11-22/README.md)
