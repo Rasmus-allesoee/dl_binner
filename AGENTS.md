@@ -538,6 +538,10 @@ chat/SSH connection and bind it to the intended run's process identity. Test liv
 normal-exit and crash detection without stopping active science, and retain the
 provider's maximum-runtime fallback. A shutdown watcher is not a scientific
 progress monitor or permission to retry, extend or start another stage.
+Hold automatic OS package activity for the boot before releasing unattended
+science: Ubuntu unattended-upgrades plus needrestart restarted a running E043
+service mid-run. Runtime-mask the apt timers/services, confirm no package job is
+active, and let masks lapse at reboot rather than disabling security updates.
 
 Audit large native joins and index builders at the actual reference scale. A
 streaming outer reader does not bound an inner program's full-table hash or sort

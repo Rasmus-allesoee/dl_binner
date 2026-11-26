@@ -14,6 +14,25 @@ Live pricing and the linked account support approximately $25.66 gross at the pl
 
 The provider started at 23:09:54 Copenhagen on November 25. Linux fixture execution and separate output readback passed. The two source-blind scale probes returned in 181.43 and 401.57 seconds, including interpreter startup. The planned critical-path allowance from the slower measured per-row rate was 9.92 hours with assembly-scale runtime still to observe. All three community modes were released at 23:21:19 on one numerical thread per mode. The original cache projection delivered 123,576,320 bytes for old-neighbor and marker diagnostics. Its conservative additional allowance is $0.12. The native source, clocks, exact checkpoint and observed returns are bound by the [qualification and launch receipt](native-run.json).
 
+## Attempt 1 outcome and Oral recovery — November 26
+
+**Attempt 1 delivered both E009 modes and lost Oral to an operating-system restart.** E009 GLM off and on exited 0 after 1,952 s and 2,000 s, passed separate readback and were sealed and uploaded by 22:54 UTC. At 23:06:58 UTC Ubuntu's `apt-daily-upgrade` ran unattended-upgrades and installed nine packages, including `libexpat1`. Its `needrestart` hook then restarted the E043 systemd service at 23:07:08, because the parent `/usr/bin/python3` held the replaced library. systemd sent SIGTERM to the whole service, which killed the Oral child after 2,747 s with no output. The restarted parent refused to overwrite `started.json` and exited 1. The exit watcher then shut the guest down as designed, and the provider reached `TERMINATED` at 00:10:03 Copenhagen. No `completion.json` or evidence archive exists. The original follower stopped when it could not find `completion.json`.
+
+The cause was established from the previous boot's systemd journal, `/var/log/apt/history.log` and `/var/log/unattended-upgrades/`. These were read during two short diagnostic boots, of 3 and 2 minutes, at 15:03 and 15:13 UTC on November 26. Each boot had a one-hour or two-hour provider STOP, and the task disk was mounted read-only. The second boot copied the attempt's small guest evidence, including delivery receipts, stage exits, `cache-before.json` and logs, into the ignored `native-20261125/diagnosis-20261126/`. The 3,430,400-byte transfer has SHA256 `1501aecfc63611c5d7fd4f43d074918ca92124615c112622281c4991542e6fc3`. Unattended upgrades were runtime-masked during the second boot only.
+
+**E009 is separately admitted.** `scripts/e043_separate_admission.py` applies the inspector's restore and seal checks to each E009 mode. These cover the provider stop recorded by the attempt's own follower, the parent and watcher identities, the guest upload receipts and stage exits, every archive member, the frozen sources and the input/axis contracts. It also confirms that `completion.json` is absent. The whole workflow stays FAILED, and the admission status is `SEPARATE_MODE_ADMISSION`.
+
+**Oral recovery attempt.** The same frozen worker, checkpoint, inputs, arms and criteria are used, for `oral-noGLM` only. The operational changes are:
+
+- the launcher runtime-masks `apt-daily`, `apt-daily-upgrade` and `unattended-upgrades` before arming. The masks vanish at reboot, and arming refuses to start if a package job is still active;
+- `--modes`, `--work-hours` and `--stop-hours` options are added;
+- the shared `frozen_science()` check verifies the locked AGENTS.md bytes at the freeze commit `bd63d92` rather than in the worktree, following the E041 precedent. All 18 scientific files are unchanged;
+- the inspector and review accept recovery subsets and combine per-unit admissions. The frozen `evaluate.py` decision is unchanged and runs only once all three units are admitted.
+
+Qualification (fixture, readback and both scale probes) runs again because it is cheap, about 12 minutes.
+
+**Revised envelope, recorded before launch.** The guest work deadline is 24 hours and the provider STOP is 25 hours from the new verified start, on the same e2-highmem-8 and disks, with automatic restart disabled. The measured E009 rate of 0.022 s per eligible row projects about 3 hours for Oral's 508,763 eligible rows. The frozen 2× scale admission allows 9.9 hours. The launcher priced the case from live records at 15:52 UTC: the credits page showed DKK 1,208.31 Available until January 12, 2027 (about $180), on a Paid account with net DKK 0 for November. The upper case is $30.27 gross. Of this, $9.16 is VM and IP, and $17.36 is the existing disks to December 3, which are charged regardless. A $35 delayed-usage reserve still fits within the remaining credit. Storage review remains December 3 at 00:00 Copenhagen, with the automatic tail through December 10. Actual allocation and cost are recorded after shutdown.
+
 ## Historical prompts
 
 The original prompts below document already completed or superseded work. Their quoted text is retained.
