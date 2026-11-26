@@ -1,6 +1,16 @@
 # Current Research State
 
-## E043 native comparison running — November 25
+## E043: E009 fails its gates; Oral recovery running — November 26
+
+Claude became the lead research agent on November 26. `CLAUDE.md` imports `AGENTS.md`, so both agents read the same rules.
+
+**E009 result.** Both E009 modes sealed in attempt 1 and received a separate explicit admission. Under the frozen evaluator, the primary learned-full arm recovers only **1.745% / 1.766% R95 with 1 T90** (GLM off/on). The gates are about 10.9% / 10. The arm left 88% of eligible DNA unassigned: its whole-bin pass score barely discriminates purity on real bins, and the frozen failure cost rejects bins scored below 0.5. Analytic selection on the same bank reaches 9.794% / 9.455% with 10 / 9 T90. That is +3 T90 over E032, but 4.5 / 6.2 Mb below E031/E023. The full bank's truth-assisted ceiling (59.6 / 59.3 Mb) is no higher than the inherited bank's. [E043 completed review](../experiments/E043-competitive-genome-assignment/completed-review.md)
+
+**Oral.** Attempt 1 lost Oral when Ubuntu unattended-upgrades/needrestart restarted the service mid-run. Two recovery launches failed for operational reasons before any science ran; both are fixed and recorded. Launch 03 (`competitive-20261126T153928Z-48ec933`) runs Oral only. It has a 24-hour guest work deadline and a 25-hour provider STOP, and its follower is running. The frozen disposition needs this result. [Recovery record and exact following prompt](../experiments/E043-competitive-genome-assignment/OPERATIONS.md#exact-following-prompt)
+
+**Direction.** A [critical review of the November 22 audit](evidence/2026-11-26-audit-review.md) finds three problems with its prioritization. It bet on an untested calibration transfer. It never located us against SemiBin2 on fragmented genomes: on Oral, SemiBin2 has 73 fragment-required T90 to our 57, and 119 nominal multi-contig T90 to our 57. It also did not quantify E009's assembly-limited headroom: 18.5% of the reference is represented, and only 17 targets can reach T90. The review proposes cheap local diagnostics on retained outputs: representation versus grouping, the location of SemiBin2's extra genomes in our bins, and truth-free marker-scored pooled selection. These come after E043 closes. Storage review is December 3 at 00:00 Copenhagen.
+
+## Historical E043 native comparison launch — November 25
 
 The single external pilot passed using the admitted 33-isolate panel. Learned test membership log loss was 1.4717 versus 1.5266 analytic, and purity-pass Brier was 0.1307 versus 0.2966. Affine scores were 1.4767 and 0.1299. The retained checkpoint reloaded and sealed all three arms on the local native-cache fixture. [Pilot report](../experiments/E043-competitive-genome-assignment/pilot/README.md)
 

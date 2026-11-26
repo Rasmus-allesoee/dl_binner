@@ -4,6 +4,16 @@ The [protocol](protocol.md) owns the frozen community criteria. The [pilot recor
 
 ## Exact following prompt
 
+> Continue E043 from the Oral recovery attempt in `artifacts/e043-competitive-genome-assignment/oral-retry-20261126/launch-03` (phase `competitive-20261126T153928Z-48ec933`). If its follower (`follow-03`) has not produced `inspection/admission.json`, verify the provider is TERMINATED and run `scripts/e043_inspect.py` on `launch-03` yourself. Verify that the Oral admission is SUCCESS_VERIFIED and record the actual allocation, elapsed time and cost. Then run `scripts/e043_review.py` once with the E009 separate admission (`native-20261125/separate-admission-E009`), the Oral admission and `--neighbors native-20261125/neighbor-03`, using the E039 review prefix `artifacts/e039-fragment-reassignment/preparation/env/bin/python` with isolated Python and a task-owned NUMBA_CACHE_DIR. Watch local free disk. Apply the frozen E043 criteria unchanged. Record the Oral results, the mechanism criterion (newly adequate fragmented targets from the full bank, same-parent purity losses for learned versus analytic) and the frozen disposition in `completed-review.md`. Update STATE, D016's status and the questions register. If Oral fails again, preserve the attempt, diagnose it from the retained guest evidence and repair it within the authorized credit and storage scope (storage review December 3). Commit each verified step and push the completed branch after reviewing its outgoing history. After evaluating the separate results, recommend the single strongest next research step, explain why, and give me its exact prompt.
+
+Short chat reference: *Finish E043: admit the Oral recovery from `oral-retry-20261126/launch-03`, run the combined frozen review with the separately admitted E009 modes, record the disposition, and recommend the strongest next step with its exact prompt.*
+
+The [critical audit review](../../docs/evidence/2026-11-26-audit-review.md) lists the cheap local diagnostics that are the likely next step once E043 is closed.
+
+### Superseded November 25 continuation prompt
+
+The prompt below was being executed when attempt 1 failed. Its remaining scope is carried by the prompt above.
+
 > Continue the E043 VM comparison already running in `native-run.json`. Follow that exact allocation through shutdown and independently verify the delivered modes and all output seals. Evaluate E009 GLM off, E009 GLM on, and Oral GLM off with the frozen criteria. Use the existing qualified checkpoint and caches. Preserve failed attempts, repair recoverable issues within the authorized credit and storage scope, update the research state, and give me the strongest next step as a short copy-ready chat prompt.
 
 ## Authorized native schedule
@@ -32,6 +42,14 @@ The cause was established from the previous boot's systemd journal, `/var/log/ap
 Qualification (fixture, readback and both scale probes) runs again because it is cheap, about 12 minutes.
 
 **Revised envelope, recorded before launch.** The guest work deadline is 24 hours and the provider STOP is 25 hours from the new verified start, on the same e2-highmem-8 and disks, with automatic restart disabled. The measured E009 rate of 0.022 s per eligible row projects about 3 hours for Oral's 508,763 eligible rows. The frozen 2× scale admission allows 9.9 hours. The launcher priced the case from live records at 15:52 UTC: the credits page showed DKK 1,208.31 Available until January 12, 2027 (about $180), on a Paid account with net DKK 0 for November. The upper case is $30.27 gross. Of this, $9.16 is VM and IP, and $17.36 is the existing disks to December 3, which are charged regardless. A $35 delayed-usage reserve still fits within the remaining credit. Storage review remains December 3 at 00:00 Copenhagen, with the automatic tail through December 10. Actual allocation and cost are recorded after shutdown.
+
+**Recovery launches** (records under the ignored `oral-retry-20261126/`):
+
+| Launch | Source | Outcome |
+| --- | --- | --- |
+| 01 | `cc658aa` | Arming timed out after 500 s. The new wait for package jobs matched the always-running `unattended-upgrade-shutdown` helper. The launcher stopped the VM after 10 minutes. No phase directory was created and no science ran. Fixed in `a07d588`. |
+| 02 | `a07d588` | Released, then refused at `cache-before`. The inherited E039 lock pins `scripts/check_docs.py`, which the CLAUDE.md sync check had changed. Admission `FAILURE_VERIFIED`: 298 s of VM time, $0.03, no science. Fixed in `243565b`, which verifies that documentation tool in Git at the E039 prior source, like AGENTS.md. |
+| 03 | `48ec933` | Released at 16:41 Copenhagen, with the follower running. Results are pending. |
 
 ## Historical prompts
 
