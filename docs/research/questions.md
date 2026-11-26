@@ -1,5 +1,7 @@
 # Questions and Hypotheses
 
+November 26 E043 closed with disposition MODIFY. Q006: the independent generator reaches six new fragmented Oral targets. The full bank's truth-assisted witness (746.2 Mb, 73 multi-required T90) would pass the Oral gate. Neither the learned whole-bin score nor the analytic score realizes it, and the learned score discriminates real-bin purity poorly on both communities. Selection, not candidate supply, now limits Oral; E009 remains assembly-limited. Q001/Q003: a sequence-only isolate pilot did not transfer its calibration to community bins with depth. Next, test established truth-free marker-quality selection and measure representation by contig length on retained data. [E043 completed review](../../experiments/E043-competitive-genome-assignment/completed-review.md) · [Audit review](../evidence/2026-11-26-audit-review.md)
+
 November 25 E043 external pilot. Both held-out families show lower membership log loss and purity-pass Brier for the learned scorer than for the analytic control. Top-1 remains 23/72 for all arms, and affine nearly matches the MLP. Q006 advances the screened checkpoint to native qualification when execution is feasible. The result measures sequence-only scoring. Q001/Q003 and the candidate-reach and selected-recovery parts of Q006 remain open. [Held-out results and native execution boundary](../../experiments/E043-competitive-genome-assignment/pilot/README.md)
 
 November 23 E043 engineering. Q006 now has executable controls separating independent candidate reach, fixed-bank scoring and final disjoint selection. A synthetic orphan group was unreachable after one split and recoverable after the second. A different fixture showed why whole-bin abstention needs a cost for failure. Q001/Q003 remain open on biological transfer. Fifteen of the 16 candidate E003 reference chromosomes exactly match Oral DNA. The next supervision test needs independently verified close relatives and screened folds. [E043 engineering](../../experiments/E043-competitive-genome-assignment/README.md) · [Source-screening evidence](../../experiments/E043-competitive-genome-assignment/reference-review.json)
@@ -312,6 +314,13 @@ learning/retrieval. Selection is still not proved optimal or uniquely responsibl
 keeps COMEBin partition ranking and SemiBin length-weighted graph/reclustering
 alternatives visible; the next primary block qualifies physical fragment evidence
 and graph representation, with cheap retained partitions for later localization.
+
+November 26: [E043](../../experiments/E043-competitive-genome-assignment/completed-review.md)
+shows that an independent bank can contain an Oral solution passing the
+D016 gate under truth-assisted selection, while learned and analytic scores
+both fail to select it. The current sub-question is whether truth-free
+single-copy-marker quality, as in DAS Tool, Binette or SemiBin2, ranks
+candidates well enough to approach that witness.
 
 ## H001
 
