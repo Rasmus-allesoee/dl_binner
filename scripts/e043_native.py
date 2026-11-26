@@ -3,6 +3,7 @@
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+import hashlib
 import importlib.metadata
 import json
 import os
@@ -39,6 +40,36 @@ LOGICAL = 4*GIB
 WORK_HOURS = 54
 STOP_HOURS = 55
 PHASE_SIZES = (6000, 12000)
+# The E043 freeze bound AGENTS.md as provenance. Its exact bytes stay in Git at the
+# freeze commit; later guidance edits are checked there instead of in the worktree.
+GUIDANCE_COMMIT = 'bd63d92bb81e0783f4dc40df4183e25e6968457d'
+
+
+def frozen_science(root=ROOT):
+    """Verify every frozen E043 science byte and return the unchanged lock mapping.
+
+    Scientific files must match the checkout. AGENTS.md is historical guidance:
+    its locked bytes must match the freeze commit in Git, so maintaining current
+    guidance cannot alter or block the frozen treatment. Raises on any difference.
+    """
+    frozen = read(EXP/'source-lock.json')['inputs_and_source']
+    for name, expected in frozen.items():
+        if name == 'AGENTS.md':
+            raw = subprocess.check_output(['git','show',GUIDANCE_COMMIT+':AGENTS.md'],cwd=root)
+            actual = dict(bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest())
+        else:
+            actual = binding(root/name)
+        if actual != expected:
+            raise ValueError('Frozen science bytes changed: '+name)
+    return frozen
+
+
+def selected_modes(c):
+    """Return the configured community modes; the original attempt ran all three."""
+    modes = tuple(c.get('modes',UNITS))
+    if not modes or len(set(modes)) != len(modes) or not set(modes) <= set(UNITS):
+        raise ValueError('Invalid E043 mode selection')
+    return modes
 
 
 def status(c, state, stage):
@@ -97,10 +128,7 @@ def cache_paths(c, name):
 def admit(c, output):
     """Bind the full native restore, module sources and exact portable checkpoint."""
     root = layout(c)
-    frozen = read(EXP/'source-lock.json')['inputs_and_source']
-    for name,b in frozen.items():
-        if binding(ROOT/name) != b:
-            raise ValueError('Frozen science bytes changed: '+name)
+    frozen = frozen_science()
     if binding(root/'payload/model.json') != c['checkpoint']:
         raise ValueError('External checkpoint changed')
     cache = admit_cache()
@@ -228,9 +256,10 @@ def run(path):
             write(evidence/'scale-admission.json',admission)
             if upper >= admission['available_seconds']:
                 raise TimeoutError('Measured native scale requires a revised covered runtime envelope')
-            status(c,'COMPARING','E009-noGLM E009-GLM oral-noGLM')
-            with ThreadPoolExecutor(max_workers=3) as pool:
-                jobs = {mode:pool.submit(compare,mode) for mode in UNITS}
+            modes = selected_modes(c)
+            status(c,'COMPARING',' '.join(modes))
+            with ThreadPoolExecutor(max_workers=len(modes)) as pool:
+                jobs = {mode:pool.submit(compare,mode) for mode in modes}
                 for mode, future in jobs.items():
                     try:
                         journal['modes'][mode] = future.result()
@@ -244,7 +273,7 @@ def run(path):
                     cap=1200,interpreter='/usr/bin/python3')
             if binding(evidence/'cache-after.json') != binding(evidence/'cache-before.json'):
                 raise ValueError('Accepted original inputs changed during inference')
-            if any('delivery' not in journal['modes'][mode] for mode in UNITS):
+            if any('delivery' not in journal['modes'][mode] for mode in modes):
                 raise ValueError('One or more independent modes did not seal and deliver')
             write(evidence/'disk.json',dict(final=filesystem(c),observations=guard.observations))
             journal['status'] = 'SCIENCE_SEALED'

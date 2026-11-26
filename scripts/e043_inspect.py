@@ -18,7 +18,7 @@ from e038_launch import provider_stop
 from e039_cached import read
 from e039_inspect import metadata, small, stream
 from e041_launch import OUTBOUND, STORE_RATE
-from e043_native import EXP, EXPORT, GIB, LOGICAL, UNITS
+from e043_native import EXP, EXPORT, GIB, GUIDANCE_COMMIT, LOGICAL, UNITS, selected_modes
 import e032_restore
 
 
@@ -99,7 +99,9 @@ def receive(launch, output):
         if original['frozen_science'] != expected_shas or original['checkpoint']!=c['checkpoint']:
             raise ValueError('Native frozen checkpoint or source receipt differs')
         for name,want in expected_shas.items():
-            data = subprocess.check_output(['git','show',c['source_commit']+':'+name],cwd=ROOT)
+            # Frozen guidance is bound at the freeze commit; science at the executed source.
+            commit = GUIDANCE_COMMIT if name=='AGENTS.md' else c['source_commit']
+            data = subprocess.check_output(['git','show',commit+':'+name],cwd=ROOT)
             if dict(bytes=len(data),sha256=hashlib.sha256(data).hexdigest()) != want:
                 raise ValueError('Expected native checkout differs: '+name)
     verified = {}
@@ -120,10 +122,11 @@ def receive(launch, output):
         if actual != mode['files']:
             raise ValueError('Nested native output inventory differs')
         verified[name] = dict(seal=item['seal'],axes=mode['axes'],stage_seconds=mode['stage_seconds'])
+    modes = selected_modes(c)
     expected_stages = ('cache-before','runtime','fixture','fixture-readback','scale-6000','scale-12000',
-                       *(f'{m}-{s}' for m in UNITS for s in ('compare','readback')),'cache-after')
+                       *(f'{m}-{s}' for m in modes for s in ('compare','readback')),'cache-after')
     passed = (child['status']=='SUCCESS' and parent['numeric_exit_code']==0 and parent['systemd_reports_success']
-              and set(verified)==set(UNITS) and not child['truth_accessed'])
+              and set(verified)==set(modes) and not child['truth_accessed'])
     if passed:
         for stage in expected_stages:
             exit_ = read(evidence/'logs'/f'{stage}.exit.json')
@@ -146,7 +149,7 @@ def receive(launch, output):
         raise ValueError('Observed scope exceeds the priced case')
     admission = dict(status='SUCCESS_VERIFIED' if passed else 'FAILURE_VERIFIED',phase=c['phase'],
                      source=c['source_commit'],checkpoint=c['checkpoint'],exact_source_schedule_axes_verified=passed,
-                     workflow_completed=passed,every_delivered_archive_verified=True,
+                     workflow_completed=passed,every_delivered_archive_verified=True,modes=list(modes),
                      provider_status=stopped['status'],start=running['lastStartTimestamp'],
                      stop=stopped['lastStopTimestamp'],parent=parent,watchdog=watch,
                      terminal=terminal,mode_seals=verified,

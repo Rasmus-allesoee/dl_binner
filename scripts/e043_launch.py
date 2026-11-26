@@ -20,12 +20,12 @@ from e033_launch import SSH, remote
 from e038_launch import DISKS, SKUS, provider_stop
 from e039_cached import archive_record, read
 from e041_launch import STORE_RATE, OUTBOUND
-from e043_native import BASE, BUCKET, EXP, EXPORT, GIB, GROWTH, MOUNT, RESERVE, WORK_HOURS, STOP_HOURS
+from e043_native import (BASE, BUCKET, EXP, EXPORT, GIB, GROWTH, MOUNT, RESERVE, WORK_HOURS, STOP_HOURS,
+                         frozen_science, selected_modes)
 
 PILOT = ROOT/'artifacts/e043-competitive-genome-assignment/pilot-20261123'
 ACTIVE = '2026-12-03T00:00:00+01:00'
 TAIL = '2026-12-10T00:00:00+01:00'
-STOP = STOP_HOURS*3600
 BRANCH = 'competitive-genome-assignment'
 REPO = str(BASE/'repo')
 USER = 'rasmus_allesoee_gmail_com'
@@ -36,8 +36,9 @@ def epoch(stamp):
     return datetime.fromisoformat(stamp).timestamp()
 
 
-def price(directory, before):
+def price(directory, before, work_hours=WORK_HOURS, stop_hours=STOP_HOURS):
     """Price the complete approved schedule, including preservation and delayed use."""
+    STOP = int(stop_hours*3600)
     now = time.time()
     browser = read(directory/'browser-private.json')
     account = read(directory/'live-billing-link-private.json')
@@ -87,19 +88,19 @@ def price(directory, before):
     egress = 2*new_gib*OUTBOUND
     storage = new_gib*STORE_RATE*(tail-now)/3600
     expected = 12*hourly+pd+protected_archives+OUTBOUND*1.25+1.25*STORE_RATE*(tail-now)/3600+1.
-    gross = STOP_HOURS*hourly+pd+protected_archives+egress+storage+1.
+    gross = stop_hours*hourly+pd+protected_archives+egress+storage+1.
     if gross+35. >= browser['remaining_DKK']/fx:
         raise ValueError('Renewed full cost plus delayed use exceeds remaining eligible credits')
     return dict(status='PASS_CREDIT_ONLY',source='live linked Paid account and ordinary Google product catalog',
                 observed_epoch=now,credit_expires_epoch=expiry,credit_snapshot_epoch=browser['checked_epoch'],
                 remaining_DKK=browser['remaining_DKK'],remaining_USD=browser['remaining_DKK']/fx,
                 FX_DKK_per_USD=fx,real_money_authorized=False,rates_USD=rates,hourly_USD=hourly,
-                work_hours=WORK_HOURS,provider_STOP_hours=STOP_HOURS,active_storage_until=ACTIVE,automatic_tail_until=TAIL,
+                work_hours=work_hours,provider_STOP_hours=stop_hours,active_storage_until=ACTIVE,automatic_tail_until=TAIL,
                 active_storage_epoch=active,automatic_tail_epoch=tail,delayed_reserve_USD=35.,
                 expected_hours_assumption=12,expected_total_USD=expected,upper_total_USD=gross,
                 existing_discount_unassumed=True,
                 expected_delivery_GiB=1.25,upper_delivery_GiB=new_gib,archive_inventory_GiB=archive_gib,
-                upper_compute_and_IP_USD=STOP_HOURS*hourly,existing_disk_USD=pd,
+                upper_compute_and_IP_USD=stop_hours*hourly,existing_disk_USD=pd,
                 existing_archive_USD=protected_archives,new_archive_USD=storage,egress_USD=egress,operations_USD=1.)
 
 
@@ -154,6 +155,22 @@ if (actual.resolve()!=dev.resolve() or not os.path.ismount(BASE) or os.cpu_count
  raise ValueError('Verified existing disks, CPU axis or measured headroom differs')
 C.update(used=task.used,device=os.stat(MOUNT).st_dev,source_device=os.stat(BASE).st_dev)
 if os.getuid()!=0: raise ValueError('Native service arming requires the existing administrative role')
+# Attempt 1 (2026-11-25) was restarted mid-run by unattended-upgrades/needrestart.
+# Hold automatic package activity for this boot only: runtime masks vanish at reboot.
+for timer in ('apt-daily.timer','apt-daily-upgrade.timer'):
+ subprocess.run(['systemctl','stop',timer],check=True,timeout=45)
+subprocess.run(['systemctl','mask','--runtime','apt-daily.service','apt-daily-upgrade.service',
+                'unattended-upgrades.service'],check=True,timeout=45)
+for _ in range(600):
+ busy=subprocess.run(['pgrep','-f','unattended-upgrade|apt.systemd.daily|/usr/bin/dpkg|apt-get'],capture_output=True).returncode==0
+ if not busy: break
+ time.sleep(1)
+else:
+ raise ValueError('Automatic package activity did not finish before arming')
+held={u:subprocess.run(['systemctl','is-enabled',u],capture_output=True,text=True).stdout.strip()
+      for u in ('apt-daily.service','apt-daily-upgrade.service','unattended-upgrades.service')}
+if set(held.values())!={'masked-runtime'}: raise ValueError('Automatic package hold not verified: '+repr(held))
+C.update(package_hold=held)
 root.mkdir(parents=True,exist_ok=False)
 for name in ('payload','work','logs','tmp','paths','return','empty','evidence','delivery','gates'):
  (root/name).mkdir()
@@ -255,8 +272,16 @@ def arm_remote(out, code):
     result.check_returncode()
 
 
-def main(preflight, out):
-    """Start one bounded allocation and leave the independently guarded workflow running."""
+def main(preflight, out, modes=None, work_hours=WORK_HOURS, stop_hours=STOP_HOURS):
+    """Start one bounded allocation and leave the independently guarded workflow running.
+
+    modes limits a recovery attempt to named community modes (default: all three).
+    work_hours/stop_hours set the guest work deadline and provider STOP for this attempt.
+    """
+    modes = tuple(modes or ())
+    STOP = int(stop_hours*3600)
+    if not 0 < work_hours < stop_hours:
+        raise ValueError('Guest work deadline must precede the provider STOP')
     out.mkdir()
     cloud = Cloud(out/'control')
     def git(*args):
@@ -265,10 +290,9 @@ def main(preflight, out):
         raise ValueError('Clean correct current branch required')
     commit = git('rev-parse','HEAD')
     parent = git('rev-parse','6ba6a6b')
-    science = read(EXP/'source-lock.json')['inputs_and_source']
-    for name,evidence in science.items():
-        if binding(ROOT/name) != evidence:
-            raise ValueError('Locked science changed: '+name)
+    frozen_science()
+    if modes:
+        selected_modes(dict(modes=modes))
     packet = payload()
     bundle = out/'source.bundle'
     subprocess.run(['git','bundle','create',str(bundle),'refs/heads/'+BRANCH,'^'+parent],cwd=ROOT,check=True)
@@ -277,17 +301,19 @@ def main(preflight, out):
         'bootstrap-preserving-learning',BRANCH).replace('experiments/e031/source-transports','experiments/e043/source-transports')
     compile(sync,'E043 exact private Git','exec')
     before = cloud.state()
-    finance = price(preflight,before)
+    finance = price(preflight,before,work_hours,stop_hours)
     save(out/'financial.json',finance)
     save(out/'provider-before.json',before)
     phase = 'competitive-'+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ')+'-'+commit[:7]
     partial = dict(phase=phase,root=str(MOUNT/'e043'/phase),repo=REPO,source_commit=commit,
                    service_name='e043-'+phase,user=USER,financial=finance,archive_prefix=BUCKET+phase+'/',
                    checkpoint=packet[2]['inputs']['model'])
+    if modes:
+        partial['modes'] = list(modes)
     # Render and compile the actual schema before scheduling any provider action.
     def config(start):
         return dict(partial,vm_start_epoch=start,setup_deadline_epoch=start+1800,
-                    work_deadline_epoch=start+WORK_HOURS*3600,provider_deadline_epoch=start+STOP,
+                    work_deadline_epoch=start+work_hours*3600,provider_deadline_epoch=start+STOP,
                     transport=transport['bundle'])
     compile(host_code(config(time.time()),packet),'E043 held host','exec')
     compile(release_code(config(time.time())),'E043 release','exec')
@@ -337,5 +363,8 @@ if __name__ == '__main__':
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('preflight',type=Path)
     cli.add_argument('out',type=Path)
+    cli.add_argument('--modes',nargs='+',help='Recovery subset of community modes')
+    cli.add_argument('--work-hours',type=float,default=WORK_HOURS)
+    cli.add_argument('--stop-hours',type=float,default=STOP_HOURS)
     a = cli.parse_args()
-    main(a.preflight,a.out)
+    main(a.preflight,a.out,a.modes,a.work_hours,a.stop_hours)

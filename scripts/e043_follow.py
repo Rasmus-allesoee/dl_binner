@@ -67,7 +67,7 @@ def evaluate(inspection, out, runtime, neighbors):
     if admitted['status'] != 'SUCCESS_VERIFIED':
         raise ValueError('E043 diagnostics require all three modes to finish and seal')
     cmd = [str(runtime),'-IB',str(ROOT/'scripts/e043_review.py'),
-           str(inspection),str(out/'review')]
+           str(out/'review'),str(inspection)]
     if neighbors:
         cmd.extend(('--neighbors',str(neighbors)))
     env = dict(os.environ)
@@ -88,8 +88,11 @@ if __name__=='__main__':
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('launch',type=Path)
     cli.add_argument('output',type=Path)
-    cli.add_argument('--runtime',type=Path,required=True)
+    cli.add_argument('--runtime',type=Path)
     cli.add_argument('--neighbors',type=Path)
+    cli.add_argument('--receive-only',action='store_true',
+                     help='Stop after verified admission (recovery attempts are reviewed jointly)')
     a = cli.parse_args()
     path = follow(a.launch.absolute(),a.output.absolute(),60)
-    evaluate(path,a.output.absolute(),a.runtime.absolute(),a.neighbors.absolute() if a.neighbors else None)
+    if not a.receive_only:
+        evaluate(path,a.output.absolute(),a.runtime.absolute(),a.neighbors.absolute() if a.neighbors else None)

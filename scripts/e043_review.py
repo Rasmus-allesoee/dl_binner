@@ -416,8 +416,14 @@ def losses(full, old_part, new_parts, old_bins, known, length):
     return dict(same_parent_exposures=len(exposure),arms=report)
 
 
-def summarize(folder, output, admission, neighbors):
-    """Apply all frozen integer gates to delivered results after established evaluator readback."""
+def summarize(sources, output, neighbors):
+    """Apply all frozen integer gates to delivered results after established evaluator readback.
+
+    sources maps each evaluated unit to its (inspection folder, admission). The frozen
+    disposition is computed only when all three units are present; otherwise the
+    review is PARTIAL and records the per-unit endpoints without a disposition.
+    """
+    units = tuple(u for u in UNITS if u in sources)
     freeze = load_own(EXP/'evaluate.py','e043_frozen_evaluation')
     inputs = read(OLD/'local-review-inputs.json')
     primary, pairs, diag, targets, matched_controls = {},{},{},[],{}
@@ -434,7 +440,8 @@ def summarize(folder, output, admission, neighbors):
              not x['at_least_90pct_support_in_single_E032_bin'] and 10*x['best_E032_recovered_bp']<9*x['reference_bp']}
     if len(focal)!=32:
         raise ValueError('Prospective focal Oral target set differs')
-    for unit in UNITS:
+    for unit in units:
+        folder, admission = sources[unit]
         payload, seal = full_archive(folder,unit,admission)
         oldfile = OLD/f'review-{unit}'/'review.json'
         if binding(oldfile)!=cache['raw_reviews'][unit]:
@@ -585,33 +592,50 @@ def summarize(folder, output, admission, neighbors):
         table = csv.DictWriter(stream,fieldnames=list(targets[0]),delimiter='\t')
         table.writeheader()
         table.writerows(targets)
-    disposition = freeze.decision(primary,mechanism)
-    value = dict(status='COMPLETE',disposition=disposition,primary=primary,mechanism=mechanism,modes=pairs,
+    complete = units == UNITS
+    disposition = freeze.decision(primary,mechanism) if complete else None
+    value = dict(status='COMPLETE' if complete else 'PARTIAL',disposition=disposition,primary=primary,
+                 mechanism=mechanism,modes=pairs,
                  matched_controls=matched_controls,
                  historical_endpoints={k:dict(E031_E023=learning['primary_integer_metrics']['E023'][k],
-                     E042=context['modes'][k]['after']) for k in UNITS},
+                     E042=context['modes'][k]['after']) for k in units},
                  native_reference_endpoints={k:v['arms']['post']['primary'] for k,v in references['new'].items()},
-                 evidence=binding(folder/'admission.json'),paired_targets=binding(output/'paired-targets.tsv'),
-                 diagnostics={n:binding(output/f'{n}-diagnostics.json') for n in UNITS})
+                 evidence={u:binding(sources[u][0]/'admission.json') for u in units},
+                 paired_targets=binding(output/'paired-targets.tsv'),
+                 diagnostics={n:binding(output/f'{n}-diagnostics.json') for n in units})
     write(output/'comparison-review.json',value)
     print(disposition,flush=True)
 
 
-def main(folder, output, neighbors=None):
-    """Admit all three modes, then evaluate and retain matched control effects."""
-    proof = read(folder/'admission.json')
-    if (proof['status']!='SUCCESS_VERIFIED' or not proof['workflow_completed']
-            or not proof['every_delivered_archive_verified'] or proof['provider_status']!='TERMINATED'
-            or set(proof['mode_seals'])!=set(UNITS)):
-        raise ValueError('E043 truth review requires complete independent post-stop admission')
+def main(folders, output, neighbors=None, partial=False):
+    """Combine independent post-stop admissions, then evaluate and retain matched control effects.
+
+    Each folder holds one admission.json: a SUCCESS_VERIFIED whole workflow, or a
+    SEPARATE_MODE_ADMISSION of completed modes from a failed workflow. Every unit
+    must be admitted exactly once; all three are required unless partial is set.
+    """
+    sources = {}
+    for folder in folders:
+        proof = read(folder/'admission.json')
+        if (proof['status'] not in ('SUCCESS_VERIFIED','SEPARATE_MODE_ADMISSION')
+                or (proof['status']=='SUCCESS_VERIFIED' and not proof['workflow_completed'])
+                or not proof['every_delivered_archive_verified'] or proof['provider_status']!='TERMINATED'):
+            raise ValueError('E043 truth review requires independent verified post-stop admission')
+        for unit in proof['mode_seals']:
+            if unit in sources or unit not in UNITS:
+                raise ValueError('Each E043 unit must be admitted exactly once: '+unit)
+            sources[unit] = (folder,proof)
+    if not sources or (not partial and set(sources)!=set(UNITS)):
+        raise ValueError('E043 truth review requires all three admitted modes')
     output.mkdir()
-    summarize(folder,output,proof,neighbors)
+    summarize(sources,output,neighbors)
 
 
 if __name__=='__main__':
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument('inspection',type=Path)
     cli.add_argument('output',type=Path)
+    cli.add_argument('inspections',type=Path,nargs='+',help='Admission folders covering the units')
     cli.add_argument('--neighbors',type=Path)
+    cli.add_argument('--partial',action='store_true',help='Evaluate an admitted subset without a disposition')
     a = cli.parse_args()
-    main(a.inspection,a.output,a.neighbors)
+    main(a.inspections,a.output,a.neighbors,a.partial)
