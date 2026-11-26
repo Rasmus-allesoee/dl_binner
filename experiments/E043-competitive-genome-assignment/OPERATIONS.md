@@ -49,7 +49,9 @@ Qualification (fixture, readback and both scale probes) runs again because it is
 | --- | --- | --- |
 | 01 | `cc658aa` | Arming timed out after 500 s. The new wait for package jobs matched the always-running `unattended-upgrade-shutdown` helper. The launcher stopped the VM after 10 minutes. No phase directory was created and no science ran. Fixed in `a07d588`. |
 | 02 | `a07d588` | Released, then refused at `cache-before`. The inherited E039 lock pins `scripts/check_docs.py`, which the CLAUDE.md sync check had changed. Admission `FAILURE_VERIFIED`: 298 s of VM time, $0.03, no science. Fixed in `243565b`, which verifies that documentation tool in Git at the E039 prior source, like AGENTS.md. |
-| 03 | `48ec933` | Released at 16:41 Copenhagen, with the follower running. Results are pending. |
+| 03 | `48ec933` | **SUCCESS_VERIFIED.** The VM ran from 16:39:44 to 20:56:39 Copenhagen (15,415 s allocated on the e2-highmem-8). Oral compare exited 0 after 14,523 s, with 6.50 GB peak sampled RSS and 1.07 average sampled CPUs. Readback took 4 s. The parent exited 0 at 15,197 s, and the exit watcher shut the guest down 93 s later. The live provider status was `TERMINATED` when checked again at about 21:00. The returned evidence is 428.6 MB. Its archive SHA256 is `df8edd4f…` and all 17 members verified. Launcher pricing: $1.57 VM and IP, $0.05 for one verified return, and $20.67 gross including the protected disks to December 3 and an operations ceiling. This is an estimate from live list prices, not an invoice. |
+
+Oral took 4.0 hours, against the 3-hour projection from the E009 rate and within the frozen 9.9-hour scale admission. The whole recovery used about 4.6 VM-hours across launches 01–03 and the two diagnostic boots, about $1.70 of VM and IP time at list price, all within the Free Trial credit.
 
 ## Historical prompts
 

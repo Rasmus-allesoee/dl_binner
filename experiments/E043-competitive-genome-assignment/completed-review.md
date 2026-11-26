@@ -1,10 +1,33 @@
 # E043 completed review
 
-Status: **E009 evaluated; Oral recovery running.** The frozen disposition in
-[evaluate.py](evaluate.py) needs all three modes and is computed after Oral is
-admitted. This file owns the observed E043 community results. The
+Status: **complete. The frozen disposition is MODIFY.** All four endpoint
+gates and the mechanism criterion fail. The full bank's truth-assisted witness
+reaches the Oral gate, which implicates scoring and selection rather than
+candidate supply. This file owns the observed E043 community results. The
 [protocol](protocol.md) owns the frozen criteria, and [OPERATIONS](OPERATIONS.md)
 owns the execution history.
+
+## Frozen disposition
+
+`evaluate.decision()` returned `MODIFY` with every criterion false:
+
+| Criterion | Required | Learned-full result | Pass |
+| --- | --- | --- | --- |
+| E009 GLM off | ≥60,241,840 bp and ≥10 T90 | 9,681,191 bp, 1 T90 | no |
+| E009 GLM on | ≥60,005,354 bp and ≥9 T90 | 9,793,538 bp, 1 T90 | no |
+| Oral provided origin | ≥732,985,283 bp and ≥73 multi-required T90 | 487,559,939 bp, 20 | no |
+| Oral known-shared mask | same | 487,559,939 bp, 20 | no |
+| Mechanism | ≥1 newly adequate fragmented target, learned purity losses < analytic, learned Oral R95 ≥ analytic | 6 targets; 7 vs 1 losses; 487.6 vs 704.8 Mb | no |
+
+The outcome is MODIFY rather than ABANDON only because the full bank added six
+newly adequate fragmented Oral targets. The protocol's rule for this case says
+to prioritize calibration or analytic scoring when the bank is adequate but the
+learned choices are poor. It also says a strong fixed-bank witness with poor
+realizable recovery implicates scoring or selection. Both apply here. The
+combined review ran once on the Mac in 919 s with 2.38 GB peak RSS.
+`comparison-review.json` has SHA256 `36774f59…` and is retained under the
+ignored `review-combined-20261126/`. Its E009 results are identical to the
+earlier partial review.
 
 ## Execution and admission
 
@@ -86,6 +109,75 @@ RSS for the whole three-mode process tree. Full-bank generation took 723 s and
 522 s and 531 s. Inherited-bank generation took 378 s and 372 s. Selection took
 under 1 s.
 
-## Oral
+## Oral results (frozen evaluator, both truth views)
 
-Pending. See [OPERATIONS](OPERATIONS.md#attempt-1-outcome-and-oral-recovery--november-26).
+The Oral recovery attempt (`competitive-20261126T153928Z-48ec933`) completed
+with `SUCCESS_VERIFIED` after Oral compare ran for 14,523 s with 6.50 GB
+peak sampled RSS ([OPERATIONS](OPERATIONS.md#attempt-1-outcome-and-oral-recovery--november-26)).
+The full-reference denominator is 2,083,072,211 bp. The provided-origin and
+known-shared-mask views give identical numerators for every arm, so one table
+serves both. "Multi-required" means the T90 genome needs more than one contig.
+Eligible DNA is 1,443.8 Mb in 508,763 contigs.
+
+| Output | R95 bp | R95 | T90 | single-contig T90 | multi-required T90 | assigned bp |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| **Gate** | ≥732,985,283 | 35.188% | | | ≥73 | |
+| E040 taxonomy post | 735,068,355 | 35.288% | 218 | 162 | 56 | |
+| E032 post | 716,132,000 | 34.378% | 219 | 162 | 57 | |
+| E042 | 681,198,981 | 32.702% | 223 | 108 | 65 | |
+| Native SemiBin2 2.6.1 | 473,837,133 | 22.747% | 150 | 31 | 73 | |
+| learned-full (primary) | 487,559,939 | 23.406% | 173 | 152 | 20 | 713.1 Mb |
+| analytic-fixed | 704,838,386 | 33.836% | 219 | 162 | 57 | 986.1 Mb |
+| learned-inherited | 493,111,127 | 23.672% | 173 | 162 | 11 | 683.6 Mb |
+| *Witness, full bank* | *746,183,871* | *35.821%* | *235* | | *73* | |
+| *Witness, inherited bank* | *738,904,903* | *35.472%* | *230* | | *68* | |
+
+The witnesses use truth-assisted contig-disjoint selection from each bank. They
+show what the candidates contain; no truth-free selector is known to attain
+them.
+
+Against E032, learned-full gains 18 targets and loses 124, and its T90 falls
+from 219 to 173. Analytic-fixed gains none, loses 15 and keeps all 219 T90,
+11.3 Mb below E032.
+
+### What Oral adds to the E009 picture
+
+- **On Oral, the independent generator does reach new genomes.** The full
+  bank's witness gains 7.3 Mb and 5 multi-required T90 over the inherited
+  bank. Under truth-assisted selection it would meet both Oral gates (746.2 Mb,
+  73 multi-required), which no realized arm did. Six fragmented targets have
+  an adequate candidate only in the full bank: OTU_97.10732.1, 20031.0,
+  22162.0, 23850.0, 29.0 and 31969.0.
+- **The learned arm alone realizes some of them.** Learned-full recovers three
+  of the six at multi-required T90 (10732.1, 20031.0, 29.0). Neither
+  analytic-fixed nor learned-inherited recovers any. Against analytic-fixed it
+  gains 10 T90 and loses 56.
+- **That small gain is outweighed by abstention.** The learned whole-bin score
+  separates purity better on Oral than on E009, but not enough. Over 8,640
+  candidates, observed 95%-purity pass rates in its five predicted-score bins
+  (means 0.06, 0.30, 0.51, 0.71, 0.96) are 42%, 41%, 26%, 26% and 77%. That is
+  non-monotone in the middle, with Brier 0.263. The analytic score passes 31% at
+  0.01 and 61% at 0.97, with Brier 0.366. The fragment scorer abstains on
+  497,405 of 508,763 queries under the 0.5-logit margin. 97,152 previously
+  assigned contigs became unassigned, and only 496 were newly assigned. The
+  learned arm assigns 713 Mb against 986 Mb for analytic.
+- **Purity damage is worse with learning.** Of 21 old parents exposed to new
+  same-parent alternatives, learned-full loses 95% purity on 7 (5 left
+  unassigned, 2 split). Analytic-fixed loses 1.
+- **Analytic selection on the new bank reproduces E032.** Analytic-fixed
+  keeps every E032 T90 genome and adds none. It does not use the new
+  fragmented candidates: its utility ranks them below the existing bins.
+
+### Interpretation
+
+Across both datasets, the bundle fails because of its **scoring and
+selection**, not its candidate supply. On Oral the bank is good enough to pass
+under oracle choice. The learned score is only weakly informative on real
+community bins: it is worse on E009 and imperfect on Oral. The frozen failure
+cost converts its pessimism into mass abstention. The analytic score keeps
+recovery but simply falls back to the old bins. Neither truth-free score finds
+the oracle's extra 30–40 Mb or 16 extra multi-required genomes. Per D016's
+redirect table, retain the analytic baseline, drop the learned whole-bin scorer
+as frozen, and treat truth-free bin quality scoring as the open problem. This
+is a development-data result on two communities, with no independent
+confirmation.
