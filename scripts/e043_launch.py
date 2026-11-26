@@ -161,12 +161,18 @@ for timer in ('apt-daily.timer','apt-daily-upgrade.timer'):
  subprocess.run(['systemctl','stop',timer],check=True,timeout=45)
 subprocess.run(['systemctl','mask','--runtime','apt-daily.service','apt-daily-upgrade.service',
                 'unattended-upgrades.service'],check=True,timeout=45)
-for _ in range(600):
- busy=subprocess.run(['pgrep','-f','unattended-upgrade|apt.systemd.daily|/usr/bin/dpkg|apt-get'],capture_output=True).returncode==0
- if not busy: break
+# The resident unattended-upgrade-shutdown helper is not a package job; test the apt
+# services and exact package-tool process names instead (launch-01 hung on a pattern).
+def package_job():
+ states=[subprocess.run(['systemctl','is-active',u],capture_output=True,text=True).stdout.strip()
+         for u in ('apt-daily.service','apt-daily-upgrade.service')]
+ tools=[subprocess.run(['pgrep','-x',n],capture_output=True).returncode==0 for n in ('dpkg','apt-get','apt')]
+ return any(s in ('active','activating','deactivating','reloading') for s in states) or any(tools)
+for _ in range(300):
+ if not package_job(): break
  time.sleep(1)
 else:
- raise ValueError('Automatic package activity did not finish before arming')
+ raise ValueError('Automatic package activity did not finish within 300 s before arming')
 held={u:subprocess.run(['systemctl','is-enabled',u],capture_output=True,text=True).stdout.strip()
       for u in ('apt-daily.service','apt-daily-upgrade.service','unattended-upgrades.service')}
 if set(held.values())!={'masked-runtime'}: raise ValueError('Automatic package hold not verified: '+repr(held))
