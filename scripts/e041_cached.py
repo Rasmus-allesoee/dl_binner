@@ -17,6 +17,10 @@ from e024_coverage import binding, write
 from e039_cached import EXP as E039, UNITS, load_inputs, read, verify_restore
 
 
+# Locked guidance/tooling files checked in Git rather than the worktree.
+HISTORICAL_GUIDANCE = frozenset({'AGENTS.md', 'scripts/check_docs.py'})
+
+
 def sources(scope=E041):
     """Check the exact prospective treatment and operational source bytes."""
     lock = scope.experiment/'source-lock.json'
@@ -30,15 +34,16 @@ def admit_cache():
     """Recheck the stopped source archives and original full input bytes in place."""
     lock = read(EXP/'reuse-lock.json')
     old = Path(lock['runtime_and_cache'])
-    # E039's AGENTS.md is historical provenance. Its committed file is
-    # retained. Every required runtime and data-reader byte is still pinned.
+    # E039's agent guidance and documentation checker are historical provenance,
+    # not data readers. Their committed bytes are verified at the prior source.
+    # Every required runtime and data-reader byte is still pinned in place.
     for name, expected in read(E039/'source-lock.json')['files'].items():
-        if name != 'AGENTS.md' and binding(ROOT/name) != expected:
+        if name not in HISTORICAL_GUIDANCE and binding(ROOT/name) != expected:
             raise ValueError('Unchanged E039 reader dependency differs: '+name)
-        if name == 'AGENTS.md':
-            raw = subprocess.check_output(['git', 'show', lock['prior_source']+':AGENTS.md'], cwd=ROOT)
+        if name in HISTORICAL_GUIDANCE:
+            raw = subprocess.check_output(['git', 'show', lock['prior_source']+':'+name], cwd=ROOT)
             if dict(bytes=len(raw), sha256=hashlib.sha256(raw).hexdigest()) != expected:
-                raise ValueError('Preserved E039 operational source differs')
+                raise ValueError('Preserved E039 operational source differs: '+name)
     for name, expected in lock['runtime_receipts'].items():
         if binding(old/name) != expected:
             raise ValueError('Previously qualified native evidence differs: '+name)
